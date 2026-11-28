@@ -64,6 +64,18 @@ import { topOf } from './games/trainLogic';
 import { SORTER } from './games/sorterShapes';
 import { PICTURES } from './games/pictures';
 import { TRACES } from './games/traceShapes';
+import {
+  WORLD_CHOOSE_GUIDE,
+  WORLD_COIN_GUIDE,
+  WORLD_COIN_PROMPT,
+  WORLD_DAY,
+  WORLD_EARTH_PICTURE,
+  WORLD_NIGHT,
+  WORLD_ORDER_GUIDE,
+  worldNoteScene,
+  worldRoundForChild,
+} from './games/worldPictures';
+import { worldActivityTexts } from './games/worldActivityData';
 import { checkAnswer, checkPrompt } from './quiz/engine';
 import { STICKERS } from './stickers';
 
@@ -403,7 +415,6 @@ export const syllableWhole = (word: string) => sayWord(word.replace(/-/g, ''));
 
 export const RIDDLE_PROMPT = 'Послушай загадку и найди отгадку!';
 export const riddleAnswer = (name: string) => `Это ${name}!`;
-export const worldOptionNumber = (index: number) => `Номер ${index}.`;
 
 export const SUDOKU_PROMPT =
   'Заполни пустые клеточки! В каждой строчке и в каждом столбике — все картинки по одному разу.';
@@ -1475,13 +1486,26 @@ export function gamePhrases(spec: GameSpec): string[] {
       return [RIDDLE_PROMPT, ...spec.riddles.flatMap((r) => [r.text, riddleAnswer(r.name)])];
     case 'world':
       return [
-        ...spec.notes.flatMap(({ title, text }) => [title, text]),
-        ...spec.rounds.flatMap((round) => {
+        ...(spec.activity ? worldActivityTexts(spec.activity) : []),
+        ...spec.notes.flatMap((note) => {
+          const scene = worldNoteScene(note);
+          return [
+            scene?.[1] ?? note.text,
+            ...(scene?.[0] === WORLD_EARTH_PICTURE ? [WORLD_DAY, WORLD_NIGHT] : []),
+          ];
+        }),
+        ...spec.rounds.flatMap((storedRound, index) => {
+          const round = worldRoundForChild(storedRound);
           const options = round.mode === 'order' ? round.steps : round.options;
+          const coinBoard = round.mode === 'choose' && round.prompt === WORLD_COIN_PROMPT;
           return [
             round.prompt,
             round.explanation,
-            ...options.flatMap((option, i) => [worldOptionNumber(i + 1), option]),
+            ...options,
+            ...(coinBoard ? [WORLD_COIN_GUIDE] : []),
+            ...(index === 0 && !coinBoard
+              ? [round.mode === 'order' ? WORLD_ORDER_GUIDE : WORLD_CHOOSE_GUIDE]
+              : []),
           ];
         }),
       ];

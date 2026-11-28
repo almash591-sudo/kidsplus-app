@@ -80,6 +80,29 @@ describe('игры', () => {
     expect(playlist.json<KidPlaylist>().items).toEqual([item]);
     const lesson = await t.app.inject({ url: '/api/kid/lesson/general', cookies: device });
     expect(lesson.json()).toEqual({ items: [item] });
+
+    const workshops = library.filter((g) => g.spec.kind === 'world' && g.spec.activity);
+    expect(workshops.map((g) => g.spec)).toEqual(
+      expect.arrayContaining(
+        ['budget', 'water', 'detective'].map((activity) => expect.objectContaining({ activity })),
+      ),
+    );
+    const workshop = workshops[0]!;
+    const assignWorkshop = await t.app.inject({
+      method: 'PUT',
+      url: `/api/parent/games/${workshop.id}`,
+      cookies: parent,
+      payload: { ...workshop, childIds: [child] },
+    });
+    expect(assignWorkshop.statusCode).toBe(200);
+    expect((await add()).json()).toEqual({ added: 0 });
+    const updatedLesson = await t.app.inject({ url: '/api/kid/lesson/general', cookies: device });
+    expect(updatedLesson.json().items).toEqual(
+      expect.arrayContaining([
+        item,
+        { kind: 'interactive', id: workshop.id, category: 'general', spec: workshop.spec },
+      ]),
+    );
   });
 
   it('открывает новые уровни после прохождений «посложнее» у ребёнка', async () => {

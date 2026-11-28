@@ -1,0 +1,218 @@
+.world-workshop-wallet,
+.world-detective-scene {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 4px 10px;
+  background: #ffe8b7;
+  border-radius: 14px;
+}
+
+.world-workshop-wallet > span:first-child {
+  margin-right: 4px;
+  font-size: 1.7rem;
+}
+
+.world-workshop-wallet .world-coin,
+.world-budget-slots .world-coin {
+  width: 23px;
+}
+
+.world-coin[data-spent] {
+  background: #fffbec;
+  border: 2px dashed #ab8651;
+  opacity: 0.72;
+}
+
+.world-budget-items,
+.world-clues {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.world-budget-item {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid #eddbc4;
+  border-radius: 16px;
+  background: #fbefdf;
+}
+
+.world-budget-item[data-funded],
+.world-panel .world-clue[aria-pressed='true'] {
+  background: #e5f6e9;
+  border-color: #a8d2ba;
+}
+
+.world-budget-item > .world-picture {
+  font-size: clamp(1.5rem, 8vw, 2.35rem);
+}
+
+.world-budget-slots,
+.world-budget-controls {
+  display: flex;
+  gap: 5px;
+}
+
+.world-panel .world-budget-controls button {
+  width: 44px;
+  padding: 0;
+  background: #eee0fa;
+  color: #4e2877;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.world-panel .world-budget-controls button:disabled {
+  opacity: 0.45;
+}
+
+.world-water-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(100%, 430px);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 2px solid #e7dac7;
+  border-radius: 16px;
+  background: #e7dac7;
+}
+
+.world-panel .world-water-cell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(53px, 9vh, 83px);
+  padding: 1px;
+  border-radius: 0;
+  background: #e6f1ce;
+  box-shadow: inset 0 0 0 1px #b8b79c66;
+}
+
+.world-panel .world-water-cell:focus-visible {
+  z-index: 2;
+  outline-offset: -4px;
+}
+
+.world-water-cell[data-cell='rock'] {
+  background: #e1dbcf;
+}
+
+.world-water-cell[data-cell='rock']::before {
+  width: 30px;
+  height: 22px;
+  clip-path: polygon(0 72%, 16% 36%, 40% 6%, 72% 12%, 97% 58%, 100% 86%, 81% 100%, 19% 96%);
+  background: linear-gradient(155deg, #c1b5a6 44%, #928379 45% 70%, #83756e 71%);
+  content: '';
+}
+
+.world-water-cell:is([data-cell='river'], [data-wet]) {
+  background: #d8f3fa;
+}
+
+.world-water-cell[data-tip],
+.world-water-cell[data-repair] {
+  box-shadow: inset 0 0 0 3px #237396;
+}
+
+.world-water-cell[data-repair] {
+  background: #ffdfb1;
+}
+
+.world-water-cell .world-picture {
+  z-index: 1;
+  font-size: clamp(1.65rem, 7vw, 2.45rem);
+}
+
+.world-water-drop {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  place-self: center;
+  font-size: 1.15rem;
+}
+
+.world-water-cell:has(.world-picture) .world-water-drop {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #f9feff;
+}
+
+.world-pipe {
+  position: absolute;
+  background: #2e83aa;
+  pointer-events: none;
+}
+
+.world-pipe:is([data-direction='left'], [data-direction='right']) {
+  top: calc(50% - 4px);
+  width: calc(50% + 4px);
+  height: 8px;
+}
+
+.world-pipe:is([data-direction='up'], [data-direction='down']) {
+  left: calc(50% - 4px);
+  width: 8px;
+  height: calc(50% + 4px);
+}
+
+.world-pipe[data-direction='left'] {
+  left: 0;
+}
+
+.world-pipe[data-direction='right'] {
+  right: 0;
+}
+
+.world-pipe[data-direction='up'] {
+  top: 0;
+}
+
+.world-pipe[data-direction='down'] {
+  bottom: 0;
+}
+
+.world-clues {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.world-panel .world-clue {
+  display: grid;
+  place-items: center;
+  gap: 6px;
+  min-height: 88px;
+  padding: 6px 3px;
+  border: 1px solid #ecdac0;
+  background: #fbefdf;
+  color: #4e2877;
+}
+
+.world-clue .world-picture {
+  font-size: clamp(1rem, 4.7vw, 2.3rem);
+}
+
+.world-detective-scene .world-picture {
+  font-size: clamp(1.25rem, 4.7vw, 2.3rem);
+}
+
+@media (min-width: 520px) {
+  .world-budget-items {
+    grid-template-columns: repeat(auto-fit, minmax(114px, 1fr));
+  }
+}
+
+@media (max-height: 475px) and (orientation: landscape) {
+  .world-water-board {
+    max-width: 350px;
+  }
+}

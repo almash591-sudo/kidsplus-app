@@ -2957,12 +2957,13 @@ async function expectFinished(page: Page, backend: Backend) {
 }
 
 test.describe('игры', () => {
-  test('общеобразование: карточки озвучиваются, ответ объясняется, прохождение записывается', async ({
+  test('общеобразование: карточки и варианты озвучиваются, монеты можно отсчитать, прохождение записывается', async ({
     page,
     backend,
     browserName,
   }) => {
     test.slow(browserName === 'webkit', 'Все раунды с озвучкой в мобильном WebKit');
+    const { worldNoteScene } = await import('../src/games/worldPictures');
     const { spec } = WORLD_LESSONS[0]!;
     backend.items = [{ ...SEGMENTS[0]!, kind: 'segment', questions: [] }, game(1, spec, 'general')];
     await page.goto('/');
@@ -2971,12 +2972,17 @@ test.describe('игры', () => {
     await page.getByRole('button', { name: spec.heading, exact: true }).click();
     const lesson = page.getByTestId('game-world');
     await expect(lesson.getByRole('heading', { name: spec.notes[0]!.title })).toBeVisible();
+    await expect(lesson.locator('img[src$="world-checkout.webp"]')).toBeVisible();
     await expect
       .poll(async () => (await spoken(page)).map((s) => s.text))
-      .toContain(spec.notes[0]!.text);
+      .toContain(worldNoteScene(spec.notes[0]!)![1]);
+    await expect(lesson.getByText(spec.notes[0]!.text)).toBeHidden();
     await shot(page, 'world-card');
     for (const [i, note] of spec.notes.entries()) {
+      await expect(lesson.getByText(note.text)).toBeHidden();
+      await lesson.getByText('Текст карточки', { exact: true }).click();
       await expect(lesson.getByText(note.text)).toBeVisible();
+      await lesson.getByText('Текст карточки', { exact: true }).click();
       await lesson
         .getByRole('button', {
           name: i === spec.notes.length - 1 ? 'К заданиям' : 'Следующая карточка',
@@ -2986,7 +2992,22 @@ test.describe('игры', () => {
     const first = spec.rounds[0]!;
     if (first.mode !== 'choose') throw new Error('Ожидалось задание с выбором ответа');
     await expect.poll(async () => (await spoken(page)).map((s) => s.text)).toContain(first.prompt);
+    await expect(lesson.getByText(first.prompt)).toBeHidden();
+    const coins = lesson.getByRole('button', { name: /^Монета \d+$/ });
+    await expect(coins).toHaveCount(7);
+    for (const coin of (await coins.all()).slice(0, 5)) await coin.click();
+    await expect(lesson.getByRole('button', { name: /^Монета \d+$/, pressed: true })).toHaveCount(
+      5,
+    );
+    await coins.nth(5).click();
+    await expect(coins.nth(5)).toHaveAttribute('aria-pressed', 'false');
     const wrong = lesson.getByRole('button', { name: first.options[1], exact: true });
+    await expect(wrong.getByTestId('world-picture')).toBeInViewport();
+    await lesson.getByRole('button', { name: 'Послушать вариант: ' + first.options[1] }).click();
+    await expect
+      .poll(async () => (await spoken(page)).map((s) => s.text))
+      .toContain(first.options[1]);
+    await expect(wrong).toBeEnabled();
     await shot(page, 'world-question');
     await wrong.click();
     await expect(wrong).toBeDisabled();
@@ -2998,7 +3019,14 @@ test.describe('игры', () => {
           await lesson.getByRole('button', { name: step, exact: true }).click();
         }
       }
-      await expect(lesson.getByRole('status')).toHaveText(round.explanation);
+      await expect(lesson.getByRole('status')).toContainText('Верно!');
+      await expect(lesson.getByText(round.explanation)).toBeHidden();
+      if (i === 0) {
+        await lesson.getByRole('button', { name: 'Послушать ещё раз' }).click();
+        await expect
+          .poll(async () => (await spoken(page)).map((s) => s.text))
+          .toContain(round.explanation);
+      }
       await lesson
         .getByRole('button', {
           name: i === spec.rounds.length - 1 ? 'Завершить' : 'Дальше',
@@ -3024,26 +3052,200 @@ test.describe('игры', () => {
     const lesson = page.getByTestId('game-world');
     const options = lesson.getByTestId('world-option');
     await expect(options).toHaveCount(6);
+    for (const option of await options.all()) await expect(option).toBeInViewport({ ratio: 0.95 });
     const steps = lesson.getByRole('list', { name: 'Порядок событий' });
     await expect(steps.locator('[aria-current="step"]')).toHaveText('1');
-    expect(await options.allTextContents()).not.toEqual(
-      round.steps.map((step, i) => `${i + 1}${step}`),
-    );
+    expect(
+      await options.evaluateAll((buttons) => buttons.map((button) => button.ariaLabel)),
+    ).not.toEqual(round.steps);
     await shot(page, 'world-sequence');
     const second = lesson.getByRole('button', { name: round.steps[1], exact: true });
     await second.click();
     await expect(second).toBeDisabled();
     await lesson.getByRole('button', { name: round.steps[0], exact: true }).click();
     await expect(steps.locator('[aria-current="step"]')).toHaveText('2');
-    await expect(options.filter({ hasText: round.steps[0] })).toContainText('Шаг 1');
+    await expect(
+      steps.getByRole('listitem', { name: round.steps[0] }).getByTestId('world-picture'),
+    ).toBeVisible();
     await expect(second).toBeEnabled();
     for (const step of round.steps.slice(1)) {
       await lesson.getByRole('button', { name: step, exact: true }).click();
     }
-    await expect(lesson.getByRole('status')).toHaveText(round.explanation);
-    await expect(steps.getByRole('listitem')).toHaveText(
-      round.steps.map((step, i) => String(i + 1) + step),
-    );
+    await expect(lesson.getByRole('status')).toContainText('Верно!');
+    await expect(steps.getByTestId('world-picture')).toHaveCount(6);
+    for (const [i, name] of round.steps.entries()) {
+      await expect(steps.getByRole('listitem').nth(i)).toHaveAccessibleName(name);
+    }
+  });
+
+  test('общеобразование: поворот Земли меняет день и ночь и озвучивает результат', async ({
+    page,
+    backend,
+  }) => {
+    const { WORLD_DAY, WORLD_NIGHT } = await import('../src/games/worldPictures');
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'earth')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const earth = page.getByRole('button', { name: 'Повернуть Землю' });
+    await expect(earth).toHaveAccessibleDescription(WORLD_DAY);
+    await earth.click();
+    await expect(earth).toHaveAccessibleDescription(WORLD_NIGHT);
+    await expect.poll(async () => (await spoken(page)).map((s) => s.text)).toContain(WORLD_NIGHT);
+    await shot(page, 'world-earth-night');
+    await earth.click();
+    await expect(earth).toHaveAccessibleDescription(WORLD_DAY);
+    await expect.poll(async () => (await spoken(page)).map((s) => s.text)).toContain(WORLD_DAY);
+  });
+
+  test('общеобразование: путь воды начинается с иллюстрации и заканчивается цепочкой событий', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'city-water-path')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const lesson = page.getByTestId('game-world');
+    const scene = lesson.locator('img[src$="world-city-water.webp"]');
+    await expect
+      .poll(() => scene.evaluate((img: HTMLImageElement) => img.naturalWidth))
+      .toBeGreaterThan(0);
+    await expect
+      .poll(async () => (await spoken(page)).map((speech) => speech.text))
+      .toContain(spec.notes[0]!.text);
+    await expect(lesson.getByText(spec.notes[0]!.text)).toBeHidden();
+    await shot(page, 'world-water-card');
+    await lesson.getByRole('button', { name: 'К заданиям' }).click();
+    await lesson.getByRole('button', { name: 'Трубы', exact: true }).click();
+    await lesson.getByRole('button', { name: 'Дальше', exact: true }).click();
+    const round = spec.rounds[1]!;
+    if (round.mode !== 'order') throw new Error('Ожидалась цепочка событий');
+    for (const step of round.steps) {
+      await lesson.getByRole('button', { name: step, exact: true }).click();
+    }
+    await lesson.getByRole('button', { name: 'Завершить' }).click();
+    await expectFinished(page, backend);
+  });
+
+  test('общеобразование: названия мест на карте можно послушать и найти их значки', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'city-neighborhood-map')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const lesson = page.getByTestId('game-world');
+    const map = lesson.locator('img[src$="world-neighborhood-map.webp"]');
+    await expect
+      .poll(() => map.evaluate((img: HTMLImageElement) => img.naturalWidth))
+      .toBeGreaterThan(0);
+    await expect
+      .poll(async () => (await spoken(page)).map((speech) => speech.text))
+      .toContain(spec.notes[0]!.text);
+    await shot(page, 'world-neighborhood-map');
+    await lesson.getByRole('button', { name: 'К заданиям' }).click();
+    await lesson.getByRole('button', { name: 'Значок дерева', exact: true }).click();
+    await lesson.getByRole('button', { name: 'Дальше', exact: true }).click();
+    await lesson.getByRole('button', { name: 'За значком остановки', exact: true }).click();
+    await lesson.getByRole('button', { name: 'Завершить' }).click();
+    await expectFinished(page, backend);
+  });
+
+  test('общеобразование: бюджет меняется, когда появляется расход на автобус', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'budget-workshop')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const lesson = page.getByTestId('game-world');
+    const placeCoin = (item: string) =>
+      lesson.getByRole('button', { name: item + ': положить монету' });
+    for (const item of ['Обед', 'Обед', 'Копилка', 'Копилка', 'Наклейки']) {
+      await placeCoin(item).click();
+    }
+    await lesson.getByRole('button', { name: 'Дальше', exact: true }).click();
+    await shot(page, 'world-budget-workshop');
+    await placeCoin('Билет').click();
+    await expect(lesson.getByRole('button', { name: 'К вопросу' })).toBeHidden();
+    await lesson.getByRole('button', { name: 'Наклейки: вернуть монету' }).click();
+    await placeCoin('Билет').click();
+    for (const name of ['Обед', 'Копилка', 'Билет']) {
+      await expect(lesson.getByRole('group', { name, exact: true })).toHaveAttribute(
+        'data-funded',
+        'true',
+      );
+    }
+    await lesson.getByRole('button', { name: 'К вопросу' }).click();
+    await lesson.getByRole('button', { name: 'Чтобы хватило на билет домой', exact: true }).click();
+    await lesson.getByRole('button', { name: 'Завершить' }).click();
+    await expectFinished(page, backend);
+  });
+
+  test('общеобразование: водопровод соединяется на двух картах, протечка требует ремонта', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'water-workshop')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const lesson = page.getByTestId('game-world');
+    const cell = (i: number) => lesson.getByTestId('world-water-cell-' + i);
+    await cell(4).click();
+    await expect(cell(0)).toHaveAttribute('data-tip', 'true');
+    for (const i of [1, 2, 6, 7]) await cell(i).click();
+    await expect(cell(7)).toHaveAttribute('data-wet', 'true');
+    await lesson.getByRole('button', { name: 'Другой дом' }).click();
+    for (const i of [4, 5]) await cell(i).click();
+    const repair = lesson.getByRole('button', { name: 'Починить трубу' });
+    await expect(repair).toBeInViewport();
+    await shot(page, 'world-water-workshop');
+    await repair.click();
+    for (const i of [6, 10, 11]) await cell(i).click();
+    await expect(cell(11)).toHaveAttribute('data-wet', 'true');
+    await lesson.getByRole('button', { name: 'К вопросу' }).click();
+    await lesson.getByRole('button', { name: 'На станции очищают воду', exact: true }).click();
+    await lesson.getByRole('button', { name: 'Завершить' }).click();
+    await expectFinished(page, backend);
+  });
+
+  test('общеобразование: детектив слушает источники и учитывает дату объявления', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    const { DETECTIVE_CARDS } = await import('../src/games/worldActivityData');
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'source-detective')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const lesson = page.getByTestId('game-world');
+    for (const { label, speech } of DETECTIVE_CARDS) {
+      const card = lesson.getByRole('button', { name: label, exact: true });
+      await card.click();
+      await expect(card).toHaveAttribute('aria-pressed', 'true');
+      await expect
+        .poll(async () => (await spoken(page)).map((item) => item.text))
+        .toContain(speech);
+    }
+    await shot(page, 'world-detective-clues');
+    await lesson.getByRole('button', { name: 'Сообщить семье' }).click();
+    const wrong = lesson.getByRole('button', { name: 'Сегодня музей закрыт', exact: true });
+    await wrong.click();
+    await expect(wrong).toBeDisabled();
+    await lesson.getByRole('button', { name: 'Сегодня музей открыт', exact: true }).click();
+    await lesson.getByRole('button', { name: 'А завтра?' }).click();
+    await lesson
+      .getByRole('button', { name: 'Пока не знаем. Можно спросить в музее', exact: true })
+      .click();
+    await lesson.getByRole('button', { name: 'К вопросу' }).click();
+    await lesson
+      .getByRole('button', { name: 'Чтобы узнать, кто написал и на какой день', exact: true })
+      .click();
+    await lesson.getByRole('button', { name: 'Завершить' }).click();
+    await expectFinished(page, backend);
   });
 
   test('пазл шестого уровня содержит 36 клеток и убирает подсказку-картинку', async ({

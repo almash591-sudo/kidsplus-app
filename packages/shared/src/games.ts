@@ -325,6 +325,7 @@ export const worldGame = z.object({
   kind: z.literal('world'),
   topic: worldTopic,
   heading: z.string().trim().min(1).max(80),
+  activity: z.enum(['budget', 'water', 'detective']).optional(),
   notes: z.array(z.object({ title: z.string().trim().min(1).max(50), text: worldText })).max(4),
   rounds: z
     .array(

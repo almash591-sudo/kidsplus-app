@@ -52,7 +52,9 @@ const LETTER_CASE_NOTES = { upper: '', lower: ' · маленькие', mixed: '
 export function gameSummary(spec: GameSpec): string {
   switch (spec.kind) {
     case 'world':
-      return `${spec.notes.length ? `Карточек ${spec.notes.length} · ` : ''}Заданий ${spec.rounds.length}`;
+      return spec.activity
+        ? 'Игра в несколько шагов · вопрос в конце'
+        : `${spec.notes.length ? `Карточек ${spec.notes.length} · ` : ''}Заданий ${spec.rounds.length}`;
     case 'drawing':
       return spec.stickerIds.length ? `наклеек: ${spec.stickerIds.length}` : 'кисть и краски';
     case 'coloring':
