@@ -252,7 +252,9 @@ const BALLOON_LABELS: Record<(typeof BALLOON_COLORS)[number], string> = {
 };
 
 /** Параметры по умолчанию для нового вида игры (картинки родитель выбирает сам). */
-const DEFAULTS: { [K in GameKind]: Extract<GameSpec, { kind: K }> } = {
+type EditableKind = Exclude<GameKind, 'world'>;
+
+const DEFAULTS: { [K in EditableKind]: Extract<GameSpec, { kind: K }> } = {
   drawing: { kind: 'drawing', stickerIds: [] },
   coloring: { kind: 'coloring', picture: 'house', tasks: false },
   sorting: { kind: 'sorting', prompt: '', bins: [], items: [] },
@@ -730,6 +732,46 @@ function ImageList(props: {
 /** Поля параметров для каждого вида игры. */
 function SpecFields({ spec, onChange }: { spec: GameSpec; onChange: (s: GameSpec) => void }) {
   switch (spec.kind) {
+    case 'world':
+      return (
+        <>
+          <TextInput
+            label="Название для ребёнка"
+            value={spec.heading}
+            maxLength={80}
+            onChange={(e) => onChange({ ...spec, heading: e.currentTarget.value })}
+          />
+          <Spoiler
+            maxHeight={0}
+            showLabel="Посмотреть карточки, задания и ответы"
+            hideLabel="Свернуть материалы"
+          >
+            <Stack gap="sm">
+              {spec.notes.map((note, i) => (
+                <div key={i}>
+                  <Text fw={600}>{note.title}</Text>
+                  <Text size="sm">{note.text}</Text>
+                </div>
+              ))}
+              {spec.rounds.map((round, i) => (
+                <div key={i}>
+                  <Text fw={600}>
+                    {i + 1}. {round.prompt}
+                  </Text>
+                  <Text size="sm">
+                    {round.mode === 'order'
+                      ? round.steps.join(' → ')
+                      : `Ответ — ${round.options[0]}. Другие варианты — ${round.options.slice(1).join(', ')}.`}
+                  </Text>
+                  <Text size="sm" c="dimmed">
+                    {round.explanation}
+                  </Text>
+                </div>
+              ))}
+            </Stack>
+          </Spoiler>
+        </>
+      );
     case 'drawing':
       return (
         <Stack gap={4}>
@@ -3675,13 +3717,18 @@ export function GameEditor({ game, onDone }: { game: Game | null; onDone: () => 
       />
       <Select
         label="Вид игры"
+        disabled={game?.spec.kind === 'world'}
         allowDeselect={false}
         value={spec.kind}
-        data={(Object.keys(GAME_KINDS) as GameKind[]).map((k) => ({
-          value: k,
-          label: GAME_KINDS[k],
-        }))}
-        onChange={(k) => k && k !== spec.kind && setSpec(DEFAULTS[k as GameKind])}
+        data={(Object.keys(GAME_KINDS) as GameKind[])
+          .filter((k) => k !== 'world' || game?.spec.kind === 'world')
+          .map((k) => ({
+            value: k,
+            label: GAME_KINDS[k],
+          }))}
+        onChange={(k) =>
+          k && k !== spec.kind && k !== 'world' && setSpec(DEFAULTS[k as EditableKind])
+        }
       />
       <Select
         label="Раздел у ребёнка"

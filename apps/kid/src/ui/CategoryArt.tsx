@@ -35,6 +35,13 @@ const ART: Record<Art, React.ReactNode> = {
   english: <Glyph text="ABC" size={20} />,
   math: <Glyph text="123" size={21} />,
   chinese: <Glyph text="中" size={30} />,
+  general: (
+    <>
+      <circle cx="20" cy="20" r="14" fill="var(--c)" />
+      <circle cx="20" cy="20" r="9" fill="var(--c-tint)" />
+      <path d="m30 30 10 10" stroke="var(--c)" strokeWidth="7" strokeLinecap="round" />
+    </>
+  ),
   geography: (
     <>
       <circle cx="24" cy="24" r="19" fill="var(--c-tint)" />

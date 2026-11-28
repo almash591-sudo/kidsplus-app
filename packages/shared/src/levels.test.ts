@@ -113,6 +113,53 @@ describe('уровни сложности (этап 34)', () => {
     expect(startLevel(3)).toBe(1);
     expect(startLevel(5)).toBe(2);
   });
+
+  it('прохождения до обновления сохраняют уровень 4, новые открывают уровни 5 и 6', () => {
+    const legacy = Array.from({ length: 12 }, (_, i) => ({
+      kind: 'maze' as const,
+      mistakes: 0,
+      at: new Date(i),
+    }));
+    const current = (at: number, mistakes = 0) => ({
+      kind: 'maze' as const,
+      mistakes,
+      at: new Date(at),
+      extended: true,
+    });
+    expect(gameLevels(legacy, 2)).toEqual({ maze: 4 });
+    const fifth = [...legacy, current(12), current(13)];
+    expect(gameLevels(fifth, 2)).toEqual({ maze: 5 });
+    const sixth = [...fifth, current(14), current(15)];
+    expect(gameLevels(sixth, 2)).toEqual({ maze: 6 });
+    expect(gameLevels([...sixth, { ...legacy[0]!, mistakes: 4, at: new Date(16) }], 2)).toEqual({
+      maze: 6,
+    });
+    expect(gameLevels([...sixth, current(16, 4)], 2)).toEqual({ maze: 5 });
+    const replay = (at: number, reviewLevel: number, mistakes = 0) => ({
+      ...current(at, mistakes),
+      reviewLevel,
+    });
+    const firstTry = [...legacy, replay(12, 5), replay(13, 5, 4)];
+    expect(gameLevels(firstTry, 2)).toEqual({ maze: 4 });
+    const masteredFifth = [...firstTry, replay(14, 5), replay(15, 5)];
+    expect(gameLevels(masteredFifth, 2)).toEqual({ maze: 5 });
+    expect(gameLevels([...masteredFifth, replay(16, 6), replay(17, 6)], 2)).toEqual({ maze: 6 });
+  });
+
+  it('уровни 5 и 6 меняют механику продвинутых игр', () => {
+    const puzzle = gameSpec.parse(SPECS[3]);
+    expect(specAtLevel(puzzle, 5)).toMatchObject({ cols: 5, rows: 5 });
+    expect(specAtLevel(puzzle, 6)).toMatchObject({ cols: 6, rows: 6, preview: false });
+    const sum = gameSpec.parse(SPECS[1]);
+    expect(specAtLevel(sum, 5)).toMatchObject({ max: 15 });
+    expect(specAtLevel(sum, 6)).toMatchObject({ max: 20, mental: true });
+    const shop = gameSpec.parse(SPECS.find((spec) => spec.kind === 'shop'));
+    expect(specAtLevel(shop, 5)).toMatchObject({ max: 15, coins: [1, 2, 5] });
+    expect(specAtLevel(shop, 6)).toMatchObject({ max: 20, coins: [1, 2, 5, 10] });
+    const bot = gameSpec.parse(SPECS.find((spec) => spec.kind === 'bot'));
+    expect(specAtLevel(bot, 5)).toMatchObject({ steps: 7, turns: 2 });
+    expect(specAtLevel(bot, 6)).toMatchObject({ steps: 8, turns: 3 });
+  });
 });
 
 describe('игры этапа 41', () => {

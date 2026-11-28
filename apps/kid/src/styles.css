@@ -586,6 +586,10 @@ button {
   background: #0ea5e9;
   box-shadow: 0 6px 0 #0369a1;
 }
+.tile.category.general {
+  background: #8b5cf6;
+  box-shadow: 0 6px 0 #5b21b6;
+}
 
 .tile.category.nature {
   background: #65a30d;

@@ -7,19 +7,20 @@ import { afterSpeech, ask, nice, praise, retry, say, type GameProps } from './co
 import { Pic } from './DragItem';
 import { burstAt } from './juice';
 
-type Coin = 1 | 2 | 5;
+type Coin = GameProps<'shop'>['spec']['coins'][number];
 
-/** Цена раунда (1…max) и товар. */
+/** В продвинутых раундах цены выше десяти. */
 export function shopRound(spec: { max: number; imageIds: string[] }, rnd = Math.random) {
+  const min = spec.max > 10 ? 11 : 1;
   return {
-    price: 1 + Math.floor(rnd() * spec.max),
+    price: min + Math.floor(rnd() * (spec.max - min + 1)),
     image: spec.imageIds[Math.floor(rnd() * spec.imageIds.length)]!,
   };
 }
 
 export function Shop({ spec, phrases, onFinish }: GameProps<'shop'>) {
   // Монетка в 1 есть всегда — любую цену можно собрать.
-  const coins = [...new Set<Coin>([1, ...(spec.coins as Coin[])])].sort((a, b) => a - b);
+  const coins = [...new Set<Coin>([1, ...spec.coins])].sort((a, b) => a - b);
   const [round, setRound] = useState(0);
   const [r, setR] = useState(() => shopRound(spec));
   const [tray, setTray] = useState<Coin[]>([]);

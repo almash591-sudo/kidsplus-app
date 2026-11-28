@@ -1,0 +1,170 @@
+.game.world-game {
+  position: absolute;
+  inset: calc(var(--safe-top, env(safe-area-inset-top, 0px)) + 76px) 0
+    calc(var(--safe-bottom, env(safe-area-inset-bottom, 0px)) + 58px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+  padding: 6px 14px 12px;
+  color: #292144;
+}
+
+.world-panel {
+  display: grid;
+  gap: 13px;
+  width: min(100%, 700px);
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: clamp(12px, 3vw, 22px);
+  background: #fff9ef;
+  border: 2px solid #ffecbb;
+  border-radius: 25px;
+  box-shadow: 0 8px 28px #30205038;
+  font-size: clamp(1rem, 3.8vmin, 1.23rem);
+}
+
+.world-panel :is(h2, h3, p, ol) {
+  margin: 0;
+}
+
+.world-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.world-header h2 {
+  font-size: 1.08em;
+}
+
+.world-header p {
+  color: #5e4a79;
+  font-size: 0.84em;
+}
+
+.world-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  box-sizing: border-box;
+  padding: 3px;
+  border-radius: 16px;
+  background: #edddff;
+}
+
+.world-panel button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 15px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.world-panel button:focus-visible {
+  outline: 3px solid #4e2693;
+  outline-offset: 2px;
+}
+
+.world-listen {
+  display: grid;
+  width: 48px;
+  place-content: center;
+  background: #edddff;
+  color: #442267;
+}
+
+.world-note,
+.world-explanation {
+  padding: 14px;
+  border-radius: 16px;
+  line-height: 1.45;
+}
+
+.world-note {
+  display: grid;
+  gap: 4px;
+  background: #fff0cf;
+}
+
+.world-explanation {
+  background: #dff4e7;
+  color: #173c31;
+}
+
+.world-prompt {
+  font-size: 1.07em;
+  line-height: 1.3;
+}
+
+.world-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.world-options button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px;
+  background: #eee3ff;
+  color: inherit;
+  text-align: left;
+  line-height: 1.23;
+  overflow-wrap: anywhere;
+}
+
+.world-options button:disabled {
+  opacity: 0.44;
+  cursor: default;
+}
+
+.world-options b,
+.world-steps span {
+  display: grid;
+  flex: 0 0 23px;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  border-radius: 50%;
+  background: #633e9f;
+  color: white;
+  font-size: 0.75em;
+}
+
+.world-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.world-steps li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  background: #fff0cf;
+  border-radius: 12px;
+  font-size: 0.85em;
+}
+
+.world-next {
+  justify-self: end;
+  padding: 4px 18px;
+  background: #59308a;
+  color: white;
+}
+
+@media (max-height: 475px) and (orientation: landscape) {
+  .game.world-game {
+    inset: 4px 67px;
+  }
+
+  .world-panel {
+    gap: 8px;
+  }
+}

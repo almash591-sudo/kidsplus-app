@@ -12,6 +12,7 @@ const SLOT: Record<Subject | 'free', number> = {
   chinese: 2,
   math: 3,
   geography: 4,
+  general: 13,
   nature: 5,
   games: 6,
   other: 7,

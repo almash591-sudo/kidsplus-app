@@ -4,6 +4,7 @@ import { HOW_MANY, MINUS, PLUS, WILL_BE } from '../phrases';
 import { countOptions } from './Counting';
 import {
   afterSpeech,
+  ask,
   NUMBERS,
   praise,
   retry,
@@ -24,6 +25,13 @@ export interface Sum {
 /** Пример в пределах max: сложение — от 1 + 1, вычитание — ответ не меньше 1. */
 export function makeSum(op: 'plus' | 'minus', max: number, rnd: () => number = Math.random): Sum {
   const int = (lo: number, hi: number) => lo + Math.floor(rnd() * (hi - lo + 1));
+  if (max > 10) {
+    const total = int(11, max);
+    const b = int(1, total - 1);
+    return op === 'plus'
+      ? { a: total - b, b, op, answer: total }
+      : { a: total, b, op, answer: total - b };
+  }
   if (op === 'plus') {
     const a = int(1, max - 1);
     const b = int(1, max - a);
@@ -44,13 +52,17 @@ export function Arithmetic({ spec, phrases, onFinish }: GameProps<'arithmetic'>)
   });
   const [round, setRound] = useState(0);
   const [{ sum, image }, setR] = useState(make);
-  const [phase, setPhase] = useState<Phase>('show');
+  const [phase, setPhase] = useState<Phase>(spec.mental ? 'ask' : 'show');
   const [wrong, setWrong] = useState<number[]>([]);
   const { a, b, op, answer } = sum;
   const sign = op === 'plus' ? PLUS : MINUS;
 
   // Сначала «было», потом предметы прилетают или улетают, потом вопрос.
   useEffect(() => {
+    if (spec.mental) {
+      void ask(NUMBERS[a]!, sign, NUMBERS[b]!, HOW_MANY);
+      return;
+    }
     let alive = true;
     const t: ReturnType<typeof setTimeout>[] = [];
     void say(NUMBERS[a]!).then(() => {
@@ -73,7 +85,7 @@ export function Arithmetic({ spec, phrases, onFinish }: GameProps<'arithmetic'>)
       alive = false;
       t.forEach(clearTimeout);
     };
-  }, [round, a, b, sign]);
+  }, [round, a, b, sign, spec.mental]);
 
   const choose = (n: number) => {
     if (phase !== 'ask' || wrong.includes(n)) return;
@@ -90,7 +102,7 @@ export function Arithmetic({ spec, phrases, onFinish }: GameProps<'arithmetic'>)
       setRound(round + 1);
       setR(make());
       setWrong([]);
-      setPhase('show');
+      setPhase(spec.mental ? 'ask' : 'show');
     });
   };
 
@@ -119,17 +131,18 @@ export function Arithmetic({ spec, phrases, onFinish }: GameProps<'arithmetic'>)
         </span>
       </div>
       <div className={`sum-field ${phase}`} key={round}>
-        {things.map((kind, k) => (
-          <span
-            key={k}
-            className={`sum-thing ${kind}`}
-            style={
-              { '--k': k - (kind === 'stay' ? 0 : things.indexOf(kind)) } as React.CSSProperties
-            }
-          >
-            <Pic id={image} />
-          </span>
-        ))}
+        {!spec.mental &&
+          things.map((kind, k) => (
+            <span
+              key={k}
+              className={`sum-thing ${kind}`}
+              style={
+                { '--k': k - (kind === 'stay' ? 0 : things.indexOf(kind)) } as React.CSSProperties
+              }
+            >
+              <Pic id={image} />
+            </span>
+          ))}
       </div>
       <div className="count-options">
         {countOptions(answer, spec.max, 3).map((n) => (

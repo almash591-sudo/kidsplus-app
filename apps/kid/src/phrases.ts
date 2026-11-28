@@ -41,7 +41,7 @@ import {
   type BookCode,
   type BookGenre,
 } from '@kidsplus/shared/books';
-import { MAX_LEVEL, specAtLevel } from '@kidsplus/shared/levels';
+import { gameMaxLevel, specAtLevel } from '@kidsplus/shared/levels';
 import { lineStart, partSpeech, poemAnnounce, poemOf, type PoemCode } from '@kidsplus/shared/poems';
 import { SONGS } from '@kidsplus/shared/songs';
 import { soundPlace, syllablesIn, unstressed, wordScheme } from '@kidsplus/shared/sounds';
@@ -73,6 +73,7 @@ export const CATEGORY_LABELS: Record<KidCategory, string> = {
   math: 'Математика и геометрия',
   chinese: 'Китайский',
   geography: 'География',
+  general: 'Общеобразование',
   nature: 'Природа',
   music: 'Музыка',
   letters: 'Буквы',
@@ -402,6 +403,7 @@ export const syllableWhole = (word: string) => sayWord(word.replace(/-/g, ''));
 
 export const RIDDLE_PROMPT = 'Послушай загадку и найди отгадку!';
 export const riddleAnswer = (name: string) => `Это ${name}!`;
+export const worldOptionNumber = (index: number) => `Номер ${index}.`;
 
 export const SUDOKU_PROMPT =
   'Заполни пустые клеточки! В каждой строчке и в каждом столбике — все картинки по одному разу.';
@@ -1230,6 +1232,7 @@ export const GAME_INTRO: Record<GameKind, string> = {
   builder: BUILDER_PROMPT,
   syllableWord: SYLLABLE_WORD_PROMPT,
   riddle: RIDDLE_PROMPT,
+  world: 'Послушай и реши задачу!',
   sudoku: SUDOKU_PROMPT,
   dots: DOTS_PROMPT,
   tangram: TANGRAM_PROMPT,
@@ -1418,7 +1421,7 @@ export function gamePhrases(spec: GameSpec): string[] {
         WILL_BE,
         ...spec.problems.flatMap((p) => [p.text, `${NUMBERS[problemAnswer(p)]}!`]),
       ];
-    // Уровни (этап 34) могут включить половины и цены до 10 — озвучиваем всё заранее.
+    // Уровни (этап 34) могут включить половины и цены до 20 — озвучиваем всё заранее.
     case 'clock':
       return [
         CLOCK_PROMPT,
@@ -1434,7 +1437,7 @@ export function gamePhrases(spec: GameSpec): string[] {
         SHOP_PROMPT,
         SHOP_TOO_MUCH,
         SHOP_BUY,
-        ...Array.from({ length: 10 }, (_, i) => [shopPrice(i + 1), shopAnswer(i + 1)]).flat(),
+        ...Array.from({ length: spec.max }, (_, i) => [shopPrice(i + 1), shopAnswer(i + 1)]).flat(),
       ];
     case 'robot':
       return [ROBOT_PROMPT, ROBOT_MISS, ROBOT_ROCK];
@@ -1470,6 +1473,18 @@ export function gamePhrases(spec: GameSpec): string[] {
       ];
     case 'riddle':
       return [RIDDLE_PROMPT, ...spec.riddles.flatMap((r) => [r.text, riddleAnswer(r.name)])];
+    case 'world':
+      return [
+        ...spec.notes.flatMap(({ title, text }) => [title, text]),
+        ...spec.rounds.flatMap((round) => {
+          const options = round.mode === 'order' ? round.steps : round.options;
+          return [
+            round.prompt,
+            round.explanation,
+            ...options.flatMap((option, i) => [worldOptionNumber(i + 1), option]),
+          ];
+        }),
+      ];
     case 'sudoku':
       return [SUDOKU_PROMPT, SUDOKU_ROW, SUDOKU_COL, SUDOKU_DONE];
     // Номера точек — общие фразы (счёт).
@@ -1811,7 +1826,7 @@ export const APP_PHRASE_VARIANTS: ReadonlyMap<string, readonly string[]> = new M
 export type Phrase = { text: string; lang: 'ru' | 'en' | 'zh' };
 
 const levelsOf = (spec: GameSpec) =>
-  Array.from({ length: MAX_LEVEL }, (_, i) => specAtLevel(spec, i + 1));
+  Array.from({ length: gameMaxLevel(spec.kind) }, (_, i) => specAtLevel(spec, i + 1));
 
 /** Фразы приложения для этого списка ребёнка — чтобы озвучить их заранее. */
 export function appPhrases(playlist: KidPlaylist): Phrase[] {

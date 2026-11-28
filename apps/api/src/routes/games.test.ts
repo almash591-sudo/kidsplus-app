@@ -40,6 +40,66 @@ const addGame = async (title: string, kind: string, params: object) => {
 };
 
 describe('игры', () => {
+  it('импортирует «Общеобразование» однократно и показывает только назначенные уроки', async () => {
+    const device = await pairDevice(t, parent, child);
+    const url = '/api/parent/games/world-library';
+    const rejected = await t.app.inject({ method: 'POST', url, cookies: device });
+    expect(rejected.statusCode).toBe(401);
+    const add = () => t.app.inject({ method: 'POST', url, cookies: parent });
+    expect((await add()).json()).toEqual({ added: 14 });
+
+    const library = (await t.app.inject({ url: '/api/parent/games', cookies: parent })).json<
+      Game[]
+    >();
+    expect(library).toHaveLength(14);
+    expect(library.every((g) => g.category === 'general' && g.spec.kind === 'world')).toBe(true);
+    const playlist = async () =>
+      (await t.app.inject({ url: '/api/kid/playlist', cookies: device })).json<KidPlaylist>();
+    expect((await playlist()).items).toEqual([]);
+
+    const g = library[0]!;
+    const assigned = await t.app.inject({
+      method: 'PUT',
+      url: `/api/parent/games/${g.id}`,
+      cookies: parent,
+      payload: { title: g.title, category: g.category, spec: g.spec, childIds: [child] },
+    });
+    expect(assigned.statusCode).toBe(200);
+    expect((await add()).json()).toEqual({ added: 0 });
+    const item = { kind: 'interactive', id: g.id, category: 'general', spec: g.spec };
+    expect((await playlist()).items).toEqual([item]);
+    const lesson = await t.app.inject({ url: '/api/kid/lesson/general', cookies: device });
+    expect(lesson.json()).toEqual({ items: [item] });
+  });
+
+  it('открывает новые уровни после прохождений «посложнее» у ребёнка', async () => {
+    const device = await pairDevice(t, parent, child);
+    const id = await addGame('Робот', 'bot', { rounds: 3 });
+    const play = async (level: number, review: boolean, extendedLevels: boolean) => {
+      const result = await t.app.inject({
+        method: 'POST',
+        url: '/api/kid/events',
+        cookies: device,
+        payload: {
+          type: 'interactive_complete',
+          interactiveId: id,
+          payload: { kind: 'bot', level, mistakes: 0, review, extendedLevels },
+        },
+      });
+      expect(result.statusCode).toBe(204);
+    };
+    const level = async () =>
+      (await t.app.inject({ url: '/api/kid/playlist', cookies: device })).json<KidPlaylist>().levels
+        ?.byKind.bot;
+
+    for (let i = 0; i < 10; i++) await play(4, false, false);
+    expect(await level()).toBe(4);
+    for (let i = 0; i < 2; i++) await play(5, true, true);
+    expect(await level()).toBe(5);
+    for (let i = 0; i < 2; i++) await play(6, true, true);
+    expect(await level()).toBe(6);
+  });
+
   it('родитель видит игры и назначает их; ребёнок получает игру в списке', async () => {
     const device = await pairDevice(t, parent, child);
     const memory = await addGame('Пары', 'memory', { imageIds: [await image(), await image()] });

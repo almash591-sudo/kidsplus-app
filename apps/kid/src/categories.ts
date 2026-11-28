@@ -8,6 +8,7 @@ export const CATEGORY_ORDER: readonly KidCategory[] = [
   'math',
   'chinese',
   'geography',
+  'general',
   'nature',
   'letters',
   'poems',

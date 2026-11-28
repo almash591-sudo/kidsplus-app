@@ -161,6 +161,10 @@ body {
   --c: #2d9cff;
   --c-shadow: rgb(45 156 255 / 0.35);
 }
+.tile.category.general {
+  --c: #8b5cf6;
+  --c-shadow: rgb(139 92 246 / 0.35);
+}
 .tile.category.nature {
   --c: #2fb67c;
   --c-shadow: rgb(47 182 124 / 0.35);
@@ -687,6 +691,9 @@ body {
 }
 .tile.category.geography {
   --c-tint: #cfe7ff;
+}
+.tile.category.general {
+  --c-tint: #e9ddff;
 }
 .tile.category.nature {
   --c-tint: #c8f0dd;

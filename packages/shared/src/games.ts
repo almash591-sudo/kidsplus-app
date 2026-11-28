@@ -273,7 +273,66 @@ export const PAINT_RECIPES: Record<PaintTarget, readonly PaintTube[]> = {
   brown: ['red', 'yellow', 'blue'],
 };
 
+const worldTopic = z.enum([
+  'money',
+  'taxes',
+  'learning',
+  'technology',
+  'earth',
+  'city',
+  'riddles',
+  'order',
+]);
+export const WORLD_TOPIC_ICONS: Record<z.infer<typeof worldTopic>, GameKind> = {
+  money: 'shop',
+  taxes: 'scales',
+  learning: 'book',
+  technology: 'gears',
+  earth: 'rocket',
+  city: 'train',
+  riddles: 'riddle',
+  order: 'puzzle',
+};
+
+const worldText = z.string().trim().min(1).max(280);
+const worldOptions = (min: number) =>
+  z
+    .array(z.string().trim().min(1).max(90))
+    .min(min)
+    .max(4)
+    .refine(
+      (items) => new Set(items.map((item) => item.toLowerCase())).size === items.length,
+      'варианты должны различаться',
+    );
+
+export const worldGame = z.object({
+  kind: z.literal('world'),
+  topic: worldTopic,
+  heading: z.string().trim().min(1).max(80),
+  notes: z.array(z.object({ title: z.string().trim().min(1).max(50), text: worldText })).max(4),
+  rounds: z
+    .array(
+      z.discriminatedUnion('mode', [
+        z.object({
+          mode: z.literal('choose'),
+          prompt: worldText,
+          options: worldOptions(2),
+          explanation: worldText,
+        }),
+        z.object({
+          mode: z.literal('order'),
+          prompt: worldText,
+          steps: worldOptions(3),
+          explanation: worldText,
+        }),
+      ]),
+    )
+    .min(1)
+    .max(12),
+});
+
 export const gameSpec = z.discriminatedUnion('kind', [
+  worldGame,
   /** Рисовалка: кисть, цвета, наклейки. */
   z.object({
     kind: z.literal('drawing'),
@@ -311,8 +370,9 @@ export const gameSpec = z.discriminatedUnion('kind', [
   z.object({
     kind: z.literal('puzzle'),
     imageIds: z.array(uuid).min(1).max(5),
-    cols: z.number().int().min(1).max(4),
-    rows: z.number().int().min(1).max(4),
+    cols: z.number().int().min(1).max(6),
+    rows: z.number().int().min(1).max(6),
+    preview: z.boolean().optional(),
   }),
   /** Обведи пальцем по точкам; guides — ступени, каждую фигуру обводим на каждой по очереди. */
   z
@@ -360,7 +420,7 @@ export const gameSpec = z.discriminatedUnion('kind', [
     kind: z.literal('maze'),
     heroId: uuid,
     goalId: uuid,
-    size: z.number().int().min(3).max(9),
+    size: z.number().int().min(3).max(11),
     rounds: z.number().int().min(1).max(5),
   }),
   /** Найди тень: перетащить картинку на её силуэт; perRound силуэтов за раз. */
@@ -454,9 +514,10 @@ export const gameSpec = z.discriminatedUnion('kind', [
       .array(z.enum(['plus', 'minus']))
       .min(1)
       .max(2),
-    max: z.number().int().min(2).max(10),
+    max: z.number().int().min(2).max(20),
     rounds: z.number().int().min(1).max(10),
     imageIds: z.array(uuid).min(1).max(10),
+    mental: z.boolean().optional(),
   }),
   /** По размеру: одна картинка в count размерах — расставить от маленького к большому. */
   z.object({
@@ -714,11 +775,11 @@ export const gameSpec = z.discriminatedUnion('kind', [
   z.object({
     kind: z.literal('shop'),
     imageIds: z.array(uuid).min(1).max(10),
-    max: z.number().int().min(2).max(10),
+    max: z.number().int().min(2).max(20),
     coins: z
-      .array(z.union([z.literal(1), z.literal(2), z.literal(5)]))
+      .array(z.union([z.literal(1), z.literal(2), z.literal(5), z.literal(10)]))
       .min(1)
-      .max(3)
+      .max(4)
       .default([1]),
     rounds: z.number().int().min(2).max(8),
   }),
@@ -1158,7 +1219,11 @@ export const FISHING_LETTERS = [
 export type GameSpec = z.infer<typeof gameSpec>;
 export type GameKind = GameSpec['kind'];
 
+export const gameIconPath = (kind: GameKind) =>
+  `/games/icon-${kind === 'world' ? 'riddle' : kind}.webp`;
+
 export const GAME_KINDS: Record<GameKind, string> = {
+  world: 'Общеобразование',
   drawing: 'Рисовалка',
   coloring: 'Раскраска',
   sorting: 'Разложи по местам',
@@ -1323,6 +1388,7 @@ export function gameImageIds(g: GameSpec): string[] {
     case 'seek':
     case 'poem':
     case 'book':
+    case 'world':
       return [];
   }
 }

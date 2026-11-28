@@ -612,6 +612,7 @@ const SUBJECT_COLORS: Record<Subject, string> = {
   chinese: '#e8453c',
   math: '#f5a000',
   geography: '#2d9cff',
+  general: '#7154ad',
   nature: '#2fb67c',
   music: '#00a9bd',
   letters: '#e8590c',

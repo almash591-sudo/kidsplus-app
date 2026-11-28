@@ -18,6 +18,7 @@ export const SUBJECT_LABELS: Record<Subject, string> = {
   chinese: 'Китайский',
   math: 'Математика и геометрия',
   geography: 'География',
+  general: 'Общеобразование',
   nature: 'Природа',
   music: 'Музыка',
   letters: 'Буквы',

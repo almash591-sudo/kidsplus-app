@@ -21,6 +21,7 @@ const PATHS = {
     'M6.5 9h11a3.5 3.5 0 0 1 3.4 4.3l-.5 2a2.6 2.6 0 0 1-4.5 1.1L14.5 15h-5l-1.4 1.4a2.6 2.6 0 0 1-4.5-1.1l-.5-2A3.5 3.5 0 0 1 6.5 9zM8 11v3M6.5 12.5h3M16 12h.01M17.5 13.5h.01',
   geography:
     'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.5 3.6 5.6 3.6 9s-1.1 6.5-3.6 9c-2.5-2.5-3.6-5.6-3.6-9S9.5 5.5 12 3z',
+  search: 'M15.5 10a5.5 5.5 0 1 0-11 0 5.5 5.5 0 0 0 11 0zM14 14l5.5 5.5',
   other: 'M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z',
   free: 'M12 3a5 5 0 0 1 5 5c0 3.6-3 6-5 6s-5-2.4-5-6a5 5 0 0 1 5-5zM12 14v7M10 21h4',
   home: 'M4 11.5L12 5l8 6.5M6.5 10v9.5h11V10',
@@ -84,6 +85,7 @@ export const CATEGORY_ICON: Record<KidCategory, IconName> = {
   math: 'math',
   chinese: 'chinese',
   geography: 'geography',
+  general: 'search',
   nature: 'nature',
   music: 'music',
   letters: 'letters',

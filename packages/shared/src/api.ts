@@ -220,6 +220,7 @@ export const DECK_CATEGORIES = [
   'chinese',
   'math',
   'geography',
+  'general',
   'nature',
   'music',
   'letters',

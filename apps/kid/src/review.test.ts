@@ -141,11 +141,16 @@ describe('чем проверить пройденное', () => {
     }
   });
 
-  it('игра с уровнями — на уровень выше нынешнего, но не выше четвёртого', () => {
+  it('игра с уровнями — на уровень выше нынешнего до предела для её вида', () => {
     expect(reviewOf(game(maze), plain)).toEqual({ kind: 'harder', level: 2 });
     const levels = { start: 1, byKind: { maze: 3 } };
     expect(reviewOf(game(maze), { ...plain, levels })).toEqual({ kind: 'harder', level: 4 });
-    const top = { start: 1, byKind: { maze: 4 } };
+    const fourth = { start: 1, byKind: { maze: 4 } };
+    expect(reviewOf(game(maze), { ...plain, levels: fourth })).toEqual({
+      kind: 'harder',
+      level: 5,
+    });
+    const top = { start: 1, byKind: { maze: 6 } };
     expect(reviewOf(game(maze), { ...plain, levels: top })).toEqual({ kind: 'again' });
   });
 

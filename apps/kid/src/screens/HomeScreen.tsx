@@ -29,6 +29,7 @@ export const CATEGORY_SHORT: Record<KidCategory, string> = {
   math: 'Математика',
   chinese: 'Китайский',
   geography: 'Наш мир',
+  general: 'Общеобразование',
   nature: 'Природа',
   music: 'Музыка',
   letters: 'Буквы',
@@ -180,7 +181,9 @@ export function HomeScreen({
                       .map((card) => card.translation?.text || card.word.text)
                       .join(', ')}`
                   : item.kind === 'interactive'
-                    ? GAME_KINDS[item.spec.kind]
+                    ? item.spec.kind === 'world'
+                      ? item.spec.heading
+                      : GAME_KINDS[item.spec.kind]
                     : `${item.title?.trim() || `Видео ${j + 1}`}${item.subject ? `, ${CATEGORY_SHORT[item.subject]}` : ''}`
               }
             >
@@ -213,6 +216,11 @@ export function HomeScreen({
               {item.kind === 'segment' && (
                 <span className="fairy-film-name" aria-hidden="true">
                   {item.title?.trim() || `Видео ${j + 1}`}
+                </span>
+              )}
+              {item.kind === 'interactive' && item.spec.kind === 'world' && (
+                <span className="fairy-film-name" aria-hidden="true">
+                  {item.spec.heading}
                 </span>
               )}
               {resting && (

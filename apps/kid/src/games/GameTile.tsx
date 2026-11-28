@@ -1,7 +1,12 @@
 import { mediaUrl } from '@kidsplus/shared/api';
 import { bookOf } from '@kidsplus/shared/books';
 import { poemOf } from '@kidsplus/shared/poems';
-import type { GameKind, GameSpec } from '@kidsplus/shared/games';
+import {
+  gameIconPath,
+  WORLD_TOPIC_ICONS,
+  type GameKind,
+  type GameSpec,
+} from '@kidsplus/shared/games';
 import { BookScene } from './BookScene';
 import { markOf, shelfState } from './bookPlan';
 import { PictureSvg } from './Coloring';
@@ -68,6 +73,7 @@ export const ICON: Record<GameKind, string> = {
   builder: '🧱',
   syllableWord: '🔤',
   riddle: '❓',
+  world: '🔍',
   sudoku: '🔲',
   dots: '✏️',
   tangram: '🔺',
@@ -96,7 +102,7 @@ export function GameIcon({ kind, className }: { kind: GameKind; className?: stri
   return (
     <img
       className={className ?? 'game-icon-img'}
-      src={`/games/icon-${kind}.webp`}
+      src={gameIconPath(kind)}
       alt=""
       draggable={false}
       data-icon={ICON[kind]}
@@ -354,7 +360,8 @@ function ActivityScene({ spec }: { spec: GameSpec }) {
       </>
     );
   }
-  return <GameIcon kind={spec.kind} className="preview-toy" />;
+  const icon = spec.kind === 'world' ? WORLD_TOPIC_ICONS[spec.topic] : spec.kind;
+  return <GameIcon kind={icon} className="preview-toy" />;
 }
 
 /** No navigation text is needed to recognise the activity; the button supplies its spoken name. */

@@ -1521,12 +1521,12 @@
 }
 .shop-purse {
   display: flex;
-  gap: 18px;
+  gap: clamp(6px, 3vw, 18px);
 }
 /* Монетки (этап 35) — глиняные: 1 — золотая, 2 — серебряная, 5 — медная; номинал поверх. */
 .shop-coin {
-  width: 84px;
-  height: 84px;
+  width: clamp(48px, 18vmin, 84px);
+  height: clamp(48px, 18vmin, 84px);
   border-radius: 50%;
   border: 0;
   padding: 0;
@@ -1545,6 +1545,10 @@
   background-image: url('/games/coin-copper.webp');
   color: #fff;
   text-shadow: 0 1px 2px rgb(90 40 0 / 0.6);
+}
+.shop-coin.c10 {
+  background-image: url('/games/coin-gold.webp');
+  box-shadow: inset 0 0 0 4px #9b5424;
 }
 .shop-coin.small {
   width: 52px;

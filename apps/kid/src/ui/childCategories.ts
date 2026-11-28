@@ -7,6 +7,7 @@ export const CHILD_CATEGORY: Record<KidCategory, { picture: string; label: strin
   english: { picture: '/playroom/book-english.webp', label: 'Английский' },
   chinese: { picture: '/playroom/book-chinese.webp', label: 'Китайский' },
   geography: { picture: '/games/icon-flight.webp', label: 'Наш мир' },
+  general: { picture: '/games/icon-riddle.webp', label: 'Общеобразование' },
   nature: { picture: '/games/animal-rabbit.webp', label: 'Природа' },
   music: { picture: '/games/icon-piano.webp', label: 'Музыка' },
   letters: { picture: '/games/icon-word.webp', label: 'Буквы' },

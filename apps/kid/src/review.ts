@@ -4,7 +4,7 @@
 import type { KidItem, KidPlaylist } from '@kidsplus/shared/api';
 import { bookOf, type BookCode } from '@kidsplus/shared/books';
 import type { GameKind } from '@kidsplus/shared/games';
-import { MAX_LEVEL, specAtLevel } from '@kidsplus/shared/levels';
+import { gameMaxLevel, specAtLevel } from '@kidsplus/shared/levels';
 import { blankPart, poemOf, type PoemChoice, type PoemCode } from '@kidsplus/shared/poems';
 import { markOf, today, type BookMark } from './games/bookPlan';
 import { choiceOptions, type BlankRound, type QuestionRound } from './games/poemPlan';
@@ -123,7 +123,7 @@ export function reviewOf(
   if (spec.kind === 'poem') return poemReview(spec.poem, spec.choices, rng);
   if (spec.kind === 'book') return bookReview(spec.book, spec.choices, rng);
   const level = levelOf(playlist, spec.kind) ?? 1;
-  const up = Math.min(MAX_LEVEL, level + 1);
+  const up = Math.min(gameMaxLevel(spec.kind), level + 1);
   const same = JSON.stringify(specAtLevel(spec, up)) === JSON.stringify(specAtLevel(spec, level));
   return same ? { kind: 'again' } : { kind: 'harder', level: up };
 }

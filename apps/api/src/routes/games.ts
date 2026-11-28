@@ -1,6 +1,8 @@
+import { createHash } from 'node:crypto';
 import { schema } from '@kidsplus/db';
 import { gameCategory, gameInput, type Game } from '@kidsplus/shared/api';
 import { gameImageIds, gameSpec } from '@kidsplus/shared/games';
+import { WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
 import { desc, eq } from 'drizzle-orm';
 import type { FastifyInstance } from 'fastify';
 import { requireParent } from '../auth';
@@ -10,6 +12,23 @@ import { assignOnly, childIdsByRef, syncChildItems } from '../services/child-ite
 import { assertImages } from '../services/media';
 
 const { interactives } = schema;
+
+// Постоянные идентификаторы позволяют добавить библиотеку одной атомарной вставкой,
+// не дублируя и не перезаписывая уже отредактированные материалы.
+const worldLibrary = WORLD_LESSONS.map(({ key, spec }, i) => {
+  const hash = createHash('sha256').update(`kidsplus/world-lesson/${key}`).digest('hex');
+  const id = `${hash.slice(0, 8)}-${hash.slice(8, 12)}-8${hash.slice(13, 16)}-8${hash.slice(17, 20)}-${hash.slice(20, 32)}`;
+  const { kind, ...params } = gameSpec.parse(spec);
+  return {
+    id,
+    title: spec.heading,
+    kind,
+    params,
+    category: 'general',
+    // Библиотека сортируется по createdAt убывающе. Сохраняем порядок программы при импорте.
+    offset: i,
+  };
+});
 
 /**
  * Игры (п. 5.6 ТЗ): родитель создаёт игру из готовых видов, задаёт параметры
@@ -52,6 +71,21 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
   };
 
   app.get('/api/parent/games', { preHandler }, () => load());
+
+  app.post('/api/parent/games/world-library', { preHandler }, async () => {
+    const now = ctx.now().getTime();
+    const added = await db
+      .insert(interactives)
+      .values(
+        worldLibrary.map(({ offset, ...game }) => ({
+          ...game,
+          createdAt: new Date(now - offset),
+        })),
+      )
+      .onConflictDoNothing({ target: interactives.id })
+      .returning({ id: interactives.id });
+    return { added: added.length };
+  });
 
   app.post('/api/parent/games', { preHandler }, async (request, reply): Promise<Game> => {
     const body = parse(gameInput, request.body);

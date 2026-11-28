@@ -47,6 +47,7 @@ export function Puzzle({ spec, phrases, onFinish }: GameProps<'puzzle'>) {
       imageId={spec.imageIds[round]!}
       cols={spec.cols}
       rows={spec.rows}
+      preview={spec.preview !== false}
       onSolved={() => {
         if (solved.current) return;
         solved.current = true;
@@ -62,7 +63,13 @@ export function Puzzle({ spec, phrases, onFinish }: GameProps<'puzzle'>) {
   );
 }
 
-function PuzzleRound(props: { imageId: string; cols: number; rows: number; onSolved: () => void }) {
+function PuzzleRound(props: {
+  imageId: string;
+  cols: number;
+  rows: number;
+  preview: boolean;
+  onSolved: () => void;
+}) {
   const { cols, rows } = props;
   const box = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<{ w: number; h: number } | null>(null);
@@ -171,7 +178,7 @@ function PuzzleRound(props: { imageId: string; cols: number; rows: number; onSol
               className="puzzle-board"
               style={{ left: L.board.x, top: L.board.y, width: L.board.s, height: L.board.s }}
             >
-              <img className="puzzle-ghost" src={url} alt="" draggable={false} />
+              {props.preview && <img className="puzzle-ghost" src={url} alt="" draggable={false} />}
               {Array.from({ length: count }, (_, i) => {
                 const s = slot(i);
                 return (
@@ -182,7 +189,7 @@ function PuzzleRound(props: { imageId: string; cols: number; rows: number; onSol
                     data-testid="puzzle-slot"
                     aria-label={`Место ${i + 1}${placed.has(i) ? ': собрано' : ''}`}
                     aria-disabled={placed.has(i)}
-                    data-hint-target={selected === i ? '' : undefined}
+                    data-hint-target={props.preview && selected === i ? '' : undefined}
                     onClick={(event) => {
                       if (selected === null || placedRef.current.has(i)) return;
                       if (selected === i) place(i);

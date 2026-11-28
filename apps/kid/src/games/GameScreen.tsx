@@ -1,6 +1,6 @@
 import type { KidPhrases } from '@kidsplus/shared/api';
 import type { GameKind, GameSpec } from '@kidsplus/shared/games';
-import { specAtLevel } from '@kidsplus/shared/levels';
+import { gameMaxLevel, MAX_LEVEL, specAtLevel } from '@kidsplus/shared/levels';
 import {
   useEffect,
   useMemo,
@@ -54,6 +54,7 @@ import { Shadows } from './Shadows';
 import { Shapes } from './Shapes';
 import { Size } from './Size';
 import { RiddleGame } from './Riddle';
+import { WorldGame } from './World';
 import { Sudoku } from './Sudoku';
 import { ColorNumbers } from './ColorNumbers';
 import { Differences } from './Differences';
@@ -203,6 +204,7 @@ const OWL_INSIDE: readonly GameKind[] = [
   'seek',
   // Загадки (этап 41): совёнок загадывает посреди экрана.
   'riddle',
+  'world',
   // Стих (этап 45): совёнок читает и слушает ребёнка.
   'poem',
   // Книжка (этап 52): совёнок спрашивает в конце, на страницах — только сцена.
@@ -269,6 +271,7 @@ const GAMES: { [K in GameKind]: ComponentType<GameProps<K>> } = {
   builder: Builder,
   syllableWord: SyllableWord,
   riddle: RiddleGame,
+  world: WorldGame,
   sudoku: Sudoku,
   dots: Dots,
   tangram: Tangram,
@@ -301,7 +304,7 @@ export function GameScreen(props: {
   level?: number | undefined;
   /** Урок «Сегодня» или сам выбрал (этап 44). */
   from?: From;
-  /** Повтор пройденного «посложнее» (этап 55): в журнал так и пишется, уровень не двигает. */
+  /** Повтор пройденного «посложнее» (этап 55). */
   review?: boolean;
   onDone: () => void;
   onExit: () => void;
@@ -316,6 +319,7 @@ export function GameScreen(props: {
   const about = {
     kind: spec.kind,
     level,
+    ...(gameMaxLevel(spec.kind) === MAX_LEVEL ? { extendedLevels: true } : {}),
     ...fromPayload(props.from),
     ...(props.review ? { review: true } : {}),
   };
@@ -395,17 +399,18 @@ export function GameScreen(props: {
         !OWL_INSIDE.includes(spec.kind) &&
         !['memory', 'puzzle'].includes(spec.kind) && <Mascot room />}
       {!finished && <IdleHint onIdle={remind} first={6000} />}
-      {!finished && !['coloring', 'drawing', 'sorting', 'memory', 'puzzle'].includes(spec.kind) && (
-        <button
-          type="button"
-          className="corner-button ear"
-          aria-label="Повторить задание"
-          onClick={remind}
-          data-testid="ear"
-        >
-          <Icon name="ear" size={32} />
-        </button>
-      )}
+      {!finished &&
+        !['coloring', 'drawing', 'sorting', 'memory', 'puzzle', 'world'].includes(spec.kind) && (
+          <button
+            type="button"
+            className="corner-button ear"
+            aria-label="Повторить задание"
+            onClick={remind}
+            data-testid="ear"
+          >
+            <Icon name="ear" size={32} />
+          </button>
+        )}
       <button
         type="button"
         className="corner-button home"

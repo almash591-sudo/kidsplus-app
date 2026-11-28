@@ -7,6 +7,7 @@ import {
   CUCKOO_TASK_LABELS,
   DRESS_WEATHER_LABELS,
   FIGURE_SHAPE_LABELS,
+  gameIconPath,
   GAME_KINDS,
   GEARS_TASK_LABELS,
   SCALES_TASK_LABELS,
@@ -18,6 +19,7 @@ import { poemOf } from '@kidsplus/shared/poems';
 import { SONGS } from '@kidsplus/shared/songs';
 import {
   ActionIcon,
+  Alert,
   Button,
   Card,
   Group,
@@ -49,6 +51,8 @@ const LETTER_CASE_NOTES = { upper: '', lower: ' · маленькие', mixed: '
 
 export function gameSummary(spec: GameSpec): string {
   switch (spec.kind) {
+    case 'world':
+      return `${spec.notes.length ? `Карточек ${spec.notes.length} · ` : ''}Заданий ${spec.rounds.length}`;
     case 'drawing':
       return spec.stickerIds.length ? `наклеек: ${spec.stickerIds.length}` : 'кисть и краски';
     case 'coloring':
@@ -213,7 +217,7 @@ export function gameSummary(spec: GameSpec): string {
 
 /** Глиняный значок игры — тот же, что у ребёнка на плитке (этап 35). */
 function GameIcon({ kind }: { kind: GameKind }) {
-  return <img className="game-icon" src={`/games/icon-${kind}.webp`} alt="" />;
+  return <img className="game-icon" src={gameIconPath(kind)} alt="" />;
 }
 
 /** Игры (п. 5.6 ТЗ): кому какую показывать. У ребёнка они — в разделе «Игры». */
@@ -236,6 +240,13 @@ export function GamesPage() {
     mutationFn: (id: string) => api.delete(`/parent/games/${id}`),
     onSuccess: refresh,
   });
+  const addWorld = useMutation({
+    mutationFn: () => api.post<{ added: number }>('/parent/games/world-library', {}),
+    onSuccess: () => {
+      b.setSubject('general');
+      refresh();
+    },
+  });
 
   return (
     <Stack>
@@ -248,6 +259,27 @@ export function GamesPage() {
           + Игра
         </Button>
       </Group>
+      <Button
+        variant="light"
+        radius="xl"
+        loading={addWorld.isPending}
+        onClick={() => addWorld.mutate()}
+      >
+        Добавить уроки общеобразования
+      </Button>
+      {addWorld.isSuccess && (
+        <Alert color="teal" role="status">
+          {addWorld.data.added
+            ? `В библиотеку добавлено уроков — ${addWorld.data.added}. `
+            : 'Уроки уже в библиотеке. '}
+          Выберите, кому их показать.
+        </Alert>
+      )}
+      {addWorld.isError && (
+        <Alert color="red" role="alert">
+          Не удалось добавить уроки. Попробуйте ещё раз.
+        </Alert>
+      )}
       {!!games.data?.length && (
         <BulkFilters search bulk={b} subjects={GAME_CATEGORY_LABELS} shown={b.filtered} />
       )}

@@ -18,7 +18,11 @@ import {
   type ScalesTask,
 } from './games';
 
-export const MAX_LEVEL = 4;
+const BASE_MAX_LEVEL = 4;
+export const MAX_LEVEL = 6;
+const EXTENDED_GAMES: readonly GameKind[] = ['puzzle', 'maze', 'arithmetic', 'shop', 'bot'];
+export const gameMaxLevel = (kind: GameKind) =>
+  EXTENDED_GAMES.includes(kind) ? MAX_LEVEL : BASE_MAX_LEVEL;
 /** Без ошибок столько раз подряд — уровень выше. */
 export const LEVEL_UP_CLEAN = 2;
 /** Столько ошибок и больше за игру — уровень ниже. */
@@ -31,7 +35,9 @@ const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n
 
 /** Параметры игры на уровне `level` (1 — как задал родитель). */
 export function specAtLevel(spec: GameSpec, level: number): GameSpec {
-  const up = clamp(Math.round(level), 1, MAX_LEVEL) - 1;
+  const effective = clamp(Math.round(level), 1, gameMaxLevel(spec.kind));
+  const up = Math.min(effective, BASE_MAX_LEVEL) - 1;
+  const extra = effective - BASE_MAX_LEVEL;
   if (!up) return spec;
   switch (spec.kind) {
     case 'counting':
@@ -43,7 +49,8 @@ export function specAtLevel(spec: GameSpec, level: number): GameSpec {
     case 'arithmetic':
       return {
         ...spec,
-        max: clamp(spec.max + 2 * up, 2, 10),
+        max: Math.max(spec.max, extra > 0 ? 10 + 5 * extra : clamp(spec.max + 2 * up, 2, 10)),
+        ...(extra >= 2 ? { mental: true } : {}),
         ops: up >= 2 ? ['plus', 'minus'] : spec.ops,
         rounds: clamp(spec.rounds + up, 1, 10),
       };
@@ -55,9 +62,18 @@ export function specAtLevel(spec: GameSpec, level: number): GameSpec {
         rounds: clamp(spec.rounds + up, 1, 10),
       };
     case 'puzzle':
-      return { ...spec, cols: clamp(spec.cols + up, 1, 4), rows: clamp(spec.rows + up, 1, 4) };
+      return {
+        ...spec,
+        cols: Math.max(spec.cols, extra > 0 ? 4 + extra : clamp(spec.cols + up, 1, 4)),
+        rows: Math.max(spec.rows, extra > 0 ? 4 + extra : clamp(spec.rows + up, 1, 4)),
+        ...(extra >= 2 ? { preview: false } : {}),
+      };
     case 'maze':
-      return { ...spec, size: clamp(spec.size + up, 3, 9), rounds: clamp(spec.rounds + up, 1, 5) };
+      return {
+        ...spec,
+        size: Math.max(spec.size, extra > 0 ? 9 + extra : clamp(spec.size + up, 3, 9)),
+        rounds: clamp(spec.rounds + up, 1, 5),
+      };
     case 'balloons':
       // С буквами (этап 56) — со второго шага и маленькие; без букв — только один цвет.
       return spec.letters
@@ -178,9 +194,10 @@ export function specAtLevel(spec: GameSpec, level: number): GameSpec {
       const coins = new Set(spec.coins);
       coins.add(2);
       if (up >= 2) coins.add(5);
+      if (extra >= 2) coins.add(10);
       return {
         ...spec,
-        max: clamp(spec.max + 2 * up, 2, 10),
+        max: Math.max(spec.max, extra > 0 ? 10 + 5 * extra : clamp(spec.max + 2 * up, 2, 10)),
         coins: [...coins].sort((a, b) => a - b),
         rounds: clamp(spec.rounds + up, 2, 8),
       };
@@ -325,8 +342,11 @@ export function specAtLevel(spec: GameSpec, level: number): GameSpec {
       // ещё и «Найди ошибку в программе».
       return {
         ...spec,
-        steps: clamp(spec.steps + (up >= 1 ? 1 : 0) + (up >= 2 ? 1 : 0), 1, 8),
-        turns: Math.max(spec.turns, up >= 1 ? 1 : 0),
+        steps: Math.max(
+          clamp(spec.steps + up - (up >= 3 ? 1 : 0), 1, 8),
+          extra > 0 ? 6 + extra : 1,
+        ),
+        turns: Math.max(spec.turns, 1 + Math.max(0, extra)),
         blocks: spec.blocks || up >= 2,
         tasks: up >= 3 && !spec.tasks.includes('fix') ? [...spec.tasks, 'fix'] : spec.tasks,
       };
@@ -431,6 +451,10 @@ export interface GamePlay {
   kind: GameKind;
   mistakes: number | null;
   at: Date;
+  /** Прохождение записано клиентом с уровнями 5–6. */
+  extended?: boolean;
+  /** Уровень, на котором ребёнок повторно открыл пройденную игру. */
+  reviewLevel?: number;
 }
 
 /** Уровни ребёнка по видам игр — по прохождениям по порядку времени. */
@@ -440,10 +464,23 @@ export function gameLevels(plays: GamePlay[], start: number): Partial<Record<Gam
   for (const p of [...plays].sort((a, b) => a.at.getTime() - b.at.getTime())) {
     if (p.mistakes === null) continue;
     const level = out[p.kind] ?? start;
+    const ceiling = p.extended ? gameMaxLevel(p.kind) : BASE_MAX_LEVEL;
+    if (level > ceiling) continue;
+    // Повтор засчитывается, если это попытка освоить следующий из новых уровней.
+    if (
+      p.reviewLevel !== undefined &&
+      (level < BASE_MAX_LEVEL || p.reviewLevel !== level + 1 || p.reviewLevel > ceiling)
+    )
+      continue;
     if (p.mistakes === 0) {
+      if (level === ceiling) {
+        clean[p.kind] = 0;
+        out[p.kind] = level;
+        continue;
+      }
       const n = (clean[p.kind] ?? 0) + 1;
       if (n >= LEVEL_UP_CLEAN) {
-        out[p.kind] = Math.min(MAX_LEVEL, level + 1);
+        out[p.kind] = level + 1;
         clean[p.kind] = 0;
       } else {
         out[p.kind] = level;
@@ -451,7 +488,8 @@ export function gameLevels(plays: GamePlay[], start: number): Partial<Record<Gam
       }
     } else {
       clean[p.kind] = 0;
-      out[p.kind] = p.mistakes >= LEVEL_DOWN_MISTAKES ? Math.max(1, level - 1) : level;
+      const down = p.reviewLevel === undefined && p.mistakes >= LEVEL_DOWN_MISTAKES;
+      out[p.kind] = down ? Math.max(1, level - 1) : level;
     }
   }
   return out;

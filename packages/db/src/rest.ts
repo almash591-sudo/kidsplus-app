@@ -74,14 +74,16 @@ export async function loadGameLevels(
   const plays = rows.flatMap((r) => {
     const kind = r.payload?.kind;
     const mistakes = r.payload?.mistakes;
-    // Этап 55: повтор пройденного «посложнее» — не в счёт: уровень ребёнка он не двигает.
-    if (r.payload?.review === true) return [];
+    const reviewLevel = r.payload?.review === true ? r.payload.level : undefined;
+    if (r.payload?.review === true && typeof reviewLevel !== 'number') return [];
     return typeof kind === 'string'
       ? [
           {
             kind: kind as GameKind,
             mistakes: typeof mistakes === 'number' ? mistakes : null,
             at: r.at,
+            extended: r.payload?.extendedLevels === true,
+            ...(typeof reviewLevel === 'number' ? { reviewLevel } : {}),
           },
         ]
       : [];

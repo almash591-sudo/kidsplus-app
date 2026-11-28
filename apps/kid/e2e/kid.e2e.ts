@@ -4,6 +4,7 @@ import type { AppErrorReport } from '@kidsplus/shared/app-errors';
 import { BOOK_CODES, bookAnnounce, BOOKS, chapterAnnounce } from '@kidsplus/shared/books';
 import { LETTER_LESSONS } from '@kidsplus/shared/letters-lessons';
 import type { TraceShape } from '@kidsplus/shared/games';
+import { WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
 import type { BookPlayed, KidBedtime } from '@kidsplus/shared/bedtime';
 import type { KidHabit, KidHabits } from '@kidsplus/shared/habits';
 import type { EyeBreak } from '@kidsplus/shared/schedule';
@@ -2956,6 +2957,105 @@ async function expectFinished(page: Page, backend: Backend) {
 }
 
 test.describe('игры', () => {
+  test('общеобразование: карточки озвучиваются, ответ объясняется, прохождение записывается', async ({
+    page,
+    backend,
+    browserName,
+  }) => {
+    test.slow(browserName === 'webkit', 'Все раунды с озвучкой в мобильном WebKit');
+    const { spec } = WORLD_LESSONS[0]!;
+    backend.items = [{ ...SEGMENTS[0]!, kind: 'segment', questions: [] }, game(1, spec, 'general')];
+    await page.goto('/');
+    await page.getByTestId('room-chest').click();
+    await page.locator('[data-category=general]').click();
+    await page.getByRole('button', { name: spec.heading, exact: true }).click();
+    const lesson = page.getByTestId('game-world');
+    await expect(lesson.getByRole('heading', { name: spec.notes[0]!.title })).toBeVisible();
+    await expect
+      .poll(async () => (await spoken(page)).map((s) => s.text))
+      .toContain(spec.notes[0]!.text);
+    await shot(page, 'world-card');
+    for (const [i, note] of spec.notes.entries()) {
+      await expect(lesson.getByText(note.text)).toBeVisible();
+      await lesson
+        .getByRole('button', {
+          name: i === spec.notes.length - 1 ? 'К заданиям' : 'Следующая карточка',
+        })
+        .click();
+    }
+    const first = spec.rounds[0]!;
+    if (first.mode !== 'choose') throw new Error('Ожидалось задание с выбором ответа');
+    await expect.poll(async () => (await spoken(page)).map((s) => s.text)).toContain(first.prompt);
+    const wrong = lesson.getByRole('button', { name: first.options[1], exact: true });
+    await shot(page, 'world-question');
+    await wrong.click();
+    await expect(wrong).toBeDisabled();
+    for (const [i, round] of spec.rounds.entries()) {
+      if (round.mode === 'choose') {
+        await lesson.getByRole('button', { name: round.options[0], exact: true }).click();
+      } else {
+        for (const step of round.steps) {
+          await lesson.getByRole('button', { name: step, exact: true }).click();
+        }
+      }
+      await expect(lesson.getByRole('status')).toHaveText(round.explanation);
+      await lesson
+        .getByRole('button', {
+          name: i === spec.rounds.length - 1 ? 'Завершить' : 'Дальше',
+          exact: true,
+        })
+        .click();
+    }
+    await expectFinished(page, backend);
+    expect(backend.events.find((e) => e.type === 'interactive_complete')).toMatchObject({
+      payload: { kind: 'world', mistakes: 1 },
+    });
+  });
+
+  test('общеобразование: цепочка перемешана и неверный шаг снова доступен на своём месте', async ({
+    page,
+    backend,
+  }) => {
+    const { spec } = WORLD_LESSONS.find(({ spec }) => spec.topic === 'order')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const round = spec.rounds[0]!;
+    if (round.mode !== 'order') throw new Error('Ожидалась цепочка событий');
+    const lesson = page.getByTestId('game-world');
+    const options = lesson.getByTestId('world-option');
+    expect(await options.allTextContents()).not.toEqual(
+      round.steps.map((step, i) => `${i + 1}${step}`),
+    );
+    await shot(page, 'world-sequence');
+    const second = lesson.getByRole('button', { name: round.steps[1], exact: true });
+    await second.click();
+    await expect(second).toBeDisabled();
+    await lesson.getByRole('button', { name: round.steps[0], exact: true }).click();
+    await expect(second).toBeEnabled();
+    for (const step of round.steps.slice(1)) {
+      await lesson.getByRole('button', { name: step, exact: true }).click();
+    }
+    await expect(lesson.getByRole('status')).toHaveText(round.explanation);
+  });
+
+  test('пазл шестого уровня содержит 36 клеток и убирает подсказку-картинку', async ({
+    page,
+    backend,
+  }) => {
+    backend.items = [game(1, { kind: 'puzzle', imageIds: [LION], cols: 2, rows: 2 })];
+    backend.levels = { start: 1, byKind: { puzzle: 6 } };
+    await openGame(page);
+    await expect(page.getByTestId('puzzle-slot')).toHaveCount(36);
+    await expect(page.locator('.puzzle-ghost')).toHaveCount(0);
+    await expect
+      .poll(() => backend.events.find((e) => e.type === 'interactive_start')?.payload)
+      .toMatchObject({
+        kind: 'puzzle',
+        level: 6,
+        extendedLevels: true,
+      });
+  });
+
   test('раздел «Игры» на главном экране', async ({ page, backend }) => {
     backend.items = [
       { ...SEGMENTS[0]!, kind: 'segment', questions: [] },
