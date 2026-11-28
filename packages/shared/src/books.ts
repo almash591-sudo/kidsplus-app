@@ -441,6 +441,19 @@ export const BOOKS = {
       'zayka-stove': '🦊🔥🏡',
       'zayka-rooster': '🐓🌾🐰',
       'zayka-happy': '🐰🐓🏡',
+      'zayka-thaw': '☀️🧊',
+      'zayka-melt': '🧊💧🦊',
+      'zayka-fox-at-door': '🦊🚪🐰',
+      'zayka-alone': '🐰😢🌲',
+      'zayka-dogs-door': '🐕🐕🚪',
+      'zayka-dogs-run': '🐕🐕💨',
+      'zayka-bear-door': '🐻🚪',
+      'zayka-bear-retreat': '🐻💨',
+      'zayka-bull-door': '🐂🚪',
+      'zayka-bull-retreat': '🐂💨',
+      'zayka-rooster-door': '🐓🚪',
+      'zayka-fox-coat': '🦊🧥',
+      'zayka-fox-run': '🦊🌲',
     },
     drawn: true,
     source: {
@@ -462,14 +475,16 @@ export const BOOKS = {
               'Пришла весна-красна, пригрело солнышко.',
               'У лисы избушка растаяла, а у зайчика стоит по-старому.',
             ],
-            picture: 'zayka-houses',
+            picture: 'zayka-thaw',
+            linePictures: [{ line: 1, picture: 'zayka-melt' }],
           },
           {
             text: [
               'Попросилась лиса к зайчику погреться, да зайчика-то и выгнала.',
               'Идёт зайчик по дорожке и плачет.',
             ],
-            picture: 'zayka-dogs',
+            picture: 'zayka-fox-at-door',
+            linePictures: [{ line: 1, picture: 'zayka-alone' }],
           },
           {
             text: [
@@ -484,6 +499,7 @@ export const BOOKS = {
               'Подошли собаки к избушке: «Тяф-тяф-тяф! Поди, лиса, вон!»',
             ],
             picture: 'zayka-dogs',
+            linePictures: [{ line: 1, picture: 'zayka-dogs-door' }],
           },
           {
             text: [
@@ -492,6 +508,7 @@ export const BOOKS = {
               'Собаки испугались и убежали.',
             ],
             picture: 'zayka-stove',
+            linePictures: [{ line: 2, picture: 'zayka-dogs-run' }],
           },
           {
             text: [
@@ -506,6 +523,7 @@ export const BOOKS = {
               'Подошёл медведь к избушке: «Поди, лиса, вон!»',
             ],
             picture: 'zayka-bear',
+            linePictures: [{ line: 1, picture: 'zayka-bear-door' }],
           },
           {
             text: [
@@ -513,6 +531,7 @@ export const BOOKS = {
               'Медведь испугался и ушёл.',
             ],
             picture: 'zayka-stove',
+            linePictures: [{ line: 1, picture: 'zayka-bear-retreat' }],
           },
           {
             text: [
@@ -527,7 +546,11 @@ export const BOOKS = {
               'А лиса с печи: «Как выскочу, как выпрыгну — пойдут клочки по закоулочкам!»',
               'Бык испугался и ушёл.',
             ],
-            picture: 'zayka-stove',
+            picture: 'zayka-bull-door',
+            linePictures: [
+              { line: 1, picture: 'zayka-stove' },
+              { line: 2, picture: 'zayka-bull-retreat' },
+            ],
           },
           {
             text: [
@@ -541,7 +564,7 @@ export const BOOKS = {
               '«Пойдём, я выгоню!» Подошёл петух к избушке:',
               '«Кукареку! Несу косу на плечи, хочу лису посечи! Поди, лиса, вон!»',
             ],
-            picture: 'zayka-rooster',
+            picture: 'zayka-rooster-door',
           },
           {
             text: [
@@ -550,13 +573,18 @@ export const BOOKS = {
               'А лиса: «Шубу надеваю…»',
             ],
             picture: 'zayka-stove',
+            linePictures: [
+              { line: 1, picture: 'zayka-rooster-door' },
+              { line: 2, picture: 'zayka-fox-coat' },
+            ],
           },
           {
             text: [
               'Петух в третий раз: «Кукареку! Несу косу на плечи, хочу лису посечи! Поди, лиса, вон!»',
               'Выскочила лиса из избушки — и бежать в лес без оглядки!',
             ],
-            picture: 'zayka-rooster',
+            picture: 'zayka-rooster-door',
+            linePictures: [{ line: 1, picture: 'zayka-fox-run' }],
           },
           {
             text: ['И стал зайчик с петушком в лубяной избушке жить-поживать да добра наживать.'],

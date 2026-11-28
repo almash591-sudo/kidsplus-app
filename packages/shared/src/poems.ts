@@ -266,10 +266,15 @@ export const POEMS = {
     genre: 'tale',
     fromAge: 2,
     parts: [
-      { lines: ['Посадил дед репку.', 'Выросла репка большая-пребольшая.'], picture: 'turnip-1' },
+      {
+        lines: ['Посадил дед репку.', 'Выросла репка большая-пребольшая.'],
+        picture: 'turnip-seed',
+        linePictures: [{ line: 1, picture: 'turnip-1' }],
+      },
       {
         lines: ['Стал дед репку из земли тянуть.', 'Тянет-потянет — вытянуть не может.'],
         picture: 'turnip-2',
+        linePictures: [{ line: 1, picture: 'turnip-stuck' }],
       },
       {
         lines: [
@@ -309,7 +314,11 @@ export const POEMS = {
           'Мышка за кошку, кошка за Жучку, Жучка за внучку, внучка за бабку, бабка за дедку, дедка за репку —',
           'тянут-потянут — и вытянули репку!',
         ],
-        picture: 'turnip-7',
+        picture: 'turnip-call-mouse',
+        linePictures: [
+          { line: 1, picture: 'turnip-mouse-pulls' },
+          { line: 2, picture: 'turnip-7' },
+        ],
       },
     ],
     learn: [
@@ -2062,6 +2071,7 @@ export const POEMS = {
       {
         lines: ['Мама! глянь-ка из окошка —', 'Знать, вчера недаром кошка', 'Умывала нос:'],
         picture: 'fet-1',
+        linePictures: [{ line: 1, picture: 'fet-cat-wash' }],
       },
       {
         lines: ['Грязи нет, весь двор одело,', 'Посветлело, побелело —', 'Видно, есть мороз.'],
@@ -2070,14 +2080,17 @@ export const POEMS = {
       {
         lines: ['Не колючий, светло-синий', 'По ветвям развешан иней —', 'Погляди хоть ты!'],
         picture: 'fet-3',
+        linePictures: [{ line: 1, picture: 'fet-blue-frost' }],
       },
       {
         lines: ['Словно кто-то тороватый', 'Свежей, белой, пухлой ватой', 'Все убрал кусты.'],
         picture: 'fet-4',
+        linePictures: [{ line: 1, picture: 'fet-cotton-shrub' }],
       },
       {
         lines: ['Уж теперь не будет спору:', 'За салазки, да и в гору', 'Весело бежать!'],
         picture: 'fet-5',
+        linePictures: [{ line: 1, picture: 'fet-sled-run' }],
       },
       {
         lines: ['Правда, мама? Не откажешь,', 'А сама, наверно, скажешь:', '«Ну, скорей гулять!»'],
