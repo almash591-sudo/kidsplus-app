@@ -1,5 +1,6 @@
 import { schema } from '@kidsplus/db';
 import type { ChildItem, Game, KidPlaylist, MediaRef } from '@kidsplus/shared/api';
+import { WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
   createChild,
@@ -40,34 +41,43 @@ const addGame = async (title: string, kind: string, params: object) => {
 };
 
 describe('игры', () => {
-  it('импортирует «Общеобразование» однократно и показывает только назначенные уроки', async () => {
+  it('добавляет новые уроки общеобразования и сохраняет ранее назначенные', async () => {
     const device = await pairDevice(t, parent, child);
     const url = '/api/parent/games/world-library';
     const rejected = await t.app.inject({ method: 'POST', url, cookies: device });
     expect(rejected.statusCode).toBe(401);
+
+    // Идентификатор урока «Деньги и покупки» из первого выпуска.
+    const id = 'ee95c082-8450-875c-8194-9423fd7ac081';
+    const { kind, ...params } = WORLD_LESSONS.find(({ key }) => key === 'money')!.spec;
+    const spec = { kind, ...params };
+    const title = 'Наш урок про деньги';
+    await t.db.insert(schema.interactives).values({ id, kind, title, params, category: 'general' });
+    const assigned = await t.app.inject({
+      method: 'PUT',
+      url: `/api/parent/games/${id}`,
+      cookies: parent,
+      payload: { title, category: 'general', spec, childIds: [child] },
+    });
+    expect(assigned.statusCode).toBe(200);
+
     const add = () => t.app.inject({ method: 'POST', url, cookies: parent });
-    expect((await add()).json()).toEqual({ added: 14 });
+    expect((await add()).json()).toEqual({ added: WORLD_LESSONS.length - 1 });
+    expect((await add()).json()).toEqual({ added: 0 });
 
     const library = (await t.app.inject({ url: '/api/parent/games', cookies: parent })).json<
       Game[]
     >();
-    expect(library).toHaveLength(14);
+    expect(library).toHaveLength(WORLD_LESSONS.length);
     expect(library.every((g) => g.category === 'general' && g.spec.kind === 'world')).toBe(true);
-    const playlist = async () =>
-      (await t.app.inject({ url: '/api/kid/playlist', cookies: device })).json<KidPlaylist>();
-    expect((await playlist()).items).toEqual([]);
+    expect(library.find((g) => g.id === id)).toMatchObject({ title, spec, childIds: [child] });
+    expect(library).toContainEqual(
+      expect.objectContaining({ title: 'Шесть шагов. Восстанови цепочку', childIds: [] }),
+    );
 
-    const g = library[0]!;
-    const assigned = await t.app.inject({
-      method: 'PUT',
-      url: `/api/parent/games/${g.id}`,
-      cookies: parent,
-      payload: { title: g.title, category: g.category, spec: g.spec, childIds: [child] },
-    });
-    expect(assigned.statusCode).toBe(200);
-    expect((await add()).json()).toEqual({ added: 0 });
-    const item = { kind: 'interactive', id: g.id, category: 'general', spec: g.spec };
-    expect((await playlist()).items).toEqual([item]);
+    const item = { kind: 'interactive', id, category: 'general', spec };
+    const playlist = await t.app.inject({ url: '/api/kid/playlist', cookies: device });
+    expect(playlist.json<KidPlaylist>().items).toEqual([item]);
     const lesson = await t.app.inject({ url: '/api/kid/lesson/general', cookies: device });
     expect(lesson.json()).toEqual({ items: [item] });
   });

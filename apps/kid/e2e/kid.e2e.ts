@@ -3012,17 +3012,18 @@ test.describe('игры', () => {
     });
   });
 
-  test('общеобразование: цепочка перемешана и неверный шаг снова доступен на своём месте', async ({
+  test('общеобразование: цепочка из шести шагов перемешана, неверный шаг снова доступен на своём месте', async ({
     page,
     backend,
   }) => {
-    const { spec } = WORLD_LESSONS.find(({ spec }) => spec.topic === 'order')!;
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'dispatch')!;
     backend.items = [game(1, spec, 'general')];
     await openGame(page);
     const round = spec.rounds[0]!;
     if (round.mode !== 'order') throw new Error('Ожидалась цепочка событий');
     const lesson = page.getByTestId('game-world');
     const options = lesson.getByTestId('world-option');
+    await expect(options).toHaveCount(6);
     expect(await options.allTextContents()).not.toEqual(
       round.steps.map((step, i) => `${i + 1}${step}`),
     );

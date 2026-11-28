@@ -1,57 +1,7 @@
-import type { z } from 'zod';
-import type { worldGame } from './games';
+import { WORLD_EXTENDED_LESSONS } from './world-extended-lessons';
+import { choose, order, topic, type WorldLesson } from './world-lesson-builder';
 
-type WorldGame = z.infer<typeof worldGame>;
-type Round = WorldGame['rounds'][number];
-type Note = [title: string, text: string];
-type Topic = Exclude<WorldGame['topic'], 'riddles' | 'order'>;
-
-interface Lesson {
-  key: string;
-  spec: WorldGame;
-}
-
-/** Первый вариант верный. В игре порядок кнопок перемешивается. */
-const choose = (prompt: string, explanation: string, ...options: string[]): Round => ({
-  mode: 'choose',
-  prompt,
-  options,
-  explanation,
-});
-const order = (prompt: string, explanation: string, ...steps: string[]): Round => ({
-  mode: 'order',
-  prompt,
-  steps,
-  explanation,
-});
-
-function topic(
-  key: Topic,
-  title: string,
-  challenge: string,
-  notes: Note[],
-  practice: Round[],
-  apply: Round[],
-): Lesson[] {
-  return [
-    {
-      key,
-      spec: {
-        kind: 'world',
-        topic: key,
-        heading: title,
-        rounds: practice,
-        notes: notes.map(([title, text]) => ({ title, text })),
-      },
-    },
-    {
-      key: `${key}-challenge`,
-      spec: { kind: 'world', topic: key, heading: challenge, notes: [], rounds: apply },
-    },
-  ];
-}
-
-export const WORLD_LESSONS: readonly Lesson[] = [
+export const WORLD_LESSONS: readonly WorldLesson[] = [
   ...topic(
     'money',
     'Деньги и покупки',
@@ -672,4 +622,5 @@ export const WORLD_LESSONS: readonly Lesson[] = [
       ],
     },
   },
+  ...WORLD_EXTENDED_LESSONS,
 ];

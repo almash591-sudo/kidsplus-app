@@ -280,6 +280,14 @@ const worldTopic = z.enum([
   'technology',
   'earth',
   'city',
+  'banking',
+  'production',
+  'energy',
+  'networks',
+  'maps',
+  'weather',
+  'materials',
+  'news',
   'riddles',
   'order',
 ]);
@@ -290,16 +298,24 @@ export const WORLD_TOPIC_ICONS: Record<z.infer<typeof worldTopic>, GameKind> = {
   technology: 'gears',
   earth: 'rocket',
   city: 'train',
+  banking: 'scales',
+  production: 'builder',
+  energy: 'flashlight',
+  networks: 'bot',
+  maps: 'maze',
+  weather: 'dress',
+  materials: 'shapes',
+  news: 'book',
   riddles: 'riddle',
   order: 'puzzle',
 };
 
 const worldText = z.string().trim().min(1).max(280);
-const worldOptions = (min: number) =>
+const worldOptions = (min: number, max: number) =>
   z
     .array(z.string().trim().min(1).max(90))
     .min(min)
-    .max(4)
+    .max(max)
     .refine(
       (items) => new Set(items.map((item) => item.toLowerCase())).size === items.length,
       'варианты должны различаться',
@@ -316,13 +332,13 @@ export const worldGame = z.object({
         z.object({
           mode: z.literal('choose'),
           prompt: worldText,
-          options: worldOptions(2),
+          options: worldOptions(2, 4),
           explanation: worldText,
         }),
         z.object({
           mode: z.literal('order'),
           prompt: worldText,
-          steps: worldOptions(3),
+          steps: worldOptions(3, 6),
           explanation: worldText,
         }),
       ]),
