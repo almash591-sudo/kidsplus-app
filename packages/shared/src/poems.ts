@@ -6,9 +6,11 @@
 export type PoemChoice = readonly [word: string, picture: string];
 
 export interface PoemPart {
-  /** Строки части; звучит часть целиком под своей картинкой. */
+  /** Строки части. */
   lines: string[];
   picture: string;
+  /** Новый кадр и начало следующей фразы по индексу строки. */
+  linePictures?: { line: number; picture: string }[];
 }
 
 /** «Договори словечко»: голос читает cue и замолкает — ребёнок выбирает word по картинке. */
@@ -728,18 +730,22 @@ export const POEMS = {
       {
         lines: ['Белая берёза', 'Под моим окном', 'Принакрылась снегом,', 'Точно серебром.'],
         picture: 'birch-1',
+        linePictures: [{ line: 2, picture: 'birch-silver' }],
       },
       {
         lines: ['На пушистых ветках', 'Снежною каймой', 'Распустились кисти', 'Белой бахромой.'],
         picture: 'birch-2',
+        linePictures: [{ line: 2, picture: 'birch-tassels' }],
       },
       {
         lines: ['И стоит берёза', 'В сонной тишине,', 'И горят снежинки', 'В золотом огне.'],
         picture: 'birch-3',
+        linePictures: [{ line: 2, picture: 'birch-crystals' }],
       },
       {
         lines: ['А заря, лениво', 'Обходя кругом,', 'Обсыпает ветки', 'Новым серебром.'],
         picture: 'birch-4',
+        linePictures: [{ line: 2, picture: 'birch-dawn' }],
       },
     ],
     learn: [
@@ -1474,11 +1480,20 @@ export const POEMS = {
     fromAge: 2,
     parts: [
       { lines: ['Жили-были дед да баба.', 'Была у них курочка Ряба.'], picture: 'ryaba-1' },
-      { lines: ['Снесла курочка яичко,', 'да не простое — золотое.'], picture: 'ryaba-2' },
-      { lines: ['Дед бил-бил — не разбил.', 'Баба била-била — не разбила.'], picture: 'ryaba-3' },
+      {
+        lines: ['Снесла курочка яичко,', 'да не простое — золотое.'],
+        picture: 'ryaba-2',
+        linePictures: [{ line: 1, picture: 'ryaba-gold-reveal' }],
+      },
+      {
+        lines: ['Дед бил-бил — не разбил.', 'Баба била-била — не разбила.'],
+        picture: 'ryaba-3',
+        linePictures: [{ line: 1, picture: 'ryaba-grandmother' }],
+      },
       {
         lines: ['Мышка бежала, хвостиком махнула:', 'яичко упало и разбилось.'],
-        picture: 'ryaba-4',
+        picture: 'ryaba-fall',
+        linePictures: [{ line: 1, picture: 'ryaba-shell' }],
       },
       { lines: ['Дед плачет, баба плачет,', 'а курочка кудахчет:'], picture: 'ryaba-5' },
       {
@@ -1488,6 +1503,7 @@ export const POEMS = {
           'не золотое — простое!»',
         ],
         picture: 'ryaba-6',
+        linePictures: [{ line: 2, picture: 'ryaba-white-egg' }],
       },
     ],
     // Наизусть — зачин, «бил-бил» и утешение курочки.
@@ -2675,6 +2691,16 @@ export const poemWords = (s: string) =>
 export function partSpeech(part: PoemPart, limit = 200): string[] {
   const whole = part.lines.join('\n');
   return whole.length <= limit ? [whole] : part.lines;
+}
+
+/** Кадры для чтения с экраном; каждый звучит под своими строками. */
+export function partScenes(part: PoemPart): PoemPart[] {
+  if (!part.linePictures) return [part];
+  const starts = [{ line: 0, picture: part.picture }, ...part.linePictures];
+  return starts.map(({ line, picture }, index) => ({
+    picture,
+    lines: part.lines.slice(line, starts[index + 1]?.line),
+  }));
 }
 
 /** В какой части произведения стоит слово «Договори» (под её картинкой звучит ответ). */

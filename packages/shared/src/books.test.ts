@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   bookAnnounce,
   BOOK_CODES,
+  bookPagePictures,
   bookPictures,
   bookReads,
   BOOKS,
@@ -29,8 +30,15 @@ describe('библиотека книжек', () => {
             expect(t.trim(), t).toBe(t);
             expect(t.length, t).toBeLessThanOrEqual(200);
           }
-          expect(b.art[p.picture], p.picture).toBeDefined();
-          used.add(p.picture);
+          for (const { line } of p.linePictures ?? []) {
+            expect(Number.isInteger(line)).toBe(true);
+            expect(line).toBeGreaterThan(0);
+            expect(line).toBeLessThan(p.text.length);
+          }
+          for (const picture of bookPagePictures(p)) {
+            expect(b.art[picture], picture).toBeDefined();
+            used.add(picture);
+          }
         }
         // Две на главу — столько и спросим (bookPlan.ts).
         expect(c.questions.length).toBeGreaterThanOrEqual(2);
@@ -101,12 +109,13 @@ describe('библиотека книжек', () => {
   });
 
   it('картинки для работы без сети — только нарисованные, каждая один раз', () => {
-    expect(bookPictures({ ...BOOKS.kotPetuh, drawn: false })).toEqual([]);
-    const drawn = bookPictures(BOOKS.kotPetuh);
-    expect(drawn[0]).toBe('/books/kot-happy.webp');
+    const book = BOOKS.lisaZhuravl;
+    expect(bookPictures({ ...book, drawn: false })).toEqual([]);
+    const drawn = bookPictures(book);
+    expect(drawn[0]).toBe('/books/zhuravl-plate.webp');
     expect(new Set(drawn).size).toBe(drawn.length);
     expect(drawn.sort()).toEqual(
-      Object.keys(BOOKS.kotPetuh.art)
+      Object.keys(book.art)
         .map((s) => `/books/${s}.webp`)
         .sort(),
     );

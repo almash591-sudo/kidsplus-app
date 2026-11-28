@@ -15,6 +15,8 @@ export interface BookPage {
   text: string[];
   /** Сцена страницы (ключ из art); соседние страницы делят сцену — камера наезжает по-другому. */
   picture: string;
+  /** Другой кадр для отдельной фразы, по индексу в text. */
+  linePictures?: { line: number; picture: string }[];
   /**
    * «Прочитай сам» (у книжек старшим): слово из текста страницы — как в тексте, без ударений.
    * Перед чтением оно крупно по слогам; ребёнок читает и нажимает — голос говорит слово.
@@ -604,6 +606,15 @@ export const BOOKS = {
       'zhuravl-plate': '🐦🍽️🦊',
       'zhuravl-jug': '🦊🏺🐦',
       'zhuravl-home': '🦊😤🌲',
+      'zhuravl-serve': '🦊🍽️🐦',
+      'zhuravl-tap': '🐦🍽️',
+      'zhuravl-lick': '🦊🍽️',
+      'zhuravl-empty-plate': '🦊🍽️🐦',
+      'zhuravl-return-invite': '🐦👋🦊',
+      'zhuravl-visit': '🦊🏠🐦',
+      'zhuravl-set-jug': '🐦🏺🦊',
+      'zhuravl-sniff': '🦊🏺',
+      'zhuravl-sip': '🐦🏺',
     },
     drawn: true,
     source: {
@@ -626,21 +637,23 @@ export const BOOKS = {
               'Пришёл журавль на званый обед, а лиса наварила манной каши и размазала по тарелке.',
               'Подала и потчует: «Покушай, мой голубчик-куманёк! Сама стряпала».',
             ],
-            picture: 'zhuravl-plate',
+            picture: 'zhuravl-serve',
           },
           {
             text: [
               'Журавль тук-тук носом по тарелке, стучал-стучал — ничего не попадает!',
               'А лиса лижет себе да лижет кашу — так всю сама и съела.',
             ],
-            picture: 'zhuravl-plate',
+            picture: 'zhuravl-tap',
+            linePictures: [{ line: 1, picture: 'zhuravl-lick' }],
           },
           {
             text: [
               'Каша съедена. Лиса говорит: «Не обессудь, любезный кум! Больше угощать нечем».',
               '«Спасибо, кума, и на этом! Приходи ко мне в гости».',
             ],
-            picture: 'zhuravl-invite',
+            picture: 'zhuravl-empty-plate',
+            linePictures: [{ line: 1, picture: 'zhuravl-return-invite' }],
           },
           {
             text: [
@@ -648,21 +661,26 @@ export const BOOKS = {
               'А журавль приготовил окрошку, положил в кувшин с узким горлышком и поставил на стол:',
               '«Кушай, кумушка! Право, больше нечем угощать».',
             ],
-            picture: 'zhuravl-jug',
+            picture: 'zhuravl-visit',
+            linePictures: [
+              { line: 1, picture: 'zhuravl-set-jug' },
+              { line: 2, picture: 'zhuravl-set-jug' },
+            ],
           },
           {
             text: [
               'Лиса стала вертеться вокруг кувшина: и так зайдёт, и этак, и лизнёт его, и понюхает — ничего не достанет!',
               'Не лезет голова в кувшин.',
             ],
-            picture: 'zhuravl-jug',
+            picture: 'zhuravl-sniff',
+            linePictures: [{ line: 1, picture: 'zhuravl-jug' }],
           },
           {
             text: [
               'А журавль клюёт себе да клюёт длинным клювом, пока всё не съел.',
               '«Ну, не обессудь, кума! Больше угощать нечем».',
             ],
-            picture: 'zhuravl-jug',
+            picture: 'zhuravl-sip',
           },
           {
             text: [
@@ -5328,10 +5346,15 @@ export function chapterAnnounce(b: Book, chapter: number): string | null {
 /** Путь картинки сцены в детском приложении. */
 export const bookPicture = (scene: string) => `/books/${scene}.webp`;
 
+export const bookPagePictures = (page: BookPage) => [
+  page.picture,
+  ...(page.linePictures?.map(({ picture }) => picture) ?? []),
+];
+
 /** Все картинки книжки — скачать заранее, чтобы читать без сети. Не нарисована — нечего качать. */
 export const bookPictures = (b: Book): string[] =>
   b.drawn
-    ? [...new Set([b.cover, ...b.chapters.flatMap((c) => c.pages.map((p) => p.picture))])].map(
+    ? [...new Set([b.cover, ...b.chapters.flatMap((c) => c.pages.flatMap(bookPagePictures))])].map(
         bookPicture,
       )
     : [];

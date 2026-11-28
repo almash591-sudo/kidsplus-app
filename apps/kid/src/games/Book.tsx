@@ -1,6 +1,7 @@
 import {
   bookAnnounce,
   bookOf,
+  bookPagePictures,
   bookPicture,
   chapterAnnounce,
   type Book as BookData,
@@ -135,6 +136,7 @@ function Page(props: {
   // read — ждём, пока прочитает; heard — голос говорит слово; listen — звучит страница.
   const [phase, setPhase] = useState<'read' | 'heard' | 'listen'>(word ? 'read' : 'listen');
   const [now, setNow] = useState(-1);
+  const [picture, setPicture] = useState(p.picture);
   const [ready, setReady] = useState(false);
   const textRef = useRef<HTMLDivElement>(null);
   useFitText(textRef, `${chapter}:${page}:${phase === 'listen'}`);
@@ -144,11 +146,22 @@ function Page(props: {
     return () => onReading(false);
   }, [onReading, phase]);
 
-  // Следующая сцена — заранее: страница перевернётся без белого мига.
+  const following = pages[page + 1];
+  // Кадры этой и следующей страницы нужны до того, как до них дойдёт рассказчик.
   useEffect(() => {
-    const next = pages[page + 1]?.picture;
-    if (book.drawn && next && next !== p.picture) new Image().src = bookPicture(next);
-  }, [book, pages, page, p.picture]);
+    if (!book.drawn) return;
+    const pictures = new Set([
+      ...bookPagePictures(p),
+      ...(following ? bookPagePictures(following) : []),
+    ]);
+    pictures.delete(p.picture);
+    for (const scene of pictures) new Image().src = bookPicture(scene);
+  }, [book.drawn, p, following]);
+
+  const showLine = (line: number) => {
+    setNow(line);
+    setPicture(p.linePictures?.find((frame) => frame.line === line)?.picture ?? p.picture);
+  };
 
   useScript(
     async (alive) => {
@@ -168,7 +181,8 @@ function Page(props: {
       setTask(() => say(...p.text));
       for (let k = 0; k < p.text.length; k++) {
         if (!alive()) return;
-        setNow(k);
+        showLine(k);
+        if (p.linePictures) setTask(() => say(p.text[k]!));
         await speak(p.text[k]!);
       }
       if (!alive()) return;
@@ -188,7 +202,7 @@ function Page(props: {
   const same = pages.slice(0, page).filter((x) => x.picture === p.picture).length;
   return (
     <>
-      <BookScene code={props.code} scene={p.picture} pan={same} />
+      <BookScene code={props.code} scene={picture} pan={same} />
       {word && phase !== 'listen' ? (
         <ReadWord
           word={word}
@@ -209,7 +223,7 @@ function Page(props: {
                 className={k === now ? 'book-line now' : 'book-line'}
                 data-testid={k === now ? 'book-line-now' : 'book-line'}
                 onClick={() => {
-                  setNow(k);
+                  showLine(k);
                   void say(t).then(() => setNow((n) => (n === k ? -1 : n)));
                 }}
               >

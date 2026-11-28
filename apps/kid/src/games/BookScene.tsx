@@ -37,9 +37,9 @@ export function BookScene({
   }
   const src = bookPicture(scene);
   return (
-    <div className={cls} key={`${scene}-${pan}`} data-picture={scene}>
+    <div className={cls} data-picture={scene}>
       <img className="poem-pic-bg" src={src} alt="" draggable={false} aria-hidden="true" />
-      <img className="poem-pic-img" src={src} alt="" draggable={false} />
+      <img className="poem-pic-img" key={`${src}-${pan}`} src={src} alt="" draggable={false} />
     </div>
   );
 }

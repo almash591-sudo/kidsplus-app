@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import type { KidPlaylist } from '@kidsplus/shared/api';
 import { gameSpec } from '@kidsplus/shared/games';
-import { isClayPicture, POEM_CODES, poemOf } from '@kidsplus/shared/poems';
+import { isClayPicture, partScenes, partSpeech, POEM_CODES, poemOf } from '@kidsplus/shared/poems';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { appPhrases, poemCue, poemPhrases } from '../phrases';
 import type { SpecOf } from './common';
@@ -115,8 +115,14 @@ describe('стихи: озвучка и картинки', () => {
     expect(poemCue('Что ты рано встаёшь, голосисто поёшь,')).toBe(
       'Что ты рано встаёшь, голосисто поёшь…',
     );
-    for (const code of POEM_CODES)
-      for (const t of poemPhrases(code)) expect(t.length, t).toBeLessThanOrEqual(200);
+    for (const code of POEM_CODES) {
+      const phrases = poemPhrases(code);
+      for (const t of phrases) expect(t.length, t).toBeLessThanOrEqual(200);
+      const narration = poemOf(code).parts.flatMap((part) =>
+        partScenes(part).flatMap((scene) => partSpeech(scene)),
+      );
+      expect(phrases).toEqual(expect.arrayContaining(narration));
+    }
   });
 
   it('у каждой сцены и картинки-ответа есть файл', () => {
@@ -125,7 +131,7 @@ describe('стихи: озвучка и картинки', () => {
     for (const code of POEM_CODES) {
       const p = poemOf(code);
       const pics = [
-        ...p.parts.map((x) => x.picture),
+        ...p.parts.flatMap(partScenes).map(({ picture }) => picture),
         ...p.blanks.flatMap((b) => [b.picture, ...b.wrong.map((w) => w[1])]),
         ...p.questions.flatMap((q) => [q.answer[1], ...q.wrong.map((w) => w[1])]),
       ].filter(isClayPicture);

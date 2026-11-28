@@ -7265,6 +7265,112 @@ test.describe('новые игры', () => {
     await expect(page.getByTestId('tile')).toHaveCount(1);
   });
 
+  test('слайдшоу книжки меняет план вместе с фразой и при её повторе', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    backend.items = [
+      game(1, { kind: 'book', book: 'lisaZhuravl', autoTurn: false, questions: false }, 'books'),
+    ];
+    await page.addInitScript(() => {
+      localStorage.setItem(
+        'kidsplus.books',
+        JSON.stringify({ lisaZhuravl: { chapter: 0, page: 2 } }),
+      );
+    });
+    await gameMedia(page);
+    await openCollection(page);
+    await slowSpeech(page, 3500);
+    await page.getByTestId('tile').click();
+    const book = page.getByTestId('game-book');
+    await expect(book).toHaveAttribute('data-step', 'cover');
+    await book.getByTestId('book-next').click();
+    await expect(book).toHaveAttribute('data-page', '2');
+    const art = book.locator('.poem-pic');
+    await expect(art).toHaveAttribute('data-picture', 'zhuravl-tap');
+    await expect(book.getByTestId('book-line-now')).toContainText('Журавль тук-тук');
+    await expect
+      .poll(() =>
+        art.locator('.poem-pic-img').evaluate((img: HTMLImageElement) => img.naturalWidth),
+      )
+      .toBeGreaterThan(0);
+    await expect(book.getByTestId('book-text')).toHaveCSS('opacity', '1');
+    await shot(page, 'fox-crane-beak');
+    await expect(art).toHaveAttribute('data-picture', 'zhuravl-lick', { timeout: 10_000 });
+    await expect(book.getByTestId('book-line-now')).toContainText('А лиса лижет');
+    await expect
+      .poll(() =>
+        art.locator('.poem-pic-img').evaluate((img: HTMLImageElement) => img.naturalWidth),
+      )
+      .toBeGreaterThan(0);
+    await expect(book.getByTestId('book-line')).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+    await shot(page, 'fox-crane-fox');
+    await expect(book.getByTestId('book-next')).toHaveClass(/ready/, { timeout: 10_000 });
+    await expect(art).toHaveAttribute('data-picture', 'zhuravl-lick');
+    await book.getByText('Журавль тук-тук', { exact: false }).click();
+    await expect(art).toHaveAttribute('data-picture', 'zhuravl-tap');
+    await expect(book.getByTestId('book-line-now')).toContainText('Журавль тук-тук');
+  });
+
+  for (const sample of [
+    {
+      code: 'bereza',
+      start: 'birch-1',
+      detail: 'birch-silver',
+      skip: false,
+      line: 'Принакрылась снегом,',
+    },
+    {
+      code: 'ryaba',
+      start: 'ryaba-2',
+      detail: 'ryaba-gold-reveal',
+      skip: true,
+      line: 'да не простое — золотое.',
+    },
+  ] as const) {
+    test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({
+      page,
+      backend,
+    }) => {
+      test.slow();
+      backend.items = [
+        game(
+          1,
+          {
+            kind: 'poem',
+            poem: sample.code,
+            repeat: true,
+            blanks: true,
+            questions: true,
+            choices: 2,
+          },
+          'poems',
+        ),
+      ];
+      await gameMedia(page);
+      await openCollection(page);
+      await slowSpeech(page, 3500);
+      await page.getByTestId('tile').click();
+      const poem = page.getByTestId('game-poem');
+      await expect(poem).toHaveAttribute('data-step', 'listen');
+      if (sample.skip) await poem.getByTestId('poem-next').click();
+      const art = poem.locator('.poem-pic');
+      await expect(art).toHaveAttribute('data-picture', sample.start);
+      await expect(art).toHaveAttribute('data-picture', sample.detail, { timeout: 15_000 });
+      await expect(poem.getByTestId('poem-text')).toContainText(sample.line);
+      await expect
+        .poll(() =>
+          art.locator('.poem-pic-img').evaluate((img: HTMLImageElement) => img.naturalWidth),
+        )
+        .toBeGreaterThan(0);
+      await expect
+        .poll(async () => (await spoken(page)).some((speech) => speech.text.includes(sample.line)))
+        .toBe(true);
+      await shot(page, `story-detail-${sample.code}`);
+    });
+  }
+
   test('книжка (этап 52): полка, обложка, страницы под голос с подсветкой, стрелки, вопросы, закладка', async ({
     page,
     backend,

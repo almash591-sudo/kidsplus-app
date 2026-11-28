@@ -42,7 +42,14 @@ import {
   type BookGenre,
 } from '@kidsplus/shared/books';
 import { gameMaxLevel, specAtLevel } from '@kidsplus/shared/levels';
-import { lineStart, partSpeech, poemAnnounce, poemOf, type PoemCode } from '@kidsplus/shared/poems';
+import {
+  lineStart,
+  partScenes,
+  partSpeech,
+  poemAnnounce,
+  poemOf,
+  type PoemCode,
+} from '@kidsplus/shared/poems';
 import { SONGS } from '@kidsplus/shared/songs';
 import { soundPlace, syllablesIn, unstressed, wordScheme } from '@kidsplus/shared/sounds';
 import { NUMBERS, paint, PALETTE, type SpecOf } from './games/common';
@@ -1150,7 +1157,10 @@ export function poemPhrases(code: PoemCode): string[] {
     poemAnnounce(p),
     ...[POEM_REPEAT, POEM_YOUR_TURN, POEM_TOGETHER, POEM_RECALL, POEM_BLANKS, POEM_QUESTIONS],
     ...[POEM_PART_DONE, POEM_LEARNED],
-    ...p.parts.flatMap((part) => partSpeech(part)),
+    ...p.parts.flatMap((part) => [
+      ...partSpeech(part),
+      ...(part.linePictures ? partScenes(part).flatMap((scene) => partSpeech(scene)) : []),
+    ]),
     ...p.learn.flat().flatMap((line) => [line, lineStart(line)]),
     ...p.blanks.map((b) => poemCue(b.cue)),
     ...p.questions.flatMap((q) => [q.text, poemAnswer(q.answer[0])]),

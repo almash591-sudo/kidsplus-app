@@ -1,6 +1,7 @@
 import {
   isClayPicture,
   lineStart,
+  partScenes,
   partSpeech,
   poemAnnounce,
   poemOf,
@@ -75,9 +76,9 @@ export const speak = async (...texts: string[]) => {
 function Picture({ name, dim = false }: { name: string; dim?: boolean }) {
   const src = `/poems/${name}.webp`;
   return (
-    <div className={dim ? 'poem-pic dim' : 'poem-pic'} key={name} data-picture={name}>
+    <div className={dim ? 'poem-pic dim' : 'poem-pic'} data-picture={name}>
       <img className="poem-pic-bg" src={src} alt="" draggable={false} aria-hidden="true" />
-      <img className="poem-pic-img" src={src} alt="" draggable={false} />
+      <img className="poem-pic-img" key={src} src={src} alt="" draggable={false} />
     </div>
   );
 }
@@ -183,13 +184,32 @@ function Turn({ on }: { on: boolean }) {
 /** 1. Послушай: часть за частью под своими картинками. */
 function Listen({ poem, onDone }: { poem: PoemData; onDone: () => void }) {
   const [i, setI] = useState(0);
+  const [shot, setShot] = useState(0);
   const part = poem.parts[i]!;
-  const next = () => (i + 1 < poem.parts.length ? setI(i + 1) : onDone());
+  const following = poem.parts[i + 1];
+  const scenes = partScenes(part);
+  const scene = scenes[shot]!;
+  const next = () => {
+    if (!following) {
+      onDone();
+      return;
+    }
+    setShot(0);
+    setI(i + 1);
+  };
+  useEffect(() => {
+    const upcoming = [...partScenes(part).slice(1), ...(following ? partScenes(following) : [])];
+    for (const { picture } of upcoming) new Image().src = `/poems/${picture}.webp`;
+  }, [part, following]);
   useScript(
     async (alive) => {
-      const lines = partSpeech(part);
-      setTask(() => say(...lines));
-      await speak(...(i === 0 ? [poemAnnounce(poem), ...lines] : lines));
+      for (const [index, current] of scenes.entries()) {
+        if (!alive()) return;
+        const lines = partSpeech(current);
+        setShot(index);
+        setTask(() => say(...lines));
+        await speak(...(i === 0 && index === 0 ? [poemAnnounce(poem), ...lines] : lines));
+      }
       if (!alive()) return;
       await pause(700);
       if (alive()) next();
@@ -198,8 +218,8 @@ function Listen({ poem, onDone }: { poem: PoemData; onDone: () => void }) {
   );
   return (
     <>
-      <Picture name={part.picture} />
-      <Caption lines={part.lines} />
+      <Picture name={scene.picture} />
+      <Caption lines={scene.lines} />
       <button
         type="button"
         className="poem-next"
@@ -235,6 +255,8 @@ function Repeat({
   const [at, setAt] = useState(lines[0]!);
   const [shown, setShown] = useState<string[]>([]);
   const [turn, setTurn] = useState(false);
+  const part = poem.parts[linePart(poem, at)]!;
+  const scene = partScenes(part).find(({ lines }) => lines.includes(at));
   useScript(async (alive) => {
     await speak(recall ? POEM_RECALL : POEM_REPEAT);
     for (let k = 0; k < lines.length && alive(); k++) {
@@ -269,7 +291,7 @@ function Repeat({
   }, []);
   return (
     <>
-      <Picture name={poem.parts[linePart(poem, at)]!.picture} />
+      <Picture name={scene?.picture ?? part.picture} />
       <div className="poem-row">
         <Turn on={turn} />
         <Caption lines={shown} turn={turn} />

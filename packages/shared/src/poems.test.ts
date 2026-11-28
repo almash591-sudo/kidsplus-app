@@ -6,6 +6,7 @@ import {
   blanksFor,
   isClayPicture,
   lineStart,
+  partScenes,
   partSpeech,
   poemAnnounce,
   POEM_CODES,
@@ -27,6 +28,14 @@ describe('библиотека стихов и сказок', () => {
         expect(isClayPicture(part.picture)).toBe(true);
         // Каждая фраза голосу — в пределах /kid/speech.
         for (const t of partSpeech(part)) expect(t.length).toBeLessThanOrEqual(200);
+        if (part.linePictures) {
+          const scenes = partScenes(part);
+          expect(scenes.flatMap(({ lines }) => lines)).toEqual(part.lines);
+          for (const scene of scenes) {
+            expect(isClayPicture(scene.picture)).toBe(true);
+            expect(scene.lines.length).toBeGreaterThan(0);
+          }
+        }
       }
       // То, что учим, — дословно из произведения.
       for (const group of p.learn) {
@@ -91,6 +100,17 @@ describe('библиотека стихов и сказок', () => {
   it('длинная часть сказки звучит по строкам', () => {
     expect(partSpeech({ lines: ['а'.repeat(150), 'б'.repeat(60)], picture: 'x' })).toHaveLength(2);
     expect(partSpeech(POEMS.osen.parts[0]!)).toEqual(['Осень наступила,\nВысохли цветы,']);
+  });
+
+  it('в «Берёзе» крупный план показывается со второй парой строк, строфа доступна целиком', () => {
+    const part = POEMS.bereza.parts[0]!;
+    const scenes = partScenes(part);
+    expect(scenes.map(({ picture }) => picture)).toEqual(['birch-1', 'birch-silver']);
+    expect(scenes.map((scene) => partSpeech(scene))).toEqual([
+      ['Белая берёза\nПод моим окном'],
+      ['Принакрылась снегом,\nТочно серебром.'],
+    ]);
+    expect(partSpeech(part)).toEqual([part.lines.join('\n')]);
   });
 
   it('схема игры и уровни: больше вариантов ответа', () => {
