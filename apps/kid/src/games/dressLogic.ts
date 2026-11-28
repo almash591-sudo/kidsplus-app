@@ -222,25 +222,25 @@ export interface Fit {
 export const FITS: Record<Exclude<ItemId, 'umbrella'>, Fit> = {
   panama: { x: 0.5, y: 0.03, w: 0.7 },
   hat: { x: 0.5, y: -0.035, w: 0.6 },
-  glasses: { x: 0.51, y: 0.228, w: 0.53 },
-  scarf: { x: 0.5, y: 0.5, w: 0.46 },
-  tshirt: { x: 0.5, y: 0.58, w: 0.9 },
-  raincoat: { x: 0.5, y: 0.63, w: 1.02 },
-  furcoat: { x: 0.5, y: 0.61, w: 1.04 },
-  jacket: { x: 0.5, y: 0.595, w: 1.0 },
-  mittens: { x: 0.09, y: 0.7, w: 0.21, rot: Math.PI, pair: true },
+  glasses: { x: 0.5, y: 0.225, w: 0.51 },
+  scarf: { x: 0.5, y: 0.484, w: 0.42 },
+  tshirt: { x: 0.5, y: 0.57, w: 0.91 },
+  raincoat: { x: 0.5, y: 0.576, w: 1.01 },
+  furcoat: { x: 0.5, y: 0.58, w: 1.01 },
+  jacket: { x: 0.5, y: 0.571, w: 1.02 },
+  mittens: { x: 0.08, y: 0.704, w: 0.2, rot: Math.PI, pair: true },
   sandals: { x: 0.27, y: 0.94, w: 0.38, pair: true },
-  boots: { x: 0.28, y: 0.89, w: 0.37, pair: true },
-  valenki: { x: 0.29, y: 0.89, w: 0.35, pair: true },
-  shoes: { x: 0.28, y: 0.92, w: 0.37, pair: true },
+  boots: { x: 0.285, y: 0.893, w: 0.33, pair: true },
+  valenki: { x: 0.285, y: 0.888, w: 0.32, pair: true },
+  shoes: { x: 0.285, y: 0.91, w: 0.34, pair: true },
 };
 /** Голова — её рисуют ещё раз поверх воротника и шарфа (эллипс в долях мишки). */
 export const HEAD = { x: 0.5, y: 0.215, rx: 0.375, ry: 0.19 };
 /**
- * Зонтик в правой лапе: где кольцо ручки (hand) и середина купола (cap), ширина купола. Палка
- * идёт за головой, купол — над ней, лицо открыто.
+ * Крепления вертикальной стойки зонта сбоку от головы. x общий для ручки и купола.
  */
-export const UMBRELLA = { hand: { x: 0.91, y: 0.69 }, cap: { x: 0.62, y: 0.07 }, w: 0.85 };
+export const UMBRELLA = { x: 0.929, handY: 0.71, capY: 0.008, w: 0.87 };
+const UMBRELLA_RIGHT = UMBRELLA.x + UMBRELLA.w / 2;
 /**
  * Картинка зонтика по частям (в её пикселях): купол до canopy, палка (shaft: x0, x1, y0, y1)
  * тянется до нужной длины, ручка (hook) — кольцом ring к лапе. axis — середина палки, cap — где
@@ -266,15 +266,20 @@ export interface Box {
   h: number;
 }
 
+export const windowFrame = (win: Box) => Math.max(6, Math.min(win.w, win.h) * 0.075);
+
 /** Где вещь на мишке, px: прямоугольник (у пары — обе вместе) — чтобы нажать на неё. */
 export function wornBox(id: ItemId, bear: Box): Box {
   if (id === 'umbrella') {
     // Нажать можно на купол — не на лицо под ним.
-    const { cap, w } = UMBRELLA;
-    const cw = w * bear.w;
-    const ch = (cw * UMB_SPRITE.canopy) / UMB_SPRITE.W;
-    const y = bear.y + cap.y * bear.h - (cw * UMB_SPRITE.cap) / UMB_SPRITE.W;
-    return { x: bear.x + cap.x * bear.w - cw / 2, y, w: cw, h: ch };
+    const w = UMBRELLA.w * bear.w;
+    const scale = w / UMB_SPRITE.W;
+    return {
+      x: bear.x + UMBRELLA.x * bear.w - UMB_SPRITE.axis * scale,
+      y: bear.y + UMBRELLA.capY * bear.h - UMB_SPRITE.cap * scale,
+      w,
+      h: UMB_SPRITE.canopy * scale,
+    };
   }
   const f = FITS[id];
   const w = f.w * bear.w;
@@ -291,7 +296,10 @@ export function wornBox(id: ItemId, bear: Box): Box {
 /** Фон: где на картинке начинается пол (доля высоты). */
 export const FLOOR = { l: 0.69, p: 0.71 };
 /** Сколько над головой мишки занимают шапка с помпоном и зонтик (в высотах мишки). */
-export const HEADROOM = 0.25;
+export const HEADROOM = Math.max(
+  (UMBRELLA.w * BEAR_AR * UMB_SPRITE.cap) / UMB_SPRITE.W - UMBRELLA.capY,
+  FITS.hat.w * BEAR_AR * ITEM_AR.hat * 0.5 - FITS.hat.y,
+);
 /** Лёжа сова сидит слева: до сюда (px) окно не заходит. */
 export const OWL_RIGHT = 100;
 /** Кнопка «послушать» в правом верхнем углу: шкаф лёжа начинается ниже. */
@@ -340,7 +348,7 @@ export function stageFor(w: number, h: number, n: number): DressStage {
     const sh = rows * cell + 0.2 * cell;
     const sy = Math.min(h - pad - sh, Math.max(TOP_BUTTONS, (h - sh) / 2 + top / 4));
     const r = rack(cols, rows, cell, w - pad - sw, sy, sw);
-    const winW = Math.min(w * 0.27, (h - top) * 0.95);
+    const winW = Math.min(w * 0.26, (h - top) * 0.95);
     const winH = Math.min(winW * 0.8, (h - top - 2 * pad) * 0.62);
     // Окно правее совы (она лёжа — слева под кнопкой «домой»).
     const win = {
@@ -349,10 +357,15 @@ export function stageFor(w: number, h: number, n: number): DressStage {
       w: winW,
       h: winH,
     };
-    const room = r.shelf.x - win.x - winW;
-    const bh = Math.min((h - 0.5 * top - pad) / (1 + HEADROOM), (room * 0.9) / BEAR_AR);
+    const roomLeft = win.x + winW + 1.6 * windowFrame(win);
+    const roomRight = r.shelf.x - pad;
+    const room = roomRight - roomLeft;
+    const bh = Math.min(
+      (h - 0.5 * top - pad) / (1 + HEADROOM),
+      (room - pad * 0.5) / (UMBRELLA_RIGHT * BEAR_AR),
+    );
     const bw = bh * BEAR_AR;
-    const cx = (win.x + winW + r.shelf.x) / 2;
+    const cx = (roomLeft + roomRight) / 2 - ((UMBRELLA_RIGHT - 1) * bw) / 2;
     return { land, win, bear: { x: cx - bw / 2, y: h - pad - bh, w: bw, h: bh }, ...r };
   }
   const rows = n <= 4 ? 1 : 2;
@@ -361,14 +374,18 @@ export function stageFor(w: number, h: number, n: number): DressStage {
   // Шкаф не уже трёх клеток — вещи посередине.
   const sw = (Math.max(cols, 3) + 0.3) * cell;
   const r = rack(cols, rows, cell, (w - sw) / 2, h - pad - (rows + 0.2) * cell, sw);
-  const winH = (r.shelf.y - top) * 0.27;
+  const winH = (r.shelf.y - top) * 0.26;
   const winW = Math.min(w - 2 * pad, winH * 1.9);
   const win = { x: (w - winW) / 2, y: top, w: winW, h: winH };
   // Мишка стоит на полу над шкафом, а не на нём.
   const feet = r.shelf.y - Math.max(pad * 2, h * 0.025);
-  const bh = (feet - (top + winH)) / (1 + HEADROOM);
+  const bh = Math.min(
+    (feet - (top + winH + 2.1 * windowFrame(win))) / (1 + HEADROOM),
+    (w - 2 * pad) / (UMBRELLA_RIGHT * BEAR_AR),
+  );
   const bw = bh * BEAR_AR;
-  return { land, win, bear: { x: (w - bw) / 2, y: feet - bh, w: bw, h: bh }, ...r };
+  const bx = Math.min((w - bw) / 2, w - pad - UMBRELLA_RIGHT * bw);
+  return { land, win, bear: { x: bx, y: feet - bh, w: bw, h: bh }, ...r };
 }
 
 /** Глиняные картинки игры. */

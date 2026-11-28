@@ -219,7 +219,7 @@ export function HomeScreen({
                 </span>
               )}
               {item.kind === 'interactive' && item.spec.kind === 'world' && (
-                <span className="fairy-film-name" aria-hidden="true">
+                <span className="fairy-world-name" aria-hidden="true">
                   {item.spec.heading}
                 </span>
               )}

@@ -31,6 +31,7 @@ import {
   planDress,
   spriteOf,
   stageFor,
+  windowFrame,
   wornBox,
   type Box,
   type DressStage,
@@ -257,15 +258,10 @@ export function Dress({ spec, phrases, onFinish }: GameProps<'dress'>) {
     };
     /** Зонтик: от кольца ручки в лапе до середины купола. */
     const umbAxis = (b: Box) => {
-      const hx = b.x + UMBRELLA.hand.x * b.w;
-      const hy = b.y + UMBRELLA.hand.y * b.h;
-      const cx = b.x + UMBRELLA.cap.x * b.w;
-      const cy = b.y + UMBRELLA.cap.y * b.h;
       return {
-        hx,
-        hy,
-        L: Math.hypot(cx - hx, cy - hy),
-        rot: Math.atan2(cx - hx, hy - cy),
+        hx: b.x + UMBRELLA.x * b.w,
+        hy: b.y + UMBRELLA.handY * b.h,
+        L: (UMBRELLA.handY - UMBRELLA.capY) * b.h,
         k: (UMBRELLA.w * b.w) / UMB_SPRITE.W,
       };
     };
@@ -276,10 +272,10 @@ export function Dress({ spec, phrases, onFinish }: GameProps<'dress'>) {
         const ly = -a.L + (UMB_SPRITE.H / 2 - UMB_SPRITE.cap) * a.k;
         return [
           {
-            x: a.hx - Math.sin(a.rot) * ly,
-            y: a.hy + Math.cos(a.rot) * ly,
+            x: a.hx,
+            y: a.hy + ly,
             w: UMBRELLA.w * b.w,
-            rot: a.rot,
+            rot: 0,
             flip: false,
           },
         ];
@@ -787,7 +783,7 @@ export function Dress({ spec, phrases, onFinish }: GameProps<'dress'>) {
     };
     const drawWindow = (dt: number) => {
       const wb = st.win;
-      const ft = Math.max(6, Math.min(wb.w, wb.h) * 0.075);
+      const ft = windowFrame(wb);
       // Тень от рамы на стене.
       ctx.fillStyle = 'rgba(110,60,20,0.16)';
       ctx.beginPath();
@@ -933,7 +929,6 @@ export function Dress({ spec, phrases, onFinish }: GameProps<'dress'>) {
       const z = a.k;
       ctx.save();
       ctx.translate(a.hx, a.hy);
-      ctx.rotate(a.rot);
       if (k !== 1) ctx.scale(k, k);
       const slice = (sx0: number, sy0: number, sx1: number, sy1: number, y0: number, y1: number) =>
         ctx.drawImage(
@@ -955,6 +950,34 @@ export function Dress({ spec, phrases, onFinish }: GameProps<'dress'>) {
         slice(x0, y0, x1, y1, (y0 - U.ring) * z, (y1 - U.ring) * z);
         slice(0, 0, U.W, U.canopy, -a.L - U.cap * z, -a.L + (U.canopy - U.cap) * z);
       }
+      ctx.restore();
+    };
+
+    /** Under a long sleeve, keep the neck, torso, legs and the ends of the paws. */
+    const drawBearSprite = (bear: HTMLImageElement, b: Box, sleeves: boolean) => {
+      ctx.save();
+      if (sleeves) {
+        const edge = [
+          [0, 0.402],
+          [0.31, 0.402],
+          [0.27, 0.52],
+          [0.235, 0.68],
+          [0, 0.68],
+        ] as const;
+        ctx.beginPath();
+        for (const side of [0, 1]) {
+          edge.forEach(([x, y], index) => {
+            const px = b.x + (side ? 1 - x : x) * b.w;
+            const py = b.y + y * b.h;
+            if (index === 0) ctx.moveTo(px, py);
+            else ctx.lineTo(px, py);
+          });
+          ctx.closePath();
+        }
+        ctx.rect(b.x, b.y, b.w, b.h);
+        ctx.clip('evenodd');
+      }
+      ctx.drawImage(bear, b.x, b.y, b.w, b.h);
       ctx.restore();
     };
 
@@ -990,8 +1013,12 @@ export function Dress({ spec, phrases, onFinish }: GameProps<'dress'>) {
       ctx.rotate(rot);
       ctx.scale(1 + 0.04 * hop, breathe - 0.04 * hop);
       ctx.translate(-cx, -feet);
+      const body =
+        s.bad && SLOT[s.bad.id] === 'body'
+          ? s.bad.id
+          : [...s.worn.keys()].find((id) => SLOT[id] === 'body');
       const bear = ok('dress-bear');
-      if (bear) ctx.drawImage(bear, b.x, b.y, b.w, b.h);
+      if (bear) drawBearSprite(bear, b, body !== undefined && body !== 'tshirt' && leave === 0);
       else {
         ctx.fillStyle = '#b7793f';
         ctx.beginPath();

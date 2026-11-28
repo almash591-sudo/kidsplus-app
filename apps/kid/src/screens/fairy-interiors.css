@@ -121,6 +121,22 @@
 .fairy-guide.is-waving > img {
   animation: fairy-wave 800ms ease-in-out;
 }
+@media (max-width: 480px) {
+  .fairy-header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fairy-header-title {
+    grid-column: 1;
+  }
+  .fairy-guide {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 56px;
+    height: 62px;
+    margin: 0;
+  }
+}
 .fairy-toy-grid,
 .fairy-items {
   display: grid;
@@ -211,6 +227,16 @@
   width: 90%;
   height: 90%;
   object-fit: contain;
+}
+.fairy-world-name {
+  width: 100%;
+  padding: 8px 2px 2px;
+  color: inherit;
+  font-size: clamp(13px, 3.7vw, 17px);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: break-word;
 }
 .fairy-item.rested {
   opacity: 0.68;
@@ -575,7 +601,10 @@
   object-fit: contain;
 }
 .fairy-learning .deck-card {
-  padding: 7%;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  padding: clamp(12px, 5vmin, 32px);
   border: 3px solid #fffdf2;
   border-radius: 30px;
   background: #fffaf0;

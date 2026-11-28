@@ -3024,6 +3024,8 @@ test.describe('игры', () => {
     const lesson = page.getByTestId('game-world');
     const options = lesson.getByTestId('world-option');
     await expect(options).toHaveCount(6);
+    const steps = lesson.getByRole('list', { name: 'Порядок событий' });
+    await expect(steps.locator('[aria-current="step"]')).toHaveText('1');
     expect(await options.allTextContents()).not.toEqual(
       round.steps.map((step, i) => `${i + 1}${step}`),
     );
@@ -3032,11 +3034,16 @@ test.describe('игры', () => {
     await second.click();
     await expect(second).toBeDisabled();
     await lesson.getByRole('button', { name: round.steps[0], exact: true }).click();
+    await expect(steps.locator('[aria-current="step"]')).toHaveText('2');
+    await expect(options.filter({ hasText: round.steps[0] })).toContainText('Шаг 1');
     await expect(second).toBeEnabled();
     for (const step of round.steps.slice(1)) {
       await lesson.getByRole('button', { name: step, exact: true }).click();
     }
     await expect(lesson.getByRole('status')).toHaveText(round.explanation);
+    await expect(steps.getByRole('listitem')).toHaveText(
+      round.steps.map((step, i) => String(i + 1) + step),
+    );
   });
 
   test('пазл шестого уровня содержит 36 клеток и убирает подсказку-картинку', async ({

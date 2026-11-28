@@ -110,6 +110,23 @@ export function GameIcon({ kind, className }: { kind: GameKind; className?: stri
   );
 }
 
+/** These illustrations already include a scene behind the main object. */
+const SCENE_COVERS = new Set<GameKind>([
+  'bot',
+  'bubbles',
+  'cuckoo',
+  'differences',
+  'dress',
+  'figure',
+  'gears',
+  'marble',
+  'paints',
+  'race',
+  'scales',
+  'seek',
+  'train',
+]);
+
 /** Use assigned content; if it is unavailable, keep a recognisable activity instead of a broken image. */
 function PreviewImage({ id, kind }: { id: string; kind: GameKind }) {
   return (
@@ -361,7 +378,9 @@ function ActivityScene({ spec }: { spec: GameSpec }) {
     );
   }
   const icon = spec.kind === 'world' ? WORLD_TOPIC_ICONS[spec.topic] : spec.kind;
-  return <GameIcon kind={icon} className="preview-toy" />;
+  return (
+    <GameIcon kind={icon} className={SCENE_COVERS.has(icon) ? 'preview-cover' : 'preview-toy'} />
+  );
 }
 
 /** No navigation text is needed to recognise the activity; the button supplies its spoken name. */

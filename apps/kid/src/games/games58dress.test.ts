@@ -19,6 +19,7 @@ import type { SpecOf } from './common';
 import {
   dressSprites,
   FITS,
+  HEAD,
   HEADROOM,
   ITEM_AR,
   ITEM_IDS,
@@ -33,7 +34,10 @@ import {
   TOP_BUTTONS,
   trayFor,
   weatherOrder,
+  windowFrame,
   wornBox,
+  UMBRELLA,
+  UMB_SPRITE,
   WRONG_IN,
   type Box,
 } from './dressLogic';
@@ -248,6 +252,24 @@ describe('«Одень мишку»: комната на экране', () => {
     const head = wornBox('hat', bear);
     const feet = wornBox('sandals', bear);
     expect(head.y + head.h).toBeLessThan(feet.y);
+  });
+
+  it('стойка зонта сбоку от лица, купол помещается между окном и шкафом', () => {
+    const shaftLeft =
+      UMBRELLA.x - ((UMB_SPRITE.axis - UMB_SPRITE.shaft[0]) * UMBRELLA.w) / UMB_SPRITE.W;
+    expect(shaftLeft).toBeGreaterThan(HEAD.x + HEAD.rx);
+    for (const [w, h] of SCREENS) {
+      for (const count of SIZES) {
+        const { win, bear, shelf, land } = stageFor(w, h, count);
+        const canopy = wornBox('umbrella', bear);
+        if (land) {
+          expect(canopy.x).toBeGreaterThan(win.x + win.w + windowFrame(win) * 1.6);
+          expect(canopy.x + canopy.w).toBeLessThan(shelf.x);
+        } else {
+          expect(canopy.y).toBeGreaterThanOrEqual(win.y + win.h + windowFrame(win) * 2);
+        }
+      }
+    }
   });
 
   it('все картинки — свои и лежат в public/games', () => {

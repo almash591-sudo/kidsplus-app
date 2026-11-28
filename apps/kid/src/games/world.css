@@ -1,7 +1,7 @@
 .game.world-game {
   position: absolute;
   inset: calc(var(--safe-top, env(safe-area-inset-top, 0px)) + 76px) 0
-    calc(var(--safe-bottom, env(safe-area-inset-bottom, 0px)) + 58px);
+    calc(var(--safe-bottom, env(safe-area-inset-bottom, 0px)) + 10px);
   overflow-y: auto;
   overscroll-behavior: contain;
   box-sizing: border-box;
@@ -100,7 +100,7 @@
 
 .world-options {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.75rem), 1fr));
   gap: 8px;
 }
 
@@ -113,12 +113,29 @@
   color: inherit;
   text-align: left;
   line-height: 1.23;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .world-options button:disabled {
   opacity: 0.44;
   cursor: default;
+}
+
+.world-answer {
+  min-width: 0;
+}
+
+.world-options button[data-placed] {
+  background: #dff4e7;
+  color: #173c31;
+  opacity: 1;
+}
+
+.world-placed {
+  margin-left: auto;
+  flex: none;
+  color: #315745;
+  font-size: 0.78em;
 }
 
 .world-options b,
@@ -135,14 +152,29 @@
 }
 
 .world-steps {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 4px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
   padding: 0;
   list-style: none;
 }
 
-.world-steps li {
+.world-steps:not([data-solved]) span {
+  background: #eee3ff;
+  color: #49306f;
+}
+
+.world-steps [aria-current='step'] span {
+  outline: 2px solid #633e9f;
+  outline-offset: 2px;
+}
+
+.world-steps[data-solved] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+
+.world-steps[data-solved] li {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -150,6 +182,23 @@
   background: #fff0cf;
   border-radius: 12px;
   font-size: 0.85em;
+}
+
+.world-steps li[data-placed] span {
+  background: #317050;
+  color: white;
+}
+
+@media (max-width: 375px) {
+  .world-panel {
+    gap: 8px;
+  }
+  .world-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .world-icon {
+    display: none;
+  }
 }
 
 .world-next {

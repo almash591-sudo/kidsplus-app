@@ -149,11 +149,21 @@ function WorldRound({
     <>
       <h3 className="world-prompt">{round.prompt}</h3>
       {sequence && (
-        <ol className="world-steps" aria-label="Порядок событий" aria-live="polite">
+        <ol
+          className="world-steps"
+          data-solved={solved || undefined}
+          aria-label="Порядок событий"
+          aria-live="polite"
+        >
           {sequence.map((step, i) => (
-            <li key={step}>
+            <li
+              key={step}
+              data-placed={i < placed.length || undefined}
+              aria-current={i === placed.length ? 'step' : undefined}
+              aria-label={solved ? undefined : placed[i] || 'Шаг ' + (i + 1)}
+            >
               <span aria-hidden="true">{i + 1}</span>
-              {placed[i]}
+              {solved && step}
             </li>
           ))}
         </ol>
@@ -165,11 +175,15 @@ function WorldRound({
               key={option}
               type="button"
               data-testid="world-option"
+              data-placed={placed.includes(option) || undefined}
               disabled={wrong.includes(option) || placed.includes(option)}
               onClick={(event) => choose(option, event.currentTarget)}
             >
               <b aria-hidden="true">{i + 1}</b>
-              {option}
+              <span className="world-answer">{option}</span>
+              {placed.includes(option) && (
+                <span className="world-placed">Шаг {placed.indexOf(option) + 1}</span>
+              )}
             </button>
           ))}
         </div>

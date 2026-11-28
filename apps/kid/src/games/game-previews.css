@@ -19,6 +19,11 @@
   height: 82%;
   filter: drop-shadow(0 5px 3px #80562b18);
 }
+.activity-preview .preview-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .activity-preview .preview-tool {
   position: absolute;
   right: 1%;
