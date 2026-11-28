@@ -20,7 +20,14 @@ import {
 
 const BASE_MAX_LEVEL = 4;
 export const MAX_LEVEL = 6;
-const EXTENDED_GAMES: readonly GameKind[] = ['puzzle', 'maze', 'arithmetic', 'shop', 'bot'];
+const EXTENDED_GAMES: readonly GameKind[] = [
+  'puzzle',
+  'maze',
+  'arithmetic',
+  'shop',
+  'bot',
+  'memory',
+];
 export const gameMaxLevel = (kind: GameKind) =>
   EXTENDED_GAMES.includes(kind) ? MAX_LEVEL : BASE_MAX_LEVEL;
 /** Без ошибок столько раз подряд — уровень выше. */
@@ -68,6 +75,8 @@ export function specAtLevel(spec: GameSpec, level: number): GameSpec {
         rows: Math.max(spec.rows, extra > 0 ? 4 + extra : clamp(spec.rows + up, 1, 4)),
         ...(extra >= 2 ? { preview: false } : {}),
       };
+    case 'memory':
+      return extra > 0 ? { ...spec, theme: extra === 1 ? 'tools' : 'situations' } : spec;
     case 'maze':
       return {
         ...spec,
@@ -441,7 +450,7 @@ export function specAtLevel(spec: GameSpec, level: number): GameSpec {
       };
     }
     default:
-      // Раскраска, рисовалка, пары, сортировка, фонарик, «лишнее», «по порядку», песенки — как есть.
+      // Раскраска, рисовалка, сортировка, фонарик, «лишнее», «по порядку», песенки — как есть.
       return spec;
   }
 }

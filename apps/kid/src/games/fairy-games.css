@@ -189,17 +189,36 @@
   border-color: #7fa167;
   box-shadow: 0 5px 0 #60824f;
 }
+[data-theme='tools'] .memory-picture {
+  background-image: url('/games/memory-tools.webp');
+}
+[data-theme='situations'] .memory-picture {
+  background-image: url('/games/memory-situations.webp');
+}
+[data-theme] .fairy-memory-grid .memory-card.open {
+  padding: 0;
+  overflow: hidden;
+}
+.memory-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-size: 300% 400%;
+  background-repeat: no-repeat;
+}
 .memory-found-mark {
   position: absolute;
   right: 4px;
   bottom: 4px;
-  width: 24px;
-  height: 24px;
+  display: grid;
+  place-items: center;
+  width: clamp(15px, calc(var(--card-w) * 0.24), 24px);
+  aspect-ratio: 1;
   border-radius: 50%;
   background: #547b44;
   color: #fff;
-  font-size: 17px;
-  line-height: 24px;
+  font-size: clamp(11px, calc(var(--card-w) * 0.18), 17px);
+  line-height: 1;
 }
 .game-table-field .puzzle-board {
   border-radius: 18px;

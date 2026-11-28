@@ -57,6 +57,7 @@ import {
   type SeekPlace,
 } from './games/seekLogic';
 import { MARBLE_WORDS } from './games/marbleLogic';
+import { CLASSIC_MEMORY_HINT, memoryPhrases } from './games/memoryThemes';
 import { DAY, type DayId, type Time } from './games/cuckooLogic';
 import { needCount, OUTFITS, SLOT, WRONG_IN, type ItemId } from './games/dressLogic';
 import { PAINT_OBJECTS } from './games/paintsLogic';
@@ -1191,7 +1192,7 @@ export const GAME_INTRO: Record<GameKind, string> = {
   drawing: 'Рисуй пальчиком! Выбери краску и кисточку.',
   coloring: 'Раскрась картинку! Выбери краску и нажми на картинку.',
   sorting: 'Перетащи картинку в свою корзинку. Или нажми на картинку, а потом на корзинку.',
-  memory: 'Открывай по две картинки и найди одинаковые!',
+  memory: CLASSIC_MEMORY_HINT,
   puzzle: 'Собери картинку! Перетащи кусочки на свои места.',
   tracing: 'Веди пальчиком по точкам.',
   balloons: 'Лопай шарики — нажимай на них!',
@@ -1557,9 +1558,10 @@ export function gamePhrases(spec: GameSpec): string[] {
       return poemPhrases(spec.poem);
     case 'book':
       return bookPhrases(spec.book);
+    case 'memory':
+      return memoryPhrases(spec.theme);
     case 'drawing':
     case 'puzzle':
-    case 'memory':
       return [];
   }
 }

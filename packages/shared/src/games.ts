@@ -384,6 +384,7 @@ export const gameSpec = z.discriminatedUnion('kind', [
   z.object({
     kind: z.literal('memory'),
     imageIds: z.array(uuid).min(2).max(10),
+    theme: z.enum(['tools', 'situations']).optional(),
   }),
   /** Пазл: картинка режется на cols × rows частей. */
   z.object({

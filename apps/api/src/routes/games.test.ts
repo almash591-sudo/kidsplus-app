@@ -122,33 +122,44 @@ describe('игры', () => {
     );
   });
 
-  it('открывает новые уровни после прохождений «посложнее» у ребёнка', async () => {
-    const device = await pairDevice(t, parent, child);
-    const id = await addGame('Робот', 'bot', { rounds: 3 });
-    const play = async (level: number, review: boolean, extendedLevels: boolean) => {
-      const result = await t.app.inject({
-        method: 'POST',
-        url: '/api/kid/events',
-        cookies: device,
-        payload: {
-          type: 'interactive_complete',
-          interactiveId: id,
-          payload: { kind: 'bot', level, mistakes: 0, review, extendedLevels },
-        },
-      });
-      expect(result.statusCode).toBe(204);
-    };
-    const level = async () =>
-      (await t.app.inject({ url: '/api/kid/playlist', cookies: device })).json<KidPlaylist>().levels
-        ?.byKind.bot;
+  it.each(['bot', 'memory'] as const)(
+    '%s: открывает уровни после прохождений «посложнее»',
+    async (kind) => {
+      const device = await pairDevice(t, parent, child);
+      const id = await addGame(
+        kind,
+        kind,
+        kind === 'bot'
+          ? { rounds: 3 }
+          : {
+              imageIds: [await image(), await image()],
+            },
+      );
+      const play = async (level: number, review: boolean, extendedLevels: boolean) => {
+        const result = await t.app.inject({
+          method: 'POST',
+          url: '/api/kid/events',
+          cookies: device,
+          payload: {
+            type: 'interactive_complete',
+            interactiveId: id,
+            payload: { kind, level, mistakes: 0, review, extendedLevels },
+          },
+        });
+        expect(result.statusCode).toBe(204);
+      };
+      const level = async () =>
+        (await t.app.inject({ url: '/api/kid/playlist', cookies: device })).json<KidPlaylist>()
+          .levels?.byKind[kind];
 
-    for (let i = 0; i < 10; i++) await play(4, false, false);
-    expect(await level()).toBe(4);
-    for (let i = 0; i < 2; i++) await play(5, true, true);
-    expect(await level()).toBe(5);
-    for (let i = 0; i < 2; i++) await play(6, true, true);
-    expect(await level()).toBe(6);
-  });
+      for (let i = 0; i < 10; i++) await play(4, false, false);
+      expect(await level()).toBe(4);
+      for (let i = 0; i < 2; i++) await play(5, true, true);
+      expect(await level()).toBe(5);
+      for (let i = 0; i < 2; i++) await play(6, true, true);
+      expect(await level()).toBe(6);
+    },
+  );
 
   it('родитель видит игры и назначает их; ребёнок получает игру в списке', async () => {
     const device = await pairDevice(t, parent, child);

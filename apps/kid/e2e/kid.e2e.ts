@@ -3679,6 +3679,93 @@ test.describe('игры', () => {
     await expectFinished(page, backend);
   });
 
+  for (const [level, theme, count] of [
+    [5, 'tools', 8],
+    [6, 'situations', 12],
+  ] as const) {
+    test(`найди пару: уровень ${level} озвучивает связи между разными картинками`, async ({
+      page,
+      backend,
+    }) => {
+      test.slow();
+      const { MEMORY_THEMES } = await import('../src/games/memoryThemes');
+      const deck = MEMORY_THEMES[theme];
+      const item = game(1, { kind: 'memory', imageIds: [CAT, LION] });
+      backend.levels = { start: 1, byKind: { memory: level === 5 ? 4 : level } };
+      if (level === 5) {
+        backend.items = [
+          { ...item, rest: 'today' },
+          game(2, { kind: 'balloons', count: 5, target: null }),
+        ];
+        await gameMedia(page);
+        await openCollection(page);
+        await page.locator('[data-testid=tile][data-rest]').click();
+      } else {
+        backend.items = [item];
+        await openGame(page);
+      }
+      await expect(page.getByTestId('game')).toHaveAttribute('data-level', String(level));
+      const table = page.getByTestId('game-memory');
+      const cards = table.getByTestId('memory-card');
+      await expect(table.getByRole('heading', { name: deck.title })).toBeVisible();
+      await expect(cards).toHaveCount(count);
+      await expect(cards.first()).toBeInViewport({ ratio: 1 });
+      await expect(cards.last()).toBeInViewport({ ratio: 1 });
+      await table.getByRole('button', { name: 'Повторить задание' }).click();
+      await expect.poll(async () => (await spoken(page)).map((s) => s.text)).toContain(deck.hint);
+      await page.evaluate(async (path) => {
+        const sprite = new Image();
+        sprite.src = path;
+        await sprite.decode();
+      }, `/games/memory-${theme}.webp`);
+
+      const pairs = await cards.evaluateAll((buttons) =>
+        buttons.map((el) => Number((el as HTMLElement).dataset.pair)),
+      );
+      const first = pairs[0]!;
+      await cards.first().click();
+      await expect
+        .poll(async () =>
+          (await spoken(page)).some(({ text }) =>
+            [deck.pairs[first]!.item, deck.pairs[first]!.scene].includes(text),
+          ),
+        )
+        .toBe(true);
+      await cards.nth(pairs.findIndex((pair) => pair !== first)).click();
+      await expect(table.locator('.memory-card.open')).toHaveCount(2);
+      await expect(table.locator('.memory-card.open')).toHaveCount(0, { timeout: 4000 });
+
+      for (const pair of new Set(pairs)) {
+        const matching = table.locator(`[data-testid=memory-card][data-pair="${pair}"]`);
+        await matching.first().click();
+        await matching.last().click();
+        if (pair === first) {
+          const faces = matching.locator('.memory-picture');
+          await expect(faces).toHaveCount(2);
+          const positions = await faces.evaluateAll((els) =>
+            els.map((el) => (el as HTMLElement).style.backgroundPosition),
+          );
+          expect(new Set(positions).size).toBe(2);
+          await expect
+            .poll(async () => (await spoken(page)).map((s) => s.text))
+            .toContain(deck.pairs[pair]!.explanation);
+          await matching.first().click();
+        }
+      }
+      await shot(page, `memory-${theme}`);
+      await expectFinished(page, backend);
+      expect(
+        backend.events.find((event) => event.type === 'interactive_complete')?.payload,
+      ).toMatchObject({
+        kind: 'memory',
+        level,
+        extendedLevels: true,
+        mistakes: 0,
+        ...(level === 5 ? { review: true } : {}),
+      });
+    });
+  }
+
   test('пазл: кусочек встаёт на своё место', async ({ page, backend }) => {
     backend.items = [game(1, { kind: 'puzzle', imageIds: [LION], cols: 2, rows: 2 })];
     await openGame(page);

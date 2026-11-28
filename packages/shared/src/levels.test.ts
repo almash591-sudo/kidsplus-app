@@ -53,6 +53,7 @@ const SPECS = [
     rounds: 2,
   },
   { kind: 'sudoku', imageIds: [ID, ID2, ID3, ID4], size: 3, blanks: 3, rounds: 2 },
+  { kind: 'memory', imageIds: [ID, ID2] },
   { kind: 'dots', pictures: ['star', 'fish'], hint: true },
   { kind: 'tangram', figures: ['house'], outline: true },
   { kind: 'colorNumbers', pictures: ['sun'], hint: true },
@@ -92,6 +93,13 @@ describe('уровни сложности (этап 34)', () => {
     expect([1, 2, 3, 4].map((l) => (specAtLevel(spec, l) as typeof spec).max)).toEqual([
       5, 7, 9, 10,
     ]);
+  });
+
+  it('пары: картинки родителя до уровня 4, затем инструменты и бытовые ситуации', () => {
+    const spec = gameSpec.parse({ kind: 'memory', imageIds: [ID, ID2] });
+    expect(specAtLevel(spec, 4)).toEqual(spec);
+    expect(specAtLevel(spec, 5)).toEqual({ ...spec, theme: 'tools' });
+    expect(specAtLevel(spec, 6)).toEqual({ ...spec, theme: 'situations' });
   });
 
   it('уровень растёт после двух игр без ошибок, падает после многих ошибок', () => {

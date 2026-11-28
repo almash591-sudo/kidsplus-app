@@ -16,6 +16,7 @@ import { Celebrate } from '../Celebrate';
 import { Balloons } from './Balloons';
 import { Coloring } from './Coloring';
 import {
+  ask,
   gameLock,
   gameMistakes,
   gameReport,
@@ -89,6 +90,7 @@ import './games.css';
 import './games-more.css';
 import './games-older.css';
 import { GAME_INTRO } from '../phrases';
+import { memoryHint } from './memoryThemes';
 import { IdleHint } from '../ui/IdleHint';
 import { fromPayload, useVisit, type From } from '../visit';
 import { Icon } from '../ui/icons';
@@ -212,7 +214,7 @@ const OWL_INSIDE: readonly GameKind[] = [
 ];
 
 /** Игры без своего задания: как играть — звучит при входе. */
-const SILENT: readonly GameKind[] = ['drawing', 'memory', 'puzzle'];
+const SILENT: readonly GameKind[] = ['drawing', 'puzzle'];
 
 /** Плагины игр: вид → компонент (параметры проверены схемой gameSpec на сервере). */
 const GAMES: { [K in GameKind]: ComponentType<GameProps<K>> } = {
@@ -342,7 +344,8 @@ export function GameScreen(props: {
 
   // Как играть — для игр без своего задания (игры с заданием говорят его сами).
   useEffect(() => {
-    if (SILENT.includes(spec.kind) || (spec.kind === 'coloring' && !spec.tasks))
+    if (spec.kind === 'memory') void ask(memoryHint(spec.theme));
+    else if (SILENT.includes(spec.kind) || (spec.kind === 'coloring' && !spec.tasks))
       void say(GAME_INTRO[spec.kind]);
     return () => setTask(null);
   }, [spec]);

@@ -926,7 +926,7 @@ function SpecFields({ spec, onChange }: { spec: GameSpec; onChange: (s: GameSpec
       return (
         <Stack gap={4}>
           <Text size="sm" fw={500}>
-            Картинки — каждая станет парой (2–10)
+            Картинки для уровней 1–4. Каждая станет парой (2–10).
           </Text>
           <ImageList
             ids={spec.imageIds}
