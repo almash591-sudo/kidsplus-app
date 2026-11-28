@@ -15,6 +15,7 @@ import {
   HINT_PICK,
   LESSON_DONE,
   OWL_PRAISE,
+  REST_TODAY,
   ROOM_PHRASES,
 } from '../src/phrases';
 import {
@@ -1350,9 +1351,7 @@ test.describe('плеер', () => {
     await expect(tiles.first()).not.toHaveAttribute('data-rest', /.+/);
     await shot(page, 'rest');
     await tiles.last().click();
-    await expect
-      .poll(async () => (await spoken(page)).map((s) => s.text))
-      .toContain('Это уже пройдено сегодня! Выбери что-нибудь новое.');
+    await expect.poll(() => saidVariant(page, REST_TODAY)).toBe(true);
     await expect(page.getByTestId('pause')).toHaveCount(0);
 
     // Всё пройдено — повторять можно (без тупика).
@@ -2436,7 +2435,7 @@ class CuckooPilot {
 }
 
 /** Рука: катит к цели, держит телефон (пальцы чуть дрожат), телефон на столе, датчика нет. */
-type MarbleHand = 'fly' | 'hold' | 'still' | 'off';
+type MarbleHand = 'fly' | 'hold' | 'lift' | 'still' | 'off';
 type MarbleSpot = { x: number; y: number };
 const marbleXY = (s: string): MarbleSpot => {
   const [x, y] = s.split(',').map(Number);
@@ -2486,6 +2485,7 @@ class MarblePilot {
         const { mode, to } = w.__hand;
         if (mode === 'off') return;
         let angles = pose(mode === 'still' ? 0 : 0.04 * Math.sin(performance.now() / 200), 0);
+        if (mode === 'lift') angles = pose(0.18, 0);
         // Пока игра не слушает наклон, рука его не держит: иначе «ровно» возьмётся с наклоном.
         if (mode === 'fly' && el.dataset.phase === 'play' && el.dataset.sensed === 'true') {
           const cell = Number(el.dataset.cell) || 40;
@@ -4600,7 +4600,9 @@ test.describe('новые игры', () => {
   test('слово из слогов (этап 41): слоги по порядку касанием, не тот слог не встаёт', async ({
     page,
     backend,
+    browserName,
   }) => {
+    test.slow(browserName === 'webkit', 'В WebKit проверяем анимации и озвучку целого слова');
     backend.items = [
       game(1, { kind: 'syllableWord', words: [{ imageId: CAT, word: 'КОШ-КА' }], extra: 1 }),
     ];
@@ -6107,9 +6109,9 @@ test.describe('новые игры', () => {
     await m.hand('still');
     await expect(g).toHaveAttribute('data-steer', 'finger', { timeout: 12_000 });
     // Взяли в руки: снова наклоном, а «ровно» — когда телефон ляжет в руки.
-    await m.hand('hold');
-    await expect(g).toHaveAttribute('data-steer', 'tilt', { timeout: 5000 });
-    await page.waitForTimeout(900);
+    await m.hand('lift');
+    await expect(g).toHaveAttribute('data-steer', 'tilt');
+    await expect(g).toHaveAttribute('data-sensed', 'true');
     await m.hand('fly');
     await m.won(1);
     const said = (await spoken(page)).map((x) => x.text);
