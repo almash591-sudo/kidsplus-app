@@ -84,10 +84,19 @@ describe('игры', () => {
     const workshops = library.filter((g) => g.spec.kind === 'world' && g.spec.activity);
     expect(workshops.map((g) => g.spec)).toEqual(
       expect.arrayContaining(
-        ['budget', 'water', 'detective'].map((activity) => expect.objectContaining({ activity })),
+        ['budget', 'water', 'detective', 'drops', 'shadows'].map((activity) =>
+          expect.objectContaining({ activity }),
+        ),
       ),
     );
-    const workshop = workshops[0]!;
+    const workshop = workshops.find((g) => g.spec.kind === 'world' && g.spec.activity === 'drops')!;
+    const riddles = library.find((g) => g.title === 'Загадки. Что было сначала?')!;
+    expect(riddles.spec).toMatchObject({
+      kind: 'world',
+      rounds: Array.from({ length: 4 }, () =>
+        expect.objectContaining({ mode: 'order', hint: expect.any(String) }),
+      ),
+    });
     const assignWorkshop = await t.app.inject({
       method: 'PUT',
       url: `/api/parent/games/${workshop.id}`,
@@ -95,12 +104,20 @@ describe('игры', () => {
       payload: { ...workshop, childIds: [child] },
     });
     expect(assignWorkshop.statusCode).toBe(200);
+    const assignRiddles = await t.app.inject({
+      method: 'PUT',
+      url: `/api/parent/games/${riddles.id}`,
+      cookies: parent,
+      payload: { ...riddles, childIds: [child] },
+    });
+    expect(assignRiddles.statusCode).toBe(200);
     expect((await add()).json()).toEqual({ added: 0 });
     const updatedLesson = await t.app.inject({ url: '/api/kid/lesson/general', cookies: device });
     expect(updatedLesson.json().items).toEqual(
       expect.arrayContaining([
         item,
         { kind: 'interactive', id: workshop.id, category: 'general', spec: workshop.spec },
+        { kind: 'interactive', id: riddles.id, category: 'general', spec: riddles.spec },
       ]),
     );
   });

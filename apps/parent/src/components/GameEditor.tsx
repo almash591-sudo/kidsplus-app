@@ -766,6 +766,7 @@ function SpecFields({ spec, onChange }: { spec: GameSpec; onChange: (s: GameSpec
                   <Text size="sm" c="dimmed">
                     {round.explanation}
                   </Text>
+                  {round.hint && <Text size="sm">Подсказка. {round.hint}</Text>}
                 </div>
               ))}
             </Stack>

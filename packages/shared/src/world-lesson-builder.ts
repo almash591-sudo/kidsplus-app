@@ -25,6 +25,28 @@ export const order = (prompt: string, explanation: string, ...steps: string[]): 
   explanation,
 });
 
+type IllustratedNote = [title: string, picture: string, speech: string, image?: string];
+export type IllustratedRound = [round: Round, scene: string, pictures: string[]];
+
+export function illustratedLesson(
+  key: string,
+  topic: WorldGame['topic'],
+  heading: string,
+  note: IllustratedNote | null,
+  rounds: IllustratedRound[],
+  activity?: WorldGame['activity'],
+) {
+  const spec: WorldGame = {
+    kind: 'world',
+    topic,
+    heading,
+    notes: note ? [{ title: note[0], text: note[2] }] : [],
+    rounds: rounds.map(([round]) => round),
+    ...(activity ? { activity } : {}),
+  };
+  return { lesson: { key, spec }, note, rounds };
+}
+
 export function topic(
   key: Topic,
   title: string,

@@ -325,7 +325,7 @@ export const worldGame = z.object({
   kind: z.literal('world'),
   topic: worldTopic,
   heading: z.string().trim().min(1).max(80),
-  activity: z.enum(['budget', 'water', 'detective']).optional(),
+  activity: z.enum(['budget', 'water', 'detective', 'drops', 'shadows']).optional(),
   notes: z.array(z.object({ title: z.string().trim().min(1).max(50), text: worldText })).max(4),
   rounds: z
     .array(
@@ -335,12 +335,14 @@ export const worldGame = z.object({
           prompt: worldText,
           options: worldOptions(2, 4),
           explanation: worldText,
+          hint: worldText.optional(),
         }),
         z.object({
           mode: z.literal('order'),
           prompt: worldText,
           steps: worldOptions(3, 6),
           explanation: worldText,
+          hint: worldText.optional(),
         }),
       ]),
     )

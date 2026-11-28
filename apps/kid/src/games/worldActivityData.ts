@@ -1,4 +1,5 @@
 import type { SpecOf } from './common';
+import { worldExperimentTexts } from './worldExperimentData';
 
 export type WorldActivity = NonNullable<SpecOf<'world'>['activity']>;
 
@@ -145,5 +146,8 @@ export function worldActivityTexts(activity: WorldActivity): string[] {
           ...options.map(({ label }) => label),
         ]),
       ];
+    case 'drops':
+    case 'shadows':
+      return worldExperimentTexts(activity);
   }
 }

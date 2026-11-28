@@ -209,8 +209,15 @@
   font-size: clamp(0.9rem, 4vw, 1.9rem);
 }
 
+.world-question-tools {
+  display: flex;
+  gap: 6px;
+}
+
 .world-panel .world-question-scene {
   display: flex;
+  flex: 1;
+  min-width: 0;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -219,9 +226,22 @@
   color: #4e2877;
 }
 
+.world-panel .world-question-hint {
+  display: grid;
+  flex: 0 0 46px;
+  place-items: center;
+  padding: 0;
+  background: #ffedb6;
+  color: #7a4600;
+}
+
 .world-question-scene .world-picture {
   margin-inline: auto;
   font-size: clamp(1.18rem, 4.8vw, 2.3rem);
+}
+
+.world-question-scene .world-picture[data-wide] {
+  font-size: clamp(0.92rem, 4.5vw, 1.9rem);
 }
 
 .world-options {

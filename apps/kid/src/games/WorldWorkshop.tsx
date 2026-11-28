@@ -15,6 +15,7 @@ import {
   type WorldActivity,
 } from './worldActivityData';
 import { WorldNext, WorldPicture } from './WorldVisual';
+import { WorldExperiment } from './WorldExperiment';
 import './world-workshop.css';
 
 type WorkshopProps = {
@@ -30,6 +31,9 @@ export function WorldWorkshop({ activity, ...props }: WorkshopProps & { activity
       return <WaterWorkshop {...props} />;
     case 'detective':
       return <DetectiveWorkshop {...props} />;
+    case 'drops':
+    case 'shadows':
+      return <WorldExperiment activity={activity} next={props.next} />;
   }
 }
 

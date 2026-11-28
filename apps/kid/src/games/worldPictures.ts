@@ -1,4 +1,4 @@
-import { WORLD_LESSONS, WORLD_PRACTICE_LESSONS } from '@kidsplus/shared/world-lessons';
+import { WORLD_ILLUSTRATED_LESSONS, WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
 import type { SpecOf } from './common';
 
 type Spec = SpecOf<'world'>;
@@ -453,10 +453,10 @@ const optionPictures = new Map<string, Map<string, string>>();
 const roundScenes = new Map<string, string>();
 const firstRounds = new Map<string, { original: Round; exercise: Round }>();
 
-const practiceKeys = new Set(WORLD_PRACTICE_LESSONS.map(({ lesson }) => lesson.key));
+const illustratedKeys = new Set(WORLD_ILLUSTRATED_LESSONS.map(({ lesson }) => lesson.key));
 
 for (const { key, spec } of WORLD_LESSONS) {
-  if (practiceKeys.has(key)) continue;
+  if (illustratedKeys.has(key)) continue;
   const scenes = WORLD_NOTE_SCENES[spec.topic];
   spec.notes.forEach((note, i) => {
     const scene = scenes?.[i];
@@ -490,7 +490,7 @@ for (const { key, spec } of WORLD_LESSONS) {
   });
 }
 
-for (const { note, rounds } of WORLD_PRACTICE_LESSONS) {
+for (const { note, rounds } of WORLD_ILLUSTRATED_LESSONS) {
   if (note) noteScenes.set(note[2], [note[1], note[2], note[3]]);
   for (const [round, scene, pictures] of rounds) {
     const options = round.mode === 'order' ? round.steps : round.options;
@@ -518,6 +518,7 @@ export function worldRoundForChild(round: Round): Round {
   const { original, exercise } = first;
   const matches =
     round.explanation === original.explanation &&
+    round.hint === original.hint &&
     round.options.length === original.options.length &&
     round.options.every((option, i) => option === original.options[i]);
   return matches ? exercise : round;

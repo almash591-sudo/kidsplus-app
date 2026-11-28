@@ -1,28 +1,4 @@
-import { choose, order, type WorldLesson } from './world-lesson-builder';
-
-type Spec = WorldLesson['spec'];
-type Round = Spec['rounds'][number];
-type Note = [title: string, picture: string, speech: string, image?: string];
-type IllustratedRound = [round: Round, scene: string, pictures: string[]];
-
-function lesson(
-  key: string,
-  topic: Spec['topic'],
-  heading: string,
-  note: Note | null,
-  rounds: IllustratedRound[],
-  activity?: Spec['activity'],
-) {
-  const spec: Spec = {
-    kind: 'world',
-    topic,
-    heading,
-    notes: note ? [{ title: note[0], text: note[2] }] : [],
-    rounds: rounds.map(([round]) => round),
-    ...(activity ? { activity } : {}),
-  };
-  return { lesson: { key, spec }, note, rounds };
-}
+import { choose, illustratedLesson as lesson, order } from './world-lesson-builder';
 
 export const WORLD_PRACTICE_LESSONS = [
   lesson(

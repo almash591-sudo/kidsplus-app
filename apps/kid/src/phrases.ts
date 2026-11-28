@@ -1501,6 +1501,7 @@ export function gamePhrases(spec: GameSpec): string[] {
           return [
             round.prompt,
             round.explanation,
+            ...(round.hint ? [round.hint] : []),
             ...options,
             ...(coinBoard ? [WORLD_COIN_GUIDE] : []),
             ...(index === 0 && !coinBoard

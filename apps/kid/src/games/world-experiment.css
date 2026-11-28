@@ -1,0 +1,154 @@
+.world-experiment-trials {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(6px, 2vw, 12px);
+}
+
+.world-panel .world-experiment-trial {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 4px;
+  min-width: 0;
+  padding: 5px;
+  border: 1px solid #e9d4bc;
+  background: #fbefdf;
+  color: #4e2877;
+}
+
+.world-experiment-scene {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(76px, 26vw, 148px);
+  overflow: hidden;
+  border-radius: 10px;
+  background: #ffe5b8;
+}
+
+.world-experiment-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 29px;
+}
+
+.world-experiment-icons svg:first-child:not(:only-child) {
+  color: #925600;
+}
+
+.world-experiment-sample {
+  position: absolute;
+  top: 44%;
+  width: 72%;
+  height: 45%;
+  border: 2px solid #527ea0;
+  border-radius: 50%;
+  background: #aee0f6;
+  box-shadow:
+    inset 0 -4px #8ac5e0,
+    0 3px #ba8a5266;
+}
+
+[data-first] > .world-experiment-sample {
+  border-color: #d5bfa0;
+  border-radius: 8px;
+  background: repeating-linear-gradient(27deg, #fff9ea 0 5px, #f6edd7 5px 7px);
+  box-shadow: 0 3px #ba8a5266;
+}
+
+.world-experiment-drop {
+  position: absolute;
+  top: 13%;
+  width: 19px;
+  aspect-ratio: 1;
+  border: 1px solid #246aab;
+  border-radius: 2px 70% 70% 70%;
+  transform: rotate(45deg);
+  background: radial-gradient(circle at 38% 44%, #c9f5ff, #4fb3ec 58%, #349ad8);
+}
+
+[data-observed] .world-experiment-drop {
+  top: 60%;
+  width: 26%;
+  height: 20%;
+  border-radius: 50%;
+  transform: none;
+}
+
+[data-observed] [data-first] > .world-experiment-drop {
+  top: 51%;
+  width: 57%;
+  height: 32%;
+  border: 2px dashed #297590;
+  border-radius: 56% 44% 55% 45%;
+  background: #7bb7ca99;
+}
+
+[data-experiment='shadows'] {
+  background: linear-gradient(#caedf7 71%, #a8cd82 71%);
+}
+
+.world-experiment-sun {
+  position: absolute;
+  top: 9%;
+  left: 30%;
+  width: 24%;
+  max-width: 44px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #ffe685, #f9b43d 74%);
+}
+
+[data-first] > .world-experiment-sun {
+  top: 45%;
+  left: 6%;
+}
+
+.world-experiment-post {
+  position: absolute;
+  bottom: 18%;
+  left: 39%;
+  width: 9%;
+  max-width: 20px;
+  height: 47%;
+  border-radius: 8px 8px 3px 3px;
+  background: linear-gradient(90deg, #945734, #c88951 33%, #874a29);
+}
+
+.world-experiment-shadow {
+  position: absolute;
+  bottom: 10%;
+  left: 39%;
+  width: 24%;
+  height: 11%;
+  border-radius: 100% 65% 40% 50%;
+  transform: skewX(31deg);
+  background: #455d50;
+  opacity: 0;
+}
+
+[data-first] > .world-experiment-shadow {
+  width: 53%;
+}
+
+[data-observed] .world-experiment-shadow {
+  opacity: 0.82;
+}
+
+.world-experiment-result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: #eee0fa;
+  color: #4e2877;
+  font-weight: 800;
+}
+
+@media (max-height: 475px) and (orientation: landscape) {
+  .world-experiment-scene {
+    height: clamp(82px, 25vh, 115px);
+  }
+}

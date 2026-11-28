@@ -1,8 +1,9 @@
+import { WORLD_DISCOVERY_LESSONS } from './world-discovery-lessons';
 import { WORLD_EXTENDED_LESSONS } from './world-extended-lessons';
 import { choose, order, topic, type WorldLesson } from './world-lesson-builder';
 import { WORLD_PRACTICE_LESSONS } from './world-practice-lessons';
 
-export { WORLD_PRACTICE_LESSONS };
+export const WORLD_ILLUSTRATED_LESSONS = [...WORLD_PRACTICE_LESSONS, ...WORLD_DISCOVERY_LESSONS];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
   ...topic(
@@ -626,5 +627,5 @@ export const WORLD_LESSONS: readonly WorldLesson[] = [
     },
   },
   ...WORLD_EXTENDED_LESSONS,
-  ...WORLD_PRACTICE_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_ILLUSTRATED_LESSONS.map(({ lesson }) => lesson),
 ];

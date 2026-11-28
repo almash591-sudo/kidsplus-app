@@ -3248,6 +3248,125 @@ test.describe('игры', () => {
     await expectFinished(page, backend);
   });
 
+  for (const [key, image] of [
+    ['learn-small-steps', 'world-study-steps.webp'],
+    ['technology-lamp-makers', 'world-lamp-makers.webp'],
+    ['weather-see-wind', 'world-weather-wind.webp'],
+  ] as const) {
+    test(`общеобразование: иллюстрация и задание открываются в занятии ${key}`, async ({
+      page,
+      backend,
+    }) => {
+      test.slow();
+      const { spec } = WORLD_LESSONS.find((lesson) => lesson.key === key)!;
+      backend.items = [game(1, spec, 'general')];
+      await openGame(page);
+      const lesson = page.getByTestId('game-world');
+      const picture = lesson.locator(`img[src$="${image}"]`);
+      await expect
+        .poll(() => picture.evaluate((img: HTMLImageElement) => img.naturalWidth))
+        .toBeGreaterThan(0);
+      await expect(picture).toHaveCSS('object-fit', 'contain');
+      await expect
+        .poll(async () => (await spoken(page)).map((speech) => speech.text))
+        .toContain(spec.notes[0]!.text);
+      await shot(page, 'world-' + key);
+      await lesson.getByRole('button', { name: 'К заданиям' }).click();
+      await expect(lesson.getByTestId('world-option').first()).toBeInViewport();
+    });
+  }
+
+  for (const [activity, key, prediction] of [
+    ['drops', 'lab-water-drops', 1],
+    ['shadows', 'lab-shadow-length', 0],
+  ] as const) {
+    test(`общеобразование: лаборатория ${activity} сравнивает догадку с двумя наблюдениями`, async ({
+      page,
+      backend,
+    }) => {
+      test.slow();
+      const { WORLD_EXPERIMENTS } = await import('../src/games/worldExperimentData');
+      const experiment = WORLD_EXPERIMENTS[activity];
+      const { spec } = WORLD_LESSONS.find((lesson) => lesson.key === key)!;
+      backend.items = [game(1, spec, 'general')];
+      await openGame(page);
+      const lesson = page.getByTestId('game-world');
+      const guess = lesson.getByRole('button', {
+        name: 'Догадка: ' + experiment.trials[prediction].label,
+      });
+      await expect(guess).toBeInViewport();
+      await guess.click();
+      const compare = lesson.getByRole('button', { name: 'Сравнить' });
+      await expect(compare).toBeHidden();
+      for (const trial of experiment.trials) {
+        await lesson.getByRole('button', { name: 'Проверить: ' + trial.label }).click();
+        const result = lesson.getByRole('button', { name: 'Послушать результат: ' + trial.label });
+        await expect(result).toHaveAttribute('data-observed', 'true');
+        await expect
+          .poll(async () => (await spoken(page)).map((speech) => speech.text))
+          .toContain(trial.observation);
+      }
+      await compare.click();
+      await expect(lesson.getByRole('status')).toContainText(
+        prediction === experiment.resultIndex ? 'Догадка совпала' : 'Опыт показал другой ответ',
+      );
+      await expect
+        .poll(async () => (await spoken(page)).map((speech) => speech.text))
+        .toContain(experiment.summary);
+      await shot(page, 'world-' + key);
+      await lesson.getByRole('button', { name: 'К вопросу' }).click();
+      const round = spec.rounds[0]!;
+      if (round.mode !== 'choose') throw new Error('Ожидался вопрос по результату');
+      await lesson.getByRole('button', { name: round.options[0], exact: true }).click();
+      await lesson.getByRole('button', { name: 'Завершить' }).click();
+      await expectFinished(page, backend);
+      expect(backend.events.find((e) => e.type === 'interactive_complete')?.payload).toMatchObject({
+        kind: 'world',
+        mistakes: 0,
+      });
+    });
+  }
+
+  test('общеобразование: загадки дают подсказку на слух до и после ошибки', async ({
+    page,
+    backend,
+  }) => {
+    test.slow();
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'riddles-on-the-way')!;
+    backend.items = [game(1, spec, 'general')];
+    await openGame(page);
+    const lesson = page.getByTestId('game-world');
+    const first = spec.rounds[0]!;
+    if (first.mode !== 'choose' || !first.hint) throw new Error('Ожидалась загадка с подсказкой');
+    const hint = lesson.getByRole('button', { name: 'Послушать подсказку' });
+    await hint.click();
+    const spokenHints = async () =>
+      (await spoken(page)).filter((speech) => speech.text === first.hint);
+    await expect.poll(async () => (await spokenHints()).length).toBeGreaterThan(0);
+    const wrong = lesson.getByRole('button', { name: first.options[1], exact: true });
+    await wrong.click();
+    await expect(wrong).toBeDisabled();
+    const hintCount = (await spokenHints()).length;
+    await hint.click();
+    await expect.poll(async () => (await spokenHints()).length).toBeGreaterThan(hintCount);
+    await shot(page, 'world-riddle-hint');
+    for (const [i, round] of spec.rounds.entries()) {
+      if (round.mode !== 'choose') throw new Error('Ожидались варианты ответа');
+      await lesson.getByRole('button', { name: round.options[0], exact: true }).click();
+      await lesson
+        .getByRole('button', {
+          name: i < spec.rounds.length - 1 ? 'Дальше' : 'Завершить',
+          exact: true,
+        })
+        .click();
+    }
+    await expectFinished(page, backend);
+    expect(backend.events.find((e) => e.type === 'interactive_complete')?.payload).toMatchObject({
+      kind: 'world',
+      mistakes: 1,
+    });
+  });
+
   test('пазл шестого уровня содержит 36 клеток и убирает подсказку-картинку', async ({
     page,
     backend,

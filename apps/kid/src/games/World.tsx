@@ -248,6 +248,7 @@ function WorldRound({
   const correct = round.mode === 'order' ? round.steps[placed.length] : round.options[0];
   const coinBoard = round.mode === 'choose' && round.prompt === WORLD_COIN_PROMPT;
   const scene = worldRoundScene(round);
+  const hint = round.hint;
   const guide = coinBoard ? WORLD_COIN_GUIDE : sequence ? WORLD_ORDER_GUIDE : WORLD_CHOOSE_GUIDE;
 
   useEffect(() => {
@@ -279,16 +280,30 @@ function WorldRound({
     <>
       <h3 className="world-note-title">{sequence ? 'Что за чем?' : 'Выбери картинку'}</h3>
       {coinBoard && !solved && <CoinBoard />}
-      {scene && !solved && (
-        <button
-          type="button"
-          className="world-question-scene"
-          aria-label="Послушать вопрос"
-          onClick={() => repeatCurrentTask()}
-        >
-          <WorldPicture picture={scene} />
-          <Icon name="ear" size={23} />
-        </button>
+      {(scene || hint) && !solved && (
+        <div className="world-question-tools">
+          {scene && (
+            <button
+              type="button"
+              className="world-question-scene"
+              aria-label="Послушать вопрос"
+              onClick={() => repeatCurrentTask()}
+            >
+              <WorldPicture picture={scene} />
+              <Icon name="ear" size={23} />
+            </button>
+          )}
+          {hint && (
+            <button
+              type="button"
+              className="world-question-hint"
+              aria-label="Послушать подсказку"
+              onClick={() => void say(hint)}
+            >
+              <Icon name="bulb" size={24} />
+            </button>
+          )}
+        </div>
       )}
       {sequence && (
         <ol className="world-steps" aria-label="Порядок событий" aria-live="polite">
@@ -378,6 +393,7 @@ function WorldRound({
                 <li key={option}>{option}</li>
               ))}
             </ul>
+            {hint && <p>Подсказка. {hint}</p>}
           </>
         )}
       </details>
