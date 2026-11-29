@@ -7333,6 +7333,19 @@ test.describe('новые игры', () => {
       first: ['moroz-grass-in-spring', 'Придёт весна, перина растает', 'moroz-grass-in-spring'],
       second: ['moroz-bread', 'из муки ты, Рукодельница, хлеб испечёшь', 'moroz-bread'],
     },
+    {
+      code: 'bremen',
+      page: 18,
+      first: ['bremen-yard-startle', 'Побежал он через двор', 'bremen-yard-startle'],
+      second: ['bremen-rooster-alarm', 'А петух проснулся от шума', 'bremen-rooster-alarm'],
+    },
+    {
+      code: 'gadkiyUtenok',
+      chapter: 1,
+      page: 10,
+      first: ['duck-approaches', 'поплыл навстречу лебедям', 'duck-approaches'],
+      second: ['duck-white-reflection', 'И что же он увидел', 'duck-white-reflection'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7342,10 +7355,11 @@ test.describe('новые игры', () => {
       backend.items = [
         game(1, { kind: 'book', book: sample.code, autoTurn: false, questions: false }, 'books'),
       ];
+      const chapter = 'chapter' in sample ? sample.chapter : 0;
       await page.addInitScript(
-        ({ code, page }) =>
-          localStorage.setItem('kidsplus.books', JSON.stringify({ [code]: { chapter: 0, page } })),
-        { code: sample.code, page: sample.page },
+        ({ code, chapter, page }) =>
+          localStorage.setItem('kidsplus.books', JSON.stringify({ [code]: { chapter, page } })),
+        { code: sample.code, chapter, page: sample.page },
       );
       await gameMedia(page);
       await openCollection(page);
@@ -7354,6 +7368,7 @@ test.describe('новые игры', () => {
       const book = page.getByTestId('game-book');
       await expect(book).toHaveAttribute('data-step', 'cover');
       await book.getByTestId('book-next').click();
+      await expect(book).toHaveAttribute('data-chapter', String(chapter));
       await expect(book).toHaveAttribute('data-page', String(sample.page));
       const art = book.locator('.poem-pic');
       for (const [picture, line, filename] of [sample.first, sample.second]) {
@@ -7475,6 +7490,12 @@ test.describe('новые игры', () => {
       start: 'hut-5',
       part: 4,
       scenes: [['hut-thawed-yard', 'Ан уж дом растаял,']],
+    },
+    {
+      code: 'pushkin',
+      start: 'pushkin-2',
+      part: 1,
+      scenes: [['pushkin-bare-trees', 'С печальным шумом обнажалась,']],
     },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({

@@ -527,7 +527,11 @@ export const POEMS = {
     genre: 'poem',
     fromAge: 4,
     parts: [
-      { lines: ['Уж небо осенью дышало,', 'Уж реже солнышко блистало,'], picture: 'pushkin-1' },
+      {
+        lines: ['Уж небо осенью дышало,', 'Уж реже солнышко блистало,'],
+        picture: 'pushkin-1',
+        linePictures: [{ line: 1, picture: 'pushkin-dim-sun' }],
+      },
       {
         lines: [
           'Короче становился день,',
@@ -535,12 +539,18 @@ export const POEMS = {
           'С печальным шумом обнажалась,',
         ],
         picture: 'pushkin-2',
+        linePictures: [{ line: 1, picture: 'pushkin-bare-trees' }],
       },
       {
         lines: ['Ложился на поля туман,', 'Гусей крикливых караван', 'Тянулся к югу: приближалась'],
-        picture: 'pushkin-3',
+        picture: 'pushkin-low-mist',
+        linePictures: [{ line: 1, picture: 'pushkin-3' }],
       },
-      { lines: ['Довольно скучная пора;', 'Стоял ноябрь уж у двора.'], picture: 'pushkin-4' },
+      {
+        lines: ['Довольно скучная пора;', 'Стоял ноябрь уж у двора.'],
+        picture: 'pushkin-empty-garden',
+        linePictures: [{ line: 1, picture: 'pushkin-4' }],
+      },
     ],
     learn: [
       ['Уж небо осенью дышало,', 'Уж реже солнышко блистало,'],

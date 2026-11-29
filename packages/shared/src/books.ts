@@ -2004,6 +2004,18 @@ export const BOOKS = {
       'bremen-night': '🌙🏠😴',
       'bremen-robber': '🥷🐈🔥',
       'bremen-robbers': '🥷🥷🌲🌙',
+      'bremen-mill': '🫏🌾',
+      'bremen-invite-dog': '🫏🐕🎵',
+      'bremen-cat-joins': '🫏🐕🐈',
+      'bremen-rooster-joins': '🫏🐕🐈🐓',
+      'bremen-far-light': '🐓🕯️',
+      'bremen-table-view': '🪟🍲',
+      'bremen-sing': '🫏🐕🐈🐓🎵',
+      'bremen-robbers-flee': '🥷🌲💨',
+      'bremen-eyes': '🐈👀',
+      'bremen-yard-startle': '🫏🥷',
+      'bremen-rooster-alarm': '🐓🌙',
+      'bremen-home': '🫏🐕🐈🐓🏡',
     },
     drawn: true,
     source: {
@@ -2018,7 +2030,7 @@ export const BOOKS = {
               'Был у одного хозяина осёл, который много лет таскал мешки на мельницу.',
               'Состарился осёл, ослабел, и хозяин задумал его прогнать.',
             ],
-            picture: 'bremen-donkey',
+            picture: 'bremen-mill',
             read: 'осёл',
           },
           {
@@ -2043,6 +2055,7 @@ export const BOOKS = {
               '«Пойдём со мной в Бремен, станем музыкантами! Я буду играть на лютне, а ты — бить в тарелки».',
             ],
             picture: 'bremen-dog',
+            linePictures: [{ line: 1, picture: 'bremen-invite-dog' }],
             read: 'охоте',
           },
           {
@@ -2059,6 +2072,7 @@ export const BOOKS = {
               '«Пойдём с нами в Бремен! Ты ведь ночью вон какие песни поёшь — значит, и в музыканты годишься».',
             ],
             picture: 'bremen-cat',
+            linePictures: [{ line: 1, picture: 'bremen-cat-joins' }],
             read: 'зубы',
           },
           {
@@ -2075,6 +2089,7 @@ export const BOOKS = {
               '«Идём лучше с нами в Бремен! Голос у тебя славный, а вместе мы такую музыку заведём!»',
             ],
             picture: 'bremen-rooster',
+            linePictures: [{ line: 1, picture: 'bremen-rooster-joins' }],
             read: 'суп',
           },
           {
@@ -2091,7 +2106,8 @@ export const BOOKS = {
               '«Пойдёмте туда, — сказал осёл, — здесь ночевать неуютно».',
               'А собака подумала, что косточка с мясом ей бы тоже не помешала.',
             ],
-            picture: 'bremen-forest',
+            picture: 'bremen-far-light',
+            linePictures: [{ line: 1, picture: 'bremen-forest' }],
             read: 'огонёк',
           },
           {
@@ -2109,6 +2125,7 @@ export const BOOKS = {
               '«Вот бы и нам туда!»',
             ],
             picture: 'bremen-window',
+            linePictures: [{ line: 1, picture: 'bremen-table-view' }],
             read: 'стол',
           },
           {
@@ -2124,7 +2141,7 @@ export const BOOKS = {
               'И по знаку все разом заиграли свою музыку: осёл заревел, собака залаяла, кот замяукал, а петух закукарекал!',
               'А потом прыгнули в окно — только стёкла зазвенели.',
             ],
-            picture: 'bremen-tower',
+            picture: 'bremen-sing',
             read: 'музыку',
           },
           {
@@ -2132,7 +2149,8 @@ export const BOOKS = {
               'Разбойники вскочили: им показалось, что в окно лезет страшное чудище, — и в ужасе убежали в лес.',
               'А четверо друзей уселись за стол и наелись досыта.',
             ],
-            picture: 'bremen-feast',
+            picture: 'bremen-robbers-flee',
+            linePictures: [{ line: 1, picture: 'bremen-feast' }],
             read: 'чудище',
           },
           {
@@ -2147,7 +2165,8 @@ export const BOOKS = {
               'В полночь разбойники увидели, что в доме темно и тихо, и атаман послал одного разузнать, что там.',
               'Разбойник вошёл на кухню и принял кошачьи глаза за горящие угольки.',
             ],
-            picture: 'bremen-robber',
+            picture: 'bremen-robbers',
+            linePictures: [{ line: 1, picture: 'bremen-eyes' }],
             read: 'глаза',
           },
           {
@@ -2163,7 +2182,8 @@ export const BOOKS = {
               'Побежал он через двор, а осёл как лягнёт его копытом!',
               'А петух проснулся от шума и закричал: «Ку-ка-ре-ку!»',
             ],
-            picture: 'bremen-robber',
+            picture: 'bremen-yard-startle',
+            linePictures: [{ line: 1, picture: 'bremen-rooster-alarm' }],
             read: 'двор',
           },
           {
@@ -2180,6 +2200,7 @@ export const BOOKS = {
               'А бременским музыкантам там так понравилось, что они остались жить в нём навсегда.',
             ],
             picture: 'bremen-feast',
+            linePictures: [{ line: 1, picture: 'bremen-home' }],
             read: 'дому',
           },
         ],
@@ -2246,6 +2267,18 @@ export const BOOKS = {
       'duck-spring': '🌸🌳🦢',
       'duck-mirror': '🦢💧✨',
       'duck-kids': '👧👦🍞🦢',
+      'duck-yellow-hatch': '🐣🐣',
+      'duck-gray-hatch': '🥚🐥',
+      'duck-swim-close': '🐥💧',
+      'duck-mother-shields': '🦆🐥',
+      'duck-turkey': '🦃🐥',
+      'duck-wants-water': '🐥🚪💧',
+      'duck-ice-ring': '🐥🧊',
+      'duck-warms-up': '🐥🧺',
+      'duck-spring-flight': '🐥🌿',
+      'duck-approaches': '🐥🦢',
+      'duck-white-reflection': '🦢💧',
+      'duck-welcomed': '🦢🦢',
     },
     drawn: true,
     source: {
@@ -2277,7 +2310,7 @@ export const BOOKS = {
               'Наконец скорлупки затрещали: «Пи! Пи!» — и утята повысунули носики.',
               '«Как мир велик!» — сказали утята. Ещё бы: тут было куда просторнее, чем в скорлупе!',
             ],
-            picture: 'duck-hatch',
+            picture: 'duck-yellow-hatch',
             read: 'мир',
           },
           {
@@ -2294,7 +2327,8 @@ export const BOOKS = {
               'Наконец треснуло и большое яйцо — и оттуда вывалился огромный некрасивый серый птенец.',
               '«Ужасно велик! И совсем не похож на остальных!» — удивилась утка.',
             ],
-            picture: 'duck-hatch',
+            picture: 'duck-gray-hatch',
+            linePictures: [{ line: 1, picture: 'duck-hatch' }],
             read: 'птенец',
           },
           {
@@ -2303,6 +2337,7 @@ export const BOOKS = {
               'Серый утёнок плыл не хуже других.',
             ],
             picture: 'duck-swim',
+            linePictures: [{ line: 1, picture: 'duck-swim-close' }],
             read: 'канаве',
           },
           {
@@ -2324,7 +2359,7 @@ export const BOOKS = {
             text: [
               '«Оставьте его! — заступилась мама-утка. — Он некрасив, зато у него доброе сердце, и плавает он лучше всех».',
             ],
-            picture: 'duck-yard',
+            picture: 'duck-mother-shields',
             read: 'доброе',
           },
           {
@@ -2333,6 +2368,7 @@ export const BOOKS = {
               'Индюк надулся, как корабль под парусами, и сердито залопотал на него.',
             ],
             picture: 'duck-yard',
+            linePictures: [{ line: 1, picture: 'duck-turkey' }],
             read: 'куры',
           },
           {
@@ -2389,6 +2425,7 @@ export const BOOKS = {
               '«Вы меня не понимаете», — сказал он и ушёл из избушки куда глаза глядят.',
             ],
             picture: 'duck-hut',
+            linePictures: [{ line: 1, picture: 'duck-wants-water' }],
             read: 'глаза',
           },
         ],
@@ -2454,6 +2491,7 @@ export const BOOKS = {
               'Утёнку приходилось плавать без отдыха, чтобы вода не замёрзла, но полынья становилась всё меньше.',
             ],
             picture: 'duck-winter',
+            linePictures: [{ line: 1, picture: 'duck-ice-ring' }],
             read: 'зима',
           },
           {
@@ -2462,6 +2500,7 @@ export const BOOKS = {
               'Рано утром шёл мимо крестьянин, разбил лёд и принёс утёнка домой. Там его отогрели.',
             ],
             picture: 'duck-winter',
+            linePictures: [{ line: 1, picture: 'duck-warms-up' }],
             read: 'лёд',
           },
           {
@@ -2486,6 +2525,7 @@ export const BOOKS = {
               'Утёнок взмахнул крыльями и полетел: теперь крылья у него стали большими и сильными.',
             ],
             picture: 'duck-spring',
+            linePictures: [{ line: 1, picture: 'duck-spring-flight' }],
             read: 'весна',
           },
           {
@@ -2508,7 +2548,8 @@ export const BOOKS = {
               'Он поплыл навстречу лебедям и опустил голову.',
               'И что же он увидел в чистой, как зеркало, воде? Себя — но не серым некрасивым утёнком, а белым лебедем!',
             ],
-            picture: 'duck-mirror',
+            picture: 'duck-approaches',
+            linePictures: [{ line: 1, picture: 'duck-white-reflection' }],
             read: 'воде',
           },
           {
@@ -2516,7 +2557,8 @@ export const BOOKS = {
               'Не беда родиться в утином гнезде, если ты вылупился из лебединого яйца!',
               'Большие лебеди плавали вокруг и ласково гладили его клювами.',
             ],
-            picture: 'duck-mirror',
+            picture: 'duck-white-reflection',
+            linePictures: [{ line: 1, picture: 'duck-welcomed' }],
             read: 'гнезде',
           },
           {
