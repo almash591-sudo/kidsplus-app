@@ -7090,7 +7090,7 @@ test.describe('новые игры', () => {
   for (const c of [
     {
       poem: 'strekoza',
-      pictures: ['fable-2', 'fable-3', 'fable-4', 'fable-5'],
+      pictures: ['fable-2', 'fable-3', 'fable-walk-to-ant', 'fable-5'],
       text: 'голову вскружило',
       shot: 'poem-long',
     },
@@ -7309,6 +7309,18 @@ test.describe('новые игры', () => {
       first: ['rybak-net-silt', 'пришёл невод с одною тиной', 'rybak-net-silt'],
       second: ['rybak-net-grass', 'пришёл невод с травой морскою', 'rybak-net-grass'],
     },
+    {
+      code: 'kozlyata',
+      page: 5,
+      first: ['kozlyata-listen', 'не матушкин голосок', 'goats-listen'],
+      second: ['kozlyata-wolf-hides', 'Волк ушёл и спрятался', 'goats-wolf-hides'],
+    },
+    {
+      code: 'filipok',
+      page: 14,
+      first: ['filip-primer', 'Учитель стал показывать Филипку буквы', 'filip-primer'],
+      second: ['filip-reads-name', 'Ну-ка, сложи своё имя', 'filip-reads-name'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7439,6 +7451,12 @@ test.describe('новые игры', () => {
       start: 'wishes-summer-writes',
       part: 5,
       scenes: [['wishes-autumn-harvest', 'Настала осень. В саду собирали плоды']],
+    },
+    {
+      code: 'strekoza',
+      start: 'fable-1',
+      part: 0,
+      scenes: [['fable-first-snow', 'Как зима катит в глаза.']],
     },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({

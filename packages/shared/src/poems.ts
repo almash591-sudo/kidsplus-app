@@ -862,6 +862,7 @@ export const POEMS = {
           'Как зима катит в глаза.',
         ],
         picture: 'fable-1',
+        linePictures: [{ line: 2, picture: 'fable-first-snow' }],
       },
       {
         lines: [
@@ -871,6 +872,7 @@ export const POEMS = {
           'Был готов и стол и дом.',
         ],
         picture: 'fable-2',
+        linePictures: [{ line: 2, picture: 'fable-leaf-summer' }],
       },
       {
         lines: [
@@ -881,6 +883,7 @@ export const POEMS = {
           'На желудок петь голодный!',
         ],
         picture: 'fable-3',
+        linePictures: [{ line: 1, picture: 'fable-no-food' }],
       },
       {
         lines: [
@@ -891,7 +894,12 @@ export const POEMS = {
           'И до вешних только дней',
           'Прокорми и обогрей!» —',
         ],
-        picture: 'fable-4',
+        picture: 'fable-walk-to-ant',
+        linePictures: [
+          { line: 1, picture: 'fable-4' },
+          { line: 2, picture: 'fable-asks-warmth' },
+          { line: 5, picture: 'fable-warm-doorway' },
+        ],
       },
       {
         lines: [
@@ -913,6 +921,10 @@ export const POEMS = {
           'Так пойди же, попляши!»',
         ],
         picture: 'fable-6',
+        linePictures: [
+          { line: 1, picture: 'fable-summer-song' },
+          { line: 2, picture: 'fable-ant-answers' },
+        ],
       },
     ],
     // Наизусть — первые восемь строк.

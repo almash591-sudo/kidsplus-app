@@ -933,6 +933,18 @@ export const BOOKS = {
       'kozlyata-oven': '🐐😢🔥',
       'kozlyata-pit': '🐺🔥🐐',
       'kozlyata-joy': '🐐🐐🐐🎉',
+      'kozlyata-meadow': '🐐🌿',
+      'kozlyata-latch': '🐐🚪',
+      'kozlyata-milk': '🐐🥛',
+      'kozlyata-listen': '🐐👂',
+      'kozlyata-wolf-hides': '🐺🌳',
+      'kozlyata-mama-warns': '🐐🚪',
+      'kozlyata-wolf-sings': '🐺🎶',
+      'kozlyata-door-opens': '🐐🚪',
+      'kozlyata-kid-hides': '🐐',
+      'kozlyata-empty-cottage': '🐐🏠',
+      'kozlyata-find-pit': '🐐🐺🌲',
+      'kozlyata-wolf-in-pit': '🐺',
     },
     drawn: true,
     source: {
@@ -951,7 +963,8 @@ export const BOOKS = {
               'Уходила коза в лес травку щипать.',
               'А козлятки запирали за ней дверь и сами никуда не выходили.',
             ],
-            picture: 'kozlyata-home',
+            picture: 'kozlyata-meadow',
+            linePictures: [{ line: 1, picture: 'kozlyata-latch' }],
           },
           {
             text: [
@@ -966,6 +979,7 @@ export const BOOKS = {
               'Она их покормит и опять уйдёт в лес, а козлятки запрутся крепко-накрепко.',
             ],
             picture: 'kozlyata-home',
+            linePictures: [{ line: 1, picture: 'kozlyata-milk' }],
           },
           {
             text: [
@@ -979,14 +993,16 @@ export const BOOKS = {
               'А козлятки отвечают: «Слышим, слышим — не матушкин голосок! Наша матушка поёт тоненьким голоском».',
               'Волк ушёл и спрятался.',
             ],
-            picture: 'kozlyata-wolf',
+            picture: 'kozlyata-listen',
+            linePictures: [{ line: 1, picture: 'kozlyata-wolf-hides' }],
           },
           {
             text: [
               'Пришла коза, и козлятки ей всё рассказали.',
               'Коза строго-настрого наказала: «Кто придёт и запоёт не моим голосом — ни за что не отпирайте!»',
             ],
-            picture: 'kozlyata-song',
+            picture: 'kozlyata-home',
+            linePictures: [{ line: 1, picture: 'kozlyata-mama-warns' }],
           },
           {
             text: [
@@ -994,20 +1010,23 @@ export const BOOKS = {
               '«Козлятушки, детятушки! Отопритеся, отворитеся! А я, коза, в бору была, ела траву шелковую, пила воду студёную!»',
             ],
             picture: 'kozlyata-wolf',
+            linePictures: [{ line: 1, picture: 'kozlyata-wolf-sings' }],
           },
           {
             text: [
               'Козлятки и отперли дверь.',
               'Ворвался волк в избушку и всех козляток проглотил целиком — только самый маленький в печку спрятался.',
             ],
-            picture: 'kozlyata-wolf',
+            picture: 'kozlyata-door-opens',
+            linePictures: [{ line: 1, picture: 'kozlyata-kid-hides' }],
           },
           {
             text: [
               'Приходит коза — дверь нараспашку, в избушке пусто.',
               'Заглянула в печку — а там самый маленький козлёночек. Он маме всё и рассказал.',
             ],
-            picture: 'kozlyata-oven',
+            picture: 'kozlyata-empty-cottage',
+            linePictures: [{ line: 1, picture: 'kozlyata-oven' }],
           },
           {
             text: [
@@ -1027,14 +1046,15 @@ export const BOOKS = {
               'Пошли они в лес и нашли яму, а в ней горячие угольки — кто-то кашу варил.',
               'Коза и говорит: «Давай, кум, попробуем, кто через яму перепрыгнет?»',
             ],
-            picture: 'kozlyata-pit',
+            picture: 'kozlyata-find-pit',
           },
           {
             text: [
               'Волк прыгнул — да и свалился прямо в горячую яму!',
               'Обжёгся волк, завыл во всю пасть — тут козлятки у него из пасти и выскочили: все целые, все живые!',
             ],
-            picture: 'kozlyata-pit',
+            picture: 'kozlyata-wolf-in-pit',
+            linePictures: [{ line: 1, picture: 'kozlyata-pit' }],
           },
           {
             text: [
@@ -2521,6 +2541,14 @@ export const BOOKS = {
       'filip-porch': '👦🏫🪣',
       'filip-class': '🏫👨‍🏫👧👦',
       'filip-letters': '🔤👦✨',
+      'filip-mother': '👩👦',
+      'filip-fathers-hat': '👦🧢',
+      'filip-falls-in-snow': '👦❄️',
+      'filip-dogs-turn-back': '👨🐕',
+      'filip-enters-school': '👦🚪',
+      'filip-teacher-kind': '👨‍🏫👦',
+      'filip-primer': '📖👦',
+      'filip-reads-name': '👦🔤',
     },
     drawn: true,
     source: {
@@ -2543,7 +2571,7 @@ export const BOOKS = {
               'Но мать сказала ему: «Куда ты, Филипок, собрался?» — «В школу». — «Ты ещё мал, не ходи».',
               'И мать оставила его дома.',
             ],
-            picture: 'filip-home',
+            picture: 'filip-mother',
             read: 'мал',
           },
           {
@@ -2560,6 +2588,7 @@ export const BOOKS = {
               'Своей не нашёл, взял старую, отцовскую — и пошёл в школу.',
             ],
             picture: 'filip-home',
+            linePictures: [{ line: 1, picture: 'filip-fathers-hat' }],
             read: 'шапку',
           },
           {
@@ -2576,6 +2605,7 @@ export const BOOKS = {
               'Филипок бросился бежать, собаки за ним. Он закричал, споткнулся и упал.',
             ],
             picture: 'filip-dogs',
+            linePictures: [{ line: 1, picture: 'filip-falls-in-snow' }],
             read: 'бежать',
           },
           {
@@ -2583,7 +2613,8 @@ export const BOOKS = {
               'Вышел мужик, отогнал собак и сказал: «Куда ты, пострелёнок, один бежишь?»',
               'Филипок ничего не сказал и пустился бежать во весь дух.',
             ],
-            picture: 'filip-dogs',
+            picture: 'filip-dogs-turn-back',
+            linePictures: [{ line: 1, picture: 'filip-road' }],
             read: 'мужик',
           },
           {
@@ -2607,7 +2638,8 @@ export const BOOKS = {
               'Филипок и пошёл в школу. В сенях снял шапку и отворил дверь.',
               'Школа вся была полна ребят. Все кричали своё, а учитель в красном шарфе ходил посередине.',
             ],
-            picture: 'filip-class',
+            picture: 'filip-enters-school',
+            linePictures: [{ line: 1, picture: 'filip-class' }],
             read: 'шарфе',
           },
           {
@@ -2624,6 +2656,7 @@ export const BOOKS = {
               'Он посмотрел на учителя и заплакал. Тогда учителю стало его жалко.',
             ],
             picture: 'filip-class',
+            linePictures: [{ line: 1, picture: 'filip-teacher-kind' }],
             read: 'жалко',
           },
           {
@@ -2646,7 +2679,8 @@ export const BOOKS = {
               'Учитель стал показывать Филипку буквы, а Филипок их уже знал и немножко умел читать.',
               '«Ну-ка, сложи своё имя», — сказал учитель.',
             ],
-            picture: 'filip-letters',
+            picture: 'filip-primer',
+            linePictures: [{ line: 1, picture: 'filip-reads-name' }],
             read: 'буквы',
           },
           {
