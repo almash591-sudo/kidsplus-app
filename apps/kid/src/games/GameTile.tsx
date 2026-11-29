@@ -401,11 +401,12 @@ export function GameTile({ spec }: { spec: GameSpec }) {
     );
   }
   if (spec.kind === 'poem') {
+    const poem = poemOf(spec.poem);
     return (
       <span className="game-tile activity-preview poem-tile" data-preview="poem" aria-hidden="true">
         <span className="preview-story">
           <img
-            src={`/poems/${poemOf(spec.poem).parts[0]!.picture}.webp`}
+            src={`/poems/${poem.cover ?? poem.parts[0]!.picture}.webp`}
             alt=""
             draggable={false}
           />

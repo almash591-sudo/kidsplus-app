@@ -39,6 +39,8 @@ export interface Poem {
   genre: PoemGenre;
   /** С какого возраста (лет) — для подсказки в кабинете и назначения по возрасту. */
   fromAge: number;
+  /** Картинка на полке, если первый кадр ещё не показывает главных героев. */
+  cover?: string;
   parts: PoemPart[];
   /**
    * Что учим наизусть: группы строк, по группе за занятие. У стихов — сам стих частями, у сказки —
@@ -1008,13 +1010,15 @@ export const POEMS = {
     author: 'Лев Толстой',
     genre: 'fable',
     fromAge: 4,
+    cover: 'dove-2',
     parts: [
       {
         lines: [
           'Муравей спустился к ручью: захотел напиться.',
           'Волна захлестнула его, и он стал тонуть.',
         ],
-        picture: 'dove-1',
+        picture: 'dove-ant-drinks',
+        linePictures: [{ line: 1, picture: 'dove-1' }],
       },
       {
         lines: [
@@ -1022,6 +1026,7 @@ export const POEMS = {
           'Муравей влез на ветку и спасся.',
         ],
         picture: 'dove-2',
+        linePictures: [{ line: 1, picture: 'dove-branch-ride' }],
       },
       {
         lines: ['На другой день муравей увидал, что охотник хочет поймать голубку в сеть.'],
@@ -1033,7 +1038,11 @@ export const POEMS = {
           'Охотник вскрикнул, уронил сеть.',
           'Голубка вспорхнула и улетела.',
         ],
-        picture: 'dove-4',
+        picture: 'dove-ant-tugs-cuff',
+        linePictures: [
+          { line: 1, picture: 'dove-net-falls' },
+          { line: 2, picture: 'dove-flies-away' },
+        ],
       },
     ],
     // Рассказ, не стих: наизусть не учим — слушаем, договариваем и отвечаем.
@@ -1116,16 +1125,24 @@ export const POEMS = {
     author: null,
     genre: 'tale',
     fromAge: 2,
+    cover: 'kolobok-1',
     parts: [
       {
         lines: [
           'Жили-были дед да баба.',
           'Попросил дед: «Испеки мне, баба, колобок».',
           'Баба по амбару помела, по сусекам поскребла,',
-          'замесила тесто на сметане, испекла колобок',
+          'замесила тесто на сметане,',
+          'испекла колобок',
           'и положила его на окошко остывать.',
         ],
-        picture: 'kolobok-1',
+        picture: 'kolobok-grandparents',
+        linePictures: [
+          { line: 2, picture: 'kolobok-last-flour' },
+          { line: 3, picture: 'kolobok-kneads-dough' },
+          { line: 4, picture: 'kolobok-out-of-oven' },
+          { line: 5, picture: 'kolobok-window-cools' },
+        ],
       },
       {
         lines: [
@@ -1133,7 +1150,11 @@ export const POEMS = {
           'с лавки на пол, через порог —',
           'и покатился по дорожке.',
         ],
-        picture: 'kolobok-2',
+        picture: 'kolobok-hop-to-bench',
+        linePictures: [
+          { line: 1, picture: 'kolobok-over-threshold' },
+          { line: 2, picture: 'kolobok-down-the-path' },
+        ],
       },
       {
         lines: [
@@ -1165,10 +1186,12 @@ export const POEMS = {
       },
       {
         lines: [
-          'Встретил колобок волка, потом медведя.',
+          'Встретил колобок волка,',
+          'потом медведя.',
           'Каждому спел свою песенку — и от каждого укатился.',
         ],
-        picture: 'kolobok-6',
+        picture: 'kolobok-wolf-encounter',
+        linePictures: [{ line: 1, picture: 'kolobok-bear-encounter' }],
       },
       {
         lines: [
@@ -1178,10 +1201,12 @@ export const POEMS = {
           'Сядь ко мне на носок да спой ещё разок».',
         ],
         picture: 'kolobok-7',
+        linePictures: [{ line: 3, picture: 'kolobok-fox-invites' }],
       },
       {
         lines: ['Колобок прыг лисе на носок и запел…', 'А лиса его — ам! — и съела.'],
         picture: 'kolobok-8',
+        linePictures: [{ line: 1, picture: 'kolobok-fox-finale' }],
       },
     ],
     // Наизусть — песенка колобка.
@@ -2567,7 +2592,11 @@ export const POEMS = {
           'прибежал домой румяный, весёлый и говорит отцу:',
           '«Уж как весело зимой! Я бы хотел, чтобы всё зима была».',
         ],
-        picture: 'wishes-1',
+        picture: 'wishes-winter-sled',
+        linePictures: [
+          { line: 1, picture: 'wishes-1' },
+          { line: 2, picture: 'wishes-winter-tells-father' },
+        ],
       },
       {
         lines: ['«Запиши твоё желание в мою карманную книжку», — сказал отец.', 'Митя записал.'],
@@ -2580,13 +2609,15 @@ export const POEMS = {
           '«Что за прелесть эта весна! Я бы желал, чтобы всё весна была».',
         ],
         picture: 'wishes-3',
+        linePictures: [{ line: 1, picture: 'wishes-spring-bouquet' }],
       },
       {
         lines: [
           'Отец опять вынул книжку и приказал Мите записать своё желание.',
           'Настало лето. Митя с отцом отправились на сенокос.',
         ],
-        picture: 'wishes-4',
+        picture: 'wishes-spring-notebook',
+        linePictures: [{ line: 1, picture: 'wishes-4' }],
       },
       {
         lines: [
@@ -2595,13 +2626,15 @@ export const POEMS = {
           '«Вот уж сегодня я повеселился вволю! Я бы желал, чтобы лету конца не было».',
         ],
         picture: 'wishes-5',
+        linePictures: [{ line: 1, picture: 'wishes-summer-evening' }],
       },
       {
         lines: [
           'И это желание Мити было записано в ту же книжку.',
           'Настала осень. В саду собирали плоды — румяные яблоки и жёлтые груши.',
         ],
-        picture: 'wishes-6',
+        picture: 'wishes-summer-writes',
+        linePictures: [{ line: 1, picture: 'wishes-autumn-harvest' }],
       },
       {
         lines: [
@@ -2609,7 +2642,11 @@ export const POEMS = {
           'Тогда отец вынул свою записную книжку и показал мальчику,',
           'что он то же самое говорил и о весне, и о зиме, и о лете.',
         ],
-        picture: 'wishes-7',
+        picture: 'wishes-6',
+        linePictures: [
+          { line: 1, picture: 'wishes-autumn-opens-notebook' },
+          { line: 2, picture: 'wishes-7' },
+        ],
       },
     ],
     // Рассказ: наизусть не учим — слушаем, договариваем и отвечаем.

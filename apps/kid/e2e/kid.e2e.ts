@@ -7417,6 +7417,29 @@ test.describe('новые игры', () => {
         ['crow-fox-departs', 'Сыр выпал'],
       ],
     },
+    {
+      code: 'kolobok',
+      cover: 'kolobok-1',
+      start: 'kolobok-wolf-encounter',
+      part: 5,
+      scenes: [['kolobok-bear-encounter', 'потом медведя.']],
+    },
+    {
+      code: 'golubka',
+      cover: 'dove-2',
+      start: 'dove-ant-tugs-cuff',
+      part: 3,
+      scenes: [
+        ['dove-net-falls', 'Охотник вскрикнул, уронил сеть.'],
+        ['dove-flies-away', 'Голубка вспорхнула и улетела.'],
+      ],
+    },
+    {
+      code: 'zhelaniya',
+      start: 'wishes-summer-writes',
+      part: 5,
+      scenes: [['wishes-autumn-harvest', 'Настала осень. В саду собирали плоды']],
+    },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({
       page,
@@ -7440,7 +7463,14 @@ test.describe('новые игры', () => {
       await gameMedia(page);
       await openCollection(page);
       await slowSpeech(page, 3500);
-      await page.getByTestId('tile').click();
+      const tile = page.getByTestId('tile');
+      if ('cover' in sample) {
+        await expect(tile.locator('.preview-story img')).toHaveAttribute(
+          'src',
+          `/poems/${sample.cover}.webp`,
+        );
+      }
+      await tile.click();
       const poem = page.getByTestId('game-poem');
       await expect(poem).toHaveAttribute('data-step', 'listen');
       for (let i = 0; i < sample.part; i++) await poem.getByTestId('poem-next').click();

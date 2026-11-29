@@ -131,6 +131,7 @@ describe('стихи: озвучка и картинки', () => {
     for (const code of POEM_CODES) {
       const p = poemOf(code);
       const pics = [
+        p.cover ?? p.parts[0]!.picture,
         ...p.parts.flatMap(partScenes).map(({ picture }) => picture),
         ...p.blanks.flatMap((b) => [b.picture, ...b.wrong.map((w) => w[1])]),
         ...p.questions.flatMap((q) => [q.answer[1], ...q.wrong.map((w) => w[1])]),
