@@ -7346,6 +7346,19 @@ test.describe('новые игры', () => {
       first: ['duck-approaches', 'поплыл навстречу лебедям', 'duck-approaches'],
       second: ['duck-white-reflection', 'И что же он увидел', 'duck-white-reflection'],
     },
+    {
+      code: 'kotSapogi',
+      page: 17,
+      first: ['puss-mouse-dare', 'в маленькую мышку вы', 'puss-mouse-dare'],
+      second: ['puss-mouse', 'И стал мышкой', 'puss-mouse'],
+    },
+    {
+      code: 'dyuimovochka',
+      chapter: 1,
+      page: 3,
+      first: ['dyuim-fish-stem', 'Рыбки столпились у стебля', 'dyuim-fish-stem'],
+      second: ['dyuim-leaf-drift', 'Листок с девочкой поплыл', 'dyuim-leaf-drift'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7496,6 +7509,12 @@ test.describe('новые игры', () => {
       start: 'pushkin-2',
       part: 1,
       scenes: [['pushkin-bare-trees', 'С печальным шумом обнажалась,']],
+    },
+    {
+      code: 'zima',
+      start: 'winter-2',
+      part: 1,
+      scenes: [['winter-snow-settles', 'Падает, ложится.']],
     },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({

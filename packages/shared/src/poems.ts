@@ -647,12 +647,20 @@ export const POEMS = {
     genre: 'poem',
     fromAge: 3,
     parts: [
-      { lines: ['Белый снег пушистый', 'В воздухе кружится'], picture: 'winter-1' },
-      { lines: ['И на землю тихо', 'Падает, ложится.'], picture: 'winter-2' },
-      { lines: ['И под утро снегом', 'Поле забелело,'], picture: 'winter-3' },
+      {
+        lines: ['Белый снег пушистый', 'В воздухе кружится'],
+        picture: 'winter-1',
+        linePictures: [{ line: 1, picture: 'winter-whirling-flakes' }],
+      },
+      {
+        lines: ['И на землю тихо', 'Падает, ложится.'],
+        picture: 'winter-2',
+        linePictures: [{ line: 1, picture: 'winter-snow-settles' }],
+      },
+      { lines: ['И под утро снегом', 'Поле забелело,'], picture: 'winter-field-dawn' },
       { lines: ['Точно пеленою', 'Всё его одело.'], picture: 'winter-4' },
       { lines: ['Тёмный лес что шапкой', 'Принакрылся чудной'], picture: 'winter-5' },
-      { lines: ['И заснул под нею', 'Крепко, непробудно…'], picture: 'winter-6' },
+      { lines: ['И заснул под нею', 'Крепко, непробудно…'], picture: 'winter-forest-asleep' },
     ],
     learn: [
       ['Белый снег пушистый', 'В воздухе кружится', 'И на землю тихо', 'Падает, ложится.'],

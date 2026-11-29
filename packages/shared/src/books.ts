@@ -1765,6 +1765,18 @@ export const BOOKS = {
       'puss-lion': '🦁🐈🏠',
       'puss-mouse': '🐭🐈',
       'puss-castle': '🏰👸🤵🐈',
+      'puss-cat-speaks': '🐈💬',
+      'puss-forest-path': '🐈👢🌳',
+      'puss-pretends-sleep': '🐈💤🐇',
+      'puss-partridges': '🐈🐦👑',
+      'puss-bank-plan': '🐈🏞️',
+      'puss-calls-coach': '🐈📣🐎',
+      'puss-hidden-clothes': '👕🪨🐈',
+      'puss-runs-ahead': '🐈💨🐎',
+      'puss-king-meadow': '🌾👑',
+      'puss-roof-tiles': '🐈👢🏠',
+      'puss-mouse-dare': '🐈💬🐭',
+      'puss-greets-carriage': '🐈🏰👑',
     },
     drawn: true,
     source: {
@@ -1788,6 +1800,7 @@ export const BOOKS = {
               'А кот всё слышал и говорит спокойно: «Не горюй, хозяин!»',
             ],
             picture: 'puss-mill',
+            linePictures: [{ line: 1, picture: 'puss-cat-speaks' }],
             read: 'хозяин',
           },
           {
@@ -1802,7 +1815,7 @@ export const BOOKS = {
             text: [
               'Кот храбро надел сапоги, повесил мешок на шею и пошёл в лесок, где водилось много кроликов.',
             ],
-            picture: 'puss-boots',
+            picture: 'puss-forest-path',
             read: 'мешок',
           },
           {
@@ -1810,7 +1823,8 @@ export const BOOKS = {
               'Положил он в мешок травки, растянулся рядом и притворился, что спит.',
               'Тут молоденький кролик прыг в мешок — а кот сразу задёрнул верёвочки!',
             ],
-            picture: 'puss-rabbit',
+            picture: 'puss-pretends-sleep',
+            linePictures: [{ line: 1, picture: 'puss-rabbit' }],
             read: 'кролик',
           },
           {
@@ -1834,7 +1848,7 @@ export const BOOKS = {
               'Потом кот поймал двух куропаток и опять отнёс королю.',
               'Так два или три месяца носил он королю дичь от имени маркиза Карабаса.',
             ],
-            picture: 'puss-king',
+            picture: 'puss-partridges',
             read: 'месяца',
           },
           {
@@ -1843,6 +1857,7 @@ export const BOOKS = {
               '«Ступай купаться в реке, — сказал кот хозяину, — а об остальном не заботься».',
             ],
             picture: 'puss-river',
+            linePictures: [{ line: 1, picture: 'puss-bank-plan' }],
             read: 'реке',
           },
           {
@@ -1851,6 +1866,7 @@ export const BOOKS = {
               'А кот как закричит: «Помогите! Помогите! Маркиз Карабас тонет!»',
             ],
             picture: 'puss-river',
+            linePictures: [{ line: 1, picture: 'puss-calls-coach' }],
             read: 'карета',
           },
           {
@@ -1860,6 +1876,7 @@ export const BOOKS = {
               'А сам-то плут спрятал его под большой камень!',
             ],
             picture: 'puss-river',
+            linePictures: [{ line: 2, picture: 'puss-hidden-clothes' }],
             read: 'камень',
           },
           {
@@ -1876,6 +1893,7 @@ export const BOOKS = {
               'А кот побежал вперёд.',
             ],
             picture: 'puss-carriage',
+            linePictures: [{ line: 1, picture: 'puss-runs-ahead' }],
             read: 'вперёд',
           },
           {
@@ -1890,7 +1908,7 @@ export const BOOKS = {
               '«Чей это луг?» — спросил король. «Маркиза Карабаса!» — ответили косари.',
               'И так везде, где проезжал король: и поля, и луга — всё было маркиза Карабаса. Король только удивлялся.',
             ],
-            picture: 'puss-fields',
+            picture: 'puss-king-meadow',
             read: 'везде',
           },
           {
@@ -1907,6 +1925,7 @@ export const BOOKS = {
               'Кот так испугался, что вмиг забрался на крышу, — а в сапогах по черепице лазить совсем не просто!',
             ],
             picture: 'puss-lion',
+            linePictures: [{ line: 1, picture: 'puss-roof-tiles' }],
             read: 'крышу',
           },
           {
@@ -1914,7 +1933,8 @@ export const BOOKS = {
               'Когда Людоед снова стал человеком, кот спустился и говорит: «А вот в маленькую мышку вы, наверное, превратиться не сможете».',
               '«Не смогу?! — заревел Людоед. — А вот увидишь!» И стал мышкой.',
             ],
-            picture: 'puss-mouse',
+            picture: 'puss-mouse-dare',
+            linePictures: [{ line: 1, picture: 'puss-mouse' }],
             read: 'мышкой',
           },
           {
@@ -1928,6 +1948,7 @@ export const BOOKS = {
               '«Милости просим, ваше величество, в з+амок маркиза Карабаса!» — встретил её кот.',
             ],
             picture: 'puss-castle',
+            linePictures: [{ line: 1, picture: 'puss-greets-carriage' }],
             read: 'милости',
           },
           {
@@ -3292,6 +3313,18 @@ export const BOOKS = {
       'dyuim-palace': '🏛️🍋🐦',
       'dyuim-elf': '👑🌸👧',
       'dyuim-wings': '🧚🌸🎉',
+      'dyuim-walnut-bed': '🥜🌷😴',
+      'dyuim-petal-boat': '🌷👧💧',
+      'dyuim-toad-carries': '🐸🥜🌙',
+      'dyuim-fish-stem': '🐟🌿',
+      'dyuim-leaf-drift': '👧🍃🌊',
+      'dyuim-ribbon': '🦋🎀🍃',
+      'dyuim-mouse-meal': '🐭🌾👧',
+      'dyuim-woven-blanket': '👧🌿🐦',
+      'dyuim-heartbeat': '👧🐦💗',
+      'dyuim-petal-water': '🐦🌷💧',
+      'dyuim-feather-close': '🐦👧⛰️',
+      'dyuim-flower-crown': '👑👧🌸',
     },
     drawn: true,
     source: {
@@ -3331,7 +3364,8 @@ export const BOOKS = {
               'Скорлупка грецкого ореха была её колыбелькой, голубые фиалки — матрасиком, а лепесток розы — одеяльцем.',
               'Днём Дюймовочка плавала по тарелке с водой на лепестке тюльпана, а вместо вёсел у неё были два белых конских волоса.',
             ],
-            picture: 'dyuim-table',
+            picture: 'dyuim-walnut-bed',
+            linePictures: [{ line: 1, picture: 'dyuim-petal-boat' }],
             read: 'ореха',
           },
           {
@@ -3345,6 +3379,7 @@ export const BOOKS = {
               '«Вот и жена моему сынку!» — сказала жаба, взяла скорлупку с девочкой и выпрыгнула в сад.',
             ],
             picture: 'dyuim-toad',
+            linePictures: [{ line: 1, picture: 'dyuim-toad-carries' }],
             read: 'жаба',
           },
           {
@@ -3424,7 +3459,8 @@ export const BOOKS = {
               'Рыбки столпились у стебля, на котором держался листок, и живо перегрызли его.',
               'Листок с девочкой поплыл по течению — теперь жабе её ни за что не догнать!',
             ],
-            picture: 'dyuim-fish',
+            picture: 'dyuim-fish-stem',
+            linePictures: [{ line: 1, picture: 'dyuim-leaf-drift' }],
             read: 'листок',
           },
           {
@@ -3440,7 +3476,7 @@ export const BOOKS = {
               'Дюймовочка сняла поясок, одним концом обвязала мотылька, а другой привязала к листку — и листок поплыл ещё быстрее.',
               'Солнце так и горело золотом на воде!',
             ],
-            picture: 'dyuim-butterfly',
+            picture: 'dyuim-ribbon',
             read: 'поясок',
           },
           {
@@ -3536,7 +3572,7 @@ export const BOOKS = {
             text: [
               '«Ах ты бедняжка! — сказала полевая мышь. Она была, в сущности, добрая старушка. — Ступай сюда, погрейся да поешь со мною!»',
             ],
-            picture: 'dyuim-mouse',
+            picture: 'dyuim-mouse-meal',
             read: 'мышь',
           },
           {
@@ -3624,7 +3660,7 @@ export const BOOKS = {
               'Ночью девочке не спалось. Она сплела из сухих травинок большой ковёр, отнесла его в подземный ход и укутала ласточку.',
               'А сверху обложила её пухом, чтобы птичке было потеплее.',
             ],
-            picture: 'dyuim-swallow',
+            picture: 'dyuim-woven-blanket',
             read: 'ковёр',
           },
           {
@@ -3633,6 +3669,7 @@ export const BOOKS = {
               'И вдруг внутри что-то застучало: это забилось сердечко птички! Ласточка замёрзла, а теперь согрелась и ожила.',
             ],
             picture: 'dyuim-swallow',
+            linePictures: [{ line: 1, picture: 'dyuim-heartbeat' }],
             read: 'птички',
           },
           {
@@ -3649,6 +3686,7 @@ export const BOOKS = {
               'Всю зиму Дюймовочка ухаживала за ней и поила водой из цветочного лепестка. А крот и мышь ничего не знали.',
             ],
             picture: 'dyuim-swallow',
+            linePictures: [{ line: 1, picture: 'dyuim-petal-water' }],
             read: 'крыло',
           },
           {
@@ -3755,6 +3793,7 @@ export const BOOKS = {
               'Дюймовочка зарылась в тёплые пёрышки и только головку высунула.',
             ],
             picture: 'dyuim-flight',
+            linePictures: [{ line: 1, picture: 'dyuim-feather-close' }],
             read: 'горами',
           },
           {
@@ -3778,7 +3817,7 @@ export const BOOKS = {
               'Король никогда ещё не видел такой хорошенькой девочки. Он надел ей на голову свою корону и спросил, хочет ли она стать царицей цветов.',
               'И Дюймовочка согласилась!',
             ],
-            picture: 'dyuim-elf',
+            picture: 'dyuim-flower-crown',
             read: 'король',
           },
           {
