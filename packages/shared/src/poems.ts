@@ -1656,7 +1656,11 @@ export const POEMS = {
           'Полез медведь в теремок — не пролезть ему.',
           '«Я лучше у вас на крыше буду жить».',
         ],
-        picture: 'terem-6',
+        picture: 'terem-bear-arrive',
+        linePictures: [
+          { line: 3, picture: 'terem-bear-door' },
+          { line: 4, picture: 'terem-bear-roof' },
+        ],
       },
       {
         lines: [
@@ -1664,13 +1668,15 @@ export const POEMS = {
           'Еле успели звери выскочить.',
         ],
         picture: 'terem-7',
+        linePictures: [{ line: 1, picture: 'terem-run' }],
       },
       {
         lines: [
           'Не стали звери горевать: принесли брёвна, напилили досок',
           'и построили новый теремок — лучше прежнего!',
         ],
-        picture: 'terem-8',
+        picture: 'terem-build',
+        linePictures: [{ line: 1, picture: 'terem-finished' }],
       },
     ],
     // Наизусть — вопрос у терема и как отвечают звери.
@@ -2212,6 +2218,10 @@ export const POEMS = {
           'Расшумелись на лугу.',
         ],
         picture: 'porosha-1',
+        linePictures: [
+          { line: 1, picture: 'porosha-hoof' },
+          { line: 2, picture: 'porosha-crows' },
+        ],
       },
       {
         lines: [
@@ -2221,6 +2231,7 @@ export const POEMS = {
           'Подвязалася сосна.',
         ],
         picture: 'porosha-2',
+        linePictures: [{ line: 2, picture: 'porosha-pine-scarf' }],
       },
       {
         lines: [
@@ -2229,7 +2240,8 @@ export const POEMS = {
           'А над самою макушкой',
           'Долбит дятел на суку.',
         ],
-        picture: 'porosha-3',
+        picture: 'porosha-bent-pine',
+        linePictures: [{ line: 2, picture: 'porosha-woodpecker' }],
       },
       {
         lines: [
@@ -2239,6 +2251,7 @@ export const POEMS = {
           'Убегает лентой вдаль.',
         ],
         picture: 'porosha-4',
+        linePictures: [{ line: 2, picture: 'porosha-snow-road' }],
       },
     ],
     learn: [

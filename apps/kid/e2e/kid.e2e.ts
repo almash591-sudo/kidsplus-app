@@ -7278,6 +7278,12 @@ test.describe('новые игры', () => {
       first: ['zayka-thaw', 'Пришла весна-красна', 'hare-thaw'],
       second: ['zayka-melt', 'У лисы избушка растаяла', 'hare-melt'],
     },
+    {
+      code: 'lyagushka',
+      page: 17,
+      first: ['frog-boast', 'Тут лягушка не выдержала', 'frog-boast'],
+      second: ['frog-tumble', 'И полетела вниз', 'frog-tumble'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7351,6 +7357,21 @@ test.describe('новые игры', () => {
       start: 'fet-3',
       part: 2,
       scenes: [['fet-blue-frost', 'По ветвям развешан иней —']],
+    },
+    {
+      code: 'teremok',
+      start: 'terem-build',
+      part: 7,
+      scenes: [['terem-finished', 'и построили новый теремок']],
+    },
+    {
+      code: 'porosha',
+      start: 'porosha-1',
+      part: 0,
+      scenes: [
+        ['porosha-hoof', 'Под копытом на снегу,'],
+        ['porosha-crows', 'Только серые вороны'],
+      ],
     },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({
