@@ -765,6 +765,18 @@ export const BOOKS = {
       'zimovye-plot': '🦊🐻🐺',
       'zimovye-horns': '🐂🐏🦊🐺',
       'zimovye-chase': '🐻🦊🐺💨',
+      'zimovye-meet': '🐂🐏',
+      'zimovye-pig-joins': '🐂🐏🐖',
+      'zimovye-plan-house': '🐂🪵',
+      'zimovye-ram-coat': '🐏',
+      'zimovye-pig-earth': '🐖🍂',
+      'zimovye-finished': '🐂🏠',
+      'zimovye-ram-cold': '🐏❄️🚪',
+      'zimovye-pig-cold': '🐖❄️🚪',
+      'zimovye-birds-cold': '🪿🐓❄️',
+      'zimovye-rooster-sings': '🐓🎶',
+      'zimovye-fox-enters': '🦊🚪🐻',
+      'zimovye-bear-surprised': '🐻🐂🐏',
     },
     drawn: true,
     source: {
@@ -779,14 +791,15 @@ export const BOOKS = {
               'Шёл бык лесом, а навстречу ему баран.',
               '«Куда, баран, идёшь?» — «От зимы лета ищу». — «Пойдём со мной!»',
             ],
-            picture: 'zimovye-road',
+            picture: 'zimovye-meet',
           },
           {
             text: [
               'Пошли вместе, а навстречу им свинья: «От зимы лета ищу». — «Иди с нами!»',
               'Идут втроём, а навстречу им гусь, а потом петух — и все от зимы лета ищут.',
             ],
-            picture: 'zimovye-road',
+            picture: 'zimovye-pig-joins',
+            linePictures: [{ line: 1, picture: 'zimovye-road' }],
           },
           {
             text: [
@@ -794,13 +807,15 @@ export const BOOKS = {
               'Бык говорит: «Давайте избу строить, а то зимою замёрзнем».',
             ],
             picture: 'zimovye-road',
+            linePictures: [{ line: 1, picture: 'zimovye-plan-house' }],
           },
           {
             text: [
               'Баран говорит: «У меня шуба тёплая — я и так перезимую».',
               'Свинья говорит: «А я в землю зароюсь — и без избы перезимую».',
             ],
-            picture: 'zimovye-road',
+            picture: 'zimovye-ram-coat',
+            linePictures: [{ line: 1, picture: 'zimovye-pig-earth' }],
           },
           {
             text: [
@@ -815,6 +830,7 @@ export const BOOKS = {
               'Выстроил себе избушку и живёт в ней.',
             ],
             picture: 'zimovye-build',
+            linePictures: [{ line: 1, picture: 'zimovye-finished' }],
           },
           {
             text: [
@@ -822,20 +838,21 @@ export const BOOKS = {
               'Приходит баран к быку: «Пусти, брат, погреться!» — «Нет, у тебя шуба тёплая, ты и так перезимуешь».',
             ],
             picture: 'zimovye-knock',
+            linePictures: [{ line: 1, picture: 'zimovye-ram-cold' }],
           },
           {
             text: [
               '«А не пустишь — я разбегусь и вышибу из твоей избы бревно, тебе же холоднее будет!»',
               'Бык подумал-подумал — и пустил барана.',
             ],
-            picture: 'zimovye-knock',
+            picture: 'zimovye-ram-cold',
           },
           {
             text: [
               'Прозябла и свинья: «Пусти, брат, погреться!» — «Нет, ты в землю зароешься».',
               '«А не пустишь — я все столбы подрою, твою избу уроню!» Пришлось пустить и свинью.',
             ],
-            picture: 'zimovye-knock',
+            picture: 'zimovye-pig-cold',
           },
           {
             text: [
@@ -843,7 +860,8 @@ export const BOOKS = {
               'А петух: «А я всю землю с потолка сгребу!»',
               'Что делать быку? Пустил и гуся, и петуха.',
             ],
-            picture: 'zimovye-knock',
+            picture: 'zimovye-birds-cold',
+            linePictures: [{ line: 2, picture: 'zimovye-warm' }],
           },
           {
             text: [
@@ -851,6 +869,7 @@ export const BOOKS = {
               'Отогрелся петух в тепле и стал песенки распевать.',
             ],
             picture: 'zimovye-warm',
+            linePictures: [{ line: 1, picture: 'zimovye-rooster-sings' }],
           },
           {
             text: [
@@ -864,7 +883,8 @@ export const BOOKS = {
               'Привела их лиса к избушке. Медведь отворил дверь, а лиса — прыг в избу!',
               'А бык её рогами к стенке прижал, а баран давай бодать по бокам — лиса и пикнуть не может.',
             ],
-            picture: 'zimovye-horns',
+            picture: 'zimovye-fox-enters',
+            linePictures: [{ line: 1, picture: 'zimovye-horns' }],
           },
           {
             text: [
@@ -878,7 +898,8 @@ export const BOOKS = {
               'Медведь ждал-ждал: «Дай-ка я пойду!» Вошёл в избушку, а бык да баран и его так же встретили.',
               'Насилу медведь вырвался, а за ним лиса с волком — и все трое бежать без оглядки!',
             ],
-            picture: 'zimovye-chase',
+            picture: 'zimovye-bear-surprised',
+            linePictures: [{ line: 1, picture: 'zimovye-chase' }],
           },
           {
             text: [
@@ -1375,6 +1396,18 @@ export const BOOKS = {
       'moroz-rooster': '🐓🏡',
       'moroz-kitchen': '🍲🧓',
       'moroz-icicle': '🧊💧🐓',
+      'moroz-bucket-falls': '🪣💧',
+      'moroz-climb-down': '👧🪢',
+      'moroz-take-pie': '👧🥧',
+      'moroz-catch-apples': '👧🍏',
+      'moroz-frost-breath': '🧓❄️',
+      'moroz-snow-perina': '❄️🛏️',
+      'moroz-grass-in-spring': '🌱🌾',
+      'moroz-bread': '🌾🍞',
+      'moroz-leaves-pie': '👧🥧',
+      'moroz-leaves-apples': '👧🍏',
+      'moroz-pot-mix': '🥬🍲',
+      'moroz-slush': '🧊💧',
     },
     drawn: true,
     source: {
@@ -1406,7 +1439,7 @@ export const BOOKS = {
               'Однажды пошла Рукодельница к колодцу за водой, а верёвка — оборвись, и ведро упало в колодец!',
               'Заплакала она, а нянюшка была строгая: «Сама ведёрко утопила, сама и доставай».',
             ],
-            picture: 'moroz-well',
+            picture: 'moroz-bucket-falls',
             read: 'ведро',
           },
           {
@@ -1414,7 +1447,7 @@ export const BOOKS = {
               'Пошла Рукодельница к колодцу, ухватилась за верёвку и спустилась по ней на самое дно.',
               'Тут с ней чудо и случилось.',
             ],
-            picture: 'moroz-well',
+            picture: 'moroz-climb-down',
             read: 'дно',
           },
           {
@@ -1429,7 +1462,7 @@ export const BOOKS = {
             text: [
               'Рукодельница, не мешкая, взяла лопатку, вынула пирожок и положила его за пазуху.',
             ],
-            picture: 'moroz-oven',
+            picture: 'moroz-take-pie',
             read: 'лопатку',
           },
           {
@@ -1444,7 +1477,7 @@ export const BOOKS = {
             text: [
               'Рукодельница потрясла дерево за сучок — и золотые яблочки так и посыпались к ней в передник.',
             ],
-            picture: 'moroz-apples',
+            picture: 'moroz-catch-apples',
             read: 'яблочки',
           },
           {
@@ -1453,6 +1486,7 @@ export const BOOKS = {
               'Тряхнёт головой — от волос иней сыплется, дохнёт — валит густой пар.',
             ],
             picture: 'moroz-old',
+            linePictures: [{ line: 1, picture: 'moroz-frost-breath' }],
             read: 'иней',
           },
           {
@@ -1477,6 +1511,7 @@ export const BOOKS = {
               'А вместо перины на постели лежал снег пушистый.',
             ],
             picture: 'moroz-ice',
+            linePictures: [{ line: 1, picture: 'moroz-snow-perina' }],
             read: 'снег',
           },
           {
@@ -1500,7 +1535,8 @@ export const BOOKS = {
               '«Ещё не время: травка в силу не вошла. Придёт весна, перина растает, травка заколосится, а там и зерно созреет».',
               '«Мельник зерно смелет, будет мука, а из муки ты, Рукодельница, хлеб испечёшь».',
             ],
-            picture: 'moroz-grass',
+            picture: 'moroz-grass-in-spring',
+            linePictures: [{ line: 1, picture: 'moroz-bread' }],
             read: 'зерно',
           },
           {
@@ -1583,6 +1619,7 @@ export const BOOKS = {
               '«Вот ещё! — отвечает Ленивица. — Стану я лопатку поднимать! Захочешь — сам выскочишь».',
             ],
             picture: 'moroz-oven',
+            linePictures: [{ line: 1, picture: 'moroz-leaves-pie' }],
             read: 'печка',
           },
           {
@@ -1591,6 +1628,7 @@ export const BOOKS = {
               '«Вот ещё! Стану я ручки поднимать! Сами упадёте — тогда и подберу».',
             ],
             picture: 'moroz-apples',
+            linePictures: [{ line: 1, picture: 'moroz-leaves-apples' }],
             read: 'ручки',
           },
           {
@@ -1615,6 +1653,7 @@ export const BOOKS = {
               'Взяла она зелень, мясо, рыбу, горчицу да квас — и всё как есть, немытое, сложила в одну кастрюлю.',
             ],
             picture: 'moroz-kitchen',
+            linePictures: [{ line: 1, picture: 'moroz-pot-mix' }],
             read: 'кухню',
           },
           {
@@ -1670,7 +1709,8 @@ export const BOOKS = {
               'Не успела договорить — а слиток растаял и растёкся по полу, и бриллиант тоже начал таять.',
               'А петух вскочил на забор и закричал: «Кукареку! У Ленивицы в руках ледяная сосулька!»',
             ],
-            picture: 'moroz-icicle',
+            picture: 'moroz-slush',
+            linePictures: [{ line: 1, picture: 'moroz-icicle' }],
             read: 'петух',
           },
         ],

@@ -7321,6 +7321,18 @@ test.describe('новые игры', () => {
       first: ['filip-primer', 'Учитель стал показывать Филипку буквы', 'filip-primer'],
       second: ['filip-reads-name', 'Ну-ка, сложи своё имя', 'filip-reads-name'],
     },
+    {
+      code: 'zimovye',
+      page: 3,
+      first: ['zimovye-ram-coat', 'У меня шуба тёплая', 'zimovye-ram-coat'],
+      second: ['zimovye-pig-earth', 'А я в землю зароюсь', 'zimovye-pig-earth'],
+    },
+    {
+      code: 'morozIvanovich',
+      page: 14,
+      first: ['moroz-grass-in-spring', 'Придёт весна, перина растает', 'moroz-grass-in-spring'],
+      second: ['moroz-bread', 'из муки ты, Рукодельница, хлеб испечёшь', 'moroz-bread'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7457,6 +7469,12 @@ test.describe('новые игры', () => {
       start: 'fable-1',
       part: 0,
       scenes: [['fable-first-snow', 'Как зима катит в глаза.']],
+    },
+    {
+      code: 'izbushka',
+      start: 'hut-5',
+      part: 4,
+      scenes: [['hut-thawed-yard', 'Ан уж дом растаял,']],
     },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({

@@ -1994,6 +1994,7 @@ export const POEMS = {
       {
         lines: ['Ветхая избушка', 'Вся в снегу стоит.', 'Бабушка-старушка', 'Из окна глядит.'],
         picture: 'hut-1',
+        linePictures: [{ line: 2, picture: 'hut-grandma-window' }],
       },
       {
         lines: ['Внукам-шалунишкам', 'По колено снег.', 'Весел ребятишкам', 'Быстрых санок бег…'],
@@ -2005,7 +2006,11 @@ export const POEMS = {
       },
       {
         lines: ['В снежном доме будет', 'Резвая игра…', 'Пальчики застудят, —', 'По домам пора!'],
-        picture: 'hut-4',
+        picture: 'hut-snow-wall',
+        linePictures: [
+          { line: 2, picture: 'hut-cold-mittens' },
+          { line: 3, picture: 'hut-4' },
+        ],
       },
       {
         lines: [
@@ -2015,6 +2020,7 @@ export const POEMS = {
           'На дворе — весна!',
         ],
         picture: 'hut-5',
+        linePictures: [{ line: 2, picture: 'hut-thawed-yard' }],
       },
     ],
     learn: [
