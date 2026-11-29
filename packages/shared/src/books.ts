@@ -4344,7 +4344,6 @@ export const BOOKS = {
     cover: 'rybak-fish',
     art: {
       'rybak-hut': '🛖👴👵',
-      'rybak-sea': '🌊👴🥅',
       'rybak-fish': '🐠✨👴',
       'rybak-ask': '👴🐠🌊',
       'rybak-trough': '🛁👵',
@@ -4357,7 +4356,14 @@ export const BOOKS = {
       'rybak-guards': '💂👑👴',
       'rybak-storm': '⛈️🌊👴',
       'rybak-tail': '🐠💦',
-      'rybak-end': '🛖👵🛁',
+      'rybak-net-silt': '🥅🌊',
+      'rybak-net-grass': '🥅🌿',
+      'rybak-fish-speaks': '🐠💬👴',
+      'rybak-release': '👴🐠🌊',
+      'rybak-cracked-trough': '🪵👵',
+      'rybak-darker-waves': '🌊☁️👴',
+      'rybak-still-waiting': '👴🌊',
+      'rybak-broken-home': '🛖👴👵',
     },
     drawn: true,
     source: {
@@ -4381,7 +4387,8 @@ export const BOOKS = {
               'Раз он в море закинул невод — пришёл невод с одною тиной.',
               'Он в другой раз закинул невод — пришёл невод с травой морскою.',
             ],
-            picture: 'rybak-sea',
+            picture: 'rybak-net-silt',
+            linePictures: [{ line: 1, picture: 'rybak-net-grass' }],
             read: 'невод',
           },
           {
@@ -4396,7 +4403,7 @@ export const BOOKS = {
               'Как взмолится золотая рыбка! Голосом молвит человечьим:',
               '«Отпусти ты, старче, меня в море, дорогой за себя дам откуп: откуплюсь чем только пожелаешь».',
             ],
-            picture: 'rybak-fish',
+            picture: 'rybak-fish-speaks',
             read: 'золотая',
           },
           {
@@ -4411,7 +4418,7 @@ export const BOOKS = {
               'Отпустил он рыбку золотую и сказал ей ласковое слово:',
               '«Бог с тобою, золотая рыбка! Твоего мне откупа не надо; ступай себе в синее море, гуляй там себе на просторе».',
             ],
-            picture: 'rybak-sea',
+            picture: 'rybak-release',
             read: 'синее',
           },
           {
@@ -4426,7 +4433,7 @@ export const BOOKS = {
             text: [
               'Старика старуха забранила: «Дурачина ты, простофиля! Не умел ты взять выкупа с рыбки! Хоть бы взял ты с неё корыто, наше-то совсем раскололось».',
             ],
-            picture: 'rybak-hut',
+            picture: 'rybak-cracked-trough',
             read: 'корыто',
           },
           {
@@ -4616,7 +4623,8 @@ export const BOOKS = {
               'Старичок отправился к морю (почернело синее море).',
               'Ей с поклоном старик отвечает: «Смилуйся, государыня рыбка! Опять моя старуха бунтует: уж не хочет быть она дворянкой, хочет быть вольною царицей».',
             ],
-            picture: 'rybak-rough',
+            picture: 'rybak-darker-waves',
+            linePictures: [{ line: 1, picture: 'rybak-rough' }],
             read: 'почернело',
           },
           {
@@ -4684,7 +4692,8 @@ export const BOOKS = {
               'Долго у моря ждал он ответа, не дождался, к старухе воротился.',
               'Глядь: опять перед ним землянка; на пороге сидит его старуха, а пред нею разбитое корыто.',
             ],
-            picture: 'rybak-end',
+            picture: 'rybak-still-waiting',
+            linePictures: [{ line: 1, picture: 'rybak-broken-home' }],
             read: 'разбитое',
           },
         ],

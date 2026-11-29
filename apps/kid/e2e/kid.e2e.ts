@@ -7088,8 +7088,27 @@ test.describe('новые игры', () => {
 
   // Самые длинные части: семь строк басни (этап 45) и длинная проза сказки Толстого (этап 46).
   for (const c of [
-    { poem: 'strekoza', picture: 'fable', part: 5, text: 'голову вскружило', shot: 'poem-long' },
-    { poem: 'medvedi', picture: 'bears', part: 6, text: 'как раз впору', shot: 'poem-long-prose' },
+    {
+      poem: 'strekoza',
+      pictures: ['fable-2', 'fable-3', 'fable-4', 'fable-5'],
+      text: 'голову вскружило',
+      shot: 'poem-long',
+    },
+    {
+      poem: 'medvedi',
+      pictures: [
+        'bears-2',
+        'bears-3',
+        'bears-bowls-sizes',
+        'bears-small-chair',
+        'bears-bedroom',
+        'bears-return',
+        'bears-cub-bowl',
+        'bears-9',
+      ],
+      text: 'Кто ложился в мою постель?',
+      shot: 'poem-long-prose',
+    },
   ] as const)
     test(`длинная часть «${c.poem}» (этапы 45–46): сцена и подпись на экране, не под «Дальше»`, async ({
       page,
@@ -7111,9 +7130,9 @@ test.describe('новые игры', () => {
       await slowSpeech(page, 8000);
       await page.getByTestId('tile').first().click();
       const g = page.getByTestId('game-poem');
-      for (let i = 2; i <= c.part; i++) {
+      for (const picture of c.pictures) {
         await g.getByTestId('poem-next').click();
-        await expect(g.locator('.poem-pic')).toHaveAttribute('data-picture', `${c.picture}-${i}`);
+        await expect(g.locator('.poem-pic')).toHaveAttribute('data-picture', picture);
       }
       await expect(g.getByTestId('poem-text')).toContainText(c.text);
       await page.waitForTimeout(600);
@@ -7284,6 +7303,12 @@ test.describe('новые игры', () => {
       first: ['frog-boast', 'Тут лягушка не выдержала', 'frog-boast'],
       second: ['frog-tumble', 'И полетела вниз', 'frog-tumble'],
     },
+    {
+      code: 'rybakIRybka',
+      page: 1,
+      first: ['rybak-net-silt', 'пришёл невод с одною тиной', 'rybak-net-silt'],
+      second: ['rybak-net-grass', 'пришёл невод с травой морскою', 'rybak-net-grass'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7371,6 +7396,25 @@ test.describe('новые игры', () => {
       scenes: [
         ['porosha-hoof', 'Под копытом на снегу,'],
         ['porosha-crows', 'Только серые вороны'],
+      ],
+    },
+    {
+      code: 'medvedi',
+      start: 'bears-bedroom',
+      part: 5,
+      scenes: [
+        ['bears-big-bed', 'ей было слишком просторно'],
+        ['bears-middle-bed', 'было слишком высоко'],
+        ['bears-6', 'кроватка пришлась ей как раз впору'],
+      ],
+    },
+    {
+      code: 'vorona',
+      start: 'crow-6',
+      part: 6,
+      scenes: [
+        ['crow-open-beak', 'Ворона каркнула во всё воронье горло'],
+        ['crow-fox-departs', 'Сыр выпал'],
       ],
     },
   ] as const) {

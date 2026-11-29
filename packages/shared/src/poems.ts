@@ -1794,22 +1794,30 @@ export const POEMS = {
           'большую, поменьше и маленькую синенькую чашечку.',
           'Похлебала она из каждой, и Мишуткина похлёбка ей показалась лучше всех.',
         ],
-        picture: 'bears-4',
+        picture: 'bears-bowls-sizes',
+        linePictures: [{ line: 2, picture: 'bears-4' }],
       },
       {
         lines: [
           'У стола стояли три стула. Девочка села на маленький стульчик и засмеялась — так было хорошо.',
           'Стала она качаться на стуле — стульчик проломился, и она упала на пол.',
         ],
-        picture: 'bears-5',
+        picture: 'bears-small-chair',
+        linePictures: [{ line: 1, picture: 'bears-5' }],
       },
       {
         lines: [
           'В другой горнице стояли три кровати.',
-          'Девочка легла в большую — ей было слишком просторно; легла в среднюю — было слишком высоко;',
+          'Девочка легла в большую — ей было слишком просторно;',
+          'легла в среднюю — было слишком высоко;',
           'легла в маленькую — кроватка пришлась ей как раз впору, и она заснула.',
         ],
-        picture: 'bears-6',
+        picture: 'bears-bedroom',
+        linePictures: [
+          { line: 1, picture: 'bears-big-bed' },
+          { line: 2, picture: 'bears-middle-bed' },
+          { line: 3, picture: 'bears-6' },
+        ],
       },
       {
         lines: [
@@ -1817,7 +1825,8 @@ export const POEMS = {
           'Большой медведь взял свою чашку, взглянул и заревел страшным голосом:',
           '«Кто хлебал в моей чашке?»',
         ],
-        picture: 'bears-7',
+        picture: 'bears-return',
+        linePictures: [{ line: 1, picture: 'bears-7' }],
       },
       {
         lines: [
@@ -1825,7 +1834,8 @@ export const POEMS = {
           '«Кто хлебал в моей чашке и всё выхлебал?»',
           'Увидал свой стульчик и пропищал: «Кто сидел на моём стуле и сломал его?»',
         ],
-        picture: 'bears-8',
+        picture: 'bears-cub-bowl',
+        linePictures: [{ line: 2, picture: 'bears-cub-chair' }],
       },
       {
         lines: [
@@ -1841,6 +1851,7 @@ export const POEMS = {
           'И медведи не догнали её.',
         ],
         picture: 'bears-10',
+        linePictures: [{ line: 1, picture: 'bears-girl-leaves' }],
       },
     ],
     // Сказка длинная: наизусть не учим — слушаем, договариваем и отвечаем.
@@ -2393,7 +2404,7 @@ export const POEMS = {
           'Позавтракать было совсем уж собралась,',
           'Да позадумалась, а сыр во рту держала.',
         ],
-        picture: 'crow-2',
+        picture: 'crow-alone-cheese',
       },
       {
         lines: [
@@ -2402,6 +2413,7 @@ export const POEMS = {
           'Лисица видит сыр, — Лисицу сыр пленил.',
         ],
         picture: 'crow-3',
+        linePictures: [{ line: 1, picture: 'crow-fox-notices' }],
       },
       {
         lines: [
@@ -2437,7 +2449,11 @@ export const POEMS = {
           'Ворона каркнула во всё воронье горло:',
           'Сыр выпал — с ним была плутовка такова.',
         ],
-        picture: 'crow-7',
+        picture: 'crow-6',
+        linePictures: [
+          { line: 3, picture: 'crow-open-beak' },
+          { line: 4, picture: 'crow-fox-departs' },
+        ],
       },
     ],
     // Наизусть — начало рассказа и похвалы Лисицы, остальное слушаем.
