@@ -7216,10 +7216,14 @@ test.describe('новые игры', () => {
     await page.goto('/');
     await page.getByTestId('room-chest').click();
     await page.locator('[data-category=books]').click();
+    // Обложка закрывается после озвучки. Оставляем время проверить её подпись.
+    await slowSpeech(page, 4000);
     await page.getByTestId('tile').first().click();
     const g = page.getByTestId('game-book');
     await expect(g.getByTestId('book-cover')).toContainText('Кот, петух и лиса');
     expect(await contrast('book-cover')).toBeGreaterThan(7);
+    await slowSpeech(page, 50);
+    await g.getByTestId('book-next').click();
     await expect(g).toHaveAttribute('data-step', 'page', { timeout: 10_000 });
     expect(await contrast('book-text')).toBeGreaterThan(7);
     await shot(page, 'book-dark');
