@@ -7359,6 +7359,18 @@ test.describe('новые игры', () => {
       first: ['dyuim-fish-stem', 'Рыбки столпились у стебля', 'dyuim-fish-stem'],
       second: ['dyuim-leaf-drift', 'Листок с девочкой поплыл', 'dyuim-leaf-drift'],
     },
+    {
+      code: 'kotPetuh',
+      page: 5,
+      first: ['kot-delivers-lunch', 'кот понёс ему поесть', 'kot-delivers-lunch'],
+      second: ['kot-peas-toss', 'бросила в окошко горошку', 'kot-peas-toss'],
+    },
+    {
+      code: 'hrabryZayac',
+      page: 17,
+      first: ['zayac-peek', 'наш бесстрашный Заяц', 'zayac-peek'],
+      second: ['zayac-found-in-hollow', 'лежит в ямке под кустиком', 'zayac-found-in-hollow'],
+    },
   ] as const) {
     test(`слайдшоу книжки «${sample.code}» меняет план вместе с фразой и при её повторе`, async ({
       page,
@@ -7516,6 +7528,16 @@ test.describe('новые игры', () => {
       part: 1,
       scenes: [['winter-snow-settles', 'Падает, ложится.']],
     },
+    {
+      code: 'soroka',
+      start: 'magpie-portion-one',
+      part: 1,
+      scenes: [
+        ['magpie-portion-two', 'Этому дала,'],
+        ['magpie-portion-three', 'Этому дала,'],
+        ['magpie-portion-four', 'Этому дала,'],
+      ],
+    },
   ] as const) {
     test(`слайдшоу «${sample.code}» показывает новый кадр на нужной фразе`, async ({
       page,
@@ -7564,6 +7586,13 @@ test.describe('новые игры', () => {
           .poll(async () => (await spoken(page)).some((speech) => speech.text.includes(line)))
           .toBe(true);
         await shot(page, `story-${picture}`);
+      }
+      if (sample.code === 'soroka') {
+        await expect
+          .poll(
+            async () => (await spoken(page)).filter(({ text }) => text === 'Этому дала,').length,
+          )
+          .toBe(4);
       }
     });
   }

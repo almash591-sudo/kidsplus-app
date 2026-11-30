@@ -427,10 +427,22 @@ export const POEMS = {
     genre: 'nursery',
     fromAge: 2,
     parts: [
-      { lines: ['Сорока-белобока', 'Кашку варила,', 'Деток кормила.'], picture: 'magpie-1' },
+      {
+        lines: ['Сорока-белобока', 'Кашку варила,', 'Деток кормила.'],
+        picture: 'magpie-1',
+        linePictures: [
+          { line: 1, picture: 'magpie-porridge' },
+          { line: 2, picture: 'magpie-first-spoon' },
+        ],
+      },
       {
         lines: ['Этому дала,', 'Этому дала,', 'Этому дала,', 'Этому дала,'],
-        picture: 'magpie-2',
+        picture: 'magpie-portion-one',
+        linePictures: [
+          { line: 1, picture: 'magpie-portion-two' },
+          { line: 2, picture: 'magpie-portion-three' },
+          { line: 3, picture: 'magpie-portion-four' },
+        ],
       },
       {
         lines: [
@@ -441,6 +453,12 @@ export const POEMS = {
           'Тебе нет ничего!',
         ],
         picture: 'magpie-3',
+        linePictures: [
+          { line: 1, picture: 'magpie-empty-bucket' },
+          { line: 2, picture: 'magpie-wood-stack' },
+          { line: 3, picture: 'magpie-pot-watch' },
+          { line: 4, picture: 'magpie-3' },
+        ],
       },
     ],
     learn: [

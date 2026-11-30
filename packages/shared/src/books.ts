@@ -71,6 +71,18 @@ export const BOOKS = {
       'kot-rescue': '🐈🐓',
       'kot-gusli': '🐈🎶🦊',
       'kot-happy': '🐈🐓🏠',
+      'kot-delivers-lunch': '🐈🧺🌲',
+      'kot-window-curious': '🐓🪟🦊',
+      'kot-hears': '🐈👂🌿',
+      'kot-warning': '🐈🐓🏠',
+      'kot-peas-toss': '🦊🟢🪟',
+      'kot-peas-sill': '🐓🟢🪟',
+      'kot-high-ridge': '🦊🐓⛰️',
+      'kot-fox-hides': '🦊🏠',
+      'kot-fox-door': '🦊🐓🏠',
+      'kot-empty-perch': '🐈🪟',
+      'kot-fox-runs': '🐈🦊🌲',
+      'kot-return-path': '🐈🐓🏠',
     },
     drawn: true,
     source: {
@@ -86,6 +98,7 @@ export const BOOKS = {
               'Старик ушёл в лес на работу, кот понёс ему поесть, а петушка оставили стеречь дом.',
             ],
             picture: 'kot-home',
+            linePictures: [{ line: 1, picture: 'kot-delivers-lunch' }],
           },
           {
             text: [
@@ -99,7 +112,8 @@ export const BOOKS = {
               'Петушок высунул головку и посмотрел: кто тут поёт?',
               'А лиса схватила петушка и понесла.',
             ],
-            picture: 'kot-window',
+            picture: 'kot-window-curious',
+            linePictures: [{ line: 1, picture: 'kot-carry' }],
           },
           {
             text: [
@@ -113,21 +127,24 @@ export const BOOKS = {
               'Кот в поле услыхал, бросился в погоню, отбил петушка и принёс домой.',
               '«Смотри, Петя-петушок, не выглядывай в окошко, не верь лисе!» — говорит ему кот.',
             ],
-            picture: 'kot-rescue',
+            picture: 'kot-hears',
+            linePictures: [{ line: 1, picture: 'kot-warning' }],
           },
           {
             text: [
               'Опять старик ушёл в лес на работу, а кот понёс ему поесть.',
               'А лиса тут как тут: запела песенку и бросила в окошко горошку.',
             ],
-            picture: 'kot-window',
+            picture: 'kot-delivers-lunch',
+            linePictures: [{ line: 1, picture: 'kot-peas-toss' }],
           },
           {
             text: [
               'Петушок горошек съел и говорит: «Нет, лиса, не обманешь меня!»',
               '«Полно, Петя-петушок! Я тебя в гости зову, своё добро показать», — говорит лиса.',
             ],
-            picture: 'kot-home',
+            picture: 'kot-peas-sill',
+            linePictures: [{ line: 1, picture: 'kot-window' }],
           },
           {
             text: [
@@ -135,12 +152,13 @@ export const BOOKS = {
               'Петушок только выглянул — а лиса его цап и понесла!',
             ],
             picture: 'kot-window',
+            linePictures: [{ line: 1, picture: 'kot-carry' }],
           },
           {
             text: [
               '«Несёт меня лиса за тёмные леса, за дремучие боры, по высоким горам! Кот Котонаевич, выручи меня!»',
             ],
-            picture: 'kot-carry',
+            picture: 'kot-high-ridge',
           },
           {
             text: [
@@ -154,7 +172,8 @@ export const BOOKS = {
               'Наутро кот ушёл далеко-далеко, а лиса опять пришла под окошко.',
               'Три раза пропела песенку, а петушок всё молчит.',
             ],
-            picture: 'kot-home',
+            picture: 'kot-delivers-lunch',
+            linePictures: [{ line: 1, picture: 'kot-window' }],
           },
           {
             text: [
@@ -162,20 +181,22 @@ export const BOOKS = {
               'А сама к стенке притаилась.',
             ],
             picture: 'kot-window',
+            linePictures: [{ line: 1, picture: 'kot-fox-hides' }],
           },
           {
             text: [
               'Петушок высунул головку — а лиса его цап и унесла к себе домой.',
               'Кричал петушок, кричал, а кот далеко, не слышит.',
             ],
-            picture: 'kot-carry',
+            picture: 'kot-fox-door',
           },
           {
             text: [
               'Вернулся кот домой — нет петушка!',
               'Взял кот гусельки и пошёл к лисе выручать друга.',
             ],
-            picture: 'kot-gusli',
+            picture: 'kot-empty-perch',
+            linePictures: [{ line: 1, picture: 'kot-gusli' }],
           },
           {
             text: [
@@ -189,7 +210,8 @@ export const BOOKS = {
               'А кот как прыгнет, как зашипит! Лиса испугалась и убежала в лес.',
               'Кот забрал петушка, и пошли они домой.',
             ],
-            picture: 'kot-gusli',
+            picture: 'kot-fox-runs',
+            linePictures: [{ line: 1, picture: 'kot-return-path' }],
           },
           {
             text: [
@@ -244,6 +266,19 @@ export const BOOKS = {
       'zayac-stump': '🐰🪵🐺',
       'zayac-jump': '🐰🤸🐺',
       'zayac-found': '🐇🐰🐇🎉',
+      'zayac-snow-startle': '🐰🐦❄️',
+      'zayac-stands-tall': '🐇☀️',
+      'zayac-gather': '🐇🐇🌳',
+      'zayac-giggle': '🐰🤭🐰',
+      'zayac-somersault': '🐇🤸🌿',
+      'zayac-wolf-sniffs': '🐺👃🌲',
+      'zayac-spots-wolf': '🐰😮🐺',
+      'zayac-soft-bounce': '🐰🐺⬆️',
+      'zayac-runs': '🐇💨🌿',
+      'zayac-under-bush': '🐰🍃',
+      'zayac-wolf-runs': '🐺💨🌳',
+      'zayac-peek': '🐇🪵🌿',
+      'zayac-found-in-hollow': '🐇🐰🌿',
     },
     drawn: true,
     source: {
@@ -260,6 +295,7 @@ export const BOOKS = {
               'Треснет где-нибудь сучок, вспорхнёт птица, упадёт с дерева ком снега — у зайчика душа в пятки.',
             ],
             picture: 'zayac-scared',
+            linePictures: [{ line: 1, picture: 'zayac-snow-startle' }],
           },
           {
             text: [
@@ -267,6 +303,7 @@ export const BOOKS = {
               'А потом вырос он большой, и вдруг надоело ему бояться.',
             ],
             picture: 'zayac-scared',
+            linePictures: [{ line: 1, picture: 'zayac-stands-tall' }],
           },
           {
             text: [
@@ -279,7 +316,7 @@ export const BOOKS = {
               'Собрались старые зайцы, сбежались маленькие зайчата, приплелись старые зайчихи — все слушают, как хвастается Заяц.',
               'Слушают и своим собственным ушам не верят. Не бывало ещё, чтобы заяц не боялся никого.',
             ],
-            picture: 'zayac-brag',
+            picture: 'zayac-gather',
           },
           {
             text: [
@@ -294,6 +331,7 @@ export const BOOKS = {
               'Хихикнули молодые зайчата, прикрыв мордочки передними лапками, засмеялись добрые старушки зайчихи, улыбнулись даже старые зайцы.',
             ],
             picture: 'zayac-brag',
+            linePictures: [{ line: 1, picture: 'zayac-giggle' }],
           },
           {
             text: [
@@ -301,6 +339,7 @@ export const BOOKS = {
               'Начали кувыркаться, прыгать, скакать, перегонять друг друга, точно все с ума сошли.',
             ],
             picture: 'zayac-brag',
+            linePictures: [{ line: 1, picture: 'zayac-somersault' }],
           },
           {
             text: [
@@ -322,6 +361,7 @@ export const BOOKS = {
               'Сейчас он остановился, понюхал воздух и начал подкрадываться.',
             ],
             picture: 'zayac-wolf',
+            linePictures: [{ line: 1, picture: 'zayac-wolf-sniffs' }],
           },
           {
             text: [
@@ -329,6 +369,7 @@ export const BOOKS = {
               'А зайцы ничего не видят и веселятся пуще прежнего.',
             ],
             picture: 'zayac-wolf',
+            linePictures: [{ line: 1, picture: 'zayac-somersault' }],
           },
           {
             text: [
@@ -342,7 +383,7 @@ export const BOOKS = {
               'Тут язык у хвастуна точно примёрз. Заяц увидел глядевшего на него волка.',
               'Другие не видели, а он видел и не смел дохнуть.',
             ],
-            picture: 'zayac-stump',
+            picture: 'zayac-spots-wolf',
           },
           {
             text: [
@@ -350,35 +391,41 @@ export const BOOKS = {
               'Заяц-хвастун подпрыгнул кверху, точно мячик, и со страха упал прямо на широкий волчий лоб.',
               'Кубарем прокатился по волчьей спине, перевернулся ещё раз в воздухе и задал такого стрекача, что, кажется, готов был выскочить из собственной кожи.',
             ],
-            picture: 'zayac-jump',
+            picture: 'zayac-spots-wolf',
+            linePictures: [
+              { line: 1, picture: 'zayac-soft-bounce' },
+              { line: 2, picture: 'zayac-jump' },
+            ],
           },
           {
             text: [
               'Долго бежал зайчик, пока совсем не выбился из сил. Ему всё казалось, что волк гонится по пятам.',
               'Наконец закрыл бедняга глаза и без сил свалился под куст.',
             ],
-            picture: 'zayac-jump',
+            picture: 'zayac-runs',
+            linePictures: [{ line: 1, picture: 'zayac-under-bush' }],
           },
           {
             text: [
               'А Волк в это время бежал в другую сторону. Когда Заяц упал на него, ему показалось, что кто-то в него выстрелил.',
               'Мало ли в лесу других зайцев можно найти, а это был какой-то бешеный…',
             ],
-            picture: 'zayac-jump',
+            picture: 'zayac-wolf-runs',
           },
           {
             text: [
               'Долго не могли прийти в себя остальные зайцы. Кто удрал в кусты, кто спрятался за пенёк, кто завалился в ямку.',
               'Наконец надоело всем прятаться, и начали понемногу выглядывать, кто похрабрее.',
             ],
-            picture: 'zayac-found',
+            picture: 'zayac-peek',
           },
           {
             text: [
               '— А ловко напугал волка наш заяц! — решили все. — Да где же он, наш бесстрашный Заяц?',
               'Ходили, ходили, нет нигде храброго Зайца. Наконец нашли: лежит в ямке под кустиком и еле жив от страха.',
             ],
-            picture: 'zayac-found',
+            picture: 'zayac-peek',
+            linePictures: [{ line: 1, picture: 'zayac-found-in-hollow' }],
           },
           {
             text: [
