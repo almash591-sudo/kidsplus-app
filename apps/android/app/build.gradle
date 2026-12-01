@@ -1,0 +1,102 @@
+plugins {
+    id 'com.android.application' version '8.13.0'
+}
+
+def webApps = [
+    kid: [
+        name: 'KidsPlus — детям',
+        host: 'kid-web-production.up.railway.app',
+    ],
+    parent: [
+        name: 'KidsPlus — родителям',
+        host: 'parent-web-production-d797.up.railway.app',
+    ],
+]
+
+def signingProperties = [
+    'KIDSPLUS_STORE_FILE',
+    'KIDSPLUS_STORE_PASSWORD',
+    'KIDSPLUS_KEY_ALIAS',
+    'KIDSPLUS_KEY_PASSWORD',
+]
+def canSign = signingProperties.every { providers.gradleProperty(it).present }
+
+android {
+    namespace = 'app.kidsplus.android'
+    compileSdk = 36
+
+    defaultConfig {
+        minSdk = 26
+        targetSdk = 36
+        versionCode = providers.gradleProperty('kidsplusVersionCode').getOrElse('1') as int
+        versionName = '1.0'
+    }
+
+    signingConfigs {
+        if (canSign) {
+            release {
+                storeFile = file(providers.gradleProperty('KIDSPLUS_STORE_FILE').get())
+                storePassword = providers.gradleProperty('KIDSPLUS_STORE_PASSWORD').get()
+                keyAlias = providers.gradleProperty('KIDSPLUS_KEY_ALIAS').get()
+                keyPassword = providers.gradleProperty('KIDSPLUS_KEY_PASSWORD').get()
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            if (canSign) {
+                signingConfig = signingConfigs.release
+            }
+        }
+    }
+
+    flavorDimensions += 'audience'
+    productFlavors {
+        webApps.each { role, webApp ->
+            create(role) {
+                dimension = 'audience'
+                applicationId = "app.kidsplus.${role}"
+                manifestPlaceholders = [webHost: webApp.host]
+                resValue 'string', 'app_name', webApp.name
+                resValue 'string', 'launch_url', "https://${webApp.host}/"
+
+                def statements = groovy.json.JsonOutput.toJson([[
+                    relation: ['delegate_permission/common.handle_all_urls'],
+                    target: [namespace: 'web', site: "https://${webApp.host}"],
+                ]])
+                resValue 'string', 'asset_statements', statements.replace('"', '\\"')
+            }
+        }
+    }
+}
+
+abstract class CopyLauncherIcon extends DefaultTask {
+    @InputFile
+    @PathSensitive(PathSensitivity.NONE)
+    abstract RegularFileProperty getImage()
+
+    @OutputDirectory
+    abstract DirectoryProperty getResourceDirectory()
+
+    @TaskAction
+    void generate() {
+        def icon = resourceDirectory.file('drawable-nodpi/ic_launcher.png').get().asFile.toPath()
+        java.nio.file.Files.createDirectories(icon.parent)
+        java.nio.file.Files.copy(image.get().asFile.toPath(), icon, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+    }
+}
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        def role = variant.flavorName
+        def copyIcon = tasks.register("copy${variant.name.capitalize()}LauncherIcon", CopyLauncherIcon) {
+            image.set(rootProject.file("../${role}/public/icon-192.png"))
+        }
+        variant.sources.res.addGeneratedSourceDirectory(copyIcon) { it.resourceDirectory }
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}
