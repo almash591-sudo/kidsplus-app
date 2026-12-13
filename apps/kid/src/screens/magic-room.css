@@ -348,17 +348,35 @@
 }
 .room-language-expedition-art {
   display: flex;
+  flex: 0 0 104px;
   align-items: center;
   justify-content: center;
-  height: 82px;
+  width: 104px;
+  height: 76px;
 }
 .room-language-expedition-art img {
-  width: 64px;
-  height: 76px;
+  width: 58px;
+  height: 74px;
   object-fit: contain;
 }
 .room-language-expedition-art img + img {
-  margin-left: -13px;
+  margin-left: -12px;
+}
+.room-choice.room-language-expedition {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 104px;
+  flex-direction: row;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #ebe0f2;
+  font-size: clamp(15px, 4vw, 18px);
+  text-align: left;
+}
+.room-language-expedition > span:last-child {
+  flex: 0 1 auto;
+  max-width: 230px;
 }
 .room-choice .room-earned-star {
   position: absolute;
