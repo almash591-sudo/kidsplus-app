@@ -90,6 +90,7 @@ export function MagicRoomScreen({
   categories,
   onSubject,
   onCategory,
+  onLanguageExpedition,
   onCamera,
   onCalls,
   onAlbum,
@@ -99,6 +100,7 @@ export function MagicRoomScreen({
   categories: KidCategory[];
   onSubject: (subject: Subject) => void;
   onCategory: (category: KidCategory) => void;
+  onLanguageExpedition?: (() => void) | undefined;
   onCamera?: (() => void) | undefined;
   onCalls?: (() => void) | undefined;
   onAlbum: () => void;
@@ -120,6 +122,7 @@ export function MagicRoomScreen({
   const next = subjects.find((subject) => !subject.done)?.subject ?? null;
   const time = chosenTime ?? automaticTime;
   const freeCategories = today?.mode !== 'plan' || today.free.open ? categories : [];
+  const freePlayAllowed = today?.mode !== 'plan' || Boolean(today?.free.open);
   const greeting = useRef(next || freeCategories.length ? ROOM_PHRASES.welcome : ROOM_PHRASES.done);
 
   useEffect(() => {
@@ -478,6 +481,24 @@ export function MagicRoomScreen({
                 ))}
               </div>
             </>
+          )}
+          {freePlayAllowed && onLanguageExpedition && (
+            <button
+              type="button"
+              className="room-choice room-language-expedition"
+              data-testid="language-expedition-entry"
+              onClick={() => {
+                setSheet(null);
+                setChestOpen(false);
+                onLanguageExpedition();
+              }}
+            >
+              <span className="room-language-expedition-art" aria-hidden="true">
+                <img src={asset('book-english')} alt="" draggable={false} />
+                <img src={asset('book-chinese')} alt="" draggable={false} />
+              </span>
+              <span>Языковое приключение</span>
+            </button>
           )}
           {!subjects.length && !freeCategories.length && <p>{ROOM_PHRASES.done}</p>}
         </RoomSheet>

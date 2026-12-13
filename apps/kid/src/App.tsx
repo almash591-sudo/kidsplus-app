@@ -1,7 +1,7 @@
 import type { KidCategory, KidItem, KidPlaylist } from '@kidsplus/shared/api';
 import type { Activity, KidToday, Subject } from '@kidsplus/shared/schedule';
 import { startAutoUpdate } from '@kidsplus/shared/app-update';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { kidApi, NotPairedError, sendEvent } from './api';
 import { setErrorScreen } from './errors';
 import { playSequence, speechLanguages } from './audio';
@@ -68,6 +68,12 @@ import { inAndroidWebView, setVolume } from './kiosk';
 import { owlBus } from './owl/bus';
 import { DayOverScreen, ParentCorner, ParentMenu, PausedScreen } from './screens/TodayScreen';
 
+const LanguageExpeditionScreen = lazy(() =>
+  import('./screens/LanguageExpeditionScreen').then((module) => ({
+    default: module.LanguageExpeditionScreen,
+  })),
+);
+
 /** Где ребёнок в списке раздела: пункт и этап (видео → его квиз). */
 /** seq — номер шага по порядку: урок идёт по кругу, и тот же пункт должен начаться заново. */
 /** late — ушёл с видео после половины: вопросы всё равно, совёнок объясняет (этап 50). */
@@ -93,6 +99,7 @@ type State =
   | { screen: 'loading' }
   | { screen: 'unpaired'; initialCode: string | null }
   | { screen: 'today'; playlist: KidPlaylist }
+  | { screen: 'language-expedition'; playlist: KidPlaylist }
   | { screen: 'home'; playlist: KidPlaylist; category: KidCategory }
   | {
       screen: 'run';
@@ -137,6 +144,7 @@ const plan = (t: KidToday | null) => t?.mode === 'plan';
 function activityOf(s: State, today: KidToday | null): Activity {
   if (!plan(today)) return null;
   if (s.screen === 'run') return s.lesson ?? 'free';
+  if (s.screen === 'language-expedition') return 'free';
   if (s.screen === 'home') return 'free';
   return null;
 }
@@ -276,6 +284,7 @@ export function App() {
       const due = playlist.baby ? null : quizDue.get();
       setState((s) => {
         if (s.screen === 'run') return s;
+        if (s.screen === 'language-expedition') return { ...s, playlist };
         // Вопросы после видео не пройдены (приложение закрывали) — сначала они (этап 50).
         if (due)
           return {
@@ -298,7 +307,10 @@ export function App() {
       if (err instanceof NotPairedError) setState({ screen: 'unpaired', initialCode: null });
       else
         setState((s) =>
-          s.screen === 'home' || s.screen === 'run' || s.screen === 'today'
+          s.screen === 'home' ||
+          s.screen === 'run' ||
+          s.screen === 'today' ||
+          s.screen === 'language-expedition'
             ? s
             : { screen: 'offline' },
         );
@@ -664,11 +676,17 @@ export function App() {
   );
   // Перерыв для глаз (этап 50): «у экрана» — меню, занятия, камера, альбом, дела. Не считаются
   // звонок, радионяня, ночь, «выключить экран», пауза и конец дня, аудиотека, малыш и просмотр.
-  const shown = state.screen === 'today' || state.screen === 'home' || state.screen === 'run';
+  const shown =
+    state.screen === 'today' ||
+    state.screen === 'home' ||
+    state.screen === 'run' ||
+    state.screen === 'language-expedition';
   const dayOff = Boolean(
     isPlan &&
     today &&
-    (today.paused || today.closed === 'ended' || (today.closed && state.screen !== 'run')),
+    (today.paused ||
+      (today.closed === 'ended' && state.screen !== 'language-expedition') ||
+      (today.closed && state.screen !== 'run' && state.screen !== 'language-expedition')),
   );
   const watching = Boolean(
     paired &&
@@ -798,7 +816,10 @@ export function App() {
           {corner}
         </>
       );
-    if (today.closed === 'ended' || (today.closed && state.screen !== 'run'))
+    if (
+      (today.closed === 'ended' && state.screen !== 'language-expedition') ||
+      (today.closed && state.screen !== 'run' && state.screen !== 'language-expedition')
+    )
       return (
         <>
           <DayOverScreen />
@@ -850,6 +871,11 @@ export function App() {
                 setState({ screen: 'home', playlist: state.playlist, category });
               }
             }}
+            onLanguageExpedition={() => {
+              if (!isPlan || today?.free.open) {
+                setState({ screen: 'language-expedition', playlist: state.playlist });
+              }
+            }}
             onCamera={cameraAllowed ? () => setCamera('camera') : undefined}
             onCalls={paired ? () => setCamera('calls') : undefined}
             onAlbum={() => setCamera('album')}
@@ -864,6 +890,19 @@ export function App() {
           />
           <ParentCorner onUnlock={() => setParentMenu(true)} />
           <BatteryBadge battery={battery} />
+        </>
+      );
+    case 'language-expedition':
+      return (
+        <>
+          <Suspense
+            fallback={<div className="screen center" data-testid="language-expedition-loading" />}
+          >
+            <LanguageExpeditionScreen
+              onExit={() => setState({ screen: 'today', playlist: state.playlist })}
+            />
+          </Suspense>
+          {corner}
         </>
       );
     case 'home': {

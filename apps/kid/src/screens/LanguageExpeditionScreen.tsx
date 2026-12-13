@@ -1,0 +1,514 @@
+import type { Speech } from '@kidsplus/shared/api';
+import { useEffect, useMemo, useState } from 'react';
+import { playSequence, stopAudio } from '../audio';
+import { fx } from '../fx';
+import { Icon } from '../ui/icons';
+import {
+  LANGUAGE_PHRASES,
+  LANGUAGE_TOPICS,
+  LANGUAGE_WORDS,
+  type LanguagePhrase,
+  type LanguageTopic,
+  type LanguageWord,
+} from './languageExpeditionData';
+import './language-expedition.css';
+
+type AdventureLanguage = 'en' | 'zh';
+type Phase = 'language' | 'topic' | 'playing' | 'finished';
+type Choice = { id: string; emoji: string };
+type WordRound = { kind: 'word'; key: string; target: LanguageWord; choices: Choice[] };
+type PhraseRound = { kind: 'phrase'; key: string; target: LanguagePhrase; choices: Choice[] };
+type Round = WordRound | PhraseRound;
+
+interface CardStat {
+  seen: number;
+  correct: number;
+  wrong: number;
+  last: number;
+}
+
+interface AdventureProgress {
+  levels: Record<AdventureLanguage, number>;
+  cards: Record<string, CardStat>;
+  recent: string[];
+  stars: number;
+}
+
+const STORAGE_KEY = 'kidsplus-language-expedition-v1';
+const DEFAULT_PROGRESS: AdventureProgress = {
+  levels: { en: 1, zh: 1 },
+  cards: {},
+  recent: [],
+  stars: 0,
+};
+const SESSION_SIZE = 8;
+const languageSpeech = (text: string, lang: AdventureLanguage): Speech => ({
+  text,
+  lang,
+  audioUrl: null,
+});
+const russianSpeech = (text: string): Speech => ({ text, lang: 'ru', audioUrl: null });
+const shuffle = <T,>(items: readonly T[]): T[] => {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j]!, result[i]!];
+  }
+  return result;
+};
+const cardKey = (language: AdventureLanguage, kind: 'word' | 'phrase', id: string) =>
+  `${language}:${kind}:${id}`;
+
+function readProgress(): AdventureProgress {
+  try {
+    const stored = JSON.parse(
+      localStorage.getItem(STORAGE_KEY) ?? 'null',
+    ) as Partial<AdventureProgress> | null;
+    if (!stored) return DEFAULT_PROGRESS;
+    return {
+      levels: {
+        en: Math.max(1, Math.min(3, stored.levels?.en ?? 1)),
+        zh: Math.max(1, Math.min(3, stored.levels?.zh ?? 1)),
+      },
+      cards: stored.cards ?? {},
+      recent: stored.recent ?? [],
+      stars: stored.stars ?? 0,
+    };
+  } catch {
+    return DEFAULT_PROGRESS;
+  }
+}
+
+function saveProgress(progress: AdventureProgress) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  } catch {
+    // The expedition remains playable when browser storage is disabled or full.
+  }
+}
+
+function weightedSample<T>(
+  pool: readonly T[],
+  count: number,
+  keyOf: (item: T) => string,
+  progress: AdventureProgress,
+): T[] {
+  const remaining = [...pool];
+  const selected: T[] = [];
+  while (selected.length < count && remaining.length) {
+    const weights = remaining.map((item) => {
+      const key = keyOf(item);
+      const stat = progress.cards[key];
+      const recentPenalty = progress.recent.includes(key) ? 0.22 : 1;
+      const overdue = stat?.last && Date.now() - stat.last > 7 * 24 * 60 * 60 * 1000 ? 0.8 : 0;
+      return Math.max(
+        0.18,
+        (1.3 + (stat?.wrong ?? 0) * 1.7 - (stat?.correct ?? 0) * 0.22 + overdue) * recentPenalty,
+      );
+    });
+    const total = weights.reduce((sum, weight) => sum + weight, 0);
+    let choice = Math.random() * total;
+    let index = 0;
+    for (; index < weights.length - 1; index++) {
+      choice -= weights[index]!;
+      if (choice <= 0) break;
+    }
+    selected.push(remaining.splice(index, 1)[0]!);
+  }
+  return selected;
+}
+
+function makeChoices(
+  target: LanguageWord | LanguagePhrase,
+  pool: readonly (LanguageWord | LanguagePhrase)[],
+  count: number,
+): Choice[] {
+  const targetEmoji = 'emoji' in target ? target.emoji : target.scene;
+  const seen = new Set([targetEmoji]);
+  const decoys: Choice[] = [];
+  for (const item of shuffle(pool)) {
+    const emoji = 'emoji' in item ? item.emoji : item.scene;
+    if (item.id === target.id || seen.has(emoji)) continue;
+    seen.add(emoji);
+    decoys.push({ id: item.id, emoji });
+    if (decoys.length === count - 1) break;
+  }
+  return shuffle([{ id: target.id, emoji: targetEmoji }, ...decoys]);
+}
+
+function makeSession(
+  topic: LanguageTopic,
+  language: AdventureLanguage,
+  level: number,
+  progress: AdventureProgress,
+): Round[] {
+  const wordPool =
+    topic === 'mix' ? LANGUAGE_WORDS : LANGUAGE_WORDS.filter((word) => word.topic === topic);
+  const phrasePool =
+    topic === 'mix'
+      ? LANGUAGE_PHRASES
+      : LANGUAGE_PHRASES.filter((phrase) => phrase.topic === topic);
+  const phraseCount = level === 1 ? 0 : Math.min(level === 2 ? 2 : 3, phrasePool.length);
+  const wordCount = SESSION_SIZE - phraseCount;
+  const words = weightedSample(
+    wordPool,
+    wordCount,
+    (word) => cardKey(language, 'word', word.id),
+    progress,
+  );
+  const phrases = weightedSample(
+    phrasePool,
+    phraseCount,
+    (phrase) => cardKey(language, 'phrase', phrase.id),
+    progress,
+  );
+  const choiceCount = level === 1 ? 3 : level === 2 ? 4 : 5;
+  const rounds: Round[] = [];
+  words.forEach((target, i) => {
+    rounds.push({
+      kind: 'word',
+      key: cardKey(language, 'word', target.id),
+      target,
+      choices: makeChoices(target, wordPool, choiceCount),
+    });
+    const phrase = phrases[i];
+    if (phrase)
+      rounds.push({
+        kind: 'phrase',
+        key: cardKey(language, 'phrase', phrase.id),
+        target: phrase,
+        choices: makeChoices(phrase, LANGUAGE_PHRASES, choiceCount),
+      });
+  });
+  return rounds.slice(0, SESSION_SIZE);
+}
+
+function targetSpeech(round: Round, language: AdventureLanguage): Speech {
+  return languageSpeech(language === 'en' ? round.target.en : round.target.zh, language);
+}
+
+function targetMeaning(round: Round, language: AdventureLanguage) {
+  const targetText = language === 'en' ? round.target.en : round.target.zh;
+  const pinyin = language === 'zh' ? round.target.pinyin : '';
+  return { targetText, pinyin, translation: round.target.ru };
+}
+
+export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
+  const [phase, setPhase] = useState<Phase>('language');
+  const [language, setLanguage] = useState<AdventureLanguage>('en');
+  const [topic, setTopic] = useState<LanguageTopic>('mix');
+  const [progress, setProgress] = useState(readProgress);
+  const [showWords, setShowWords] = useState(false);
+  const [rounds, setRounds] = useState<Round[]>([]);
+  const [index, setIndex] = useState(0);
+  const [wrong, setWrong] = useState<ReadonlySet<string>>(new Set());
+  const [mistakesThisRound, setMistakesThisRound] = useState(0);
+  const [firstTryCount, setFirstTryCount] = useState(0);
+  const [solved, setSolved] = useState(false);
+  const [levelAtStart, setLevelAtStart] = useState(1);
+  const [result, setResult] = useState<{ nextLevel: number; score: number } | null>(null);
+  const round = rounds[index];
+  const activeTopic = LANGUAGE_TOPICS.find((item) => item.id === topic)!;
+  const progressLevel = progress.levels[language];
+
+  useEffect(() => () => stopAudio(), []);
+  useEffect(() => {
+    if (phase !== 'playing' || !round) return;
+    const instruction =
+      round.kind === 'word'
+        ? 'Послушай слово и найди картинку.'
+        : 'Послушай фразу и найди картинку.';
+    void playSequence([russianSpeech(instruction), targetSpeech(round, language)]);
+    return () => stopAudio();
+  }, [phase, round, language]);
+
+  const commitProgress = (update: (previous: AdventureProgress) => AdventureProgress) => {
+    setProgress((previous) => {
+      const next = update(previous);
+      saveProgress(next);
+      return next;
+    });
+  };
+
+  const begin = (selectedTopic: LanguageTopic) => {
+    const level = progress.levels[language];
+    const session = makeSession(selectedTopic, language, level, progress);
+    const recent = [...session.map((item) => item.key), ...progress.recent].slice(0, 40);
+    commitProgress((previous) => ({ ...previous, recent }));
+    setTopic(selectedTopic);
+    setRounds(session);
+    setLevelAtStart(level);
+    setIndex(0);
+    setFirstTryCount(0);
+    setMistakesThisRound(0);
+    setWrong(new Set());
+    setSolved(false);
+    setPhase('playing');
+  };
+
+  const updateCard = (key: string, resultType: 'correct' | 'wrong') => {
+    commitProgress((previous) => {
+      const before = previous.cards[key] ?? { seen: 0, correct: 0, wrong: 0, last: 0 };
+      return {
+        ...previous,
+        cards: {
+          ...previous.cards,
+          [key]: {
+            seen: before.seen + (resultType === 'correct' ? 1 : 0),
+            correct: before.correct + (resultType === 'correct' ? 1 : 0),
+            wrong: before.wrong + (resultType === 'wrong' ? 1 : 0),
+            last: Date.now(),
+          },
+        },
+      };
+    });
+  };
+
+  const speakTarget = () => {
+    if (round) void playSequence([targetSpeech(round, language)]);
+  };
+
+  const choose = (choice: Choice) => {
+    if (!round || solved || wrong.has(choice.id)) return;
+    if (choice.id !== round.target.id) {
+      fx.wrong();
+      setWrong((previous) => new Set(previous).add(choice.id));
+      setMistakesThisRound((previous) => previous + 1);
+      updateCard(round.key, 'wrong');
+      void playSequence([russianSpeech('Почти! Послушай ещё раз.'), targetSpeech(round, language)]);
+      return;
+    }
+    fx.success();
+    setSolved(true);
+    if (mistakesThisRound === 0) setFirstTryCount((previous) => previous + 1);
+    updateCard(round.key, 'correct');
+    const meaning = targetMeaning(round, language);
+    void playSequence([targetSpeech(round, language), russianSpeech(meaning.translation)]);
+  };
+
+  const advance = () => {
+    if (index + 1 < rounds.length) {
+      setIndex((previous) => previous + 1);
+      setWrong(new Set());
+      setMistakesThisRound(0);
+      setSolved(false);
+      return;
+    }
+    const nextLevel =
+      firstTryCount >= 7
+        ? Math.min(3, levelAtStart + 1)
+        : firstTryCount <= 3
+          ? Math.max(1, levelAtStart - 1)
+          : levelAtStart;
+    commitProgress((previous) => ({
+      ...previous,
+      levels: { ...previous.levels, [language]: nextLevel },
+      stars: previous.stars + firstTryCount,
+    }));
+    setResult({ nextLevel, score: firstTryCount });
+    setPhase('finished');
+    fx.sparkle();
+    void playSequence([
+      russianSpeech('Приключение завершено!'),
+      russianSpeech(`${firstTryCount} из ${rounds.length} заданий получилось с первой попытки.`),
+      ...(nextLevel > levelAtStart ? [russianSpeech('Открылась новая ступень!')] : []),
+    ]);
+  };
+
+  const pickLanguage = (next: AdventureLanguage) => {
+    setLanguage(next);
+    setPhase('topic');
+    void playSequence([
+      russianSpeech(
+        next === 'en'
+          ? 'Выбирай тему для английского приключения.'
+          : 'Выбирай тему для китайского приключения.',
+      ),
+    ]);
+  };
+
+  const shownProgress = useMemo(
+    () => (rounds.length ? `${index + 1} из ${rounds.length}` : ''),
+    [index, rounds.length],
+  );
+
+  return (
+    <main
+      className="screen language-expedition"
+      data-testid="language-expedition"
+      data-phase={phase}
+    >
+      <header className="language-expedition-header">
+        <button
+          type="button"
+          className="language-back"
+          aria-label="Выйти из приключения"
+          onClick={onExit}
+        >
+          <Icon name="home" size={28} />
+        </button>
+        <div>
+          <strong>Языковое приключение</strong>
+          <span>{progress.stars} звёзд собрано</span>
+        </div>
+        <span className="language-header-star" aria-hidden="true">
+          ⭐
+        </span>
+      </header>
+
+      {phase === 'language' && (
+        <section className="language-start" aria-labelledby="language-start-title">
+          <img className="language-guide" src="/playroom/owl-wave.webp" alt="" />
+          <h1 id="language-start-title">Куда отправимся?</h1>
+          <p>Слушай, смотри и выбирай. Читать не обязательно.</p>
+          <div className="language-choice-grid">
+            <button type="button" className="language-choice" onClick={() => pickLanguage('en')}>
+              <img src="/playroom/book-english.webp" alt="" />
+              <span>Английский</span>
+              <b lang="en">Let's go!</b>
+            </button>
+            <button type="button" className="language-choice" onClick={() => pickLanguage('zh')}>
+              <img src="/playroom/book-chinese.webp" alt="" />
+              <span>Китайский</span>
+              <b lang="zh">出发！</b>
+            </button>
+          </div>
+        </section>
+      )}
+
+      {phase === 'topic' && (
+        <section className="language-topic-picker" aria-labelledby="language-topic-title">
+          <div className="language-picker-intro">
+            <img
+              src={`/playroom/book-${language === 'en' ? 'english' : 'chinese'}-open.webp`}
+              alt=""
+            />
+            <div>
+              <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
+              <h1 id="language-topic-title">Выбери мир</h1>
+              <span>Ступень {progressLevel} из 3 · задания станут сложнее по твоим ответам</span>
+            </div>
+          </div>
+          <button
+            type="button"
+            className="language-word-toggle"
+            aria-pressed={showWords}
+            onClick={() => setShowWords((value) => !value)}
+          >
+            {showWords ? 'Слова показываются' : 'Играть без чтения'}
+          </button>
+          <div className="language-topic-grid">
+            {LANGUAGE_TOPICS.map((item) => (
+              <button
+                type="button"
+                key={item.id}
+                className="language-topic"
+                onClick={() => {
+                  fx.tap();
+                  begin(item.id);
+                }}
+              >
+                <span aria-hidden="true">{item.emoji}</span>
+                <b>{item.title}</b>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {phase === 'playing' && round && (
+        <section className="language-game" aria-label="Задание">
+          <div className="language-game-top">
+            <span className="language-topic-chip">
+              {activeTopic.emoji} {activeTopic.title}
+            </span>
+            <span className="language-level-chip">Ступень {levelAtStart}</span>
+            <span className="language-progress-text">{shownProgress}</span>
+          </div>
+          <div className="language-prompt-card">
+            <img src="/playroom/owl.webp" alt="" />
+            <div>
+              <h1>{round.kind === 'word' ? 'Найди слово' : 'Пойми фразу'}</h1>
+              <p>
+                {round.kind === 'word' ? 'Послушай и коснись картинки' : 'Послушай целую фразу'}
+              </p>
+            </div>
+            <button
+              type="button"
+              className="language-listen"
+              aria-label="Повторить задание"
+              onClick={speakTarget}
+            >
+              <Icon name="ear" size={28} />
+            </button>
+          </div>
+          <div className={`language-options count-${round.choices.length}`}>
+            {round.choices.map((choice) => {
+              const isCorrect = choice.id === round.target.id;
+              return (
+                <button
+                  type="button"
+                  key={choice.id}
+                  className={`language-option${wrong.has(choice.id) ? ' is-wrong' : ''}${solved && isCorrect ? ' is-correct' : ''}`}
+                  disabled={solved || wrong.has(choice.id)}
+                  onClick={() => choose(choice)}
+                  aria-label="Картинка"
+                >
+                  <span>{choice.emoji}</span>
+                </button>
+              );
+            })}
+          </div>
+          {solved && (
+            <div className="language-answer" role="status">
+              <div>
+                {showWords && (
+                  <>
+                    <strong lang={language}>{targetMeaning(round, language).targetText}</strong>
+                    {language === 'zh' && (
+                      <span className="language-pinyin">
+                        {targetMeaning(round, language).pinyin}
+                      </span>
+                    )}
+                  </>
+                )}
+                <span>{targetMeaning(round, language).translation}</span>
+              </div>
+              <button type="button" className="language-next" onClick={advance}>
+                {index + 1 === rounds.length ? 'Завершить' : 'Дальше'}
+                <Icon name="next" size={24} />
+              </button>
+            </div>
+          )}
+        </section>
+      )}
+
+      {phase === 'finished' && result && (
+        <section className="language-finish" aria-labelledby="language-finish-title">
+          <img src="/playroom/owl-wave.webp" alt="" />
+          <div className="language-treasure" aria-hidden="true">
+            🏆
+          </div>
+          <h1 id="language-finish-title">Приключение пройдено!</h1>
+          <p>
+            С первой попытки:{' '}
+            <b>
+              {result.score} из {SESSION_SIZE}
+            </b>
+          </p>
+          <p>
+            Твоя ступень: <b>{result.nextLevel} из 3</b>
+          </p>
+          <div className="language-finish-actions">
+            <button type="button" className="language-next" onClick={() => setPhase('topic')}>
+              Ещё экспедиция <Icon name="next" size={24} />
+            </button>
+            <button type="button" className="language-home" onClick={onExit}>
+              В комнату <Icon name="home" size={24} />
+            </button>
+          </div>
+        </section>
+      )}
+    </main>
+  );
+}
