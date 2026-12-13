@@ -1,5 +1,5 @@
 import type { Speech } from '@kidsplus/shared/api';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { playSequence, stopAudio } from '../audio';
 import { fx } from '../fx';
 import { Icon } from '../ui/icons';
@@ -187,6 +187,12 @@ function targetSpeech(round: Round, language: AdventureLanguage): Speech {
   return languageSpeech(language === 'en' ? round.target.en : round.target.zh, language);
 }
 
+function promptSpeech(round: Round, language: AdventureLanguage): Speech[] {
+  const instruction =
+    round.kind === 'word' ? 'Послушай слово и найди картинку.' : 'Послушай фразу и найди картинку.';
+  return [russianSpeech(instruction), targetSpeech(round, language)];
+}
+
 function targetMeaning(round: Round, language: AdventureLanguage) {
   const targetText = language === 'en' ? round.target.en : round.target.zh;
   const pinyin = language === 'zh' ? round.target.pinyin : '';
@@ -207,20 +213,23 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
   const [solved, setSolved] = useState(false);
   const [levelAtStart, setLevelAtStart] = useState(1);
   const [result, setResult] = useState<{ nextLevel: number; score: number } | null>(null);
+  const autoAdvanceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const currentRoundKey = useRef<string | null>(null);
+  const advanceRef = useRef<() => void>(() => undefined);
   const round = rounds[index];
   const activeTopic = LANGUAGE_TOPICS.find((item) => item.id === topic)!;
   const progressLevel = progress.levels[language];
 
-  useEffect(() => () => stopAudio(), []);
+  useEffect(
+    () => () => {
+      if (autoAdvanceTimer.current) clearTimeout(autoAdvanceTimer.current);
+      stopAudio();
+    },
+    [],
+  );
   useEffect(() => {
-    if (phase !== 'playing' || !round) return;
-    const instruction =
-      round.kind === 'word'
-        ? 'Послушай слово и найди картинку.'
-        : 'Послушай фразу и найди картинку.';
-    void playSequence([russianSpeech(instruction), targetSpeech(round, language)]);
-    return () => stopAudio();
-  }, [phase, round, language]);
+    currentRoundKey.current = round?.key ?? null;
+  }, [round]);
 
   const commitProgress = (update: (previous: AdventureProgress) => AdventureProgress) => {
     setProgress((previous) => {
@@ -233,6 +242,8 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
   const begin = (selectedTopic: LanguageTopic) => {
     const level = progress.levels[language];
     const session = makeSession(selectedTopic, language, level, progress);
+    const firstRound = session[0];
+    if (firstRound) void playSequence(promptSpeech(firstRound, language));
     const recent = [...session.map((item) => item.key), ...progress.recent].slice(0, 40);
     commitProgress((previous) => ({ ...previous, recent }));
     setTopic(selectedTopic);
@@ -283,11 +294,26 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     if (mistakesThisRound === 0) setFirstTryCount((previous) => previous + 1);
     updateCard(round.key, 'correct');
     const meaning = targetMeaning(round, language);
-    void playSequence([targetSpeech(round, language), russianSpeech(meaning.translation)]);
+    const answeredRoundKey = round.key;
+    void playSequence([targetSpeech(round, language), russianSpeech(meaning.translation)]).then(
+      () => {
+        if (currentRoundKey.current !== answeredRoundKey) return;
+        autoAdvanceTimer.current = setTimeout(() => {
+          if (currentRoundKey.current === answeredRoundKey) advanceRef.current();
+        }, 850);
+      },
+    );
   };
 
   const advance = () => {
+    if (!round || !solved) return;
+    if (autoAdvanceTimer.current) {
+      clearTimeout(autoAdvanceTimer.current);
+      autoAdvanceTimer.current = null;
+    }
     if (index + 1 < rounds.length) {
+      const nextRound = rounds[index + 1];
+      if (nextRound) void playSequence(promptSpeech(nextRound, language));
       setIndex((previous) => previous + 1);
       setWrong(new Set());
       setMistakesThisRound(0);
@@ -314,6 +340,9 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
       ...(nextLevel > levelAtStart ? [russianSpeech('Открылась новая ступень!')] : []),
     ]);
   };
+  useEffect(() => {
+    advanceRef.current = advance;
+  });
 
   const pickLanguage = (next: AdventureLanguage) => {
     setLanguage(next);
