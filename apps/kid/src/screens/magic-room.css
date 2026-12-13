@@ -346,6 +346,20 @@
   height: 82px;
   object-fit: contain;
 }
+.room-language-expedition-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 82px;
+}
+.room-language-expedition-art img {
+  width: 64px;
+  height: 76px;
+  object-fit: contain;
+}
+.room-language-expedition-art img + img {
+  margin-left: -13px;
+}
 .room-choice .room-earned-star {
   position: absolute;
   right: 4px;
