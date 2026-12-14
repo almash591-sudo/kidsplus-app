@@ -2009,3 +2009,19 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [Exploratorium: высота и скорость вибрации](https://annex.exploratorium.edu/texnet/exhibits/sound/pitch/media/pitch_gb.pdf),
   [Exploratorium: как микрофон передаёт голос динамику](https://annex.exploratorium.edu/xref/exhibits/laser__communicator.html),
   [Exploratorium: звук отражается и возвращается эхом](https://www.exploratorium.edu/exhibits/echo-tube).
+
+### Общеобразовательный блок: языковая лаборатория (2026-12-14)
+
+- Добавлены шесть картинно-голосовых уроков для интереса к английскому и китайскому: связывание слова
+  с предметом, подсказки картинки и контекста, роль порядка слов, китайские тоны, разные системы
+  письма и перевод выражений по смыслу.
+- В каждом уроке два задания на выбор или последовательность и отдельная новая векторная иллюстрация.
+  Блок стоит первым — перед звуком, погодой и прежней библиотекой.
+- Материалы для детей учитывают, что смысл нового слова можно искать по картинке, голосу и ситуации;
+  китайские примеры сверены с учебными материалами Open University и Национального университета
+  Тайваньского педагогического университета, а сравнение букв и иероглифов — со Смитсоновским
+  национальным музеем азиатского искусства:
+  [British Council: как дети используют контекст и картинки](https://learnenglishkids.britishcouncil.org/parents/helping-your-child/learning-english-through-picture-books),
+  [Open University: тоны китайского языка](https://www.open.edu/openlearn/languages/beginners-chinese-taster-course/content-section-3.3),
+  [NTUE: четыре тона и примеры](https://ntus.uedu.tw/huayu/lesson/tones-overview),
+  [Smithsonian: китайские иероглифы и английский алфавит](https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/lesson-plans/understanding-chinese-characters).
