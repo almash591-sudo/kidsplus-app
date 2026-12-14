@@ -72,8 +72,23 @@ import {
 } from './world-practical-skills-lessons';
 import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-social-skills-lessons';
 import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
+import {
+  WORLD_SPACE_OBSERVATION_LESSON_KEYS,
+  WORLD_SPACE_OBSERVATION_LESSONS,
+} from './world-space-observation-lessons';
+import {
+  WORLD_EARTH_HISTORY_LESSON_KEYS,
+  WORLD_EARTH_HISTORY_LESSONS,
+} from './world-earth-history-lessons';
+import {
+  WORLD_BODY_SYSTEMS_LESSON_KEYS,
+  WORLD_BODY_SYSTEMS_LESSONS,
+} from './world-body-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_BODY_SYSTEMS_LESSON_KEYS,
+  ...WORLD_EARTH_HISTORY_LESSON_KEYS,
+  ...WORLD_SPACE_OBSERVATION_LESSON_KEYS,
   ...WORLD_EARTH_TIME_LESSON_KEYS,
   ...WORLD_CIVIC_PARTICIPATION_LESSON_KEYS,
   ...WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
@@ -99,6 +114,9 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_BODY_SYSTEMS_LESSONS,
+  ...WORLD_EARTH_HISTORY_LESSONS,
+  ...WORLD_SPACE_OBSERVATION_LESSONS,
   ...WORLD_EARTH_TIME_LESSONS,
   ...WORLD_CIVIC_PARTICIPATION_LESSONS,
   ...WORLD_CURRENCY_EXCHANGE_LESSONS,
@@ -126,6 +144,9 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_BODY_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_EARTH_HISTORY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SPACE_OBSERVATION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_EARTH_TIME_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CIVIC_PARTICIPATION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CURRENCY_EXCHANGE_LESSONS.map(({ lesson }) => lesson),
