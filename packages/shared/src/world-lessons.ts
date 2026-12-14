@@ -174,8 +174,13 @@ import {
   WORLD_FOOD_SAFETY_LESSON_KEYS,
   WORLD_FOOD_SAFETY_LESSONS,
 } from './world-food-safety-lessons';
+import {
+  WORLD_EMERGENCY_CALLS_LESSON_KEYS,
+  WORLD_EMERGENCY_CALLS_LESSONS,
+} from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_EMERGENCY_CALLS_LESSON_KEYS,
   ...WORLD_FOOD_SAFETY_LESSON_KEYS,
   ...WORLD_CHILD_RIGHTS_LESSON_KEYS,
   ...WORLD_HAZARD_SYSTEMS_LESSON_KEYS,
@@ -228,6 +233,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_EMERGENCY_CALLS_LESSONS,
   ...WORLD_FOOD_SAFETY_LESSONS,
   ...WORLD_CHILD_RIGHTS_LESSONS,
   ...WORLD_HAZARD_SYSTEMS_LESSONS,
@@ -282,6 +288,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_EMERGENCY_CALLS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FOOD_SAFETY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CHILD_RIGHTS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HAZARD_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
