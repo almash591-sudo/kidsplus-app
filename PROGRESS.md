@@ -2242,3 +2242,22 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [UNESCO: проверка фактов и сообщений](https://www.unesco.org/mil4teachers/en/module4/unit5),
   [UNESCO: оценка источников и визуальной информации](https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf#page=98),
   [UNESCO: оценка и сопоставление информации и источников](https://uis.unesco.org/sites/default/files/documents/global-media-and-information-literacy-assessment-framework-country-readiness-and-competencies-2013-en.pdf#page=134).
+
+### Образовательный блок: безопасные цифровые покупки и подписки (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать заданий: игровые жетоны и настоящие деньги, проверка суммы, пробный период, повторный платёж, полная цена заказа и неизвестное списание.
+- В заданиях ребёнок не совершает покупок и не вводит платёжные данные. Его безопасный шаг — остановиться и позвать взрослого; подписки, условия, подтверждения и связь с магазином остаются ответственностью родителя или опекуна.
+- Каждый урок получит собственную SVG-сцену. Объяснения используют вымышленные монеты и простые вычисления, а не финансовые предложения; конкретные сборы и условия могут различаться по стране и магазину.
+- Общие понятия пробных периодов и повторных платежей сверены с FTC; советы о родительском разрешении и покупках в играх — с материалами FTC для семей:
+  [FTC: пробные периоды и автоматическое продление](https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions),
+  [FTC: дети и видеоигры](https://consumer.ftc.gov/articles/kids-and-video-games),
+  [FTC: игры и неожиданные платежи](https://consumer.ftc.gov/consumer-alerts/2025/04/what-know-about-kids-video-games-ads-unexpected-payments).
+
+### Образовательный блок: проектная мастерская — от идеи до улучшения (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать заданий: выбрать маленькую проверяемую цель, узнать у человека, что ему нужно, составить три шага, подготовить безопасные материалы, проверить прототип и улучшить его, показать результат и обдумать следующий шаг.
+- В качестве общей истории используется бумажный мост для игрушечной машинки. Ребёнок тренируется на наглядном примере, но может перенести цикл проекта на собственную идею; взрослый помогает с острыми, горячими и электрическими инструментами.
+- Уроки поставлены перед цифровыми покупками и всеми более ранними темами во всех трёх каталогах KidsPlus. Ребёнок выбирает цель и предлагает решения; рекомендации по безопасности остаются взрослому.
+- Методика сверена с материалами Harvard Center on the Developing Child о пошаговом планировании и практике исполнительных навыков, а также с руководством UNICEF о содержательном участии детей:
+  [Harvard: Activities Guide — Enhancing and Practicing Executive Function Skills](https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/),
+  [UNICEF: Child Rights Toolkit — participation in planning and design](https://www.unicef.org/bih/media/726/file/EU-UNICEF%20Child%20Rights%20Toolkit.pdf#page=183).
