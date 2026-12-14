@@ -2261,3 +2261,14 @@ YouTube; семьи за границей по-прежнему смотрят Y
 - Методика сверена с материалами Harvard Center on the Developing Child о пошаговом планировании и практике исполнительных навыков, а также с руководством UNICEF о содержательном участии детей:
   [Harvard: Activities Guide — Enhancing and Practicing Executive Function Skills](https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/),
   [UNICEF: Child Rights Toolkit — participation in planning and design](https://www.unicef.org/bih/media/726/file/EU-UNICEF%20Child%20Rights%20Toolkit.pdf#page=183).
+
+### Образовательный блок: подготовка к визиту к врачу (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать заданий: описать самочувствие своими словами, вспомнить время и перемены, заранее приготовить вопрос, попросить объяснить непонятное, безопасно обращаться с лекарствами и вместе со взрослым проверить следующий шаг.
+- Ребёнок не ставит себе диагноз, не выбирает и не принимает лекарства самостоятельно. Если ему стало очень плохо или страшно, он сразу зовёт доверенного взрослого; медицинские решения остаются у семьи и специалиста.
+- Новый блок стоит первым в приоритетном списке, иллюстрированном каталоге и списке уроков.
+- Иллюстрации игр включены в офлайн precache: проверка production-сборки подтвердила, что все 215 SVG-сцен скопированы и попали в список сервис-воркера, включая все сцены новых блоков.
+- Навыки подготовки и уточняющих вопросов сверены с NHS; правила безопасности лекарств — с NHS и немецким федеральным порталом kindergesundheit-info.de:
+  [NHS: What to ask at a doctor’s appointment](https://www.nhs.uk/nhs-services/gps/what-to-ask-your-doctor/),
+  [NHS: Medicines for babies and children](https://www.nhs.uk/baby/health/medicines-for-babies-and-children/),
+  [kindergesundheit-info.de: Arzneimittel kindgerecht verabreichen](https://www.kindergesundheit-info.de/themen/krankes-kind/alltagstipps/im-krankheitsfall/arzneimittel-verabreichen/).

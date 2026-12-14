@@ -26,6 +26,7 @@ export default defineConfig({
         'habits/*.webp',
         'playroom/*.webp',
         'games/*.webp',
+        'games/*.svg',
         'poems/*.webp',
       ],
       manifest: {
