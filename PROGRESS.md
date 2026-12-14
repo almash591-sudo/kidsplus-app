@@ -2046,6 +2046,21 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [NOAA NESDIS: спутниковые карты](https://www.nesdis.noaa.gov/imagery/satellite-maps),
   [NWS: как составляют прогноз и оценивают неопределённость](https://www.weather.gov/about/forecast-process).
 
+### Общеобразовательный блок: лаборатория смесей (2026-12-14)
+
+- Добавлены шесть визуальных уроков: что такое смесь, как растворение отличается от исчезновения,
+  фильтр, сито, магнитное разделение и разделение цветных чернил на бумаге. В каждом — два
+  интерактивных раунда; для каждого занятия создана отдельная схема.
+- Блок поставлен перед тепловой лабораторией и предыдущей очередью новых уроков. В заданиях уточнено,
+  что бумажный фильтр не делает воду питьевой, магнит притягивает не все металлы, а опыт с маленькими
+  материалами и водой проводят вместе со взрослым.
+- Объяснения и идеи безопасных опытов сверены с материалами American Chemical Society и Royal Society
+  of Chemistry:
+  [ACS: растворение и растворы](https://www.acs.org/education/resources/k-8/inquiryinaction/fifth-grade/substances-have-characteristic-properties/lesson-2-1--using-dissolving-to-identify-substances.html),
+  [RSC: разделение смесей для детей](https://edu.rsc.org/primary-science/separating-mixtures-thats-chemistry/1803.article),
+  [RSC: сито и фильтр в опытах](https://edu.rsc.org/primary-science/separation-techniques/4011589.article),
+  [ACS: хроматография цветных чернил](https://www.acs.org/education/activities/investigating-ink.html).
+
 ### Общеобразовательный блок: тепловая лаборатория (2026-12-14)
 
 - Добавлены шесть визуальных уроков: направление передачи тепла, проведение тепла при соприкосновении,
