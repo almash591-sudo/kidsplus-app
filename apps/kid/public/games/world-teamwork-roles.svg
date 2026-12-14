@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+<title id="title">Роли в команде библиотеки</title><desc id="desc">План задач показывает книги, табличку, звук и ответственных за разные части подготовки.</desc>
+<rect width="480" height="320" rx="28" fill="#f0eaff"/><circle cx="64" cy="56" r="22" fill="#ffd166"/><path d="M0 263q130-38 250 0t230 0v57H0" fill="#d2eedb"/>
+<rect x="112" y="38" width="260" height="245" rx="20" fill="#fff" stroke="#9d8bd2" stroke-width="5"/><rect x="137" y="59" width="210" height="41" rx="12" fill="#e9e3ff"/><path d="M153 80h115" stroke="#7662aa" stroke-width="5" stroke-linecap="round"/><circle cx="322" cy="80" r="8" fill="#7bc7a2"/>
+<rect x="139" y="118" width="94" height="65" rx="12" fill="#fff0c8"/><path d="M157 135h26v34h-26z" fill="#efaa47"/><path d="M191 141h27m-27 12h19" stroke="#9b7650" stroke-width="4" stroke-linecap="round"/><circle cx="220" cy="177" r="12" fill="#72b58c"/>
+<rect x="248" y="118" width="96" height="65" rx="12" fill="#e2f5ee"/><path d="M261 133h67v35h-67z" fill="#79c7af"/><path d="M269 144h48m-48 10h34" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="330" cy="176" r="12" fill="#8b83d4"/>
+<rect x="139" y="197" width="94" height="65" rx="12" fill="#e6f3ff"/><rect x="158" y="208" width="30" height="35" rx="5" fill="#52697f"/><circle cx="173" cy="223" r="8" fill="#8ecfe2"/><path d="M199 218h20m-20 11h20" stroke="#64809a" stroke-width="4" stroke-linecap="round"/><circle cx="220" cy="256" r="12" fill="#72b58c"/>
+<rect x="248" y="197" width="96" height="65" rx="12" fill="#ffe3dc"/><path d="M261 211h68v39h-68z" fill="#fff" stroke="#e88a71" stroke-width="3"/><path d="M271 220h48m-48 9h36m-36 9h42" stroke="#e6a196" stroke-width="3" stroke-linecap="round"/><circle cx="331" cy="256" r="12" fill="#72b58c"/>
+<circle cx="71" cy="206" r="23" fill="#d69771"/><path d="M48 205q2-29 23-29 23 0 24 29v5H48z" fill="#49353d"/><path d="M42 230q29-16 58 0l7 63H35z" fill="#eb8c6b"/><path d="M90 239l25-13" stroke="#d69771" stroke-width="8" stroke-linecap="round"/>
+<path d="M94 111h17m261 0h19" stroke="#dfae56" stroke-width="4" stroke-linecap="round"/><path d="M103 104l9 7-9 7m270-14 9 7-9 7" fill="none" stroke="#dfae56" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
