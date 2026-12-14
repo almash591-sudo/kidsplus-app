@@ -1,0 +1,72 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">В договоре могут быть разные виды платежей</title>
+  <desc id="desc">
+    Календарь с заранее запланированными монетами стоит рядом с документом, где отмечена возможная
+    собственная часть расходов.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff1dc" />
+  <circle cx="412" cy="48" r="23" fill="#ffd166" />
+  <path d="M0 250q110-27 230 0t250 0v70H0" fill="#c8e5c4" />
+  <rect
+    x="62"
+    y="80"
+    width="166"
+    height="161"
+    rx="18"
+    fill="#fff"
+    stroke="#89a4b7"
+    stroke-width="5"
+  />
+  <path d="M62 124h166" stroke="#89a4b7" stroke-width="5" />
+  <path d="M97 68v29m97-29v29" stroke="#566e81" stroke-width="9" stroke-linecap="round" />
+  <circle cx="101" cy="157" r="11" fill="#f4c758" stroke="#c6983b" stroke-width="3" />
+  <circle cx="145" cy="157" r="11" fill="#f4c758" stroke="#c6983b" stroke-width="3" />
+  <circle cx="190" cy="157" r="11" fill="#f4c758" stroke="#c6983b" stroke-width="3" />
+  <circle cx="101" cy="201" r="11" fill="#f4c758" stroke="#c6983b" stroke-width="3" />
+  <path d="M142 201h50" stroke="#d1dce4" stroke-width="7" stroke-linecap="round" />
+  <rect
+    x="273"
+    y="70"
+    width="144"
+    height="185"
+    rx="18"
+    fill="#fff"
+    stroke="#9eabc1"
+    stroke-width="5"
+  />
+  <path d="M297 103h95m-95 18h76" stroke="#9cb0c1" stroke-width="5" stroke-linecap="round" />
+  <rect x="296" y="142" width="96" height="79" rx="12" fill="#eaf4ff" />
+  <circle cx="322" cy="181" r="17" fill="#f3c75e" stroke="#c6983b" stroke-width="4" />
+  <path
+    d="M354 165h23m-23 15h23m-23 15h15"
+    stroke="#89a4b7"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M244 151h22m-8-10 10 10-10 10"
+    fill="none"
+    stroke="#d3a24e"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="151" cy="275" r="19" fill="#f1bd91" />
+  <path d="M132 273q1-25 19-25 20 0 20 25v7h-39" fill="#50404b" />
+  <path d="M132 299q19-12 38 0v21h-38" fill="#7187c4" />
+  <path d="M301 276h77" stroke="#69a887" stroke-width="9" stroke-linecap="round" />
+  <circle cx="304" cy="276" r="7" fill="#fff" />
+  <path
+    d="M377 267l12 9-12 9"
+    fill="none"
+    stroke="#69a887"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
