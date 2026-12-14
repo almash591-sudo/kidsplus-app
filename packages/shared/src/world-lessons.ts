@@ -31,6 +31,10 @@ import {
   WORLD_PUBLIC_SAFETY_PLAN_LESSONS,
 } from './world-public-safety-plan-lessons';
 import {
+  WORLD_STRONG_STRUCTURES_LESSON_KEYS,
+  WORLD_STRONG_STRUCTURES_LESSONS,
+} from './world-strong-structures-lessons';
+import {
   WORLD_AI_PRACTICE_LESSON_KEYS,
   WORLD_AI_PRACTICE_LESSONS,
 } from './world-ai-practice-lessons';
@@ -49,6 +53,7 @@ import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-soc
 import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_STRONG_STRUCTURES_LESSON_KEYS,
   ...WORLD_PUBLIC_SAFETY_PLAN_LESSON_KEYS,
   ...WORLD_DATA_DETECTIVE_ADVANCED_LESSON_KEYS,
   ...WORLD_MAPS_IN_ACTION_LESSON_KEYS,
@@ -67,6 +72,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_STRONG_STRUCTURES_LESSONS,
   ...WORLD_PUBLIC_SAFETY_PLAN_LESSONS,
   ...WORLD_DATA_DETECTIVE_ADVANCED_LESSONS,
   ...WORLD_MAPS_IN_ACTION_LESSONS,
@@ -87,6 +93,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_STRONG_STRUCTURES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PUBLIC_SAFETY_PLAN_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DATA_DETECTIVE_ADVANCED_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MAPS_IN_ACTION_LESSONS.map(({ lesson }) => lesson),
