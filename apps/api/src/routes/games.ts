@@ -3,7 +3,7 @@ import { schema } from '@kidsplus/db';
 import { gameCategory, gameInput, type Game } from '@kidsplus/shared/api';
 import { gameImageIds, gameSpec } from '@kidsplus/shared/games';
 import { WORLD_FEATURED_LESSON_KEYS, WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
-import { and, asc, desc, eq, isNull, notInArray, or, sql } from 'drizzle-orm';
+import { asc, desc, eq, sql } from 'drizzle-orm';
 import type { FastifyInstance } from 'fastify';
 import { requireParent } from '../auth';
 import type { Ctx } from '../context';
@@ -111,34 +111,46 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
         );
         if (alreadyFirst) continue;
 
+        // Move every current row out of the target range first, so position updates never
+        // collide with the unique (child, position) index while we rebuild the ordered list.
+        const maxPosition = Math.max(0, ...current.map((item) => item.position));
+        const offset = maxPosition + current.length + featuredIds.length + 1;
         await tx
           .update(childItems)
-          .set({ position: sql`${childItems.position} + ${featuredIds.length}` })
-          .where(
-            and(
-              eq(childItems.childId, child.id),
-              or(
-                isNull(childItems.interactiveId),
-                notInArray(childItems.interactiveId, featuredIds),
-              ),
-            ),
-          );
+          .set({ position: sql`${childItems.position} + ${offset}` })
+          .where(eq(childItems.childId, child.id));
 
-        const existingIds = new Set(
-          current.flatMap((item) => (item.interactiveId ? [item.interactiveId] : [])),
+        const currentByInteractiveId = new Map(
+          current.flatMap((item) =>
+            item.interactiveId ? [[item.interactiveId, item] as const] : [],
+          ),
         );
-        for (const [position, interactiveId] of featuredIds.entries()) {
-          const existing = current.find((item) => item.interactiveId === interactiveId);
+        const featuredSet = new Set(featuredIds);
+        const featuredRows: { id: string }[] = [];
+        let temporaryPosition = maxPosition + offset + 1;
+        for (const interactiveId of featuredIds) {
+          const existing = currentByInteractiveId.get(interactiveId);
           if (existing) {
-            await tx.update(childItems).set({ position }).where(eq(childItems.id, existing.id));
-          } else if (!existingIds.has(interactiveId)) {
-            await tx.insert(childItems).values({
-              childId: child.id,
-              kind: 'interactive',
-              interactiveId,
-              position,
-            });
+            featuredRows.push({ id: existing.id });
+          } else {
+            const [inserted] = await tx
+              .insert(childItems)
+              .values({
+                childId: child.id,
+                kind: 'interactive',
+                interactiveId,
+                position: temporaryPosition++,
+              })
+              .returning({ id: childItems.id });
+            if (inserted) featuredRows.push(inserted);
           }
+        }
+
+        const existingItems = current.filter(
+          (item) => !item.interactiveId || !featuredSet.has(item.interactiveId),
+        );
+        for (const [position, item] of [...featuredRows, ...existingItems].entries()) {
+          await tx.update(childItems).set({ position }).where(eq(childItems.id, item.id));
         }
       }
 
