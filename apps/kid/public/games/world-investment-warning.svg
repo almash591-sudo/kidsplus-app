@@ -1,0 +1,70 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ребёнок показывает взрослому подозрительное обещание</title>
+  <desc id="desc">
+    На экране незнакомец обещает удвоить монеты и торопит, а ребёнок зовёт взрослого на помощь.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff3e8" />
+  <circle cx="414" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 253q121-24 241 0t239 0v67H0" fill="#d1e8d1" />
+  <rect x="164" y="51" width="145" height="191" rx="22" fill="#506578" />
+  <rect x="174" y="67" width="125" height="155" rx="14" fill="#fff" />
+  <rect x="188" y="83" width="96" height="76" rx="12" fill="#fff0d3" />
+  <text
+    x="236"
+    y="136"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="42"
+    font-weight="700"
+    fill="#d77b52"
+  >
+    2×
+  </text>
+  <path d="M193 177h85" stroke="#b8c8d1" stroke-width="7" stroke-linecap="round" />
+  <path d="M193 194h63" stroke="#b8c8d1" stroke-width="7" stroke-linecap="round" />
+  <circle cx="236" cy="234" r="5" fill="#d6e0e5" />
+  <path
+    d="M169 99h-24m24 24h-36m36 24h-25"
+    stroke="#e98d68"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M326 81l25 43h-50z"
+    fill="#ffd166"
+    stroke="#d49052"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M326 93v15m0 7v1" stroke="#704f3c" stroke-width="5" stroke-linecap="round" />
+  <circle cx="100" cy="163" r="27" fill="#f1bd91" />
+  <path d="M74 162q0-35 26-35 27 0 27 35v6H74" fill="#594552" />
+  <path d="M68 201q32-20 64 0l8 87H60z" fill="#6f87c4" />
+  <path d="M82 288l-4 29m38-29 5 29" stroke="#465d77" stroke-width="9" stroke-linecap="round" />
+  <circle cx="379" cy="161" r="25" fill="#d99e75" />
+  <path d="M355 160q0-32 24-32 25 0 25 32v6h-49" fill="#4c4648" />
+  <path d="M348 198q31-19 62 0l7 88h-76z" fill="#e98d68" />
+  <path d="M360 286l-4 31m38-31 5 31" stroke="#465d77" stroke-width="9" stroke-linecap="round" />
+  <path
+    d="M126 202q20-18 39 0"
+    fill="none"
+    stroke="#5d9c84"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M148 192l17 10-17 10"
+    fill="none"
+    stroke="#5d9c84"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="98" cy="223" r="15" fill="#fff" stroke="#5d9c84" stroke-width="4" />
+  <path d="M91 223h14m-7-7v14" stroke="#5d9c84" stroke-width="4" stroke-linecap="round" />
+</svg>

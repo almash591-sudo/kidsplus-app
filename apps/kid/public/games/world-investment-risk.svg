@@ -1,0 +1,66 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Цена вложения может подняться или опуститься</title>
+  <desc id="desc">
+    Монета стоит на качелях между стрелками вверх и вниз, показывая, что результат вложения
+    неизвестен заранее.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f4f0ff" />
+  <circle cx="72" cy="49" r="23" fill="#ffd166" />
+  <path d="M0 253q125-25 241 0t239 0v67H0" fill="#d8e9dc" />
+  <path
+    d="M246 93v158m-103 0h206m-170 0 67-115 67 115"
+    fill="none"
+    stroke="#758da0"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M171 136l30-31 30 31m-30-31v68"
+    fill="none"
+    stroke="#6e9a80"
+    stroke-width="9"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M309 170l30 31 30-31m-30 31v-68"
+    fill="none"
+    stroke="#e98d68"
+    stroke-width="9"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="246" cy="179" r="31" fill="#ffd166" stroke="#d49a4f" stroke-width="6" />
+  <path d="M235 179h22m-11-11v22" stroke="#aa7547" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="M139 246q27-50 54 0"
+    fill="none"
+    stroke="#8199a7"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M299 246q27-50 54 0"
+    fill="none"
+    stroke="#8199a7"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="167" cy="213" r="14" fill="#f1bd91" />
+  <path d="M153 212q0-19 14-19 15 0 15 19v4h-29" fill="#594552" />
+  <circle cx="326" cy="213" r="14" fill="#d99e75" />
+  <path d="M312 212q0-19 14-19 15 0 15 19v4h-29" fill="#4c4648" />
+  <path
+    d="M108 119q22-19 45 0m173 0q22-19 45 0"
+    fill="none"
+    stroke="#b4a9cf"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+</svg>

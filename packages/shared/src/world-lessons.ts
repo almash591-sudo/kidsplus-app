@@ -48,6 +48,14 @@ import {
   WORLD_INSURANCE_BASICS_LESSONS,
 } from './world-insurance-basics-lessons';
 import {
+  WORLD_CONSUMER_SMART_CHOICES_LESSON_KEYS,
+  WORLD_CONSUMER_SMART_CHOICES_LESSONS,
+} from './world-consumer-smart-choices-lessons';
+import {
+  WORLD_INVESTMENT_LITERACY_LESSON_KEYS,
+  WORLD_INVESTMENT_LITERACY_LESSONS,
+} from './world-investment-literacy-lessons';
+import {
   WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
   WORLD_CURRENCY_EXCHANGE_LESSONS,
 } from './world-currency-exchange-lessons';
@@ -267,6 +275,8 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_INVESTMENT_LITERACY_LESSON_KEYS,
+  ...WORLD_CONSUMER_SMART_CHOICES_LESSON_KEYS,
   ...WORLD_INSURANCE_BASICS_LESSON_KEYS,
   ...WORLD_PUBLIC_DECISIONS_LESSON_KEYS,
   ...WORLD_CAREER_EXPLORATION_LESSON_KEYS,
@@ -345,6 +355,8 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_INVESTMENT_LITERACY_LESSONS,
+  ...WORLD_CONSUMER_SMART_CHOICES_LESSONS,
   ...WORLD_INSURANCE_BASICS_LESSONS,
   ...WORLD_PUBLIC_DECISIONS_LESSONS,
   ...WORLD_CAREER_EXPLORATION_LESSONS,
@@ -425,6 +437,8 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_INVESTMENT_LITERACY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_CONSUMER_SMART_CHOICES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_INSURANCE_BASICS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PUBLIC_DECISIONS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CAREER_EXPLORATION_LESSONS.map(({ lesson }) => lesson),

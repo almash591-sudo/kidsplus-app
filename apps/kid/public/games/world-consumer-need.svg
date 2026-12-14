@@ -1,0 +1,82 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Семья сначала решает, для чего нужна покупка</title>
+  <desc id="desc">
+    Ребёнок обсуждает со взрослым задачу для папки и проверяет, есть ли подходящая вещь дома.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#e9f4ff" />
+  <circle cx="420" cy="53" r="24" fill="#ffd166" />
+  <path d="M0 245q100-25 210 0t270 0v75H0" fill="#cfe8d2" />
+  <rect
+    x="44"
+    y="178"
+    width="162"
+    height="93"
+    rx="14"
+    fill="#fff8e9"
+    stroke="#d8c6a5"
+    stroke-width="5"
+  />
+  <path
+    d="M65 204h118v48H65z"
+    fill="#f1e4c9"
+    stroke="#c4b498"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M77 216h33l7 7h30v20H77z"
+    fill="#e6b770"
+    stroke="#b98363"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path d="M155 216h26v27h-26z" fill="#8bb4c6" stroke="#6e9aaf" stroke-width="3" />
+  <path d="M160 223h16m-16 7h16" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+  <circle cx="263" cy="142" r="36" fill="#f1bd91" />
+  <path d="M229 142q1-45 35-45 36 0 36 45v9h-71" fill="#594552" />
+  <path d="M229 184q34-22 68 0l15 91h-98z" fill="#6f87c4" />
+  <path d="M246 275l-4 34m38-34 7 34" stroke="#465d77" stroke-width="10" stroke-linecap="round" />
+  <circle cx="354" cy="150" r="31" fill="#d99e75" />
+  <path d="M325 149q1-39 30-39 31 0 32 39v8h-62" fill="#4c4648" />
+  <path d="M325 190q29-18 58 0l11 85h-81z" fill="#e98d68" />
+  <path d="M342 275l-5 33m31-33 5 33" stroke="#465d77" stroke-width="10" stroke-linecap="round" />
+  <rect
+    x="246"
+    y="44"
+    width="128"
+    height="57"
+    rx="18"
+    fill="#fff"
+    stroke="#a8bfd0"
+    stroke-width="4"
+  />
+  <text
+    x="310"
+    y="86"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="36"
+    font-weight="700"
+    fill="#658b9b"
+  >
+    ?
+  </text>
+  <path d="M287 105l-13 18" stroke="#a8bfd0" stroke-width="4" stroke-linecap="round" />
+  <circle cx="129" cy="135" r="41" fill="#fff" stroke="#8ab2c2" stroke-width="5" />
+  <path
+    d="M108 121h17l5 6h19v22h-41z"
+    fill="#e6b770"
+    stroke="#b98363"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path d="M115 133h25m-25 8h20" stroke="#fff8e9" stroke-width="3" stroke-linecap="round" />
+  <path d="M167 164l26 20" stroke="#5d7485" stroke-width="9" stroke-linecap="round" />
+  <circle cx="127" cy="258" r="9" fill="#e7a74f" />
+  <circle cx="158" cy="258" r="9" fill="#e7a74f" />
+</svg>

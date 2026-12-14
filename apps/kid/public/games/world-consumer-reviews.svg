@@ -1,0 +1,90 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Подробные отзывы помогают сравнить похожие товары</title>
+  <desc id="desc">
+    Ребёнок со взрослым рассматривают несколько карточек отзывов о рюкзаках через увеличительное
+    стекло.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f4f0ff" />
+  <circle cx="75" cy="52" r="23" fill="#ffd166" />
+  <path d="M0 255q120-24 240 0t240 0v65H0" fill="#d8e9dc" />
+  <rect
+    x="70"
+    y="85"
+    width="130"
+    height="113"
+    rx="15"
+    fill="#fff"
+    stroke="#b7aed5"
+    stroke-width="5"
+  />
+  <rect
+    x="215"
+    y="85"
+    width="130"
+    height="113"
+    rx="15"
+    fill="#fff"
+    stroke="#b7aed5"
+    stroke-width="5"
+  />
+  <rect
+    x="360"
+    y="85"
+    width="77"
+    height="113"
+    rx="15"
+    fill="#fff"
+    stroke="#b7aed5"
+    stroke-width="5"
+  />
+  <path
+    d="M91 112h87m-87 20h65m-65 20h75"
+    stroke="#b7c3ce"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M236 112h88m-88 20h67m-67 20h75m-75 20h55"
+    stroke="#b7c3ce"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M380 117h35m-35 22h35m-35 22h25"
+    stroke="#b7c3ce"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path d="M112 92l8-17 8 17m23 0 8-17 8 17" fill="#ffd166" />
+  <path d="M258 92l8-17 8 17m23 0 8-17 8 17" fill="#ffd166" />
+  <circle cx="255" cy="209" r="39" fill="#fff" stroke="#5f94a8" stroke-width="7" />
+  <circle cx="255" cy="209" r="25" fill="#e5f3f5" />
+  <path d="M284 238l27 26" stroke="#5f7485" stroke-width="11" stroke-linecap="round" />
+  <circle cx="255" cy="199" r="9" fill="#e98d68" />
+  <path
+    d="M237 224q18-28 36 0"
+    fill="none"
+    stroke="#6f87c4"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="117" cy="252" r="19" fill="#f1bd91" />
+  <path d="M98 251q0-24 19-24 20 0 20 24v5H98" fill="#594552" />
+  <path d="M92 282q25-16 50 0l6 38H86z" fill="#6f87c4" />
+  <circle cx="365" cy="251" r="18" fill="#d99e75" />
+  <path d="M347 250q0-23 18-23 19 0 19 23v5h-37" fill="#4c4648" />
+  <path d="M340 280q25-15 50 0l5 40h-60z" fill="#e98d68" />
+  <path
+    d="M170 220h29m-8-9 9 9-9 9"
+    fill="none"
+    stroke="#7c79a5"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,83 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Сбережения и вложения работают по-разному</title>
+  <desc id="desc">
+    Рядом с надёжной копилкой растёт маленький саженец, над ним стрелки показывают, что его размер
+    может меняться.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="50" r="23" fill="#ffd166" />
+  <path d="M0 248q111-26 236 0t244 0v72H0" fill="#d1e8d1" />
+  <path
+    d="M99 143q0-26 50-26t50 26v63q0 37-50 37t-50-37z"
+    fill="#fff"
+    stroke="#82aab9"
+    stroke-width="6"
+  />
+  <path
+    d="M124 117v-17h50v17"
+    fill="#9fcbd4"
+    stroke="#82aab9"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M119 170q30 22 60 0"
+    fill="none"
+    stroke="#82aab9"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="149" cy="152" r="18" fill="#ffd166" stroke="#d49a4f" stroke-width="4" />
+  <path d="M144 152h10m-5-6v12" stroke="#aa7547" stroke-width="3" stroke-linecap="round" />
+  <path d="M120 262h84l-10 34h-64z" fill="#8b6a51" />
+  <path d="M161 258v-76" stroke="#5d9c84" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M160 214q-39-5-34-36 28-4 36 27m1-12q4-39 39-41 6 29-34 46"
+    fill="#7fba78"
+    stroke="#5d9c84"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="355" cy="198" r="63" fill="#fff" stroke="#b8d2dc" stroke-width="5" />
+  <path d="M355 240v-69" stroke="#5d9c84" stroke-width="7" stroke-linecap="round" />
+  <path d="M353 205q-34-3-31-30 24-3 32 22m1-8q6-31 34-32 4 24-30 38" fill="#7fba78" />
+  <path
+    d="M355 159v-24m0 0-11 12m11-12 11 12"
+    fill="none"
+    stroke="#6e9a80"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M398 165l12-12m0 0v13m0-13h-13"
+    fill="none"
+    stroke="#e98d68"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M312 165l-12-12m0 0v13m0-13h13"
+    fill="none"
+    stroke="#e98d68"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M275 262h160l-18 34H293z" fill="#8b6a51" />
+  <path d="M215 179h48" stroke="#8196a6" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M251 169l12 10-12 10"
+    fill="none"
+    stroke="#8196a6"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
