@@ -9,6 +9,10 @@ import {
   WORLD_ADVANCED_DIGITAL_LESSONS,
 } from './world-digital-advanced-lessons';
 import { WORLD_EXTENDED_LESSONS } from './world-extended-lessons';
+import {
+  WORLD_HEALTH_SAFETY_LESSON_KEYS,
+  WORLD_HEALTH_SAFETY_LESSONS,
+} from './world-health-safety-lessons';
 import { choose, order, topic, type WorldLesson } from './world-lesson-builder';
 import { WORLD_LEARNING_SKILL_KEYS, WORLD_LEARNING_SKILL_LESSONS } from './world-learning-skills';
 import { WORLD_PRACTICE_LESSONS } from './world-practice-lessons';
@@ -20,6 +24,7 @@ import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-soc
 import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_HEALTH_SAFETY_LESSON_KEYS,
   ...WORLD_ADVANCED_DIGITAL_LESSON_KEYS,
   ...WORLD_COMMUNITY_LESSON_KEYS,
   ...WORLD_PRACTICAL_SKILL_KEYS,
@@ -30,6 +35,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_HEALTH_SAFETY_LESSONS,
   ...WORLD_ADVANCED_DIGITAL_LESSONS,
   ...WORLD_COMMUNITY_LESSONS,
   ...WORLD_PRACTICAL_SKILL_LESSONS,
@@ -42,6 +48,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_HEALTH_SAFETY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ADVANCED_DIGITAL_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_COMMUNITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PRACTICAL_SKILL_LESSONS.map(({ lesson }) => lesson),
