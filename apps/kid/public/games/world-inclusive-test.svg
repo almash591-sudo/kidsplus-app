@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" rx="34" fill="#EDF7FF" />
+  <circle cx="676" cy="77" r="39" fill="#FFE28C" />
+  <rect
+    x="237"
+    y="158"
+    width="326"
+    height="221"
+    rx="20"
+    fill="#445F70"
+    stroke="#2E4858"
+    stroke-width="8"
+  />
+  <rect x="254" y="176" width="292" height="183" rx="11" fill="#F9FCF5" />
+  <rect x="276" y="197" width="248" height="46" rx="11" fill="#DCEEF2" />
+  <circle cx="301" cy="220" r="12" fill="#77B96D" />
+  <path d="M329 215h82m-82 14h135" stroke="#698B99" stroke-width="7" stroke-linecap="round" />
+  <rect x="277" y="257" width="108" height="77" rx="12" fill="#FFE3A0" />
+  <rect x="401" y="257" width="122" height="77" rx="12" fill="#D8EBD6" />
+  <circle cx="330" cy="296" r="17" fill="#F28361" />
+  <path
+    d="M421 311c14-29 32-29 46 0m8-39 15 16 20-26"
+    stroke="#63A95F"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M382 390h36m-18-9v9" stroke="#546C79" stroke-width="10" stroke-linecap="round" />
+  <path
+    d="M67 341c8-57 43-85 98-85 57 0 91 29 99 85"
+    fill="#F28361"
+    stroke="#B8584F"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <circle cx="165" cy="158" r="48" fill="#E6AD81" stroke="#A96950" stroke-width="6" />
+  <path
+    d="M120 148c5-42 30-63 63-50 23 9 32 30 24 50-23-1-43-13-59-28-7 15-17 24-28 28Z"
+    fill="#493D36"
+  />
+  <path
+    d="M154 164h4m20 0h4m-25 16c8 6 16 6 24 0"
+    stroke="#493D36"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="m146 215-27 39m70-39 35 39" stroke="#B8584F" stroke-width="10" stroke-linecap="round" />
+  <circle cx="636" cy="158" r="48" fill="#B97958" stroke="#88513E" stroke-width="6" />
+  <path
+    d="M592 147c4-42 30-63 63-50 23 9 32 30 24 50-23-1-43-13-59-28-7 15-17 24-28 28Z"
+    fill="#302E39"
+  />
+  <path
+    d="M625 164h4m20 0h4m-25 16c8 6 16 6 24 0"
+    stroke="#493D36"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M551 341c8-57 43-85 98-85 57 0 91 29 99 85"
+    fill="#7DBA69"
+    stroke="#4D8A50"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M616 215c-8 15-3 29 11 34 15-6 20-19 11-35"
+    fill="#6B8290"
+    stroke="#3F5966"
+    stroke-width="5"
+  />
+  <path
+    d="M330 117c28-31 68-35 104-17m-76-39c24-14 51-15 75-2m-5 15 8-17 16 10"
+    stroke="#75A9B6"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

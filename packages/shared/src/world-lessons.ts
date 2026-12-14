@@ -124,8 +124,13 @@ import {
   WORLD_FOOD_JOURNEY_LESSON_KEYS,
   WORLD_FOOD_JOURNEY_LESSONS,
 } from './world-food-journey-lessons';
+import {
+  WORLD_INCLUSIVE_DESIGN_LESSON_KEYS,
+  WORLD_INCLUSIVE_DESIGN_LESSONS,
+} from './world-inclusive-design-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_INCLUSIVE_DESIGN_LESSON_KEYS,
   ...WORLD_FOOD_JOURNEY_LESSON_KEYS,
   ...WORLD_ANIMATION_STUDIO_LESSON_KEYS,
   ...WORLD_SIMPLE_MACHINES_LESSON_KEYS,
@@ -164,6 +169,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_INCLUSIVE_DESIGN_LESSONS,
   ...WORLD_FOOD_JOURNEY_LESSONS,
   ...WORLD_ANIMATION_STUDIO_LESSONS,
   ...WORLD_SIMPLE_MACHINES_LESSONS,
@@ -204,6 +210,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_INCLUSIVE_DESIGN_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FOOD_JOURNEY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ANIMATION_STUDIO_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SIMPLE_MACHINES_LESSONS.map(({ lesson }) => lesson),
