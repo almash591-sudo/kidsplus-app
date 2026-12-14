@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" rx="34" fill="#EDF7FF"/>
+  <circle cx="680" cy="80" r="39" fill="#FFE28C"/>
+  <path d="M0 374c147-36 287-25 415 0s247 28 385-3v109H0V374Z" fill="#D9EFDC"/>
+  <rect x="81" y="116" width="638" height="247" rx="28" fill="#FFFDF6" stroke="#A8C7D9" stroke-width="8"/>
+  <rect x="107" y="143" width="176" height="165" rx="17" fill="#D8EEFA" stroke="#8CB4CC" stroke-width="6"/>
+  <rect x="312" y="143" width="176" height="165" rx="17" fill="#D8EEFA" stroke="#8CB4CC" stroke-width="6"/>
+  <rect x="517" y="143" width="176" height="165" rx="17" fill="#D8EEFA" stroke="#8CB4CC" stroke-width="6"/>
+  <path d="M128 272h134m46 0h134m46 0h134" stroke="#79A77F" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="158" cy="243" r="25" fill="#F28361" stroke="#B8584F" stroke-width="6"/>
+  <circle cx="377" cy="215" r="25" fill="#F28361" stroke="#B8584F" stroke-width="6"/>
+  <circle cx="645" cy="243" r="25" fill="#F28361" stroke="#B8584F" stroke-width="6"/>
+  <path d="m300 220 13-13 13 13m181 13 13-13 13 13" stroke="#E3A64F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M136 337h518" stroke="#59778C" stroke-width="12" stroke-linecap="round" stroke-dasharray="3 22"/>
+  <path d="M214 410h374" stroke="#5C9AB5" stroke-width="9" stroke-linecap="round"/>
+  <path d="m564 393 18 17-18 17" stroke="#5C9AB5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="172" cy="410" r="13" fill="#F1B95D"/>
+</svg>
