@@ -2292,3 +2292,15 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [GINETEX: care symbols under ISO 3758:2023](https://www.ginetex.net/share/article/4201/care-symbols),
   [Verbraucherzentrale: six golden rules for washing](https://www.verbraucherzentrale.de/media/21000/download?file=waschen_goldene_Regeln.pdf#page=1),
   [Hackney Education: Comet Nursery School — sorting the washing](https://education.hackney.gov.uk/sites/default/files/document/Activities%20to%20do%20at%20Home%20From%20Comet%20Nursery%20School%20and%20Childrens%20Centre.pdf#page=3).
+
+### Общеобразовательный блок: старые устройства и электронные отходы (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать коротких заданий: личные данные на старом телефоне, повторное использование и ремонт со взрослым, безопасность аккумулятора, официальный сбор электроники и путь материалов после сортировки.
+- Ребёнок не разбирает устройство, не работает с аккумулятором, не сбрасывает телефон и не передаёт пароли. Взрослый проверяет семейные данные, местные правила и пункт приёма; повреждённое устройство показывают взрослому.
+- Для каждого урока добавлена отдельная SVG-сцена. Блок поставлен перед уходом за одеждой и всеми прежними темами в рекомендованной очереди, иллюстрированном каталоге и списке импорта.
+- Правила сбора электроники и аккумуляторов сверены с Umweltbundesamt; удаление личных данных перед передачей — с рекомендациями FTC и EPA:
+  [Umweltbundesamt: alte Elektrogeräte richtig entsorgen](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/wohin-dem-elektroschrott-alte-elektrogeraete),
+  [Umweltbundesamt: Batterien und Akkus fachgerecht entsorgen](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/batterien-akkus-richtig-nutzen-fachgerecht),
+  [Umweltbundesamt: Smartphones und Tablets](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/smartphones-tablets),
+  [FTC: remove personal information before getting rid of a phone](https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone),
+  [EPA: electronics donation and recycling](https://www.epa.gov/recycle/electronics-donation-and-recycling).
