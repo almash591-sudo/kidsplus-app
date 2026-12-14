@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">У честного колеса равные сектора</title>
+  <desc id="desc">Колесо разделено на четыре одинаковых цветных сектора, поэтому все цвета имеют одинаковые шансы.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ebf9ff"/><stop offset="1" stop-color="#fff5e8"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#3b4d69" flood-opacity=".17"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="828" cy="102" r="52" fill="#fff" opacity=".66"/><circle cx="112" cy="433" r="70" fill="#dcf3e8"/>
+  <circle cx="383" cy="275" r="178" fill="#fff" filter="url(#shadow)"/><path d="M383 275V97A178 178 0 0 1 561 275Z" fill="#65c9b0" stroke="#fff" stroke-width="8"/><path d="M383 275h178A178 178 0 0 1 383 453Z" fill="#8b7fe2" stroke="#fff" stroke-width="8"/><path d="M383 275v178A178 178 0 0 1 205 275Z" fill="#ffbf64" stroke="#fff" stroke-width="8"/><path d="M383 275H205A178 178 0 0 1 383 97Z" fill="#61b8e4" stroke="#fff" stroke-width="8"/>
+  <circle cx="383" cy="275" r="24" fill="#fff" stroke="#5066a6" stroke-width="8"/><path d="m370 92 13-38 13 38Z" fill="#ff8e72" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M611 275h88" stroke="#7481d4" stroke-width="9" stroke-linecap="round"/><path d="m679 253 24 22-24 22" fill="none" stroke="#7481d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)"><rect x="730" y="118" width="174" height="314" rx="30" fill="#fff"/></g><text x="817" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#5d6e8d">ОДИНАКОВЫЙ РАЗМЕР</text>
+  <g><circle cx="777" cy="217" r="20" fill="#61b8e4"/><circle cx="857" cy="217" r="20" fill="#65c9b0"/><circle cx="777" cy="281" r="20" fill="#ffbf64"/><circle cx="857" cy="281" r="20" fill="#8b7fe2"/></g>
+  <path d="M777 343h80m-80 31h80" stroke="#a8b7ca" stroke-width="7" stroke-linecap="round"/><path d="m777 416 13 13 25-28" fill="none" stroke="#42ae80" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="836" y="425" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#5a7190">ЧЕСТНО</text>
+</svg>

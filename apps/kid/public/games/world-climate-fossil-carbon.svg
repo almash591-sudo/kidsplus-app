@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Сжигание топлива перемещает древний углерод в воздух</title>
+  <desc id="desc">Слои древних растений и топлива находятся под землёй. Их добывают и сжигают; углекислый газ из трубы поднимается в атмосферу.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dff3fc"/><stop offset="1" stop-color="#fff4df"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4c5c6e" flood-opacity=".17"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#e48768"/></marker>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/>
+  <circle cx="810" cy="91" r="42" fill="#f5c864" opacity=".85"/>
+  <path d="M0 305q180-30 360 3t600-1v232H0Z" fill="#b58a62"/><path d="M0 353q205-31 390 4t570-2v185H0Z" fill="#906c54"/><path d="M0 428q230-38 465 3t495-4v113H0Z" fill="#655d5d"/>
+  <path d="M0 292q190-23 375 4t585-3" fill="none" stroke="#86bd86" stroke-width="24"/>
+  <g transform="translate(94 218)" stroke="#57927a" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M57 80V15m0 40L30 35m27 36 29-34"/><path d="M33 35q-26-26 0-30 17 10 0 30Zm51 2q20-27 35-10-4 22-35 10Zm-27 0q-22-25-37-11 5 24 37 11Z" fill="#75bb84"/>
+    <path d="M144 82V42m0 22-20-20m20 27 21-24"/><path d="M124 44q-17-20-28-8 3 19 28 8Zm40 0q14-18 25-8-2 17-25 8Z" fill="#88c58b"/>
+  </g>
+  <g fill="#2b303b"><path d="m182 392 44-27 62 12 27 35-31 34-75 3-34-22Z"/><path d="m331 477 35-25 42 13 13 26-38 21-43-9Z"/><path d="m270 304 31-19 41 10 16 24-32 20-42-7Z"/></g>
+  <path d="M176 306v-89h38v73m-18-73v-42" stroke="#697c8a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M193 172q-40-45 0-62m21 71q45-35 20-72" fill="none" stroke="#91a9b0" stroke-width="12" stroke-linecap="round"/>
+  <path d="m355 387 85-91" stroke="#e48768" stroke-width="10" stroke-dasharray="14 13" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)">
+    <path d="M544 282h178v150H544Z" fill="#f0a15e" stroke="#fff" stroke-width="9"/>
+    <path d="M569 278v-76h36v76m15 0v-47h30v47" fill="#778d9b" stroke="#fff" stroke-width="8"/>
+    <path d="M643 229h89v203h-89Z" fill="#d68b55" stroke="#fff" stroke-width="8"/>
+    <path d="M678 202v-97h42v97" fill="#879ba5" stroke="#fff" stroke-width="8"/>
+    <path d="M688 93q-27-30 0-51m21 53q39-27 17-56" fill="none" stroke="#9bb3bc" stroke-width="13" stroke-linecap="round"/>
+    <rect x="565" y="326" width="45" height="42" rx="7" fill="#f9d66d"/><rect x="654" y="302" width="47" height="48" rx="8" fill="#f9d66d"/>
+  </g>
+  <g fill="#6e9aab" stroke="#fff" stroke-width="4"><circle cx="769" cy="119" r="17"/><circle cx="812" cy="159" r="14"/><circle cx="859" cy="111" r="19"/><circle cx="798" cy="74" r="11"/></g>
+  <path d="M730 186q66-75 118-54" fill="none" stroke="#e48768" stroke-width="9" stroke-dasharray="10 11" marker-end="url(#arrow)"/>
+  <g font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">
+    <rect x="56" y="461" width="225" height="43" rx="21" fill="#58636c"/><text x="168" y="489">ДОЛГО ХРАНИЛСЯ ПОД ЗЕМЛЁЙ</text>
+    <rect x="369" y="461" width="222" height="43" rx="21" fill="#e99b5e"/><text x="480" y="489">ТОПЛИВО СЖИГАЮТ</text>
+    <rect x="679" y="461" width="225" height="43" rx="21" fill="#6d9bad"/><text x="791" y="489">CO₂ ПОПАДАЕТ В ВОЗДУХ</text>
+  </g>
+</svg>

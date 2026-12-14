@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Сито разделяет камешки и песчинки по размеру</title>
+  <desc id="desc">Смесь с крупными гладкими камешками и мелкими песчинками попадает в сито с отверстиями. Песок проходит вниз, камешки остаются сверху.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#edf7ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#47576c" flood-opacity=".16"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#d89c55"/></marker>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="788" cy="112" r="80" fill="#fff" opacity=".57"/><path d="M0 439q228-41 450 0t510 0v101H0Z" fill="#e5f0e5"/>
+  <g filter="url(#shadow)"><path d="M238 156h484l-54 198H292Z" fill="#d7e5ea" fill-opacity=".8" stroke="#728c9d" stroke-width="12"/><path d="M270 218h424" stroke="#879fac" stroke-width="8"/><path d="M300 156l34 198m55-198 20 198m56-198 4 198m54-198-14 198m56-198-35 198" stroke="#879fac" stroke-width="7"/></g>
+  <g fill="#89949a"><path d="M341 183q22-23 45 0 3 21-23 26-25-3-22-26Z"/><path d="M431 185q22-24 47 0 3 21-23 26-26-3-24-26Z"/><path d="M529 183q22-23 45 0 3 21-23 26-25-3-22-26Z"/><path d="M619 185q22-24 47 0 3 21-23 26-26-3-24-26Z"/></g>
+  <g fill="#d4a266"><circle cx="327" cy="384" r="7"/><circle cx="367" cy="405" r="6"/><circle cx="414" cy="382" r="6"/><circle cx="465" cy="413" r="7"/><circle cx="518" cy="389" r="6"/><circle cx="564" cy="415" r="6"/><circle cx="613" cy="389" r="7"/><circle cx="653" cy="414" r="6"/></g><path d="M376 340v36m100-36v36m100-36v36" stroke="#d89c55" stroke-width="7" stroke-dasharray="5 8" marker-end="url(#arrow)"/>
+  <text x="480" y="477" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#687b86">БОЛЬШОЕ ОСТАЛОСЬ · МАЛЕНЬКОЕ ПРОШЛО</text>
+</svg>

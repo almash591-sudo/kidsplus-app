@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Бумажный фильтр задерживает песок, но пропускает воду</title>
+  <desc id="desc">Вода с крупинками песка льётся в воронку с бумагой. Песчинки остаются наверху, вода стекает в стакан снизу.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#edf8ff"/><stop offset="1" stop-color="#fff3dd"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#475b70" flood-opacity=".16"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#70b9d6"/></marker>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="166" cy="119" r="80" fill="#fff" opacity=".56"/><path d="M0 438q208-38 422 0t538 0v102H0Z" fill="#e1f1e9"/>
+  <g filter="url(#shadow)"><path d="M161 159h167l-17 100H178Z" fill="#9bd3e7" stroke="#fff" stroke-width="8"/><circle cx="214" cy="202" r="6" fill="#bb8a4e"/><circle cx="258" cy="221" r="7" fill="#c28c4c"/><circle cx="290" cy="187" r="5" fill="#c28c4c"/><path d="M446 181h238l-108 151v32h-22v-32Z" fill="#d2e7ec" fill-opacity=".55" stroke="#739bae" stroke-width="10"/><path d="m470 201 189 0-90 124Z" fill="#fff5de" stroke="#e4c98e" stroke-width="7"/><path d="M526 370h141l-18 83H545Z" fill="#8fd1e8" stroke="#fff" stroke-width="9"/><path d="M552 371v-25m45 25v-25m44 25v-25" stroke="#75b7d1" stroke-width="7"/></g>
+  <path d="M316 216h100" fill="none" stroke="#70b9d6" stroke-width="11" stroke-linecap="round" marker-end="url(#arrow)"/><g fill="#b78245"><circle cx="516" cy="222" r="8"/><circle cx="560" cy="235" r="9"/><circle cx="606" cy="218" r="8"/><circle cx="541" cy="264" r="7"/><circle cx="586" cy="273" r="8"/></g><path d="M566 337v24" stroke="#75b7d1" stroke-width="8" stroke-linecap="round"/>
+  <text x="243" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#56778a">ПЕСОК + ВОДА</text><text x="565" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#4d7893">ПЕСОК ОСТАЁТСЯ · ВОДА ПРОХОДИТ</text>
+</svg>

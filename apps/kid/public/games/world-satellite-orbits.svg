@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Низкая и высокая орбиты</title>
+  <desc id="desc">Спутник на низкой орбите быстро облетает Землю, а спутник на высокой орбите долго остаётся над одним районом.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <g filter="url(#shadow)"><rect x="42" y="75" width="420" height="405" rx="30" fill="#fff"/><rect x="498" y="75" width="420" height="405" rx="30" fill="#fff"/></g>
+  <g font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#466c82"><text x="252" y="123">НИЗКАЯ ОРБИТА</text><text x="708" y="123">ВЫСОКАЯ ОРБИТА</text></g>
+  <circle cx="252" cy="302" r="91" fill="#7ac7dd"/><path d="M176 306c33-41 56-53 86-45 19 5 31 25 59 19l21 35-30 45H202z" fill="#65b88e"/><path d="M206 219c15 8 26 19 34 31m65 88 17 19" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="252" cy="302" rx="145" ry="117" fill="none" stroke="#efa44c" stroke-width="7" stroke-dasharray="15 12"/>
+  <g transform="translate(100 257)"><rect x="-14" y="-14" width="28" height="28" rx="6" fill="#f4bd61"/><path d="M-14-8h-38v16h38M14-8h38v16H14" fill="#5aa7c2" stroke="#fff" stroke-width="3"/><path d="M0 14v20m-8 0h16" stroke="#557a90" stroke-width="4"/></g>
+  <path d="M134 407H370" stroke="#80c9dd" stroke-width="7" stroke-linecap="round"/><path d="M348 393l22 14-22 14" fill="none" stroke="#80c9dd" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="708" cy="302" r="91" fill="#7ac7dd"/><path d="M632 306c33-41 56-53 86-45 19 5 31 25 59 19l21 35-30 45h-110z" fill="#65b88e"/><path d="M662 219c15 8 26 19 34 31m65 88 17 19" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="708" cy="302" rx="193" ry="157" fill="none" stroke="#9b8ddd" stroke-width="7" stroke-dasharray="15 12"/>
+  <g transform="translate(899 302)"><rect x="-14" y="-14" width="28" height="28" rx="6" fill="#f4bd61"/><path d="M-14-8h-38v16h38M14-8h38v16H14" fill="#5aa7c2" stroke="#fff" stroke-width="3"/><path d="M0 14v20m-8 0h16" stroke="#557a90" stroke-width="4"/></g>
+  <path d="M655 205 676 188h63l20 17" fill="none" stroke="#f09d4b" stroke-width="5" stroke-linecap="round"/><circle cx="708" cy="188" r="8" fill="#f09d4b"/><path d="M631 173h154" stroke="#f09d4b" stroke-width="3" stroke-dasharray="7 8"/>
+</svg>

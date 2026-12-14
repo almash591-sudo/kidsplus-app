@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Фонарик и предмет создают тень</title>
+  <desc id="desc">Луч фонарика встречает игрушку и оставляет на стене большую тёмную тень.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf6ff"/><stop offset="1" stop-color="#f6efff"/></linearGradient><filter id="s" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#33445e" flood-opacity=".16"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><path d="M0 420q190-35 380 0t580 0v120H0Z" fill="#e1f1e7"/><rect x="730" y="72" width="162" height="354" rx="20" fill="#fff" stroke="#bbc9df" stroke-width="8"/>
+  <g filter="url(#s)" transform="translate(120 245) rotate(-8)"><rect x="0" y="38" width="144" height="56" rx="22" fill="#5069c8"/><path d="M132 28 180 66l-48 38Z" fill="#ffd562"/><rect x="-10" y="48" width="28" height="36" rx="8" fill="#374b91"/></g>
+  <path d="M296 282 477 202M296 310 478 278M296 340 479 356" stroke="#ffd053" stroke-width="9" stroke-dasharray="16 14" stroke-linecap="round"/>
+  <g filter="url(#s)"><ellipse cx="502" cy="362" rx="65" ry="42" fill="#fdad68"/><circle cx="553" cy="322" r="37" fill="#fdad68"/><path d="M528 291q26-50 52 0" fill="#c77352"/><circle cx="566" cy="318" r="5" fill="#413f52"/><circle cx="572" cy="338" r="5" fill="#413f52"/><path d="M452 382v29m72-24v24m48-74 27 14" stroke="#875b53" stroke-width="9" stroke-linecap="round"/></g>
+  <path d="M542 272 720 145M563 287 720 228M571 320 720 320M557 350 720 396" stroke="#f5c64c" stroke-width="7" stroke-dasharray="12 11" opacity=".8"/>
+  <path d="M747 242q35-88 72 0v110q-38 78-72 0Z" fill="#66718d" opacity=".8"/><path d="M720 140v224" stroke="#7986a6" stroke-width="5" stroke-dasharray="8 12"/>
+  <text x="190" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#56668e">ФОНАРИК</text><text x="508" y="462" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#9a654d">ПРЕДМЕТ</text><text x="819" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#58627d">ТЕНЬ</text>
+</svg>

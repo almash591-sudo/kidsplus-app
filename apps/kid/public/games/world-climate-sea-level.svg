@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Два процесса поднимают уровень моря</title>
+  <desc id="desc">Тёплая морская вода расширяется. Ледник на суше тает, и талая вода стекает в океан; уровень воды поднимается.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dff5ff"/><stop offset="1" stop-color="#fff1dc"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#79c9dc"/><stop offset="1" stop-color="#438fae"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#355a75" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/>
+  <circle cx="812" cy="86" r="43" fill="#f5c760"/>
+  <path d="M0 336q200-24 409 2t551-4v206H0Z" fill="url(#sea)"/>
+  <path d="M0 328h960" stroke="#fff" stroke-width="8" opacity=".75"/>
+  <path d="M0 340q200-19 412 0t548-3" fill="none" stroke="#eafaff" stroke-width="6"/>
+  <path d="M486 304 559 157l60 52 48-110 120 213Z" fill="#f8fdff" stroke="#bfdce6" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M559 157 595 186l24 23 48-110 34 78-39 6-37 44-51-20Z" fill="#d9f2f8"/>
+  <path d="M697 248q-20 23 0 43 20-20 0-43Zm36 38q-17 20 0 36 17-16 0-36Z" fill="#70c3dc"/>
+  <path d="M686 296q-57 30-120 27" fill="none" stroke="#67b6cf" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 11"/>
+  <g filter="url(#shadow)">
+    <rect x="56" y="73" width="300" height="180" rx="27" fill="#fff"/>
+    <rect x="604" y="73" width="300" height="180" rx="27" fill="#fff"/>
+  </g>
+  <g transform="translate(91 106)">
+    <path d="M36 63h197" stroke="#6ab4cb" stroke-width="8"/>
+    <g fill="#5a9fb8"><circle cx="60" cy="88" r="9"/><circle cx="105" cy="82" r="9"/><circle cx="151" cy="90" r="9"/><circle cx="196" cy="83" r="9"/></g>
+    <path d="M57 51q-12-18 0-31m57 31q-12-18 0-31m58 31q-12-18 0-31" fill="none" stroke="#e98d68" stroke-width="7" stroke-linecap="round"/>
+    <text x="133" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#537489">ТЁПЛАЯ ВОДА</text>
+    <text x="133" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#7894a0">РАСШИРЯЕТСЯ</text>
+  </g>
+  <g transform="translate(644 103)">
+    <path d="M23 104h207" stroke="#6ab4cb" stroke-width="8"/><path d="m36 102 56-62 41 34 31-52 60 80Z" fill="#eaf8fc" stroke="#9fc8d7" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M182 107q-11 14 0 26 11-12 0-26m28-4q-9 12 0 22 9-10 0-22" fill="#67bdd2"/>
+    <text x="126" y="149" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#537489">ЛЁД НА СУШЕ</text>
+    <text x="126" y="173" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#7894a0">ТАЕТ И СТЕКАЕТ В ОКЕАН</text>
+  </g>
+  <g fill="#f1c15e"><circle cx="434" cy="250" r="14"/><circle cx="465" cy="265" r="10"/><circle cx="403" cy="274" r="11"/></g>
+  <path d="M475 269v56" stroke="#e88a68" stroke-width="7" stroke-dasharray="8 9"/>
+  <g transform="translate(746 370)">
+    <path d="M0 91h132" stroke="#fff" stroke-width="7"/><path d="M14 90V34m0 0-11 16m11-16 11 16" fill="none" stroke="#f7d26c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="75" y="124" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">УРОВЕНЬ МОРЯ РАСТЁТ</text>
+  </g>
+  <rect x="334" y="440" width="292" height="51" rx="25" fill="#fff" opacity=".94"/>
+  <text x="480" y="473" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#466c82">ДВА ПРОЦЕССА · ОДИН ОКЕАН</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Спутники выполняют разные задачи</title>
+  <desc id="desc">Три спутника изучают облака, передают сигнал и фотографируют поверхность Земли.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <g filter="url(#shadow)"><rect x="55" y="92" width="260" height="360" rx="30" fill="#fff"/><rect x="350" y="92" width="260" height="360" rx="30" fill="#fff"/><rect x="645" y="92" width="260" height="360" rx="30" fill="#fff"/></g>
+  <g font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#466c82"><text x="185" y="143">ПОГОДА</text><text x="480" y="143">СВЯЗЬ</text><text x="775" y="143">НАБЛЮДЕНИЯ</text></g>
+  <g fill="none" stroke="#5999ba" stroke-width="8" stroke-linecap="round"><path d="M125 245h120M420 245h120M715 245h120"/><path d="M150 245l-28-25v50zM510 245l28-25v50zM740 245l-28-25v50z"/></g>
+  <g fill="#f2bd61" stroke="#fff" stroke-width="5"><rect x="163" y="205" width="44" height="50" rx="10"/><rect x="458" y="205" width="44" height="50" rx="10"/><rect x="753" y="205" width="44" height="50" rx="10"/></g>
+  <g fill="#ef9d4b"><path d="M165 218h-45v24h45zM205 218h45v24h-45zM460 218h-45v24h45zM500 218h45v24h-45zM755 218h-45v24h45zM795 218h45v24h-45z"/></g>
+  <g fill="#fff" stroke="#acd8eb" stroke-width="5"><path d="M112 319c-5-17 10-29 26-25 7-25 44-25 49 1 19-4 30 19 15 31h-76c-8 0-13-3-14-7z"/><path d="M407 325h146v12H407z"/><path d="M702 318c-5-17 10-29 26-25 7-25 44-25 49 1 19-4 30 19 15 31h-76c-8 0-13-3-14-7z"/></g>
+  <g fill="none" stroke="#f2a64a" stroke-width="6" stroke-linecap="round"><path d="M480 262v52m-18-36 18-16 18 16M463 284l-23 23m57-23 23 23"/><path d="M184 266v31m-15-17 15-14 15 14"/><path d="M776 266v31m-15-17 15-14 15 14"/></g>
+  <path d="M674 388c30-39 74-43 110-22 30 17 58 47 85 48" fill="none" stroke="#5cb89b" stroke-width="16" stroke-linecap="round"/>
+</svg>
