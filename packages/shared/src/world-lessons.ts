@@ -35,6 +35,18 @@ import {
   WORLD_STRONG_STRUCTURES_LESSONS,
 } from './world-strong-structures-lessons';
 import {
+  WORLD_CIVIC_PARTICIPATION_LESSON_KEYS,
+  WORLD_CIVIC_PARTICIPATION_LESSONS,
+} from './world-civic-participation-lessons';
+import {
+  WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
+  WORLD_CURRENCY_EXCHANGE_LESSONS,
+} from './world-currency-exchange-lessons';
+import {
+  WORLD_GLOBAL_TRADE_LESSON_KEYS,
+  WORLD_GLOBAL_TRADE_LESSONS,
+} from './world-global-trade-lessons';
+import {
   WORLD_SYSTEMS_THINKING_LESSON_KEYS,
   WORLD_SYSTEMS_THINKING_LESSONS,
 } from './world-systems-thinking-lessons';
@@ -61,6 +73,9 @@ import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-soc
 import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_CIVIC_PARTICIPATION_LESSON_KEYS,
+  ...WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
+  ...WORLD_GLOBAL_TRADE_LESSON_KEYS,
   ...WORLD_SYSTEMS_THINKING_LESSON_KEYS,
   ...WORLD_SCIENCE_INVESTIGATION_LESSON_KEYS,
   ...WORLD_STRONG_STRUCTURES_LESSON_KEYS,
@@ -82,6 +97,9 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_CIVIC_PARTICIPATION_LESSONS,
+  ...WORLD_CURRENCY_EXCHANGE_LESSONS,
+  ...WORLD_GLOBAL_TRADE_LESSONS,
   ...WORLD_SYSTEMS_THINKING_LESSONS,
   ...WORLD_SCIENCE_INVESTIGATION_LESSONS,
   ...WORLD_STRONG_STRUCTURES_LESSONS,
@@ -105,6 +123,9 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_CIVIC_PARTICIPATION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_CURRENCY_EXCHANGE_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_GLOBAL_TRADE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SYSTEMS_THINKING_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SCIENCE_INVESTIGATION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_STRONG_STRUCTURES_LESSONS.map(({ lesson }) => lesson),
