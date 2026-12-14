@@ -2964,7 +2964,7 @@ test.describe('игры', () => {
   }) => {
     test.slow(browserName === 'webkit', 'Все раунды с озвучкой в мобильном WebKit');
     const { worldNoteScene } = await import('../src/games/worldPictures');
-    const { spec } = WORLD_LESSONS[0]!;
+    const { spec } = WORLD_LESSONS.find(({ key }) => key === 'practice-needs-before-wants')!;
     backend.items = [{ ...SEGMENTS[0]!, kind: 'segment', questions: [] }, game(1, spec, 'general')];
     await page.goto('/');
     await page.getByTestId('room-chest').click();
