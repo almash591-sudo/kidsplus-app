@@ -1995,3 +1995,17 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [NOAA: радар и отражение осадков](https://www.noaa.gov/jetstream/reflectivity),
   [NOAA NESDIS: спутниковые карты](https://www.nesdis.noaa.gov/imagery/satellite-maps),
   [NWS: как составляют прогноз и оценивают неопределённость](https://www.weather.gov/about/forecast-process).
+
+### Общеобразовательный блок: физика звука (2026-12-14)
+
+- Добавлены шесть картинно-звуковых уроков: вибрация как источник звука, передача через вещество,
+  связь частоты с высотой ноты, длина струны, эхо и работа микрофона с динамиком.
+- В каждом уроке два интерактивных задания. Блок поставлен перед курсом о погоде и всей прежней
+  библиотекой; сцены рисуют путь звука, струны, эхо и звуковое устройство.
+- Факты сверены с NASA и Exploratorium о звуковых волнах, высоте тона, отражении и преобразовании
+  звука в сигнал и обратно:
+  [NASA: звук как механическая волна](https://science.nasa.gov/ems/02_anatomy/),
+  [Exploratorium: что происходит при слышании звука](https://annex.exploratorium.edu/science-explorer/secret_bells.html),
+  [Exploratorium: высота и скорость вибрации](https://annex.exploratorium.edu/texnet/exhibits/sound/pitch/media/pitch_gb.pdf),
+  [Exploratorium: как микрофон передаёт голос динамику](https://annex.exploratorium.edu/xref/exhibits/laser__communicator.html),
+  [Exploratorium: звук отражается и возвращается эхом](https://www.exploratorium.edu/exhibits/echo-tube).
