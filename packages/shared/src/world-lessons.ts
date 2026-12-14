@@ -84,8 +84,18 @@ import {
   WORLD_BODY_SYSTEMS_LESSON_KEYS,
   WORLD_BODY_SYSTEMS_LESSONS,
 } from './world-body-systems-lessons';
+import {
+  WORLD_OCEAN_SYSTEMS_LESSON_KEYS,
+  WORLD_OCEAN_SYSTEMS_LESSONS,
+} from './world-ocean-systems-lessons';
+import {
+  WORLD_FLIGHT_SYSTEMS_LESSON_KEYS,
+  WORLD_FLIGHT_SYSTEMS_LESSONS,
+} from './world-flight-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_FLIGHT_SYSTEMS_LESSON_KEYS,
+  ...WORLD_OCEAN_SYSTEMS_LESSON_KEYS,
   ...WORLD_BODY_SYSTEMS_LESSON_KEYS,
   ...WORLD_EARTH_HISTORY_LESSON_KEYS,
   ...WORLD_SPACE_OBSERVATION_LESSON_KEYS,
@@ -114,6 +124,8 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_FLIGHT_SYSTEMS_LESSONS,
+  ...WORLD_OCEAN_SYSTEMS_LESSONS,
   ...WORLD_BODY_SYSTEMS_LESSONS,
   ...WORLD_EARTH_HISTORY_LESSONS,
   ...WORLD_SPACE_OBSERVATION_LESSONS,
@@ -144,6 +156,8 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_FLIGHT_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_OCEAN_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_BODY_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_EARTH_HISTORY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SPACE_OBSERVATION_LESSONS.map(({ lesson }) => lesson),
