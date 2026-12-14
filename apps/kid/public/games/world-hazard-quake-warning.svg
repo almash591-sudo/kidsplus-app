@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Система предупреждает после начала землетрясения</title>
+  <desc id="desc">Датчик замечает начавшиеся толчки. Сигнал может дойти до дальнего города раньше сильных волн, но рядом времени может не хватить.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e9f4ff"/><stop offset="1" stop-color="#f4efff"/></linearGradient></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><rect x="45" y="52" width="870" height="432" rx="28" fill="#fff"/>
+  <path d="M75 354h810v86H75z" fill="#e6c6a5"/><path d="M75 354h810" stroke="#ab876b" stroke-width="7"/>
+  <path d="M226 356 308 282l72 74" fill="#dd8169" stroke="#8e5c52" stroke-width="6"/><path d="M292 306v-54h32v54" fill="#916c5e"/>
+  <path d="m298 350-16 20 24 11-17 26 32-19-20-10 21-24z" fill="#f0aa3e"/>
+  <g fill="none" stroke="#e58c6e" stroke-width="6" stroke-linecap="round"><path d="M382 370q28-35 56 0t56 0"/><path d="M395 393q21-24 42 0t42 0"/></g>
+  <g transform="translate(487 312)"><rect x="-28" y="-35" width="56" height="74" rx="11" fill="#6c9ac5" stroke="#fff" stroke-width="5"/><path d="M-14-20h28M-14-8h28M-14 4h28" stroke="#fff" stroke-width="4"/><circle cx="0" cy="25" r="4" fill="#fff"/><path d="M-35-9q-24 23 0 46M35-9q24 23 0 46" fill="none" stroke="#6c9ac5" stroke-width="6" stroke-linecap="round"/></g>
+  <path d="M541 345h178" fill="none" stroke="#8e83c9" stroke-width="6" stroke-dasharray="10 11"/><path d="m710 332 18 13-18 13" fill="none" stroke="#8e83c9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(785 307)"><rect width="58" height="84" rx="12" fill="#4f99b2" stroke="#fff" stroke-width="5"/><rect x="8" y="12" width="42" height="52" rx="5" fill="#eaf8ff"/><path d="M18 45h7l5-16 6 27 5-11h5" fill="none" stroke="#e8786d" stroke-width="4" stroke-linejoin="round"/><circle cx="29" cy="74" r="3" fill="#fff"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#45667c"><text x="480" y="110">СИГНАЛ ПОСЛЕ НАЧАЛА ТОЛЧКОВ</text><text x="320" y="454">ЗЕМЛЯ ДВИНУЛАСЬ</text><text x="514" y="454">ДАТЧИК</text><text x="810" y="454">ПРЕДУПРЕЖДЕНИЕ</text></g>
+  <text x="480" y="170" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#836fad">В некоторых местах сигнал может прийти до сильной тряски</text>
+</svg>
