@@ -36,8 +36,8 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
-  ...WORLD_COMMUNITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PRACTICAL_SKILL_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_COMMUNITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SOCIAL_SKILL_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_LEARNING_SKILL_LESSONS.map(({ lesson }) => lesson),
