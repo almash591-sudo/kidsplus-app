@@ -133,12 +133,17 @@ import {
   WORLD_INTERNET_JOURNEY_LESSONS,
 } from './world-internet-journey-lessons';
 import {
+  WORLD_MICROBE_WORLD_LESSON_KEYS,
+  WORLD_MICROBE_WORLD_LESSONS,
+} from './world-microbe-world-lessons';
+import { WORLD_LIGHT_LAB_LESSON_KEYS, WORLD_LIGHT_LAB_LESSONS } from './world-light-lab-lessons';
+import {
   WORLD_CHANCE_AND_PROBABILITY_LESSON_KEYS,
   WORLD_CHANCE_AND_PROBABILITY_LESSONS,
 } from './world-chance-and-probability-lessons';
-import { WORLD_LIGHT_LAB_LESSON_KEYS, WORLD_LIGHT_LAB_LESSONS } from './world-light-lab-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_MICROBE_WORLD_LESSON_KEYS,
   ...WORLD_LIGHT_LAB_LESSON_KEYS,
   ...WORLD_CHANCE_AND_PROBABILITY_LESSON_KEYS,
   ...WORLD_INTERNET_JOURNEY_LESSON_KEYS,
@@ -181,6 +186,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_MICROBE_WORLD_LESSONS,
   ...WORLD_LIGHT_LAB_LESSONS,
   ...WORLD_CHANCE_AND_PROBABILITY_LESSONS,
   ...WORLD_INTERNET_JOURNEY_LESSONS,
@@ -225,6 +231,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_MICROBE_WORLD_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_LIGHT_LAB_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CHANCE_AND_PROBABILITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_INTERNET_JOURNEY_LESSONS.map(({ lesson }) => lesson),

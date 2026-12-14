@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Пузырьки дрожжей поднимают тесто</title>
+  <desc id="desc">В чаше тесто растёт, потому что дрожжи образуют пузырьки углекислого газа.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#eff8ff"/></linearGradient><filter id="s" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5a5142" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="781" cy="105" r="63" fill="#fff" opacity=".64"/><path d="M0 423q240-46 480 0t480 0v117H0Z" fill="#f2e6d1"/>
+  <g filter="url(#s)"><path d="M240 253h480l-48 169H288Z" fill="#92d7e5" stroke="#5aa8b9" stroke-width="10" stroke-linejoin="round"/><path d="M278 286q48-45 95 0t96 0 95 0 94 0l-30 98H308Z" fill="#efc68b"/><path d="M284 286q70-83 140 0t140 0 140 0" fill="none" stroke="#d7a866" stroke-width="10" stroke-linecap="round"/></g>
+  <circle cx="362" cy="327" r="12" fill="#fff8d8"/><circle cx="426" cy="297" r="9" fill="#fff8d8"/><circle cx="492" cy="344" r="14" fill="#fff8d8"/><circle cx="551" cy="310" r="10" fill="#fff8d8"/><circle cx="621" cy="331" r="8" fill="#fff8d8"/>
+  <g fill="#e69f52"><circle cx="343" cy="208" r="24"/><circle cx="387" cy="186" r="17"/><circle cx="435" cy="222" r="20"/></g><g fill="#fff" opacity=".8"><circle cx="337" cy="201" r="5"/><circle cx="381" cy="181" r="4"/><circle cx="429" cy="216" r="4"/></g>
+  <path d="M361 188V136M428 201v-54M497 252v-63" stroke="#70bdd2" stroke-width="7" stroke-linecap="round" stroke-dasharray="7 12"/><circle cx="361" cy="122" r="16" fill="#b4eaf2"/><circle cx="428" cy="133" r="12" fill="#b4eaf2"/><circle cx="497" cy="173" r="19" fill="#b4eaf2"/>
+  <path d="M758 374q56-72 112 0v44H758Z" fill="#d8985b"/><path d="M772 378q42-42 84 0" fill="#ffd17a"/><path d="M786 398q27-24 54 0" fill="none" stroke="#fff1d2" stroke-width="6" stroke-linecap="round"/>
+  <text x="485" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#956d46">ПЫШЛОЕ ТЕСТО</text><text x="822" y="457" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#956d46">ХЛЕБ</text>
+</svg>
