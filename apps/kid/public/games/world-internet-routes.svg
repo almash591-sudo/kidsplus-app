@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Несколько маршрутов в интернете</title>
+  <desc id="desc">Данные от телефона идут через разные узлы сети к серверу; сеть соединена многими путями.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#f6f0ff"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#37476b" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="145" cy="105" r="56" fill="#fff" opacity=".6"/><circle cx="847" cy="432" r="76" fill="#e1f6eb"/>
+  <path d="M147 276 310 160 473 278 310 406 637 156 803 275 637 414 803 275M310 160l327 254M147 276l326 2m164-122-164 124 164 134m-327-248 0 246" fill="none" stroke="#c2cce5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M147 276 310 160 473 278 637 156 803 275" fill="none" stroke="#5d72e6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1"/>
+  <path d="M148 276h91" stroke="#55bdad" stroke-width="12" stroke-linecap="round"/><path d="m219 255 24 21-24 21" fill="none" stroke="#55bdad" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)"><circle cx="147" cy="276" r="42" fill="#fff" stroke="#76b3cb" stroke-width="7"/><circle cx="310" cy="160" r="34" fill="#fff" stroke="#72b9a1" stroke-width="7"/><circle cx="473" cy="278" r="34" fill="#fff" stroke="#8174db" stroke-width="7"/><circle cx="637" cy="156" r="34" fill="#fff" stroke="#72b9a1" stroke-width="7"/><circle cx="803" cy="275" r="42" fill="#fff" stroke="#76b3cb" stroke-width="7"/><circle cx="310" cy="406" r="30" fill="#fff" stroke="#a9b5d3" stroke-width="7"/><circle cx="637" cy="414" r="30" fill="#fff" stroke="#a9b5d3" stroke-width="7"/></g>
+  <path d="M129 262h36v28h-36zM139 249h16v13" fill="none" stroke="#506d9b" stroke-width="5" stroke-linejoin="round"/><path d="M294 160q16-17 32 0m-25 0q9-10 18 0" fill="none" stroke="#4e9f80" stroke-width="5" stroke-linecap="round"/><path d="M460 271h26v19h-26zM465 266h16" fill="none" stroke="#746bc3" stroke-width="5" stroke-linecap="round"/><path d="M621 148h32v22h-32zM627 142v6m20-6v6" fill="none" stroke="#4e9f80" stroke-width="5" stroke-linecap="round"/><path d="M785 262h36v28h-36zM795 249h16v13" fill="none" stroke="#506d9b" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#fff" stroke="#bbc7dc" stroke-width="4"><circle cx="294" cy="406" r="9"/><circle cx="326" cy="406" r="9"/><circle cx="621" cy="414" r="9"/><circle cx="653" cy="414" r="9"/></g>
+  <rect x="359" y="55" width="238" height="54" rx="27" fill="#fff"/><path d="M388 82h36" stroke="#5d72e6" stroke-width="7" stroke-linecap="round"/><text x="477" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#526482">ВОЗМОЖНЫЙ ПУТЬ</text>
+  <text x="147" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#55748c">ТЕЛЕФОН</text><text x="803" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#55748c">СЕРВЕР</text>
+</svg>
