@@ -59,6 +59,13 @@ const shuffle = <T,>(items: readonly T[]): T[] => {
 const cardKey = (language: AdventureLanguage, kind: 'word' | 'phrase', id: string) =>
   `${language}:${kind}:${id}`;
 
+function migrateLevel(level: number | undefined) {
+  if (level === 7) return 8;
+  if (level === 5 || level === 6) return 7;
+  if (level === 3) return 4;
+  return Math.max(1, Math.min(9, level ?? 1));
+}
+
 function readProgress(): AdventureProgress {
   try {
     const stored = JSON.parse(
@@ -67,23 +74,9 @@ function readProgress(): AdventureProgress {
     if (!stored) return DEFAULT_PROGRESS;
     return {
       levels: {
-        // Children who mastered the previous final step should meet the new stories immediately.
-        en:
-          stored.levels?.en === 6
-            ? 7
-            : stored.levels?.en === 5
-              ? 7
-              : stored.levels?.en === 3
-                ? 4
-                : Math.max(1, Math.min(7, stored.levels?.en ?? 1)),
-        zh:
-          stored.levels?.zh === 6
-            ? 7
-            : stored.levels?.zh === 5
-              ? 7
-              : stored.levels?.zh === 3
-                ? 4
-                : Math.max(1, Math.min(7, stored.levels?.zh ?? 1)),
+        // Children who mastered the previous final step meet the newest phrases immediately.
+        en: migrateLevel(stored.levels?.en),
+        zh: migrateLevel(stored.levels?.zh),
       },
       cards: stored.cards ?? {},
       recent: stored.recent ?? [],
@@ -363,7 +356,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     }
     const nextLevel =
       firstTryCount >= 7
-        ? Math.min(7, levelAtStart + 1)
+        ? Math.min(9, levelAtStart + 1)
         : firstTryCount <= 3
           ? Math.max(1, levelAtStart - 1)
           : levelAtStart;
@@ -457,7 +450,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
               <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
               <h1 id="language-topic-title">Выбери мир</h1>
               <span>
-                Ступень {progressLevel} из 7 ·{' '}
+                Ступень {progressLevel} из 9 ·{' '}
                 {progressLevel >= 4
                   ? 'новые истории идут первыми'
                   : 'задания станут сложнее по твоим ответам'}
@@ -572,7 +565,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             </b>
           </p>
           <p>
-            Твоя ступень: <b>{result.nextLevel} из 7</b>
+            Твоя ступень: <b>{result.nextLevel} из 9</b>
           </p>
           <div className="language-finish-actions">
             <button type="button" className="language-next" onClick={() => setPhase('topic')}>
