@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Отдых и игра важны для ребёнка</title>
+  <desc id="desc">На солнечной полянке дети играют с мячом, читают и рисуют, оставляя время для спокойного отдыха.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7f7ff"/><stop offset="1" stop-color="#fff5df"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <circle cx="759" cy="171" r="47" fill="#f4c85a"/><path d="M94 394q203-74 397 0t375-1v65H94z" fill="#9fd29b"/><path d="M150 386q18-72 36 0M184 389q18-81 36 0M825 387q15-66 30 0" fill="none" stroke="#65a86a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="300" cy="266" r="38" fill="#e9b990" stroke="#fff" stroke-width="7"/><path d="M262 260q4-43 39-44 36 2 38 44" fill="#5a4a42"/><path d="M254 366c4-54 18-75 46-75s42 21 46 75z" fill="#ed8d7b"/><path d="M271 360 238 390M329 359l31 20" stroke="#e9b990" stroke-width="12" stroke-linecap="round"/><circle cx="405" cy="388" r="32" fill="#f2c64f" stroke="#fff" stroke-width="6"/>
+  <circle cx="577" cy="266" r="38" fill="#d79870" stroke="#fff" stroke-width="7"/><path d="M539 260q4-43 39-44 36 2 38 44" fill="#463c3b"/><path d="M531 366c4-54 18-75 46-75s42 21 46 75z" fill="#8d8ae0"/><path d="M550 355 517 379M596 355l31 17" stroke="#d79870" stroke-width="12" stroke-linecap="round"/><path d="M627 363q30-30 60 0v31h-60z" fill="#fff0c5" stroke="#d7a747" stroke-width="4"/><path d="M657 363v31" stroke="#d7a747" stroke-width="4"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">В ДНЕ ЕСТЬ МЕСТО ДЛЯ ОТДЫХА</text><text x="480" y="463" font-size="18">ИГРА • ИНТЕРЕСЫ • СПОКОЙНАЯ ПАУЗА</text></g>
+</svg>

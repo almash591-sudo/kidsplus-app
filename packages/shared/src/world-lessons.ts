@@ -166,8 +166,18 @@ import {
   WORLD_HAZARD_SYSTEMS_LESSON_KEYS,
   WORLD_HAZARD_SYSTEMS_LESSONS,
 } from './world-hazard-systems-lessons';
+import {
+  WORLD_CHILD_RIGHTS_LESSON_KEYS,
+  WORLD_CHILD_RIGHTS_LESSONS,
+} from './world-child-rights-lessons';
+import {
+  WORLD_FOOD_SAFETY_LESSON_KEYS,
+  WORLD_FOOD_SAFETY_LESSONS,
+} from './world-food-safety-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_FOOD_SAFETY_LESSON_KEYS,
+  ...WORLD_CHILD_RIGHTS_LESSON_KEYS,
   ...WORLD_HAZARD_SYSTEMS_LESSON_KEYS,
   ...WORLD_MAP_COORDINATES_LESSON_KEYS,
   ...WORLD_SATELLITE_SYSTEMS_LESSON_KEYS,
@@ -218,6 +228,8 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_FOOD_SAFETY_LESSONS,
+  ...WORLD_CHILD_RIGHTS_LESSONS,
   ...WORLD_HAZARD_SYSTEMS_LESSONS,
   ...WORLD_MAP_COORDINATES_LESSONS,
   ...WORLD_SATELLITE_SYSTEMS_LESSONS,
@@ -270,6 +282,8 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_FOOD_SAFETY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_CHILD_RIGHTS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HAZARD_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MAP_COORDINATES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SATELLITE_SYSTEMS_LESSONS.map(({ lesson }) => lesson),

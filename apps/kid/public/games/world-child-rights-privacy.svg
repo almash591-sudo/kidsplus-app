@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Личные границы заслуживают уважения</title>
+  <desc id="desc">Закрытый дневник лежит рядом с ребёнком и надёжным взрослым, к которому можно обратиться с тревогой.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7f5ff"/><stop offset="1" stop-color="#f5f0ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <path d="M174 193q96-38 192 0v204q-96-38-192 0z" fill="#fff0c5" stroke="#d7a747" stroke-width="7"/><path d="M366 193q96-38 192 0v204q-96-38-192 0z" fill="#ffe4a8" stroke="#d7a747" stroke-width="7"/><path d="M366 193v204" stroke="#d7a747" stroke-width="7"/><path d="M212 239h111M212 274h111M405 239h111M405 274h111" stroke="#c49f57" stroke-width="6" stroke-linecap="round"/><rect x="321" y="309" width="62" height="54" rx="11" fill="#68b9a2"/><path d="M333 310v-17a19 19 0 0 1 38 0v17" fill="none" stroke="#398b7a" stroke-width="9"/><circle cx="352" cy="334" r="6" fill="#fff"/>
+  <circle cx="679" cy="247" r="56" fill="#e9b990" stroke="#fff" stroke-width="9"/><path d="M625 240q3-61 55-62 50 2 55 62" fill="#55443d"/><path d="M605 430c5-95 29-136 74-136s69 41 74 136z" fill="#6aaad1"/><path d="M614 352q-35-38-60-6" fill="none" stroke="#e9b990" stroke-width="15" stroke-linecap="round"/><path d="M580 313q25-24 48 0v30h-48z" fill="#fff4d8" stroke="#e9b955" stroke-width="4"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ЛИЧНОЕ ТРЕБУЕТ УВАЖЕНИЯ</text><text x="480" y="463" font-size="18">БЕРЕГИ ГРАНИЦЫ • ГОВОРИ О ТРЕВОГЕ</text></g>
+</svg>

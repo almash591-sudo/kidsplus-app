@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Сырое и готовое нужно держать отдельно</title>
+  <desc id="desc">Сырая курица лежит на отдельной доске, а чистые овощи ждут на другой поверхности.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f6ff"/><stop offset="1" stop-color="#fff5e3"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <rect x="130" y="223" width="272" height="167" rx="23" fill="#edd2a6" stroke="#c6945a" stroke-width="8"/><rect x="559" y="223" width="272" height="167" rx="23" fill="#d5eddf" stroke="#70a88d" stroke-width="8"/>
+  <path d="M215 263c-45 0-58 48-31 80 28 34 85 10 101-26 13-29-12-54-70-54z" fill="#f2a59a" stroke="#d77b72" stroke-width="6"/><path d="M627 332q44-97 105-15-45 75-105 15z" fill="#6ebd83" stroke="#4d9763" stroke-width="6"/><circle cx="689" cy="285" r="31" fill="#f3d16b" stroke="#d1a947" stroke-width="6"/><path d="M476 274v72M460 329l16 17 16-17" fill="none" stroke="#e57e6d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="476" cy="250" r="14" fill="#e57e6d"/><path d="M476 364c-23 20-20 39 0 48 20-9 23-28 0-48z" fill="#71b8dc"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">СЫРОЕ И ГОТОВОЕ — ОТДЕЛЬНО</text><text x="266" y="429" font-size="18">СЫРОЕ</text><text x="695" y="429" font-size="18">ГОТОВЫЕ ОВОЩИ</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Еду хранят по условиям на упаковке</title>
+  <desc id="desc">Взрослый убирает продукты, которым нужен холод, в холодильник; рядом лежит упаковка с инструкцией.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e2f5ff"/><stop offset="1" stop-color="#f5f0ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <rect x="224" y="149" width="245" height="282" rx="23" fill="#e8f6ff" stroke="#70a7ca" stroke-width="8"/><path d="M224 286h245" stroke="#70a7ca" stroke-width="7"/><path d="M435 190v62M435 318v69" stroke="#70a7ca" stroke-width="9" stroke-linecap="round"/><path d="M326 180v51m-22-31h44m-38-16 32 32m0-32-32 32" stroke="#8bcbe6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M552 290q48-62 106 0v92H552z" fill="#fff0c5" stroke="#d7a747" stroke-width="7"/><rect x="567" y="255" width="75" height="44" rx="11" fill="#fff" stroke="#d7a747" stroke-width="6"/><path d="M577 277h54" stroke="#68b9a2" stroke-width="6"/><path d="M671 330h87" stroke="#68b9a2" stroke-width="8" stroke-linecap="round"/><path d="m744 312 19 18-19 18" fill="none" stroke="#68b9a2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="776" cy="226" r="40" fill="#d69a72" stroke="#fff" stroke-width="7"/><path d="M737 219q2-46 39-47 35 1 39 47" fill="#4c3b38"/><path d="M731 307c3-49 18-70 45-70s42 21 45 70z" fill="#d88d79"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ХРАНИ ЕДУ ПО ИНСТРУКЦИИ</text><text x="480" y="464" font-size="18">ПРОВЕРЬ УПАКОВКУ • СПРОСИ ВЗРОСЛОГО</text></g>
+</svg>

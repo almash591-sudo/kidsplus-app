@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Ребёнок может попросить взрослого о помощи</title>
+  <desc id="desc">Ребёнок рассказывает о тревоге заботливому взрослому, который внимательно слушает.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e5f5ff"/><stop offset="1" stop-color="#fff1e9"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <circle cx="301" cy="267" r="67" fill="#f0c69e" stroke="#fff" stroke-width="10"/><path d="M235 264c2-66 132-77 135 0v-30c-25-37-94-48-135-1z" fill="#5a4a42"/><path d="M202 450c6-95 34-145 99-145s93 50 99 145z" fill="#6aaad1"/>
+  <circle cx="656" cy="245" r="75" fill="#d69a72" stroke="#fff" stroke-width="10"/><path d="M582 245c0-80 148-85 148 0v-38c-30-46-111-53-148 0z" fill="#463c3b"/><path d="M547 450c7-100 35-151 109-151s102 51 109 151z" fill="#d88d79"/>
+  <path d="M353 214q72-78 145 0v56H353z" fill="#fff4d8" stroke="#e9b955" stroke-width="5"/><path d="M378 236h96M378 256h70" stroke="#8c785a" stroke-width="6" stroke-linecap="round"/><path d="M434 278 408 301" fill="none" stroke="#e9b955" stroke-width="5"/>
+  <path d="M469 356c54-39 110-31 150 4" fill="none" stroke="#68b9a2" stroke-width="7" stroke-dasharray="8 12" stroke-linecap="round"/><path d="m593 348 27 14-24 17" fill="#68b9a2"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ПРОСИТЬ ПОМОЩИ — НОРМАЛЬНО</text><text x="480" y="468" font-size="18">РАССКАЖИ • ПОКАЖИ • ОБРАТИСЬ ЕЩЁ РАЗ</text></g>
+</svg>
