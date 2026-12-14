@@ -200,6 +200,10 @@ import {
   WORLD_DIGITAL_ATTENTION_LESSONS,
 } from './world-digital-attention-lessons';
 import {
+  WORLD_HOUSEHOLD_BUDGET_LESSON_KEYS,
+  WORLD_HOUSEHOLD_BUDGET_LESSONS,
+} from './world-household-budget-lessons';
+import {
   WORLD_INFORMATION_CHECK_LESSON_KEYS,
   WORLD_INFORMATION_CHECK_LESSONS,
 } from './world-information-check-lessons';
@@ -250,6 +254,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_HOUSEHOLD_BUDGET_LESSON_KEYS,
   ...WORLD_DIGITAL_ATTENTION_LESSON_KEYS,
   ...WORLD_OLD_DEVICE_LESSON_KEYS,
   ...WORLD_CLOTHING_CARE_LESSON_KEYS,
@@ -323,6 +328,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_HOUSEHOLD_BUDGET_LESSONS,
   ...WORLD_DIGITAL_ATTENTION_LESSONS,
   ...WORLD_OLD_DEVICE_LESSONS,
   ...WORLD_CLOTHING_CARE_LESSONS,
@@ -398,6 +404,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_HOUSEHOLD_BUDGET_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGITAL_ATTENTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_OLD_DEVICE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CLOTHING_CARE_LESSONS.map(({ lesson }) => lesson),
