@@ -1,0 +1,48 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Взрослый и ребёнок вместе читают бюджет</title>
+  <desc id="desc">
+    Ребёнок и взрослый рассматривают открытый план с простыми столбиками расходов и задают вопрос.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff5e9" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#e1edd9" />
+  <path d="M136 136h215v111H136z" fill="#fff" stroke="#668399" stroke-width="6" />
+  <path d="M243 139v107" stroke="#9eb9c4" stroke-width="5" />
+  <path d="M158 164h55m-55 16h37" stroke="#9eb9c4" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M269 220v-29h20v29m12 0v-48h20v48m12 0v-39h20v39"
+    fill="#83b7a0"
+    stroke="#668399"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="83" cy="209" r="22" fill="#efb995" />
+  <path d="M49 288q2-54 34-54t34 54" fill="#6c89c4" />
+  <path d="M62 189q0-24 21-24t21 24" fill="#53485a" />
+  <circle cx="395" cy="203" r="23" fill="#d99a76" />
+  <path d="M360 288q2-56 35-56t35 56" fill="#78a976" />
+  <path d="M374 182q0-25 21-25t21 25" fill="#514551" />
+  <circle cx="111" cy="103" r="22" fill="#fff" stroke="#83aebb" stroke-width="5" />
+  <path
+    d="M108 97q2-8 10-4 6 5-5 12v4m0 7v1"
+    fill="none"
+    stroke="#668399"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <circle cx="367" cy="103" r="22" fill="#fff" stroke="#83aebb" stroke-width="5" />
+  <path
+    d="M364 97q2-8 10-4 6 5-5 12v4m0 7v1"
+    fill="none"
+    stroke="#668399"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <circle cx="251" cy="267" r="27" fill="none" stroke="#ef9a73" stroke-width="7" />
+  <path d="m271 287 18 18" stroke="#ef9a73" stroke-width="8" stroke-linecap="round" />
+</svg>

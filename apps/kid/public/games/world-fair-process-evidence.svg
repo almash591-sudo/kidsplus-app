@@ -1,0 +1,81 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Сначала проверяют факты, а не обвиняют по слуху</title>
+  <desc id="desc">
+    Сломанная модель лежит рядом с лупой, а два ребёнка спокойно рассказывают взрослому, что видели.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff5e9" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#e5efd9" />
+  <path d="M169 230h145" stroke="#d59a68" stroke-width="9" stroke-linecap="round" />
+  <rect
+    x="183"
+    y="191"
+    width="40"
+    height="34"
+    rx="4"
+    fill="#e9c46a"
+    stroke="#a87854"
+    stroke-width="4"
+  />
+  <rect
+    x="227"
+    y="191"
+    width="40"
+    height="34"
+    rx="4"
+    fill="#ef9a73"
+    stroke="#a87854"
+    stroke-width="4"
+  />
+  <rect
+    x="204"
+    y="155"
+    width="42"
+    height="32"
+    rx="4"
+    fill="#8bbecb"
+    stroke="#668399"
+    stroke-width="4"
+  />
+  <g transform="rotate(18 283 195)">
+    <rect
+      x="266"
+      y="183"
+      width="35"
+      height="22"
+      rx="4"
+      fill="#e9c46a"
+      stroke="#a87854"
+      stroke-width="4"
+    />
+  </g>
+  <path d="m219 188 10-13m26 17 10-13" stroke="#ef9a73" stroke-width="5" stroke-linecap="round" />
+  <circle cx="310" cy="145" r="36" fill="#fff" stroke="#74a7b5" stroke-width="8" />
+  <path d="m335 172 26 26" stroke="#74a7b5" stroke-width="10" stroke-linecap="round" />
+  <circle cx="89" cy="201" r="19" fill="#efb995" />
+  <path d="M60 283q2-50 29-50t29 50" fill="#6c89c4" />
+  <path d="M76 183q0-23 18-23t18 23" fill="#53485a" />
+  <circle cx="392" cy="201" r="19" fill="#d99a76" />
+  <path d="M363 283q2-50 29-50t29 50" fill="#e98d68" />
+  <path d="M379 183q0-23 18-23t18 23" fill="#4b4352" />
+  <path
+    d="M124 170h30m-9-9 10 9-10 9m205 0h24m-9-9 10 9-10 9"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M209 120q22-22 44 0"
+    fill="none"
+    stroke="#ef9a73"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+</svg>

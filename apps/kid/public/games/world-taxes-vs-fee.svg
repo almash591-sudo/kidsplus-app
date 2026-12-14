@@ -1,0 +1,60 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Общий бюджет и билет за отдельную услугу</title>
+  <desc id="desc">
+    Слева монеты направляются в общий городской бюджет, справа билет ведёт на сцену одного
+    спектакля.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#d3e8d2" />
+  <path d="M80 123h130v126H80z" fill="#fff" stroke="#668399" stroke-width="6" />
+  <path
+    d="m68 124 77-56 77 56z"
+    fill="#f2a879"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path d="M106 157h22v25h-22zm48 0h22v25h-22z" fill="#b9dbe5" stroke="#668399" stroke-width="4" />
+  <path d="M125 204h37v45h-37z" fill="#e9c46a" stroke="#668399" stroke-width="4" />
+  <circle cx="45" cy="208" r="17" fill="#ffd166" stroke="#d49a3a" stroke-width="4" />
+  <path
+    d="M54 208h21m-8-10 10 10-10 10"
+    fill="none"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M269 157q0-22 20-22t20 22v47q0 18-20 18t-20-18z"
+    fill="#ffdf8a"
+    stroke="#668399"
+    stroke-width="5"
+  />
+  <path d="M272 160h34m-34 39h34" stroke="#fff" stroke-width="4" stroke-dasharray="5 5" />
+  <path
+    d="M324 175h33m-11-12 12 12-12 12"
+    fill="none"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M350 119h54v88h-54z" fill="#fff" stroke="#9274a5" stroke-width="5" />
+  <path
+    d="M350 119h15v70q-11-8-15 0zm54 0h-15v70q11-8 15 0z"
+    fill="#be91ba"
+    stroke="#9274a5"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="377" cy="155" r="9" fill="#efb995" />
+  <path d="M368 183q9-22 18 0v8h-18z" fill="#ef9a73" />
+  <path d="M344 210h66" stroke="#668399" stroke-width="6" stroke-linecap="round" />
+</svg>

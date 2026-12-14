@@ -1,0 +1,61 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Жители обсуждают разные общие нужды</title>
+  <desc id="desc">Три жителя разговаривают у доски с рисунками библиотеки, перехода и парка.</desc>
+  <rect width="480" height="320" rx="28" fill="#f1f8ee" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#dcebd4" />
+  <rect
+    x="139"
+    y="71"
+    width="205"
+    height="143"
+    rx="16"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="6"
+  />
+  <path d="M165 177h57v-42h-57z" fill="#cfe7ed" stroke="#668399" stroke-width="4" />
+  <path
+    d="m159 136 35-26 35 26"
+    fill="#f2a879"
+    stroke="#668399"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M246 175h66m-64-10 9 10-9 10m62-20-9 10 9 10"
+    fill="none"
+    stroke="#7aa6b5"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M252 131q25-24 50 0m-25-20v39"
+    fill="none"
+    stroke="#6eaa78"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="91" cy="220" r="20" fill="#efb995" />
+  <path d="M59 288q2-52 32-52t32 52" fill="#6c89c4" />
+  <path d="M71 199q0-24 20-24t20 24" fill="#53485a" />
+  <circle cx="387" cy="220" r="20" fill="#d99a76" />
+  <path d="M355 288q2-52 32-52t32 52" fill="#e98d68" />
+  <path d="M367 199q0-24 20-24t20 24" fill="#4b4352" />
+  <path
+    d="M108 195q23-18 37-3m227 3q-20-18-30-4"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="215" cy="246" r="16" fill="#efb995" />
+  <path d="M190 292q2-34 25-34t25 34" fill="#e9c46a" />
+  <path d="M207 243q0-18 16-18t16 18" fill="#704f3c" />
+</svg>

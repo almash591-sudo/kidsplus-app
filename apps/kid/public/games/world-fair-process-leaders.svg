@@ -1,0 +1,33 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Капитан команды тоже соблюдает правило</title>
+  <desc id="desc">Капитан и другие дети в шлемах вместе готовятся к безопасной игре.</desc>
+  <rect width="480" height="320" rx="28" fill="#f2f7ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#dcebd4" />
+  <path d="M56 235h368" stroke="#8ea5b0" stroke-width="8" stroke-linecap="round" />
+  <path d="M87 235v-37m73 37v-37m73 37v-37m73 37v-37m73 37v-37" stroke="#fff" stroke-width="9" />
+  <circle cx="126" cy="176" r="21" fill="#efb995" />
+  <path d="M91 278q2-60 35-60t35 60" fill="#6c89c4" />
+  <path d="M103 165q1-25 23-25t24 25z" fill="#83b7a0" stroke="#668399" stroke-width="5" />
+  <circle cx="241" cy="176" r="21" fill="#d99a76" />
+  <path d="M206 278q2-60 35-60t35 60" fill="#e9a277" />
+  <path d="M218 165q1-25 23-25t24 25z" fill="#ffd166" stroke="#668399" stroke-width="5" />
+  <path d="m241 145 6 13-14-2" fill="#e98d68" />
+  <circle cx="356" cy="176" r="21" fill="#efb995" />
+  <path d="M321 278q2-60 35-60t35 60" fill="#8e79b1" />
+  <path d="M333 165q1-25 23-25t24 25z" fill="#83b7a0" stroke="#668399" stroke-width="5" />
+  <path d="M192 116h100" stroke="#668399" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m224 116 11-17 11 17m11 0 11-17 11 17"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

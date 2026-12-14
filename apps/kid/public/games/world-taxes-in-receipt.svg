@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Взрослый рассматривает строку налога в чеке</title>
+  <desc id="desc">
+    Рядом с корзиной покупок лежит чек с несколькими строками и выделенной строкой налога.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff5e9" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#e5efd9" />
+  <path
+    d="M75 132h132l-15 110H91z"
+    fill="#e9a277"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path d="M104 132q2-54 37-54t38 54" fill="none" stroke="#668399" stroke-width="7" />
+  <path
+    d="M112 123h23v-37q0-17 14-17t14 17v37"
+    fill="#9acb8a"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <circle cx="122" cy="165" r="12" fill="#ffd166" />
+  <path d="M147 165h34m-58 24h59m-51 24h44" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M272 60h117v195l-15-9-14 9-15-9-14 9-15-9-14 9-15-9-15 9z"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path d="M293 94h72m-72 26h54" stroke="#9cb8c3" stroke-width="7" stroke-linecap="round" />
+  <path d="M291 148h78v31h-78z" fill="#ffdf8a" />
+  <path
+    d="M302 164h34m-43 35h72m-72 23h51"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="360" cy="164" r="10" fill="#ef9a73" />
+  <path
+    d="M224 172h30m-10-12 12 12-12 12"
+    fill="none"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="373" cy="198" r="31" fill="none" stroke="#74a7b5" stroke-width="8" />
+  <path d="m395 221 24 24" stroke="#74a7b5" stroke-width="9" stroke-linecap="round" />
+</svg>
