@@ -515,7 +515,7 @@ export interface LanguagePhrase {
   zh: string;
   pinyin: string;
   /** First adaptive level that introduces this phrase. Older saved progress remains valid. */
-  minLevel?: 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11;
+  minLevel?: 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13;
 }
 
 /** Короткие живые фразы: на старших ступенях ребёнок понимает целую мысль на слух. */
@@ -1803,5 +1803,106 @@ export const LANGUAGE_PHRASES: readonly LanguagePhrase[] = [
     zh: '两个来源也可能重复同一个错误，所以还要看看信息是谁提供的。',
     pinyin:
       'Liǎng ge láiyuán yě kěnéng chóngfù tóng yí ge cuòwù, suǒyǐ hái yào kànkan xìnxī shì shéi tígōng de.',
+  },
+  {
+    id: 'tadpole-grows-into-frog',
+    topic: 'animals',
+    minLevel: 12,
+    scene: '🥚➡️🐟➡️🐸',
+    ru: 'Маленький головастик вырастает и становится лягушкой.',
+    en: 'A tadpole grows into a frog.',
+    zh: '小蝌蚪长大后会变成青蛙。',
+    pinyin: 'Xiǎo kēdǒu zhǎng dà hòu huì biàn chéng qīngwā.',
+  },
+  {
+    id: 'divide-fruit-into-four-parts',
+    topic: 'food',
+    minLevel: 12,
+    scene: '🍎✂️➡️🍎🍎🍎🍎',
+    ru: 'Мы можем разделить фрукт на четыре равные части.',
+    en: 'We can divide the fruit into four equal parts.',
+    zh: '我们可以把水果平均分成四份。',
+    pinyin: 'Wǒmen kěyǐ bǎ shuǐguǒ píngjūn fēn chéng sì fèn.',
+  },
+  {
+    id: 'river-flows-downhill',
+    topic: 'nature',
+    minLevel: 12,
+    scene: '⛰️💧⬇️🏞️',
+    ru: 'Речная вода течёт с высокого места вниз.',
+    en: 'River water flows from high ground to low ground.',
+    zh: '河水从高处流向低处。',
+    pinyin: 'Héshuǐ cóng gāo chù liú xiàng dī chù.',
+  },
+  {
+    id: 'rover-sends-pictures-to-earth',
+    topic: 'space',
+    minLevel: 12,
+    scene: '🤖📸🪐➡️🌍',
+    ru: 'Марсоход отправляет снимки с Марса на Землю.',
+    en: 'A rover sends pictures from Mars to Earth.',
+    zh: '火星车把照片传回地球。',
+    pinyin: 'Huǒxīngchē bǎ zhàopiàn chuán huí dìqiú.',
+  },
+  {
+    id: 'break-a-big-task-into-steps',
+    topic: 'actions',
+    minLevel: 12,
+    scene: '🧩➡️🪜➡️✅',
+    ru: 'Я могу разделить большое дело на маленькие шаги.',
+    en: 'I can break a big task into smaller steps.',
+    zh: '我可以把大任务分成几个小步骤。',
+    pinyin: 'Wǒ kěyǐ bǎ dà rènwù fēn chéng jǐ ge xiǎo bùzhòu.',
+  },
+  {
+    id: 'same-food-different-prices',
+    topic: 'food',
+    minLevel: 13,
+    scene: '🍎🏪🏷️⚖️🏪🏷️',
+    ru: 'Одинаковая еда в разных магазинах может стоить по-разному.',
+    en: 'The same food can have different prices in different shops.',
+    zh: '同一种食物在不同商店的价格可能不一样。',
+    pinyin: 'Tóng yì zhǒng shíwù zài bùtóng shāngdiàn de jiàgé kěnéng bù yíyàng.',
+  },
+  {
+    id: 'weather-and-climate-are-different',
+    topic: 'nature',
+    minLevel: 13,
+    scene: '🌦️📅  |  🌍📆📆📆',
+    ru: 'Погода меняется, а климат описывает привычные условия за много лет.',
+    en: 'Weather can change each day; climate describes typical weather over many years.',
+    zh: '天气每天都可能变化，气候是许多年里常见的天气情况。',
+    pinyin:
+      'Tiānqì měitiān dōu kěnéng biànhuà, qìhòu shì xǔduō nián lǐ chángjiàn de tiānqì qíngkuàng.',
+  },
+  {
+    id: 'two-routes-one-place',
+    topic: 'city',
+    minLevel: 13,
+    scene: '🗺️↗️📍  |  🗺️↘️📍',
+    ru: 'Две разные дороги могут привести в одно и то же место.',
+    en: 'Two different routes can lead to the same place.',
+    zh: '两条不同的路可以到达同一个地方。',
+    pinyin: 'Liǎng tiáo bùtóng de lù kěyǐ dàodá tóng yí ge dìfāng.',
+  },
+  {
+    id: 'chart-shows-number-changes',
+    topic: 'school',
+    minLevel: 13,
+    scene: '📊🔢↗️↘️',
+    ru: 'Диаграмма показывает, как менялись числа.',
+    en: 'The chart shows how the numbers changed.',
+    zh: '图表显示了数字的变化。',
+    pinyin: 'Túbiǎo xiǎnshì le shùzì de biànhuà.',
+  },
+  {
+    id: 'new-evidence-can-change-my-idea',
+    topic: 'actions',
+    minLevel: 13,
+    scene: '💡🔎📋➡️💡',
+    ru: 'Новое доказательство может изменить мою мысль.',
+    en: 'New evidence can change my idea.',
+    zh: '新的证据可以改变我的想法。',
+    pinyin: 'Xīn de zhèngjù kěyǐ gǎibiàn wǒ de xiǎngfǎ.',
   },
 ];

@@ -28,6 +28,7 @@ interface CardStat {
 }
 
 interface AdventureProgress {
+  migrationVersion: number;
   levels: Record<AdventureLanguage, number>;
   cards: Record<string, CardStat>;
   recent: string[];
@@ -35,7 +36,9 @@ interface AdventureProgress {
 }
 
 const STORAGE_KEY = 'kidsplus-language-expedition-v1';
+const PROGRESS_MIGRATION_VERSION = 1;
 const DEFAULT_PROGRESS: AdventureProgress = {
+  migrationVersion: PROGRESS_MIGRATION_VERSION,
   levels: { en: 1, zh: 1 },
   cards: {},
   recent: [],
@@ -59,12 +62,13 @@ const shuffle = <T,>(items: readonly T[]): T[] => {
 const cardKey = (language: AdventureLanguage, kind: 'word' | 'phrase', id: string) =>
   `${language}:${kind}:${id}`;
 
-function migrateLevel(level: number | undefined) {
-  if (level === 9) return 10;
-  if (level === 7) return 8;
-  if (level === 5 || level === 6) return 7;
-  if (level === 3) return 4;
-  return Math.max(1, Math.min(11, level ?? 1));
+function migrateLevel(level: number | undefined, migratePreviousCeiling: boolean) {
+  if (migratePreviousCeiling && level === 11) return 12;
+  if (migratePreviousCeiling && level === 9) return 10;
+  if (migratePreviousCeiling && level === 7) return 8;
+  if (migratePreviousCeiling && (level === 5 || level === 6)) return 7;
+  if (migratePreviousCeiling && level === 3) return 4;
+  return Math.max(1, Math.min(13, level ?? 1));
 }
 
 function readProgress(): AdventureProgress {
@@ -73,11 +77,13 @@ function readProgress(): AdventureProgress {
       localStorage.getItem(STORAGE_KEY) ?? 'null',
     ) as Partial<AdventureProgress> | null;
     if (!stored) return DEFAULT_PROGRESS;
+    const migratePreviousCeiling = (stored.migrationVersion ?? 0) < PROGRESS_MIGRATION_VERSION;
     return {
+      migrationVersion: PROGRESS_MIGRATION_VERSION,
       levels: {
-        // Children who mastered the previous final step meet the newest phrases immediately.
-        en: migrateLevel(stored.levels?.en),
-        zh: migrateLevel(stored.levels?.zh),
+        // Children who mastered the previous final step meet new phrases immediately.
+        en: migrateLevel(stored.levels?.en, migratePreviousCeiling),
+        zh: migrateLevel(stored.levels?.zh, migratePreviousCeiling),
       },
       cards: stored.cards ?? {},
       recent: stored.recent ?? [],
@@ -357,7 +363,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     }
     const nextLevel =
       firstTryCount >= 7
-        ? Math.min(11, levelAtStart + 1)
+        ? Math.min(13, levelAtStart + 1)
         : firstTryCount <= 3
           ? Math.max(1, levelAtStart - 1)
           : levelAtStart;
@@ -451,7 +457,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
               <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
               <h1 id="language-topic-title">Выбери мир</h1>
               <span>
-                Ступень {progressLevel} из 11 ·{' '}
+                Ступень {progressLevel} из 13 ·{' '}
                 {progressLevel >= 4
                   ? 'новые истории идут первыми'
                   : 'задания станут сложнее по твоим ответам'}
@@ -566,7 +572,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             </b>
           </p>
           <p>
-            Твоя ступень: <b>{result.nextLevel} из 11</b>
+            Твоя ступень: <b>{result.nextLevel} из 13</b>
           </p>
           <div className="language-finish-actions">
             <button type="button" className="language-next" onClick={() => setPhase('topic')}>
