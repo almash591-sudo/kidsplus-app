@@ -2213,3 +2213,12 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [CPSC: провода и электрический шок](https://www.cpsc.gov/s3fs-public/WaysToProtectYourselfAndOthersFromShockOrElectrocution.pdf),
   [ESFI: упавшие линии](https://www.esfi.org/downed-power-lines/),
   [Ready.gov: отключение электричества](https://www.ready.gov/power-outages).
+
+### Общеобразовательный блок: планирую свой день (2026-12-14)
+
+- Добавлены шесть визуальных уроков с двумя заданиями в каждом: увидеть следующий шаг на карточке, различать утро/день/вечер, составить гибкий план, прикинуть и проверить длительность, разбить дело на шаги и изменить план, если день пошёл иначе.
+- Нарисованы шесть новых сцен с картинками расписания и семейными ситуациями. Блок поставлен перед домашним электричеством и всеми более ранними курсами во всех трёх каталогах, включая очередь импорта.
+- Задания опираются на визуальные карточки, совместное планирование и выбор ребёнка; в распорядке оставлены игра, паузы и возможность пересмотреть план. Это учитывает дошкольников, которым пока трудно учиться по длинному тексту:
+  [UNICEF: visual schedules для детей 3–12 лет](https://www.unicef.org/innocenti/media/4016/file/UNICEF-Caregivers-Guide-Inclusive-Education-Directory-of-Resources-2022.pdf),
+  [UNICEF: гибкое расписание для детей 3–10 лет](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting),
+  [Harvard Center on the Developing Child: распорядок и совместное планирование](https://pediatrics.developingchild.harvard.edu/wp-content/uploads/2021/12/2109_HCDC_PediToolkit_Providers_ExecutiveFunctioning_R6A.pdf).
