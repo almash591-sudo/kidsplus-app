@@ -652,5 +652,7 @@ export const WORLD_LESSONS: readonly WorldLesson[] = [
     },
   },
   ...WORLD_EXTENDED_LESSONS,
-  ...WORLD_ILLUSTRATED_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_ILLUSTRATED_LESSONS.filter(
+    ({ lesson }) => !WORLD_FEATURED_LESSON_KEYS.includes(lesson.key),
+  ).map(({ lesson }) => lesson),
 ];
