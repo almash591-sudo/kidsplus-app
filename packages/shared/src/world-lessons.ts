@@ -175,11 +175,16 @@ import {
   WORLD_FOOD_SAFETY_LESSONS,
 } from './world-food-safety-lessons';
 import {
+  WORLD_PUBLIC_TRANSPORT_LESSON_KEYS,
+  WORLD_PUBLIC_TRANSPORT_LESSONS,
+} from './world-public-transport-lessons';
+import {
   WORLD_EMERGENCY_CALLS_LESSON_KEYS,
   WORLD_EMERGENCY_CALLS_LESSONS,
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_PUBLIC_TRANSPORT_LESSON_KEYS,
   ...WORLD_EMERGENCY_CALLS_LESSON_KEYS,
   ...WORLD_FOOD_SAFETY_LESSON_KEYS,
   ...WORLD_CHILD_RIGHTS_LESSON_KEYS,
@@ -233,6 +238,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_PUBLIC_TRANSPORT_LESSONS,
   ...WORLD_EMERGENCY_CALLS_LESSONS,
   ...WORLD_FOOD_SAFETY_LESSONS,
   ...WORLD_CHILD_RIGHTS_LESSONS,
@@ -288,6 +294,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_PUBLIC_TRANSPORT_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_EMERGENCY_CALLS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FOOD_SAFETY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CHILD_RIGHTS_LESSONS.map(({ lesson }) => lesson),
