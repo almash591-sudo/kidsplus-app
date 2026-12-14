@@ -1,6 +1,6 @@
 import { schema } from '@kidsplus/db';
 import type { ChildItem, Game, KidPlaylist, MediaRef } from '@kidsplus/shared/api';
-import { WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
+import { WORLD_FEATURED_LESSON_KEYS, WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
   createChild,
@@ -75,11 +75,16 @@ describe('игры', () => {
       expect.objectContaining({ title: 'Шесть шагов. Восстанови цепочку', childIds: [] }),
     );
 
+    const featuredItems = WORLD_FEATURED_LESSON_KEYS.map((key) => {
+      const source = WORLD_LESSONS.find((lesson) => lesson.key === key)!;
+      const game = library.find((lesson) => lesson.title === source.spec.heading)!;
+      return { kind: 'interactive', id: game.id, category: 'general', spec: game.spec };
+    });
     const item = { kind: 'interactive', id, category: 'general', spec };
     const playlist = await t.app.inject({ url: '/api/kid/playlist', cookies: device });
-    expect(playlist.json<KidPlaylist>().items).toEqual([item]);
+    expect(playlist.json<KidPlaylist>().items).toEqual([...featuredItems, item]);
     const lesson = await t.app.inject({ url: '/api/kid/lesson/general', cookies: device });
-    expect(lesson.json()).toEqual({ items: [item] });
+    expect(lesson.json()).toEqual({ items: [...featuredItems, item] });
 
     const workshops = library.filter((g) => g.spec.kind === 'world' && g.spec.activity);
     expect(workshops.map((g) => g.spec)).toEqual(

@@ -2,8 +2,8 @@ import { createHash } from 'node:crypto';
 import { schema } from '@kidsplus/db';
 import { gameCategory, gameInput, type Game } from '@kidsplus/shared/api';
 import { gameImageIds, gameSpec } from '@kidsplus/shared/games';
-import { WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
-import { desc, eq } from 'drizzle-orm';
+import { WORLD_FEATURED_LESSON_KEYS, WORLD_LESSONS } from '@kidsplus/shared/world-lessons';
+import { and, asc, desc, eq, isNull, notInArray, or, sql } from 'drizzle-orm';
 import type { FastifyInstance } from 'fastify';
 import { requireParent } from '../auth';
 import type { Ctx } from '../context';
@@ -11,7 +11,7 @@ import { idFrom, notFound, parse } from '../lib/http';
 import { assignOnly, childIdsByRef, syncChildItems } from '../services/child-items';
 import { assertImages } from '../services/media';
 
-const { interactives } = schema;
+const { childItems, children, interactives } = schema;
 
 // Постоянные идентификаторы позволяют добавить библиотеку одной атомарной вставкой,
 // не дублируя и не перезаписывая уже отредактированные материалы.
@@ -20,6 +20,7 @@ const worldLibrary = WORLD_LESSONS.map(({ key, spec }, i) => {
   const id = `${hash.slice(0, 8)}-${hash.slice(8, 12)}-8${hash.slice(13, 16)}-8${hash.slice(17, 20)}-${hash.slice(20, 32)}`;
   const { kind, ...params } = gameSpec.parse(spec);
   return {
+    key,
     id,
     title: spec.heading,
     kind,
@@ -72,18 +73,77 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
 
   app.get('/api/parent/games', { preHandler }, () => load());
 
-  app.post('/api/parent/games/world-library', { preHandler }, async () => {
+  app.post('/api/parent/games/world-library', { preHandler }, async (request) => {
     const now = ctx.now().getTime();
-    const added = await db
-      .insert(interactives)
-      .values(
-        worldLibrary.map(({ offset, ...game }) => ({
-          ...game,
-          createdAt: new Date(now - offset),
-        })),
-      )
-      .onConflictDoNothing({ target: interactives.id })
-      .returning({ id: interactives.id });
+    const featuredIds = worldLibrary
+      .filter(({ key }) => WORLD_FEATURED_LESSON_KEYS.includes(key))
+      .map(({ id }) => id);
+    const added = await db.transaction(async (tx) => {
+      const imported = await tx
+        .insert(interactives)
+        .values(
+          worldLibrary.map(({ key: _key, offset, ...game }) => ({
+            ...game,
+            createdAt: new Date(now - offset),
+          })),
+        )
+        .onConflictDoNothing({ target: interactives.id })
+        .returning({ id: interactives.id });
+
+      // Put the current featured block at the start of each child's playlist. Existing items
+      // keep their relative order; repeated imports do not keep shifting the playlist.
+      const familyChildren = await tx
+        .select({ id: children.id })
+        .from(children)
+        .where(eq(children.familyId, request.parent!.familyId));
+      for (const child of familyChildren) {
+        const current = await tx
+          .select({
+            id: childItems.id,
+            interactiveId: childItems.interactiveId,
+            position: childItems.position,
+          })
+          .from(childItems)
+          .where(eq(childItems.childId, child.id))
+          .orderBy(asc(childItems.position));
+        const alreadyFirst = featuredIds.every(
+          (id, index) => current[index]?.interactiveId === id && current[index]?.position === index,
+        );
+        if (alreadyFirst) continue;
+
+        await tx
+          .update(childItems)
+          .set({ position: sql`${childItems.position} + ${featuredIds.length}` })
+          .where(
+            and(
+              eq(childItems.childId, child.id),
+              or(
+                isNull(childItems.interactiveId),
+                notInArray(childItems.interactiveId, featuredIds),
+              ),
+            ),
+          );
+
+        const existingIds = new Set(
+          current.flatMap((item) => (item.interactiveId ? [item.interactiveId] : [])),
+        );
+        for (const [position, interactiveId] of featuredIds.entries()) {
+          const existing = current.find((item) => item.interactiveId === interactiveId);
+          if (existing) {
+            await tx.update(childItems).set({ position }).where(eq(childItems.id, existing.id));
+          } else if (!existingIds.has(interactiveId)) {
+            await tx.insert(childItems).values({
+              childId: child.id,
+              kind: 'interactive',
+              interactiveId,
+              position,
+            });
+          }
+        }
+      }
+
+      return imported;
+    });
     return { added: added.length };
   });
 

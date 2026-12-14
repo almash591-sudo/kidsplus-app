@@ -67,8 +67,23 @@ function readProgress(): AdventureProgress {
     if (!stored) return DEFAULT_PROGRESS;
     return {
       levels: {
-        en: Math.max(1, Math.min(3, stored.levels?.en ?? 1)),
-        zh: Math.max(1, Math.min(3, stored.levels?.zh ?? 1)),
+        // Children who mastered the previous final step should meet the new stories immediately.
+        en:
+          stored.levels?.en === 6
+            ? 7
+            : stored.levels?.en === 5
+              ? 7
+              : stored.levels?.en === 3
+                ? 4
+                : Math.max(1, Math.min(7, stored.levels?.en ?? 1)),
+        zh:
+          stored.levels?.zh === 6
+            ? 7
+            : stored.levels?.zh === 5
+              ? 7
+              : stored.levels?.zh === 3
+                ? 4
+                : Math.max(1, Math.min(7, stored.levels?.zh ?? 1)),
       },
       cards: stored.cards ?? {},
       recent: stored.recent ?? [],
@@ -146,9 +161,12 @@ function makeSession(
     topic === 'mix' ? LANGUAGE_WORDS : LANGUAGE_WORDS.filter((word) => word.topic === topic);
   const phrasePool =
     topic === 'mix'
-      ? LANGUAGE_PHRASES
-      : LANGUAGE_PHRASES.filter((phrase) => phrase.topic === topic);
-  const phraseCount = level === 1 ? 0 : Math.min(level === 2 ? 2 : 3, phrasePool.length);
+      ? LANGUAGE_PHRASES.filter((phrase) => (phrase.minLevel ?? 2) <= level)
+      : LANGUAGE_PHRASES.filter(
+          (phrase) => phrase.topic === topic && (phrase.minLevel ?? 2) <= level,
+        );
+  const desiredPhraseCount = level === 1 ? 0 : level === 2 ? 2 : level >= 5 ? 5 : 3;
+  const phraseCount = Math.min(desiredPhraseCount, phrasePool.length);
   const wordCount = SESSION_SIZE - phraseCount;
   const words = weightedSample(
     wordPool,
@@ -156,14 +174,37 @@ function makeSession(
     (word) => cardKey(language, 'word', word.id),
     progress,
   );
-  const phrases = weightedSample(
-    phrasePool,
-    phraseCount,
-    (phrase) => cardKey(language, 'phrase', phrase.id),
-    progress,
+  // Newly introduced stories go first. If there are more fresh stories than this session can hold,
+  // leave the rest for the next expedition instead of mixing them behind familiar cards.
+  const freshAdvanced = phrasePool
+    .filter(
+      (phrase) => phrase.minLevel && !progress.cards[cardKey(language, 'phrase', phrase.id)]?.last,
+    )
+    .sort((a, b) => (b.minLevel ?? 0) - (a.minLevel ?? 0));
+  const featuredPhrases = freshAdvanced.slice(0, phraseCount);
+  const featuredIds = new Set(featuredPhrases.map((phrase) => phrase.id));
+  const pendingAdvancedIds = new Set(freshAdvanced.map((phrase) => phrase.id));
+  const familiarPhrases = phrasePool.filter(
+    (phrase) => !featuredIds.has(phrase.id) && !pendingAdvancedIds.has(phrase.id),
   );
+  const phrases = [
+    ...featuredPhrases,
+    ...weightedSample(
+      familiarPhrases,
+      phraseCount - featuredPhrases.length,
+      (phrase) => cardKey(language, 'phrase', phrase.id),
+      progress,
+    ),
+  ];
+  const availablePhrases = LANGUAGE_PHRASES.filter((phrase) => (phrase.minLevel ?? 2) <= level);
   const choiceCount = level === 1 ? 3 : level === 2 ? 4 : 5;
-  const rounds: Round[] = [];
+  const rounds: Round[] = featuredPhrases.map((target) => ({
+    kind: 'phrase',
+    key: cardKey(language, 'phrase', target.id),
+    target,
+    choices: makeChoices(target, availablePhrases, choiceCount),
+  }));
+  const remainingPhrases = phrases.slice(featuredPhrases.length);
   words.forEach((target, i) => {
     rounds.push({
       kind: 'word',
@@ -171,13 +212,13 @@ function makeSession(
       target,
       choices: makeChoices(target, wordPool, choiceCount),
     });
-    const phrase = phrases[i];
+    const phrase = remainingPhrases[i];
     if (phrase)
       rounds.push({
         kind: 'phrase',
         key: cardKey(language, 'phrase', phrase.id),
         target: phrase,
-        choices: makeChoices(phrase, LANGUAGE_PHRASES, choiceCount),
+        choices: makeChoices(phrase, availablePhrases, choiceCount),
       });
   });
   return rounds.slice(0, SESSION_SIZE);
@@ -322,7 +363,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     }
     const nextLevel =
       firstTryCount >= 7
-        ? Math.min(3, levelAtStart + 1)
+        ? Math.min(7, levelAtStart + 1)
         : firstTryCount <= 3
           ? Math.max(1, levelAtStart - 1)
           : levelAtStart;
@@ -415,7 +456,12 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             <div>
               <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
               <h1 id="language-topic-title">Выбери мир</h1>
-              <span>Ступень {progressLevel} из 3 · задания станут сложнее по твоим ответам</span>
+              <span>
+                Ступень {progressLevel} из 7 ·{' '}
+                {progressLevel >= 4
+                  ? 'новые истории идут первыми'
+                  : 'задания станут сложнее по твоим ответам'}
+              </span>
             </div>
           </div>
           <button
@@ -526,7 +572,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             </b>
           </p>
           <p>
-            Твоя ступень: <b>{result.nextLevel} из 3</b>
+            Твоя ступень: <b>{result.nextLevel} из 7</b>
           </p>
           <div className="language-finish-actions">
             <button type="button" className="language-next" onClick={() => setPhase('topic')}>
