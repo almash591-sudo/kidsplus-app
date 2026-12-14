@@ -150,8 +150,18 @@ import {
   WORLD_CLIMATE_SYSTEMS_LESSON_KEYS,
   WORLD_CLIMATE_SYSTEMS_LESSONS,
 } from './world-climate-systems-lessons';
+import {
+  WORLD_PLATE_MOTION_LESSON_KEYS,
+  WORLD_PLATE_MOTION_LESSONS,
+} from './world-plate-motion-lessons';
+import {
+  WORLD_SATELLITE_SYSTEMS_LESSON_KEYS,
+  WORLD_SATELLITE_SYSTEMS_LESSONS,
+} from './world-satellite-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_SATELLITE_SYSTEMS_LESSON_KEYS,
+  ...WORLD_PLATE_MOTION_LESSON_KEYS,
   ...WORLD_CLIMATE_SYSTEMS_LESSON_KEYS,
   ...WORLD_MIXTURE_LAB_LESSON_KEYS,
   ...WORLD_HEAT_LAB_LESSON_KEYS,
@@ -198,6 +208,8 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_SATELLITE_SYSTEMS_LESSONS,
+  ...WORLD_PLATE_MOTION_LESSONS,
   ...WORLD_CLIMATE_SYSTEMS_LESSONS,
   ...WORLD_MIXTURE_LAB_LESSONS,
   ...WORLD_HEAT_LAB_LESSONS,
@@ -246,6 +258,8 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_SATELLITE_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_PLATE_MOTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CLIMATE_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MIXTURE_LAB_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HEAT_LAB_LESSONS.map(({ lesson }) => lesson),

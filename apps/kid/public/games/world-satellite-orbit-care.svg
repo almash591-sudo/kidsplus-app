@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Наблюдение помогает беречь космическую орбиту</title>
+  <desc id="desc">Землю облетает спутник. Наземные специалисты отслеживают объекты рядом и планируют завершение миссии.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="46" y="72" width="868" height="398" rx="30" fill="#fff"/></g>
+  <circle cx="490" cy="273" r="120" fill="#77c6dc"/><path d="M390 277c40-47 73-64 110-51 26 9 44 31 77 17l30 42-39 62H424z" fill="#65b88e"/><path d="M425 168c19 10 35 26 46 44m87 105 27 32" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="490" cy="273" rx="300" ry="158" transform="rotate(-20 490 273)" fill="none" stroke="#9b8ddd" stroke-width="7" stroke-dasharray="14 12"/>
+  <g transform="translate(748 184)"><rect x="-17" y="-17" width="34" height="34" rx="7" fill="#f2bd61" stroke="#fff" stroke-width="4"/><path d="M-17-9h-57v18h57M17-9h57v18H17" fill="#549eb9" stroke="#fff" stroke-width="4"/><path d="M0 17v25m-12 0h24" stroke="#587c91" stroke-width="5"/></g>
+  <g fill="#8b7b68"><path d="m300 163 22 12-14 21-22-12z"/><path d="m674 363 20-14 15 22-20 14z"/><circle cx="589" cy="140" r="7"/><circle cx="357" cy="367" r="8"/></g>
+  <g fill="none" stroke="#f09e4b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M251 323q-32-53 6-93"/><path d="m245 215 13 14-19 6"/><path d="M704 320q31 47-6 89"/><path d="m710 416-13-14 19-6"/></g>
+  <path d="M105 372a68 68 0 0 1 136 0" fill="none" stroke="#70aeca" stroke-width="10" stroke-linecap="round"/><path d="M173 372l31-47" stroke="#efa44c" stroke-width="8" stroke-linecap="round"/><circle cx="173" cy="372" r="9" fill="#efa44c"/>
+  <g font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#55758a"><text x="173" y="420">НАБЛЮДАТЬ</text><text x="782" y="420">ПЛАНИРОВАТЬ МИССИЮ</text></g>
+</svg>

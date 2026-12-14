@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Сравнение снимков одного места</title>
+  <desc id="desc">Два снимка лесного участка сделаны в разные даты. Облако закрывает часть второго снимка, поэтому вывод нужно делать осторожно.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="58" y="92" width="378" height="358" rx="28" fill="#fff"/><rect x="524" y="92" width="378" height="358" rx="28" fill="#fff"/></g>
+  <g font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#466c82"><text x="247" y="136">СНИМОК • ВЕСНА</text><text x="713" y="136">СНИМОК • ОСЕНЬ</text></g>
+  <rect x="90" y="165" width="314" height="225" rx="18" fill="#83c9df"/><rect x="556" y="165" width="314" height="225" rx="18" fill="#83c9df"/>
+  <path d="M90 321c54-25 92-17 134-4 51 16 84 1 126-17 20-8 37-8 54-3v93H90z" fill="#e6d092"/><path d="M556 321c54-25 92-17 134-4 51 16 84 1 126-17 20-8 37-8 54-3v93H556z" fill="#e6d092"/>
+  <g fill="#398f67"><circle cx="138" cy="235" r="29"/><circle cx="197" cy="267" r="36"/><circle cx="260" cy="223" r="32"/><circle cx="320" cy="264" r="34"/><circle cx="372" cy="224" r="27"/><circle cx="602" cy="235" r="29"/><circle cx="661" cy="267" r="36"/><circle cx="724" cy="223" r="32"/><circle cx="784" cy="264" r="34"/><circle cx="836" cy="224" r="27"/></g>
+  <g fill="#d8b27b"><rect x="169" y="317" width="30" height="38" rx="4"/><rect x="635" y="317" width="30" height="38" rx="4"/></g>
+  <path d="M556 342 652 252l65 37 86-83 67 34v150H556z" fill="#65b889"/>
+  <path d="M302 165c-10-25 12-45 34-38 12-38 66-36 73 5 28-5 43 27 21 45h-112c-10 0-15-4-16-12z" fill="#fff" stroke="#b7dceb" stroke-width="5"/>
+  <g fill="none" stroke="#efa44c" stroke-width="7" stroke-linecap="round"><path d="M452 278h53m-18-17 18 17-18 17"/></g>
+  <g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#5a7287"><text x="247" y="420">ТЕ ЖЕ МЕСТО</text><text x="713" y="420">ОБЛАКО ЧАСТЬ ЗАКРЫВАЕТ</text></g>
+</svg>

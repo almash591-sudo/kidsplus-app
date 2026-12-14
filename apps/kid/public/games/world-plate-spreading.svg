@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Новое океаническое дно у подводного хребта</title>
+  <desc id="desc">Расплавленная порода поднимается у подводного хребта, остывает и образует новые породы, которые движутся в стороны.</desc>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#dff6ff"/><stop offset="1" stop-color="#82cde3"/></linearGradient>
+    <linearGradient id="rock" x2="0" y2="1"><stop stop-color="#586d88"/><stop offset="1" stop-color="#384c68"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="#f0f8ff"/><path d="M0 130h960v300H0z" fill="url(#water)"/>
+  <path d="M0 403h346l94-92 40-57 40 57 94 92h346v137H0Z" fill="url(#rock)" stroke="#fff" stroke-width="8"/>
+  <path d="M440 311q40-57 40-57t40 57l-26 24h-28l-26-24Z" fill="#f1a257" stroke="#fff" stroke-width="7"/>
+  <path d="M479 414v-83" stroke="#f2a64a" stroke-width="13" stroke-linecap="round"/><path d="m457 348 22-24 22 24" fill="none" stroke="#f2a64a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f7c66a" stroke="#fff" stroke-width="4"><circle cx="450" cy="281" r="10"/><circle cx="479" cy="270" r="10"/><circle cx="509" cy="285" r="10"/></g>
+  <g fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M410 364H220m0 0 25-24m-25 24 25 24M550 364h190m0 0-25-24m25 24-25 24"/></g>
+  <g filter="url(#shadow)" font-family="Arial,sans-serif" text-anchor="middle"><rect x="63" y="53" width="298" height="70" rx="24" fill="#fff"/><text x="212" y="83" font-size="22" font-weight="700" fill="#466c82">ПОДВОДНЫЙ ХРЕБЕТ</text><text x="212" y="108" font-size="17" fill="#6b8295">плиты расходятся</text><rect x="605" y="53" width="292" height="70" rx="24" fill="#fff"/><text x="751" y="83" font-size="22" font-weight="700" fill="#466c82">НОВОЕ МОРСКОЕ ДНО</text><text x="751" y="108" font-size="17" fill="#6b8295">порода остывает</text></g>
+  <g fill="#b9ecf2" opacity=".8"><path d="M130 178q24-18 48 0t48 0" fill="none" stroke="#fff" stroke-width="7"/><path d="M679 200q24-18 48 0t48 0" fill="none" stroke="#fff" stroke-width="7"/></g>
+</svg>

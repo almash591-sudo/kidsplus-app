@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Спутник наблюдает за движением облаков</title>
+  <desc id="desc">Три снимка одного участка показывают, как облака постепенно перемещаются и собираются в дождевую тучу.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="44" y="116" width="270" height="326" rx="28" fill="#fff"/><rect x="345" y="116" width="270" height="326" rx="28" fill="#fff"/><rect x="646" y="116" width="270" height="326" rx="28" fill="#fff"/></g>
+  <g font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#466c82"><text x="179" y="160">СНИМОК 1</text><text x="480" y="160">СНИМОК 2</text><text x="781" y="160">СНИМОК 3</text></g>
+  <g fill="#7ac7dd"><circle cx="179" cy="287" r="73"/><circle cx="480" cy="287" r="73"/><circle cx="781" cy="287" r="73"/></g>
+  <g fill="#68b889"><path d="M122 304c20-24 34-28 53-18 17 8 28 1 45-8l21 40-30 38h-74z"/><path d="M420 304c20-24 34-28 53-18 17 8 28 1 45-8l21 40-30 38h-74z"/><path d="M720 304c20-24 34-28 53-18 17 8 28 1 45-8l21 40-30 38h-74z"/></g>
+  <g fill="#fff" stroke="#b3dcea" stroke-width="4"><path d="M130 253c-4-16 11-27 25-23 8-21 38-20 42 3 16-3 25 15 12 26h-66c-7 0-12-2-13-6z"/><path d="M405 254c-4-16 11-27 25-23 8-21 38-20 42 3 16-3 25 15 12 26h-66c-7 0-12-2-13-6z"/><path d="M704 242c-4-16 11-27 25-23 8-21 38-20 42 3 16-3 25 15 12 26h-66c-7 0-12-2-13-6z"/><path d="M741 272c-4-16 11-27 25-23 8-21 38-20 42 3 16-3 25 15 12 26h-66c-7 0-12-2-13-6z"/></g>
+  <g fill="none" stroke="#efa44c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M307 210h39m-13-14 14 14-14 14M608 210h39m-13-14 14 14-14 14"/></g>
+  <g stroke="#668ba0" stroke-width="4" stroke-linecap="round"><path d="M775 320v21m22-22v21m22-22v21"/></g>
+  <g fill="#f4bd61"><circle cx="218" cy="193" r="9"/><circle cx="518" cy="193" r="9"/><circle cx="819" cy="193" r="9"/></g>
+</svg>

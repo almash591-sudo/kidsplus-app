@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Зеркальные магнитные полосы по сторонам хребта</title>
+  <desc id="desc">Подводный хребет разделяет зеркальный узор полос в породах. Самые молодые породы находятся у центра, а более старые — дальше.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f8ff"/><stop offset="1" stop-color="#f7f2ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><path d="M0 183h960v254H0z" fill="#bde8f1"/>
+  <path d="M0 393h382l55-61 43-69 43 69 55 61h382v147H0Z" fill="#566e8b" stroke="#fff" stroke-width="8"/>
+  <path d="M382 393h55l43-69 43 69h55l-55-61-43-69-43 69Z" fill="#ec9e68" opacity=".85"/>
+  <g opacity=".95">
+    <path d="M55 393h72v145H55z" fill="#4d7899"/><path d="M127 393h64v145h-64z" fill="#82c9d4"/><path d="M191 393h64v145h-64z" fill="#4d7899"/><path d="M255 393h70v145h-70z" fill="#82c9d4"/><path d="M325 393h57v145h-57z" fill="#4d7899"/>
+    <path d="M833 393h72v145h-72z" fill="#4d7899"/><path d="M769 393h64v145h-64z" fill="#82c9d4"/><path d="M705 393h64v145h-64z" fill="#4d7899"/><path d="M635 393h70v145h-70z" fill="#82c9d4"/><path d="M578 393h57v145h-57z" fill="#4d7899"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M441 299H278m0 0 23-22m-23 22 23 22M519 299h163m0 0-23-22m23 22-23 22"/></g>
+  <g filter="url(#shadow)" font-family="Arial,sans-serif" text-anchor="middle"><rect x="54" y="46" width="260" height="63" rx="22" fill="#fff"/><text x="184" y="86" font-size="21" font-weight="700" fill="#466c82">БОЛЕЕ СТАРЫЕ ПОРОДЫ</text><rect x="362" y="46" width="236" height="63" rx="22" fill="#fff"/><text x="480" y="86" font-size="21" font-weight="700" fill="#466c82">МОЛОДЫЕ У ХРЕБТА</text><rect x="646" y="46" width="260" height="63" rx="22" fill="#fff"/><text x="776" y="86" font-size="21" font-weight="700" fill="#466c82">БОЛЕЕ СТАРЫЕ ПОРОДЫ</text></g>
+  <text x="480" y="479" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">ПОХОЖИЙ УЗОР ПО ОБЕ СТОРОНЫ</text>
+</svg>
