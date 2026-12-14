@@ -40,6 +40,10 @@ import {
   WORLD_CIVIC_PARTICIPATION_LESSONS,
 } from './world-civic-participation-lessons';
 import {
+  WORLD_PUBLIC_DECISIONS_LESSON_KEYS,
+  WORLD_PUBLIC_DECISIONS_LESSONS,
+} from './world-public-decisions-lessons';
+import {
   WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
   WORLD_CURRENCY_EXCHANGE_LESSONS,
 } from './world-currency-exchange-lessons';
@@ -259,6 +263,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_PUBLIC_DECISIONS_LESSON_KEYS,
   ...WORLD_CAREER_EXPLORATION_LESSON_KEYS,
   ...WORLD_TEAMWORK_LESSON_KEYS,
   ...WORLD_HOUSEHOLD_BUDGET_LESSON_KEYS,
@@ -335,6 +340,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_PUBLIC_DECISIONS_LESSONS,
   ...WORLD_CAREER_EXPLORATION_LESSONS,
   ...WORLD_TEAMWORK_LESSONS,
   ...WORLD_HOUSEHOLD_BUDGET_LESSONS,
@@ -413,6 +419,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_PUBLIC_DECISIONS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CAREER_EXPLORATION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_TEAMWORK_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HOUSEHOLD_BUDGET_LESSONS.map(({ lesson }) => lesson),
