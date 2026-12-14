@@ -1,0 +1,68 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Клуб сохраняет разные идеи после выбора</title>
+  <desc id="desc">
+    Дети отмечают выбранный книжный уголок на доске и оставляют рядом карточку с идеей о месте для
+    рисования.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 255q120-32 240 0t240 0v65H0" fill="#d3e8d2" />
+  <rect
+    x="153"
+    y="60"
+    width="174"
+    height="161"
+    rx="15"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="6"
+  />
+  <rect x="174" y="87" width="54" height="66" rx="6" fill="#6c89c4" />
+  <rect x="235" y="87" width="54" height="66" rx="6" fill="#e9c46a" />
+  <path d="M166 161h147m-147 30h147" stroke="#9db9c4" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="m186 117 11 11 21-25"
+    fill="none"
+    stroke="#fff"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="247"
+    y="168"
+    width="43"
+    height="34"
+    rx="4"
+    fill="#f7c8a9"
+    stroke="#c88765"
+    stroke-width="4"
+  />
+  <path
+    d="m254 193 13-15 7 8 7-6"
+    fill="none"
+    stroke="#668399"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="79" cy="220" r="19" fill="#efb995" />
+  <path d="M49 281q2-42 30-42t30 42" fill="#e98d68" />
+  <path d="M64 204q0-22 15-22t15 22" fill="#4b4352" />
+  <circle cx="400" cy="220" r="19" fill="#d99a76" />
+  <path d="M370 281q2-42 30-42t30 42" fill="#6c89c4" />
+  <path d="M385 204q0-22 15-22t15 22" fill="#53485a" />
+  <path
+    d="M114 221h27m-9-9 9 9-9 9m196-9h27m-9-9 9 9-9 9"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

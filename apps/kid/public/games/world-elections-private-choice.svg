@@ -1,0 +1,81 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ребёнок голосует за ширмой</title>
+  <desc id="desc">
+    Ребёнок спокойно отмечает карточку за экраном и опускает её в закрытый ящик для голосования.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 258q120-32 240 0t240 0v62H0" fill="#d3e8d2" />
+  <path
+    d="M118 216V82h157v134"
+    fill="#c7d9ed"
+    stroke="#668399"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+  <path d="M141 205V102h111v103" fill="#fff" stroke="#668399" stroke-width="5" />
+  <circle cx="197" cy="153" r="19" fill="#efb995" />
+  <path d="M166 219q2-47 31-47t31 47" fill="#e98d68" />
+  <path d="M182 138q0-20 15-20t15 20" fill="#4b4352" />
+  <rect
+    x="215"
+    y="166"
+    width="29"
+    height="38"
+    rx="4"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="4"
+    transform="rotate(12 215 166)"
+  />
+  <path
+    d="m222 180 6 6 11-13"
+    fill="none"
+    stroke="#76ad78"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M299 214h108l-13 51h-82z"
+    fill="#6c89c4"
+    stroke="#4b668c"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M314 214v-25h78v25m-56-1 16-9 16 9"
+    fill="none"
+    stroke="#4b668c"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="343"
+    y="167"
+    width="30"
+    height="39"
+    rx="4"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="4"
+    transform="rotate(8 343 167)"
+  />
+  <path
+    d="M277 184h34m-10-10 10 10-10 10"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="70" cy="253" r="18" fill="#efb995" />
+  <path d="M41 302q2-38 29-38t29 38" fill="#e9c46a" />
+  <path d="M55 237q0-20 15-20t15 20" fill="#704f3c" />
+  <path d="M57 253h26" stroke="#4b4352" stroke-width="3" stroke-linecap="round" />
+</svg>

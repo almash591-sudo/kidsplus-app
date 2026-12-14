@@ -64,6 +64,10 @@ import {
   WORLD_FAIR_PROCESS_LESSONS,
 } from './world-fair-process-lessons';
 import {
+  WORLD_ELECTIONS_LITERACY_LESSON_KEYS,
+  WORLD_ELECTIONS_LITERACY_LESSONS,
+} from './world-elections-literacy-lessons';
+import {
   WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
   WORLD_CURRENCY_EXCHANGE_LESSONS,
 } from './world-currency-exchange-lessons';
@@ -283,6 +287,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_ELECTIONS_LITERACY_LESSON_KEYS,
   ...WORLD_FAIR_PROCESS_LESSON_KEYS,
   ...WORLD_TAX_LITERACY_LESSON_KEYS,
   ...WORLD_INVESTMENT_LITERACY_LESSON_KEYS,
@@ -365,6 +370,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_ELECTIONS_LITERACY_LESSONS,
   ...WORLD_FAIR_PROCESS_LESSONS,
   ...WORLD_TAX_LITERACY_LESSONS,
   ...WORLD_INVESTMENT_LITERACY_LESSONS,
@@ -449,6 +455,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_ELECTIONS_LITERACY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FAIR_PROCESS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_TAX_LITERACY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_INVESTMENT_LITERACY_LESSONS.map(({ lesson }) => lesson),
