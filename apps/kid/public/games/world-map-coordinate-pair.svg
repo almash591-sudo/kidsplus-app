@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Две координаты отмечают одну точку</title>
+  <desc id="desc">На учебной сетке сначала выбирают линию широты, затем линию долготы; их пересечение отмечает маяк.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="76" y="62" width="808" height="416" rx="30" fill="#fff"/></g>
+  <rect x="240" y="125" width="510" height="280" rx="12" fill="#bce5ef"/>
+  <g stroke="#fff" stroke-width="5"><path d="M240 195h510M240 265h510M240 335h510M342 125v280M444 125v280M546 125v280M648 125v280"/></g>
+  <path d="M240 265h510" stroke="#f09d4b" stroke-width="8"/><path d="M444 125v280" stroke="#9b8ddd" stroke-width="8"/><circle cx="444" cy="265" r="17" fill="#e98061" stroke="#fff" stroke-width="6"/><path d="M444 248v-35m-13 13 13-13 13 13" fill="none" stroke="#e98061" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#466c82"><text x="495" y="101">СНАЧАЛА ШИРОТА</text><text x="495" y="445">ПОТОМ ДОЛГОТА</text></g>
+  <g font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#55758a"><text x="105" y="273">10° С. Ш.</text><text x="444" y="437">20° В. Д.</text><text x="430" y="309">МАЯК</text></g>
+</svg>
