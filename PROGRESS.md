@@ -2272,3 +2272,13 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [NHS: What to ask at a doctor’s appointment](https://www.nhs.uk/nhs-services/gps/what-to-ask-your-doctor/),
   [NHS: Medicines for babies and children](https://www.nhs.uk/baby/health/medicines-for-babies-and-children/),
   [kindergesundheit-info.de: Arzneimittel kindgerecht verabreichen](https://www.kindergesundheit-info.de/themen/krankes-kind/alltagstipps/im-krankheitsfall/arzneimittel-verabreichen/).
+
+### Общеобразовательный блок: кухонная математика и чтение рецептов (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать коротких заданий: прочитать рецепт как план, различать граммы и миллилитры, находить половину, пересчитывать порции, соблюдать порядок шагов и готовить вместе со взрослым.
+- Упражнения на дроби и пересчёт решаются на картинках и условных продуктах; ребёнку не нужно самостоятельно включать плиту, пользоваться ножом или определять, безопасна ли еда.
+- Тема поставлена перед подготовкой к визиту к врачу и всеми ранее добавленными тематическими блоками во всех трёх списках каталога.
+- Практические задания согласованы с официальным руководством для раннего образования Великобритании, где приготовление еды рассматривается как понятная практика счёта, взвешивания, измерения, речи и совместной работы. Вопросы чистых рук и возрастающей ответственности сверены с USDA FoodSafety.gov; безопасное приготовление и горячие приборы остаются под присмотром взрослого:
+  [UK Department for Education: Planning food activities with children](https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/nutrition/planning-food-activities-with-children),
+  [FoodSafety.gov: age-appropriate kitchen safety for students](https://www.foodsafety.gov/blog/test-your-students-food-safety-knowledge-letting-them-have-run-kitchen),
+  [FoodSafety.gov: washing hands while preparing food](https://www.foodsafety.gov/blog/wash-your-hands-health).

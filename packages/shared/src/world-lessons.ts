@@ -175,6 +175,10 @@ import {
   WORLD_FOOD_SAFETY_LESSONS,
 } from './world-food-safety-lessons';
 import {
+  WORLD_KITCHEN_MATH_LESSON_KEYS,
+  WORLD_KITCHEN_MATH_LESSONS,
+} from './world-kitchen-math-lessons';
+import {
   WORLD_HEALTH_VISIT_LESSON_KEYS,
   WORLD_HEALTH_VISIT_LESSONS,
 } from './world-health-visit-lessons';
@@ -237,6 +241,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_KITCHEN_MATH_LESSON_KEYS,
   ...WORLD_HEALTH_VISIT_LESSON_KEYS,
   ...WORLD_PROJECT_WORKSHOP_LESSON_KEYS,
   ...WORLD_DIGITAL_PURCHASES_LESSON_KEYS,
@@ -306,6 +311,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_KITCHEN_MATH_LESSONS,
   ...WORLD_HEALTH_VISIT_LESSONS,
   ...WORLD_PROJECT_WORKSHOP_LESSONS,
   ...WORLD_DIGITAL_PURCHASES_LESSONS,
@@ -377,6 +383,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_KITCHEN_MATH_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HEALTH_VISIT_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PROJECT_WORKSHOP_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGITAL_PURCHASES_LESSONS.map(({ lesson }) => lesson),
