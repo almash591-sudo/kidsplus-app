@@ -1,11 +1,93 @@
+import {
+  WORLD_DIGITAL_LESSONS,
+  WORLD_FEATURED_LESSON_KEYS as WORLD_DIGITAL_LESSON_KEYS,
+} from './world-digital-citizenship-lessons';
+import { WORLD_COMMUNITY_LESSON_KEYS, WORLD_COMMUNITY_LESSONS } from './world-community-lessons';
 import { WORLD_DISCOVERY_LESSONS } from './world-discovery-lessons';
+import { WORLD_ECOLOGY_LESSON_KEYS, WORLD_ECOLOGY_LESSONS } from './world-ecology-lessons';
+import {
+  WORLD_DATA_REASONING_LESSON_KEYS,
+  WORLD_DATA_REASONING_LESSONS,
+} from './world-data-reasoning-lessons';
+import {
+  WORLD_ADVANCED_DIGITAL_LESSON_KEYS,
+  WORLD_ADVANCED_DIGITAL_LESSONS,
+} from './world-digital-advanced-lessons';
 import { WORLD_EXTENDED_LESSONS } from './world-extended-lessons';
+import {
+  WORLD_HEALTH_SAFETY_LESSON_KEYS,
+  WORLD_HEALTH_SAFETY_LESSONS,
+} from './world-health-safety-lessons';
+import {
+  WORLD_MAPS_IN_ACTION_LESSON_KEYS,
+  WORLD_MAPS_IN_ACTION_LESSONS,
+} from './world-maps-in-action-lessons';
+import {
+  WORLD_AI_PRACTICE_LESSON_KEYS,
+  WORLD_AI_PRACTICE_LESSONS,
+} from './world-ai-practice-lessons';
+import {
+  WORLD_MONEY_SYSTEMS_LESSON_KEYS,
+  WORLD_MONEY_SYSTEMS_LESSONS,
+} from './world-money-systems-lessons';
 import { choose, order, topic, type WorldLesson } from './world-lesson-builder';
+import { WORLD_LEARNING_SKILL_KEYS, WORLD_LEARNING_SKILL_LESSONS } from './world-learning-skills';
 import { WORLD_PRACTICE_LESSONS } from './world-practice-lessons';
+import {
+  WORLD_PRACTICAL_SKILL_KEYS,
+  WORLD_PRACTICAL_SKILL_LESSONS,
+} from './world-practical-skills-lessons';
+import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-social-skills-lessons';
+import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
 
-export const WORLD_ILLUSTRATED_LESSONS = [...WORLD_PRACTICE_LESSONS, ...WORLD_DISCOVERY_LESSONS];
+export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_MAPS_IN_ACTION_LESSON_KEYS,
+  ...WORLD_ECOLOGY_LESSON_KEYS,
+  ...WORLD_AI_PRACTICE_LESSON_KEYS,
+  ...WORLD_MONEY_SYSTEMS_LESSON_KEYS,
+  ...WORLD_DATA_REASONING_LESSON_KEYS,
+  ...WORLD_HEALTH_SAFETY_LESSON_KEYS,
+  ...WORLD_ADVANCED_DIGITAL_LESSON_KEYS,
+  ...WORLD_COMMUNITY_LESSON_KEYS,
+  ...WORLD_PRACTICAL_SKILL_KEYS,
+  ...WORLD_SYSTEMS_LESSON_KEYS,
+  ...WORLD_SOCIAL_SKILL_KEYS,
+  ...WORLD_LEARNING_SKILL_KEYS,
+  ...WORLD_DIGITAL_LESSON_KEYS,
+];
+
+export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_MAPS_IN_ACTION_LESSONS,
+  ...WORLD_ECOLOGY_LESSONS,
+  ...WORLD_AI_PRACTICE_LESSONS,
+  ...WORLD_MONEY_SYSTEMS_LESSONS,
+  ...WORLD_DATA_REASONING_LESSONS,
+  ...WORLD_HEALTH_SAFETY_LESSONS,
+  ...WORLD_ADVANCED_DIGITAL_LESSONS,
+  ...WORLD_COMMUNITY_LESSONS,
+  ...WORLD_PRACTICAL_SKILL_LESSONS,
+  ...WORLD_SYSTEMS_LESSONS,
+  ...WORLD_SOCIAL_SKILL_LESSONS,
+  ...WORLD_LEARNING_SKILL_LESSONS,
+  ...WORLD_DIGITAL_LESSONS,
+  ...WORLD_PRACTICE_LESSONS,
+  ...WORLD_DISCOVERY_LESSONS,
+];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_MAPS_IN_ACTION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_ECOLOGY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_AI_PRACTICE_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_MONEY_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_DATA_REASONING_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_HEALTH_SAFETY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_ADVANCED_DIGITAL_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_COMMUNITY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_PRACTICAL_SKILL_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SOCIAL_SKILL_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_LEARNING_SKILL_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_DIGITAL_LESSONS.map(({ lesson }) => lesson),
   ...topic(
     'money',
     'Деньги и покупки',
@@ -627,5 +709,7 @@ export const WORLD_LESSONS: readonly WorldLesson[] = [
     },
   },
   ...WORLD_EXTENDED_LESSONS,
-  ...WORLD_ILLUSTRATED_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_ILLUSTRATED_LESSONS.filter(
+    ({ lesson }) => !WORLD_FEATURED_LESSON_KEYS.includes(lesson.key),
+  ).map(({ lesson }) => lesson),
 ];

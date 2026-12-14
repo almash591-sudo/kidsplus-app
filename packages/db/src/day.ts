@@ -595,6 +595,9 @@ export async function lessonRefs(
   subject: Subject,
   day: Day,
 ): Promise<ItemRef[]> {
+  // Общие уроки идут в порядке родительской очереди: новые материалы должны оставаться первыми.
+  const orderForSubject = (refs: readonly ItemRef[]) =>
+    subject === 'general' ? [...refs] : lessonOrder(refs, day.clock.date);
   if (day.curriculum) {
     const week = planWeek(day.curriculum.startsOn, day.clock.date);
     const topics = await db
@@ -615,10 +618,10 @@ export async function lessonRefs(
       // Повторение: материалы прошлой недели — после новых.
       const seen = new Set(current.map(refKey));
       return replaceUnavailable(db, childId, subject, [
-        ...lessonOrder(current, day.clock.date),
+        ...orderForSubject(current),
         ...items(week - 1).filter((r) => !seen.has(refKey(r))),
       ]);
     }
   }
-  return lessonOrder(await assignedRefs(db, childId, subject), day.clock.date);
+  return orderForSubject(await assignedRefs(db, childId, subject));
 }
