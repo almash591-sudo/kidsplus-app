@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Общая работа помогает уменьшать причины и готовиться к изменениям</title>
+  <desc id="desc">Слева показаны солнечные панели, ветряки и деревья; справа жители готовят тенистый городской парк, предупреждения и защиту от ливней.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#fff3df"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#385d74" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <g filter="url(#shadow)"><rect x="42" y="53" width="424" height="432" rx="30" fill="#fff"/><rect x="494" y="53" width="424" height="432" rx="30" fill="#fff"/></g>
+  <rect x="67" y="76" width="374" height="48" rx="24" fill="#eaf7ed"/>
+  <text x="254" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#52806d">УМЕНЬШАТЬ ВЫБРОСЫ</text>
+  <rect x="519" y="76" width="374" height="48" rx="24" fill="#edf6fb"/>
+  <text x="706" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#4c7a91">ГОТОВИТЬСЯ К ЖАРЕ И ДОЖДЯМ</text>
+  <path d="M66 386q94-20 188 2t190-1v76H66Z" fill="#d9edcf"/>
+  <circle cx="377" cy="177" r="34" fill="#f4c864"/>
+  <g stroke="#f4c864" stroke-width="6" stroke-linecap="round"><path d="M377 128v-16m0 130v-16m49-49h16m-130 0h16m84-35 11-11m-92 92 11-11m70 0 11 11m-92-92 11 11"/></g>
+  <g transform="translate(111 214)" stroke="#708c99" stroke-width="8" stroke-linecap="round">
+    <path d="M45 134V51m0 18L15 38m30 30 33-38m-33 40 35 21"/><circle cx="45" cy="68" r="10" fill="#f5c864"/>
+    <path d="M135 134V52m0 16L106 39m29 29 32-37m-32 39 33 23"/><circle cx="135" cy="67" r="10" fill="#f5c864"/>
+  </g>
+  <g transform="translate(263 309)">
+    <path d="M0 0h123l-18 56H14Z" fill="#5794b4" stroke="#fff" stroke-width="7"/><path d="M24 9 14 46m38-37-10 38m40-38-10 38m-58-19h91" stroke="#b7e7f1" stroke-width="4"/>
+    <path d="M35 64v28m58-28v28" stroke="#7795a2" stroke-width="8"/>
+  </g>
+  <path d="M535 374q84-37 170 0t165 0v88H535Z" fill="#d9edcf"/>
+  <path d="M585 355V213" stroke="#8b6a4e" stroke-width="17" stroke-linecap="round"/><circle cx="585" cy="196" r="57" fill="#7ec78c"/><circle cx="548" cy="213" r="34" fill="#94d197"/><circle cx="619" cy="221" r="38" fill="#65b981"/>
+  <path d="M570 313q71-83 140 0" fill="none" stroke="#efbd59" stroke-width="10" stroke-linecap="round"/>
+  <g transform="translate(719 202)">
+    <path d="M18 127h135" stroke="#7196a4" stroke-width="9"/><path d="M38 127V55l40-29 40 29v72Z" fill="#ffe3a2" stroke="#fff" stroke-width="8"/><rect x="60" y="77" width="36" height="50" rx="6" fill="#86bfd0"/>
+    <path d="M21 21h49v42H21z" rx="8" fill="#ee8a69" stroke="#fff" stroke-width="6"/><path d="M45 29v24m-11-12h22" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(616 396)" fill="#e68c69" stroke="#fff" stroke-width="4">
+    <circle cx="0" cy="0" r="12"/><path d="M-7 14h14v29H-7Z"/><circle cx="60" cy="0" r="12"/><path d="M53 14h14v29H53Z" fill="#79abc0"/>
+  </g>
+  <g transform="translate(543 456)" stroke="#8bb9c8" stroke-width="5" stroke-linecap="round"><path d="M0 0h290"/><path d="M24 0v-15m42 15V-9m42 9v-16m42 16v-10m42 10v-17m42 17v-8"/></g>
+  <text x="254" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#68888f">ЧИСТАЯ ЭНЕРГИЯ · БЕРЕЖЁМ ДЕРЕВЬЯ</text>
+  <text x="706" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#68888f">ТЕНЬ · ПРЕДУПРЕЖДЕНИЯ · ПЛАНЫ</text>
+  <path d="M455 274h46" stroke="#88aebb" stroke-width="9" stroke-linecap="round"/><path d="m489 258 18 16-18 16" fill="none" stroke="#88aebb" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

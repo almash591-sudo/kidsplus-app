@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Круговорот углерода в природе</title>
+  <desc id="desc">Стрелки показывают обмен углеродом между воздухом, растениями, почвой и океаном; растение берёт углекислый газ из воздуха.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf8ff"/><stop offset="1" stop-color="#fff5e3"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#41627c" flood-opacity=".14"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#648fa0"/></marker>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <path d="M65 280q180-40 360 0t470 0v260H65Z" fill="#eef0dc"/>
+  <g filter="url(#shadow)">
+    <rect x="74" y="76" width="232" height="140" rx="30" fill="#fff"/><rect x="654" y="76" width="232" height="140" rx="30" fill="#fff"/>
+    <rect x="74" y="329" width="232" height="140" rx="30" fill="#fff"/><rect x="654" y="329" width="232" height="140" rx="30" fill="#fff"/>
+  </g>
+  <g fill="#6c9eb0" opacity=".9"><circle cx="134" cy="132" r="26"/><circle cx="169" cy="117" r="37"/><circle cx="204" cy="137" r="27"/><rect x="127" y="136" width="87" height="30" rx="15"/></g>
+  <text x="190" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#466c82">ВОЗДУХ · CO₂</text>
+  <g transform="translate(705 91)">
+    <path d="M74 101V27" stroke="#8f694c" stroke-width="18" stroke-linecap="round"/><path d="M77 57 40 36m39 24 36-26" stroke="#8f694c" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="39" cy="34" r="29" fill="#8acb83"/><circle cx="116" cy="30" r="32" fill="#68b97e"/><circle cx="78" cy="19" r="39" fill="#74c88b"/>
+    <path d="M29 112h99" stroke="#9b754e" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <text x="770" y="193" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#466c82">РАСТЕНИЯ</text>
+  <path d="M91 422q95-44 198 0v37H91Z" fill="#9f805b"/><path d="M104 431q32-32 67 0t68 0 43-7" fill="none" stroke="#c5a178" stroke-width="10" stroke-linecap="round"/>
+  <text x="190" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#466c82">ПОЧВА</text>
+  <path d="M677 401q78-37 156 0v49H677Z" fill="#71bed2"/><path d="M683 410q30-15 59 0t59 0 32 0" fill="none" stroke="#d7f4f4" stroke-width="8"/>
+  <path d="M743 420q12-25 24 0m-12-2v20" fill="none" stroke="#4b9eaa" stroke-width="6" stroke-linecap="round"/>
+  <text x="770" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#466c82">ОКЕАН</text>
+  <g fill="none" stroke="#648fa0" stroke-width="9" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M310 115q155-80 321 0"/><path d="M839 220q74 52 0 105"/><path d="M650 433q-145 76-324 0"/><path d="M121 324q-76-54 0-108"/>
+  </g>
+  <g fill="#f3c65e"><circle cx="479" cy="105" r="16"/><circle cx="844" cy="277" r="16"/><circle cx="477" cy="441" r="16"/><circle cx="115" cy="276" r="16"/></g>
+  <text x="480" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#608091">УГЛЕРОД</text>
+  <text x="480" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#7594a2">ПУТЕШЕСТВУЕТ МЕЖДУ ЧАСТЯМИ ПРИРОДЫ</text>
+</svg>

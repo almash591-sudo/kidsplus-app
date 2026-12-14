@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Солнечный свет и тепло в атмосфере Земли</title>
+  <desc id="desc">Солнце освещает Землю. Тёплая поверхность отдаёт тепло вверх; часть тепла задерживается газами в атмосфере и возвращается к поверхности.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dff4ff"/><stop offset="1" stop-color="#f8fbff"/></linearGradient>
+    <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#75c6d6"/><stop offset="1" stop-color="#3f83a3"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#355674" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/>
+  <circle cx="480" cy="278" r="225" fill="none" stroke="#87c7dc" stroke-width="18" stroke-dasharray="5 20" opacity=".55"/>
+  <circle cx="480" cy="278" r="205" fill="none" stroke="#b8e4ed" stroke-width="32" opacity=".48"/>
+  <g filter="url(#shadow)">
+    <circle cx="480" cy="322" r="153" fill="url(#earth)" stroke="#fff" stroke-width="10"/>
+    <path d="M366 283q36-47 78-13l18 33-28 25-42-9-33 23-22-20Zm142-84q28 4 41 29l-13 34-32 16-21-26 8-39Zm63 131 34 8 26 33-15 28-37-16-14-35Z" fill="#8acb87"/>
+    <path d="M342 339q70-32 138-3t139-1v92q-71 65-139 42-71 24-138-33Z" fill="#397d98" opacity=".52"/>
+  </g>
+  <g fill="#f2a64a" stroke="#fff" stroke-width="5">
+    <circle cx="158" cy="131" r="35"/><circle cx="218" cy="98" r="24"/><circle cx="795" cy="149" r="30"/><circle cx="718" cy="93" r="20"/>
+  </g>
+  <g stroke="#f3bb4e" stroke-width="13" stroke-linecap="round" fill="none">
+    <path d="M183 165 282 250"/><path d="M223 142 347 230"/><path d="M770 184 650 254"/>
+  </g>
+  <g stroke="#e78265" stroke-width="12" stroke-linecap="round" fill="none">
+    <path d="M422 263q-80-86-31-132"/><path d="M530 249q89-92 143-43"/>
+  </g>
+  <path d="m389 122 1 31 28-12m291 55-29-8 3-29" fill="#e78265"/>
+  <g fill="#95c3d0" stroke="#fff" stroke-width="5">
+    <circle cx="390" cy="201" r="12"/><circle cx="430" cy="166" r="10"/><circle cx="575" cy="177" r="12"/><circle cx="611" cy="214" r="9"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#466c82">
+    <rect x="55" y="441" width="249" height="47" rx="23" fill="#fff"/><text x="179" y="472" text-anchor="middle">СВЕТ ОТ СОЛНЦА</text>
+    <rect x="345" y="441" width="271" height="47" rx="23" fill="#fff"/><text x="480" y="472" text-anchor="middle">ЗЕМЛЯ ОТДАЁТ ТЕПЛО</text>
+    <rect x="656" y="441" width="249" height="47" rx="23" fill="#fff"/><text x="780" y="472" text-anchor="middle">ЧАСТЬ ТЕПЛА ВОЗВРАЩАЕТСЯ</text>
+  </g>
+</svg>

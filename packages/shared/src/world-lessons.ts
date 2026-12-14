@@ -146,8 +146,13 @@ import {
   WORLD_MIXTURE_LAB_LESSON_KEYS,
   WORLD_MIXTURE_LAB_LESSONS,
 } from './world-mixture-lab-lessons';
+import {
+  WORLD_CLIMATE_SYSTEMS_LESSON_KEYS,
+  WORLD_CLIMATE_SYSTEMS_LESSONS,
+} from './world-climate-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_CLIMATE_SYSTEMS_LESSON_KEYS,
   ...WORLD_MIXTURE_LAB_LESSON_KEYS,
   ...WORLD_HEAT_LAB_LESSON_KEYS,
   ...WORLD_MICROBE_WORLD_LESSON_KEYS,
@@ -193,6 +198,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_CLIMATE_SYSTEMS_LESSONS,
   ...WORLD_MIXTURE_LAB_LESSONS,
   ...WORLD_HEAT_LAB_LESSONS,
   ...WORLD_MICROBE_WORLD_LESSONS,
@@ -240,6 +246,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_CLIMATE_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MIXTURE_LAB_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HEAT_LAB_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MICROBE_WORLD_LESSONS.map(({ lesson }) => lesson),
