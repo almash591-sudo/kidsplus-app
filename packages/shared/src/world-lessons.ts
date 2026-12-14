@@ -96,8 +96,13 @@ import {
   WORLD_ENERGY_NETWORK_LESSON_KEYS,
   WORLD_ENERGY_NETWORK_LESSONS,
 } from './world-energy-network-lessons';
+import {
+  WORLD_CITY_WATER_SYSTEM_LESSON_KEYS,
+  WORLD_CITY_WATER_SYSTEMS_LESSONS,
+} from './world-city-water-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_CITY_WATER_SYSTEM_LESSON_KEYS,
   ...WORLD_ENERGY_NETWORK_LESSON_KEYS,
   ...WORLD_FLIGHT_SYSTEMS_LESSON_KEYS,
   ...WORLD_OCEAN_SYSTEMS_LESSON_KEYS,
@@ -129,6 +134,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_CITY_WATER_SYSTEMS_LESSONS,
   ...WORLD_ENERGY_NETWORK_LESSONS,
   ...WORLD_FLIGHT_SYSTEMS_LESSONS,
   ...WORLD_OCEAN_SYSTEMS_LESSONS,
@@ -162,6 +168,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_CITY_WATER_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ENERGY_NETWORK_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FLIGHT_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_OCEAN_SYSTEMS_LESSONS.map(({ lesson }) => lesson),

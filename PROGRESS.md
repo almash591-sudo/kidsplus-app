@@ -1968,3 +1968,17 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [EIA: доставка в дома](https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php),
   [DOE: солнечная энергия](https://www.energy.gov/cmei/systems/how-does-solar-energy-work),
   [DOE: батареи](https://www.energy.gov/science/doe-explainsbatteries).
+
+### Общеобразовательный блок: городская вода (2026-12-14)
+
+- Добавлены шесть визуальных уроков: реки и подземные источники, фильтрация, лабораторная проверка,
+  резервуары и трубы, путь сточной воды, биологическая очистка и возврат в природу.
+- Каждый урок содержит короткое устное объяснение и два интерактивных задания. Они стоят перед
+  предыдущими блоками; для всех уроков используется иллюстрация городского водного пути.
+- Последовательности сверены с детскими материалами EPA о питьевой воде и учебными схемами EPA о
+  сточных водах; для европейского контекста использована оценка EEA:
+  [EPA: путь питьевой воды](https://www3.epa.gov/safewater/kids/watertreatmentplant/index.html),
+  [EPA: проверка проб](https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water),
+  [EPA: трубы и хранение](https://www.epa.gov/dwsixyearreview/drinking-water-distribution-systems),
+  [EPA: очистка сточной воды](https://www.epa.gov/system/files/documents/2021-07/owm0244.pdf),
+  [EEA: городские сточные воды](https://www.eea.europa.eu/en/topics/in-depth/water/urban-waste-water-treatment/).
