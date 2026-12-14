@@ -205,6 +205,10 @@ import {
 } from './world-household-budget-lessons';
 import { WORLD_TEAMWORK_LESSON_KEYS, WORLD_TEAMWORK_LESSONS } from './world-teamwork-lessons';
 import {
+  WORLD_CAREER_EXPLORATION_LESSON_KEYS,
+  WORLD_CAREER_EXPLORATION_LESSONS,
+} from './world-career-exploration-lessons';
+import {
   WORLD_INFORMATION_CHECK_LESSON_KEYS,
   WORLD_INFORMATION_CHECK_LESSONS,
 } from './world-information-check-lessons';
@@ -255,6 +259,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_CAREER_EXPLORATION_LESSON_KEYS,
   ...WORLD_TEAMWORK_LESSON_KEYS,
   ...WORLD_HOUSEHOLD_BUDGET_LESSON_KEYS,
   ...WORLD_DIGITAL_ATTENTION_LESSON_KEYS,
@@ -330,6 +335,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_CAREER_EXPLORATION_LESSONS,
   ...WORLD_TEAMWORK_LESSONS,
   ...WORLD_HOUSEHOLD_BUDGET_LESSONS,
   ...WORLD_DIGITAL_ATTENTION_LESSONS,
@@ -407,6 +413,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_CAREER_EXPLORATION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_TEAMWORK_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HOUSEHOLD_BUDGET_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGITAL_ATTENTION_LESSONS.map(({ lesson }) => lesson),
