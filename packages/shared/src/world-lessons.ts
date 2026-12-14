@@ -23,6 +23,39 @@ import {
   WORLD_MAPS_IN_ACTION_LESSONS,
 } from './world-maps-in-action-lessons';
 import {
+  WORLD_DATA_DETECTIVE_ADVANCED_LESSON_KEYS,
+  WORLD_DATA_DETECTIVE_ADVANCED_LESSONS,
+} from './world-data-detective-advanced-lessons';
+import {
+  WORLD_PUBLIC_SAFETY_PLAN_LESSON_KEYS,
+  WORLD_PUBLIC_SAFETY_PLAN_LESSONS,
+} from './world-public-safety-plan-lessons';
+import {
+  WORLD_STRONG_STRUCTURES_LESSON_KEYS,
+  WORLD_STRONG_STRUCTURES_LESSONS,
+} from './world-strong-structures-lessons';
+import { WORLD_EARTH_TIME_LESSON_KEYS, WORLD_EARTH_TIME_LESSONS } from './world-earth-time-lessons';
+import {
+  WORLD_CIVIC_PARTICIPATION_LESSON_KEYS,
+  WORLD_CIVIC_PARTICIPATION_LESSONS,
+} from './world-civic-participation-lessons';
+import {
+  WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
+  WORLD_CURRENCY_EXCHANGE_LESSONS,
+} from './world-currency-exchange-lessons';
+import {
+  WORLD_GLOBAL_TRADE_LESSON_KEYS,
+  WORLD_GLOBAL_TRADE_LESSONS,
+} from './world-global-trade-lessons';
+import {
+  WORLD_SYSTEMS_THINKING_LESSON_KEYS,
+  WORLD_SYSTEMS_THINKING_LESSONS,
+} from './world-systems-thinking-lessons';
+import {
+  WORLD_SCIENCE_INVESTIGATION_LESSON_KEYS,
+  WORLD_SCIENCE_INVESTIGATION_LESSONS,
+} from './world-science-investigation-lessons';
+import {
   WORLD_AI_PRACTICE_LESSON_KEYS,
   WORLD_AI_PRACTICE_LESSONS,
 } from './world-ai-practice-lessons';
@@ -39,8 +72,67 @@ import {
 } from './world-practical-skills-lessons';
 import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-social-skills-lessons';
 import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
+import {
+  WORLD_SPACE_OBSERVATION_LESSON_KEYS,
+  WORLD_SPACE_OBSERVATION_LESSONS,
+} from './world-space-observation-lessons';
+import {
+  WORLD_EARTH_HISTORY_LESSON_KEYS,
+  WORLD_EARTH_HISTORY_LESSONS,
+} from './world-earth-history-lessons';
+import {
+  WORLD_BODY_SYSTEMS_LESSON_KEYS,
+  WORLD_BODY_SYSTEMS_LESSONS,
+} from './world-body-systems-lessons';
+import {
+  WORLD_OCEAN_SYSTEMS_LESSON_KEYS,
+  WORLD_OCEAN_SYSTEMS_LESSONS,
+} from './world-ocean-systems-lessons';
+import {
+  WORLD_FLIGHT_SYSTEMS_LESSON_KEYS,
+  WORLD_FLIGHT_SYSTEMS_LESSONS,
+} from './world-flight-systems-lessons';
+import {
+  WORLD_ENERGY_NETWORK_LESSON_KEYS,
+  WORLD_ENERGY_NETWORK_LESSONS,
+} from './world-energy-network-lessons';
+import {
+  WORLD_CITY_WATER_SYSTEM_LESSON_KEYS,
+  WORLD_CITY_WATER_SYSTEMS_LESSONS,
+} from './world-city-water-systems-lessons';
+import {
+  WORLD_WEATHER_OBSERVATION_LESSON_KEYS,
+  WORLD_WEATHER_OBSERVATION_LESSONS,
+} from './world-weather-observation-lessons';
+import {
+  WORLD_SOUND_SCIENCE_LESSON_KEYS,
+  WORLD_SOUND_SCIENCE_LESSONS,
+} from './world-sound-science-lessons';
+import {
+  WORLD_LANGUAGE_EXPLORATION_LESSON_KEYS,
+  WORLD_LANGUAGE_EXPLORATION_LESSONS,
+} from './world-language-exploration-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_LANGUAGE_EXPLORATION_LESSON_KEYS,
+  ...WORLD_SOUND_SCIENCE_LESSON_KEYS,
+  ...WORLD_WEATHER_OBSERVATION_LESSON_KEYS,
+  ...WORLD_CITY_WATER_SYSTEM_LESSON_KEYS,
+  ...WORLD_ENERGY_NETWORK_LESSON_KEYS,
+  ...WORLD_FLIGHT_SYSTEMS_LESSON_KEYS,
+  ...WORLD_OCEAN_SYSTEMS_LESSON_KEYS,
+  ...WORLD_BODY_SYSTEMS_LESSON_KEYS,
+  ...WORLD_EARTH_HISTORY_LESSON_KEYS,
+  ...WORLD_SPACE_OBSERVATION_LESSON_KEYS,
+  ...WORLD_EARTH_TIME_LESSON_KEYS,
+  ...WORLD_CIVIC_PARTICIPATION_LESSON_KEYS,
+  ...WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
+  ...WORLD_GLOBAL_TRADE_LESSON_KEYS,
+  ...WORLD_SYSTEMS_THINKING_LESSON_KEYS,
+  ...WORLD_SCIENCE_INVESTIGATION_LESSON_KEYS,
+  ...WORLD_STRONG_STRUCTURES_LESSON_KEYS,
+  ...WORLD_PUBLIC_SAFETY_PLAN_LESSON_KEYS,
+  ...WORLD_DATA_DETECTIVE_ADVANCED_LESSON_KEYS,
   ...WORLD_MAPS_IN_ACTION_LESSON_KEYS,
   ...WORLD_ECOLOGY_LESSON_KEYS,
   ...WORLD_AI_PRACTICE_LESSON_KEYS,
@@ -57,6 +149,25 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_LANGUAGE_EXPLORATION_LESSONS,
+  ...WORLD_SOUND_SCIENCE_LESSONS,
+  ...WORLD_WEATHER_OBSERVATION_LESSONS,
+  ...WORLD_CITY_WATER_SYSTEMS_LESSONS,
+  ...WORLD_ENERGY_NETWORK_LESSONS,
+  ...WORLD_FLIGHT_SYSTEMS_LESSONS,
+  ...WORLD_OCEAN_SYSTEMS_LESSONS,
+  ...WORLD_BODY_SYSTEMS_LESSONS,
+  ...WORLD_EARTH_HISTORY_LESSONS,
+  ...WORLD_SPACE_OBSERVATION_LESSONS,
+  ...WORLD_EARTH_TIME_LESSONS,
+  ...WORLD_CIVIC_PARTICIPATION_LESSONS,
+  ...WORLD_CURRENCY_EXCHANGE_LESSONS,
+  ...WORLD_GLOBAL_TRADE_LESSONS,
+  ...WORLD_SYSTEMS_THINKING_LESSONS,
+  ...WORLD_SCIENCE_INVESTIGATION_LESSONS,
+  ...WORLD_STRONG_STRUCTURES_LESSONS,
+  ...WORLD_PUBLIC_SAFETY_PLAN_LESSONS,
+  ...WORLD_DATA_DETECTIVE_ADVANCED_LESSONS,
   ...WORLD_MAPS_IN_ACTION_LESSONS,
   ...WORLD_ECOLOGY_LESSONS,
   ...WORLD_AI_PRACTICE_LESSONS,
@@ -75,6 +186,25 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_LANGUAGE_EXPLORATION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SOUND_SCIENCE_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_WEATHER_OBSERVATION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_CITY_WATER_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_ENERGY_NETWORK_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_FLIGHT_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_OCEAN_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_BODY_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_EARTH_HISTORY_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SPACE_OBSERVATION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_EARTH_TIME_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_CIVIC_PARTICIPATION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_CURRENCY_EXCHANGE_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_GLOBAL_TRADE_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SYSTEMS_THINKING_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_SCIENCE_INVESTIGATION_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_STRONG_STRUCTURES_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_PUBLIC_SAFETY_PLAN_LESSONS.map(({ lesson }) => lesson),
+  ...WORLD_DATA_DETECTIVE_ADVANCED_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MAPS_IN_ACTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ECOLOGY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_AI_PRACTICE_LESSONS.map(({ lesson }) => lesson),
