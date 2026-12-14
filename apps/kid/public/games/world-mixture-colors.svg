@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Вода поднимается по бумаге и разделяет цветные чернила</title>
+  <desc id="desc">Капля воды движется вверх по бумажному фильтру, растягивая зелёную точку на отдельные синие и жёлтые полоски.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef8ff"/><stop offset="1" stop-color="#fff4df"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#445a70" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="185" cy="111" r="78" fill="#fff" opacity=".58"/><path d="M0 437q238-39 476 0t484 0v103H0Z" fill="#e4f1e7"/>
+  <g filter="url(#shadow)"><path d="M288 142h330v291H288Z" fill="#fffdf5" stroke="#cfdde2" stroke-width="10"/><path d="M311 365h284" stroke="#d7e4e6" stroke-width="6"/><circle cx="453" cy="346" r="21" fill="#55a96e"/><path d="M453 326v-82" stroke="#75b6d6" stroke-width="11" stroke-linecap="round"/><path d="M453 250q-29-21 0-45t0-47" fill="none" stroke="#75b6d6" stroke-width="10" stroke-linecap="round"/><path d="M424 207q29-21 58 0" fill="none" stroke="#edc955" stroke-width="17" stroke-linecap="round"/><path d="M421 265q32-17 64 0" fill="none" stroke="#669cda" stroke-width="17" stroke-linecap="round"/><path d="M423 302q30-15 60 0" fill="none" stroke="#8dbb69" stroke-width="14" stroke-linecap="round"/><path d="M418 220h70" stroke="#d7905b" stroke-width="4" stroke-dasharray="5 8"/></g>
+  <path d="M682 350h91" stroke="#75b6d6" stroke-width="9" stroke-linecap="round"/><path d="M732 320q-33 38 0 67 33-29 0-67Z" fill="#84cde5" stroke="#fff" stroke-width="6"/><circle cx="767" cy="224" r="60" fill="#fff" stroke="#88afc2" stroke-width="10"/><path d="M807 268l54 56" stroke="#88afc2" stroke-width="17" stroke-linecap="round"/><circle cx="745" cy="226" r="12" fill="#edc955"/><circle cx="777" cy="224" r="12" fill="#669cda"/><path d="M756 207q9-10 18 0" fill="none" stroke="#8dbb69" stroke-width="9" stroke-linecap="round"/>
+  <text x="453" y="476" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#59798b">ЦВЕТА ЧЕРНИЛ ДВИГАЮТСЯ ПО-РАЗНОМУ</text>
+</svg>

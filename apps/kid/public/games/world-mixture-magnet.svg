@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Магнит притягивает стальную скрепку из смеси</title>
+  <desc id="desc">Большой подковообразный магнит притягивает металлическую скрепку из коробки с бумагой и деревянными деталями. Другие материалы остаются на месте.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef7ff"/><stop offset="1" stop-color="#fff4dc"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#44576d" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="180" cy="120" r="76" fill="#fff" opacity=".55"/><path d="M0 437q238-42 470 0t490 0v103H0Z" fill="#e4f1e6"/>
+  <g filter="url(#shadow)"><path d="M196 304h578l-34 134H230Z" fill="#bdd5dc" stroke="#728d9d" stroke-width="11"/><path d="M231 350h509" stroke="#8aa5b1" stroke-width="8"/><rect x="304" y="321" width="64" height="11" rx="5" fill="#f7f3e7" transform="rotate(12 304 321)"/><rect x="433" y="371" width="64" height="11" rx="5" fill="#fff" transform="rotate(-8 433 371)"/><path d="M591 383q30-16 52 6l-12 20q-26-8-44-26Z" fill="#bd8c58"/><path d="M676 324q16-10 29 4l-10 12q-15-5-19-16Z" fill="#bc8957"/></g>
+  <path d="M350 139v100q0 50 50 50h60q50 0 50-50V139" fill="none" stroke="#6778dc" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/><path d="M350 138v43" stroke="#df6571" stroke-width="56" stroke-linecap="round"/><path d="M510 138v43" stroke="#6ab4d6" stroke-width="56" stroke-linecap="round"/><path d="M402 312q30-49 74-56" fill="none" stroke="#8b9bad" stroke-width="8" stroke-dasharray="9 11"/><path d="M457 253q12-25 23-5 11 19 24 0 13-19 25 0" fill="none" stroke="#97a6b0" stroke-width="10" stroke-linecap="round"/>
+  <text x="430" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">МАГНИТ</text><text x="489" y="476" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#627787">СКРЕПКА ПРИТЯГИВАЕТСЯ · БУМАГА И ДЕРЕВО — НЕТ</text>
+</svg>

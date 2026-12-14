@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Смесь из камешков и разноцветных бусин</title>
+  <desc id="desc">В прозрачном контейнере перемешаны округлые серые камешки и крупные цветные бусины. Их части хорошо различимы.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1f8ff"/><stop offset="1" stop-color="#fff4df"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#40536b" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="767" cy="111" r="87" fill="#fff" opacity=".55"/><path d="M0 437q232-40 468 0t492 0v103H0Z" fill="#e5f1e8"/>
+  <g filter="url(#shadow)"><path d="M194 150h572l-33 284H226Z" fill="#d5ecf1" fill-opacity=".62" stroke="#769bb0" stroke-width="12"/><path d="M217 326q95-45 185 0t180 0 129 1l-14 93H231Z" fill="#b9d1da" fill-opacity=".7"/></g>
+  <g><path d="M280 342q27-29 55 0 4 25-27 31-31-3-28-31Z" fill="#8f989e"/><path d="M363 385q28-30 58-2 2 25-29 31-29-2-29-29Z" fill="#a5adb0"/><path d="M457 340q28-31 58-1 0 26-30 31-31-3-28-30Z" fill="#828e94"/><path d="M548 389q27-30 57-1 0 24-29 30-30-4-28-29Z" fill="#9da5a9"/><path d="M643 339q28-31 58-1 0 24-29 30-29-3-29-29Z" fill="#899398"/><circle cx="318" cy="269" r="29" fill="#f0b344" stroke="#fff" stroke-width="8"/><circle cx="418" cy="306" r="27" fill="#70b6db" stroke="#fff" stroke-width="8"/><circle cx="522" cy="264" r="30" fill="#e47a73" stroke="#fff" stroke-width="8"/><circle cx="618" cy="302" r="28" fill="#8abf7a" stroke="#fff" stroke-width="8"/><circle cx="700" cy="265" r="25" fill="#9c84cc" stroke="#fff" stroke-width="8"/><path d="M310 258q10-8 17 2M411 297q9-8 16 1M515 255q9-8 17 2" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+  <text x="476" y="477" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#5d7180">КАМЕШКИ + БУСИНЫ = СМЕСЬ</text>
+</svg>
