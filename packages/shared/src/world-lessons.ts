@@ -2,6 +2,7 @@ import {
   WORLD_DIGITAL_LESSONS,
   WORLD_FEATURED_LESSON_KEYS as WORLD_DIGITAL_LESSON_KEYS,
 } from './world-digital-citizenship-lessons';
+import { WORLD_COMMUNITY_LESSON_KEYS, WORLD_COMMUNITY_LESSONS } from './world-community-lessons';
 import { WORLD_DISCOVERY_LESSONS } from './world-discovery-lessons';
 import { WORLD_EXTENDED_LESSONS } from './world-extended-lessons';
 import { choose, order, topic, type WorldLesson } from './world-lesson-builder';
@@ -15,6 +16,7 @@ import { WORLD_SOCIAL_SKILL_KEYS, WORLD_SOCIAL_SKILL_LESSONS } from './world-soc
 import { WORLD_SYSTEMS_LESSON_KEYS, WORLD_SYSTEMS_LESSONS } from './world-systems-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_COMMUNITY_LESSON_KEYS,
   ...WORLD_PRACTICAL_SKILL_KEYS,
   ...WORLD_SYSTEMS_LESSON_KEYS,
   ...WORLD_SOCIAL_SKILL_KEYS,
@@ -23,6 +25,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_COMMUNITY_LESSONS,
   ...WORLD_PRACTICAL_SKILL_LESSONS,
   ...WORLD_SYSTEMS_LESSONS,
   ...WORLD_SOCIAL_SKILL_LESSONS,
@@ -33,6 +36,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_COMMUNITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PRACTICAL_SKILL_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SOCIAL_SKILL_LESSONS.map(({ lesson }) => lesson),
