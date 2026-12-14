@@ -2304,3 +2304,13 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [Umweltbundesamt: Smartphones und Tablets](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/smartphones-tablets),
   [FTC: remove personal information before getting rid of a phone](https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone),
   [EPA: electronics donation and recycling](https://www.epa.gov/recycle/electronics-donation-and-recycling).
+
+### Общеобразовательный блок: внимание и подсказки приложений (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать заданий: автоматический запуск ролика, бесконечно продолжающаяся лента, уведомления, игровые серии и срочные награды, личная цель перед открытием приложения и совместный семейный план.
+- Ребёнок учится замечать, что следующий ролик, значок или счётчик — это элемент интерфейса, а не обязательное задание. Он может остановиться, рассказать о трудности и вместе со взрослым выбрать подходящую настройку; пароли и настройки аккаунта ребёнок не меняет сам.
+- Для каждой сцены подготовлена отдельная доступная SVG-иллюстрация. Новый блок поставлен первым в очереди, иллюстрированном каталоге и списке импорта — перед старым устройством и всеми более ранними темами.
+- Рекомендации об автозапуске, уведомлениях, семейном плане и родительских настройках сверены с Американской академией педиатрии; примеры автозапуска и временных наград — с обзором Федеральной торговой комиссии США:
+  [AAP: How to Make a Family Media Plan](https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx),
+  [AAP: Helping Kids Thrive in a Digital World](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx),
+  [FTC: Bringing Dark Patterns to Light](https://www.ftc.gov/reports/bringing-dark-patterns-light).
