@@ -2282,3 +2282,13 @@ YouTube; семьи за границей по-прежнему смотрят Y
   [UK Department for Education: Planning food activities with children](https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/nutrition/planning-food-activities-with-children),
   [FoodSafety.gov: age-appropriate kitchen safety for students](https://www.foodsafety.gov/blog/test-your-students-food-safety-knowledge-letting-them-have-run-kitchen),
   [FoodSafety.gov: washing hands while preparing food](https://www.foodsafety.gov/blog/wash-your-hands-health).
+
+### Общеобразовательный блок: уход за одеждой (2026-12-14)
+
+- Добавлены шесть визуальных уроков и двенадцать заданий: читать значки на ярлычке со взрослым, сортировать одежду по семейному плану, проверять карманы, находить пары носков, выбирать сушку по ярлыку и раскладывать чистые вещи по местам.
+- Взрослый выбирает режим машины и способ сушки. Ребёнок не трогает незнакомые или острые предметы, горячий утюг, иглы и средства для стирки; он показывает найденное или непонятное взрослому.
+- Новый блок поставлен перед кухонной математикой и всеми более ранними темами во всех трёх списках каталога.
+- Значки описаны по официальному справочнику GINETEX на основе ISO 3758:2023; сортировка и домашние задания сверены с рекомендациями немецкой Verbraucherzentrale и упражнением школы Comet Nursery School, опубликованным на портале Hackney Education:
+  [GINETEX: care symbols under ISO 3758:2023](https://www.ginetex.net/share/article/4201/care-symbols),
+  [Verbraucherzentrale: six golden rules for washing](https://www.verbraucherzentrale.de/media/21000/download?file=waschen_goldene_Regeln.pdf#page=1),
+  [Hackney Education: Comet Nursery School — sorting the washing](https://education.hackney.gov.uk/sites/default/files/document/Activities%20to%20do%20at%20Home%20From%20Comet%20Nursery%20School%20and%20Childrens%20Centre.pdf#page=3).
