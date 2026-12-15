@@ -90,6 +90,10 @@ import {
   WORLD_DEVICE_SYSTEM_LESSONS,
 } from './world-device-systems-lessons';
 import {
+  WORLD_CULTURE_AND_CURIOSITY_LESSON_KEYS,
+  WORLD_CULTURE_AND_CURIOSITY_LESSONS,
+} from './world-culture-and-curiosity-lessons';
+import {
   WORLD_ANIMAL_SIGNALS_LESSON_KEYS,
   WORLD_ANIMAL_SIGNALS_LESSONS,
 } from './world-animal-signals-lessons';
@@ -415,6 +419,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_CULTURE_AND_CURIOSITY_LESSON_KEYS,
   ...WORLD_DEVICE_SYSTEM_LESSON_KEYS,
   ...WORLD_SLEEP_SCIENCE_LESSON_KEYS,
   ...WORLD_STRESS_AND_RECOVERY_LESSON_KEYS,
@@ -533,6 +538,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_CULTURE_AND_CURIOSITY_LESSONS,
   ...WORLD_DEVICE_SYSTEM_LESSONS,
   ...WORLD_SLEEP_SCIENCE_LESSONS,
   ...WORLD_STRESS_AND_RECOVERY_LESSONS,
@@ -653,6 +659,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_CULTURE_AND_CURIOSITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DEVICE_SYSTEM_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SLEEP_SCIENCE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_STRESS_AND_RECOVERY_LESSONS.map(({ lesson }) => lesson),

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Потребности похожи, решения различаются</title>
+  <desc id="desc">Две семьи проводят время в разных домах, но обе вместе готовят еду и отдыхают.</desc>
+  <rect width="640" height="420" rx="34" fill="#f0f5ff"/>
+  <circle cx="320" cy="210" r="166" fill="#dfe9fb"/>
+  <path d="M65 199l101-88 101 88v139H65z" fill="#fff0d3" stroke="#5c5475" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M373 199l101-88 101 88v139H373z" fill="#e6efff" stroke="#5c5475" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M123 112c-17-23-17-40-4-53 11-11 25-5 25 9 0-14 15-20 26-9 13 13 11 31-4 53z" fill="#c8dff1" stroke="#5c5475" stroke-width="4"/>
+  <path d="M436 111c3-24 20-43 45-52M455 114c15-25 38-34 60-33" fill="none" stroke="#8bb39f" stroke-width="8" stroke-linecap="round"/>
+  <rect x="91" y="222" width="57" height="53" rx="8" fill="#c5e1ed" stroke="#5c5475" stroke-width="4"/>
+  <rect x="400" y="222" width="57" height="53" rx="8" fill="#c5e1ed" stroke="#5c5475" stroke-width="4"/>
+  <circle cx="182" cy="245" r="23" fill="#dca57d" stroke="#5c5475" stroke-width="4"/>
+  <circle cx="220" cy="247" r="19" fill="#f0c59d" stroke="#5c5475" stroke-width="4"/>
+  <path d="M159 291c9-25 39-27 48 0M202 290c8-23 35-23 43 0" fill="#8fb8df" stroke="#5c5475" stroke-width="4"/>
+  <circle cx="466" cy="245" r="23" fill="#edbf98" stroke="#5c5475" stroke-width="4"/>
+  <circle cx="504" cy="247" r="19" fill="#bd8568" stroke="#5c5475" stroke-width="4"/>
+  <path d="M443 291c9-25 39-27 48 0M486 290c8-23 35-23 43 0" fill="#e8aebe" stroke="#5c5475" stroke-width="4"/>
+  <circle cx="320" cy="232" r="47" fill="#fff" stroke="#5c5475" stroke-width="5"/>
+  <path d="M291 231h58M320 202v58" stroke="#83af99" stroke-width="6" stroke-linecap="round"/>
+  <path d="M305 218c8-7 22-7 30 0M305 244c8 7 22 7 30 0" fill="none" stroke="#edc566" stroke-width="4" stroke-linecap="round"/>
+  <path d="M271 180l-18-16M369 180l18-16M273 283l-20 16M367 283l20 16" stroke="#9a8abd" stroke-width="5" stroke-linecap="round"/>
+</svg>

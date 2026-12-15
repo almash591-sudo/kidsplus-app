@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Живые традиции меняются</title>
+  <desc id="desc">Взрослый показывает ребёнку бумажную игрушку, а ребёнок добавляет к ней собственный узор.</desc>
+  <rect width="640" height="420" rx="34" fill="#eff6ff"/>
+  <circle cx="320" cy="210" r="166" fill="#ddeafa"/>
+  <rect x="78" y="298" width="484" height="23" rx="11" fill="#c89d78"/>
+  <circle cx="196" cy="151" r="43" fill="#d8a17e" stroke="#574b70" stroke-width="5"/>
+  <path d="M152 147c4-48 61-57 86-17-33 2-55-8-68-22-2 15-8 29-18 39" fill="#54506e" stroke="#433f5b" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M143 213c21-36 88-38 107 0v84H143z" fill="#a8d5c6" stroke="#574b70" stroke-width="5"/>
+  <circle cx="421" cy="165" r="36" fill="#efc49e" stroke="#574b70" stroke-width="5"/>
+  <path d="M385 159c4-41 50-51 72-20-25 0-43-6-55-18-1 14-7 28-17 38" fill="#b77964" stroke="#574b70" stroke-width="5"/>
+  <path d="M378 216c18-32 69-32 86 0v82h-86z" fill="#a6b8ec" stroke="#574b70" stroke-width="5"/>
+  <path d="M236 244c47 2 79 4 120-6" fill="none" stroke="#ce946b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M350 237l-18-11 2 21z" fill="#ce946b"/>
+  <path d="M300 180l-17-17 17-17 17 17z" fill="#ffd979" stroke="#66567b" stroke-width="4"/>
+  <path d="M300 147v33M283 163h34" stroke="#b2853e" stroke-width="4"/>
+  <path d="M286 204l-17 17M313 204l18 17" stroke="#574b70" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="312" cy="114" r="26" fill="#fff" stroke="#7ea893" stroke-width="4"/>
+  <path d="M303 115l7 7 12-16" fill="none" stroke="#70a489" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M181 89c13-14 27-14 40 0M194 78c8-9 17-9 25 0" fill="none" stroke="#8aa7cd" stroke-width="5" stroke-linecap="round"/>
+</svg>

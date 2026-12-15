@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Спрашивай о традиции бережно</title>
+  <desc id="desc">Ребёнок вежливо спрашивает, а собеседник выбирает, хочет ли он рассказать свою историю.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff4e9"/>
+  <circle cx="320" cy="211" r="164" fill="#ffe8d0"/>
+  <circle cx="199" cy="245" r="45" fill="#dca782" stroke="#5e5275" stroke-width="5"/>
+  <path d="M153 240c6-47 60-56 91-18-28 1-52-8-66-22-2 15-10 29-25 40" fill="#544e6e" stroke="#5e5275" stroke-width="5"/>
+  <path d="M129 337c17-51 123-53 141 0v31H129z" fill="#91b9e2" stroke="#5e5275" stroke-width="5"/>
+  <circle cx="438" cy="245" r="45" fill="#efc29e" stroke="#5e5275" stroke-width="5"/>
+  <path d="M393 240c7-46 60-56 91-18-30 1-52-8-67-22-2 15-10 29-24 40" fill="#9c7066" stroke="#5e5275" stroke-width="5"/>
+  <path d="M367 337c17-51 123-53 141 0v31H367z" fill="#eab3c1" stroke="#5e5275" stroke-width="5"/>
+  <path d="M223 110h111a18 18 0 0 1 18 18v41a18 18 0 0 1-18 18h-43l-21 21v-21h-47a18 18 0 0 1-18-18v-41a18 18 0 0 1 18-18z" fill="#fff" stroke="#5e5275" stroke-width="5"/>
+  <circle cx="267" cy="148" r="5" fill="#705e89"/><circle cx="285" cy="148" r="5" fill="#705e89"/><circle cx="303" cy="148" r="5" fill="#705e89"/>
+  <path d="M374 112h115a19 19 0 0 1 19 19v42a19 19 0 0 1-19 19h-57l-22 22v-22h-36a19 19 0 0 1-19-19v-42a19 19 0 0 1 19-19z" fill="#fff" stroke="#5e5275" stroke-width="5"/>
+  <path d="M400 147l12 12 23-25" fill="none" stroke="#77ad94" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M473 274c16 9 23 22 23 39M167 289c-13 9-19 20-21 33" fill="none" stroke="#d49b6a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M346 268h-51M306 256l-12 12 12 12" fill="none" stroke="#87b59f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
