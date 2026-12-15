@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Make an extra copy of an important project</title>
+  <desc id="desc">A child and parent check two copies of a project stored in separate places.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EEF8F4"/><stop offset="1" stop-color="#FFF5E7"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#466A64" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <circle cx="127" cy="96" r="54" fill="#F7D990" opacity=".6"/>
+  <path d="M0 448q214-43 430 0t530-9v101H0z" fill="#DDEEE3"/>
+  <g filter="url(#shadow)">
+    <rect x="107" y="156" width="257" height="219" rx="28" fill="#fff"/>
+    <rect x="596" y="156" width="257" height="219" rx="28" fill="#fff"/>
+  </g>
+  <rect x="154" y="194" width="162" height="116" rx="18" fill="#EAF5F0"/>
+  <path d="M170 287q39-46 70-12 25-37 53-4 14-12 23-9v31H170z" fill="#83C092"/>
+  <path d="M197 281v-29m0 12-11-9m11 17 12-11m50 21v-39m0 18-12-10m12 18 13-12" stroke="#4F9B6A" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="197" cy="248" r="8" fill="#F3C45F"/><circle cx="258" cy="237" r="9" fill="#E88E79"/>
+  <path d="M193 332h83" stroke="#A1B3AA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M385 267h153m-23-23 24 23-24 23" fill="none" stroke="#DEA64F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="637" y="193" width="162" height="117" rx="18" fill="#EAF5F0"/>
+  <path d="M653 288q40-48 72-13 25-38 53-5 15-12 23-9v31H653z" fill="#83C092"/>
+  <path d="M680 282v-29m0 12-11-9m11 17 12-11m50 21v-39m0 18-12-10m12 18 13-12" stroke="#4F9B6A" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="680" cy="248" r="8" fill="#F3C45F"/><circle cx="741" cy="237" r="9" fill="#E88E79"/>
+  <path d="M676 332h83" stroke="#A1B3AA" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="477" cy="205" r="35" fill="#fff"/><path d="M477 184v42m-18-19 18 19 18-19" fill="none" stroke="#68A780" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(369 390)">
+    <circle cx="72" cy="42" r="34" fill="#E0A37B"/><path d="M39 42c0-31 25-47 50-32 14 8 19 20 14 35-18-1-31-9-42-23-5 11-11 17-22 20Z" fill="#4E4039"/>
+    <path d="M30 127c0-35 15-56 43-59 30-4 52 15 55 47l2 44H27z" fill="#E58E6F"/>
+  </g>
+  <g transform="translate(479 373)">
+    <circle cx="85" cy="54" r="43" fill="#C98561"/><path d="M43 54c2-39 33-56 66-39 17 9 24 27 16 45-21-2-37-11-51-28-6 12-16 19-31 22Z" fill="#4B3D39"/>
+    <path d="M34 151c0-43 16-69 49-72 34-4 61 19 63 55l2 40H32z" fill="#76A0C1"/>
+  </g>
+  <path d="M423 447q26-26 52 0m118 0q28-28 56 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <circle cx="810" cy="405" r="31" fill="#D8EEDF"/><path d="m795 405 11 11 20-23" fill="none" stroke="#4E9D68" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

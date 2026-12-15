@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Keep project files together in a folder</title>
+  <desc id="desc">A large labeled project folder holds a drawing and a notebook, with a child organizing them.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EEF7FF"/><stop offset="1" stop-color="#F8F3FF"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#536A7A" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <circle cx="825" cy="92" r="54" fill="#F6D995" opacity=".6"/>
+  <path d="M0 442q207-45 426 0t534-7v105H0z" fill="#DEEAEF"/>
+  <g filter="url(#shadow)">
+    <path d="M254 158h176l46 46h232q30 0 30 30v153q0 31-31 31H254q-30 0-30-31V188q0-30 30-30Z" fill="#E8B95B"/>
+    <path d="M224 235q0-24 25-24h453q36 0 36 33v143q0 31-31 31H254q-30 0-30-31z" fill="#F3CE7C"/>
+  </g>
+  <rect x="286" y="270" width="134" height="111" rx="15" fill="#fff" transform="rotate(-5 286 270)"/>
+  <path d="M307 299q31-31 58 0 22-31 45-5v50H307z" fill="#8FCB9B"/>
+  <path d="M322 342v-22m39 22v-33" stroke="#5A9B6E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="463" y="268" width="130" height="116" rx="14" fill="#fff" transform="rotate(4 463 268)"/>
+  <path d="M483 294h86m-86 22h71m-71 22h79m-79 22h52" stroke="#93B5C9" stroke-width="8" stroke-linecap="round"/>
+  <rect x="337" y="199" width="282" height="52" rx="18" fill="#fff"/>
+  <circle cx="370" cy="225" r="12" fill="#80B894"/>
+  <path d="M402 225h115m24 0h40" stroke="#61786E" stroke-width="9" stroke-linecap="round"/>
+  <g transform="translate(64 202)">
+    <circle cx="81" cy="55" r="43" fill="#DFA47E"/>
+    <path d="M39 54c2-42 36-58 68-40 18 10 22 28 15 45-24-2-42-13-55-29-6 14-14 21-28 24Z" fill="#55443C"/>
+    <path d="M44 145c-1-40 13-65 39-70 31-7 58 15 60 49l2 57H42z" fill="#71A0C2"/>
+    <path d="M118 109c35 6 50 21 72 46" fill="none" stroke="#DFA47E" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="71" cy="59" r="4" fill="#453833"/><circle cx="97" cy="59" r="4" fill="#453833"/>
+    <path d="M74 77q13 10 26 0" fill="none" stroke="#A85A55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M238 357h-47m16-16-17 16 17 16" fill="none" stroke="#76A4BE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="792" cy="350" r="54" fill="#fff"/><path d="M771 349q21-29 42 0-21 29-42 0Z" fill="#92B9D2"/><circle cx="792" cy="350" r="9" fill="#526A7A"/>
+</svg>
