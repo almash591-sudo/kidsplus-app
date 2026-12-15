@@ -14,6 +14,10 @@ import {
   WORLD_ADVANCED_DIGITAL_LESSONS,
 } from './world-digital-advanced-lessons';
 import {
+  WORLD_ARCHAEOLOGY_LESSON_KEYS,
+  WORLD_ARCHAEOLOGY_LESSONS,
+} from './world-archaeology-lessons';
+import {
   WORLD_ROBOTICS_BASICS_LESSON_KEYS,
   WORLD_ROBOTICS_BASICS_LESSONS,
 } from './world-robotics-basics-lessons';
@@ -311,6 +315,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_ARCHAEOLOGY_LESSON_KEYS,
   ...WORLD_ROBOTICS_BASICS_LESSON_KEYS,
   ...WORLD_DIGITAL_MEDIA_BASICS_LESSON_KEYS,
   ...WORLD_DIGITAL_ACCOUNT_SAFETY_LESSON_KEYS,
@@ -400,6 +405,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_ARCHAEOLOGY_LESSONS,
   ...WORLD_ROBOTICS_BASICS_LESSONS,
   ...WORLD_DIGITAL_MEDIA_BASICS_LESSONS,
   ...WORLD_DIGITAL_ACCOUNT_SAFETY_LESSONS,
@@ -491,6 +497,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_ARCHAEOLOGY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ROBOTICS_BASICS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGITAL_MEDIA_BASICS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGITAL_ACCOUNT_SAFETY_LESSONS.map(({ lesson }) => lesson),

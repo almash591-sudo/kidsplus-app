@@ -1,0 +1,53 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Археологи сравнивают несколько подсказок</title>
+  <desc id="desc">
+    Исследователь сравнивает фрагмент чаши, семена и карту, прежде чем выбрать объяснение.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f5f2ff" />
+  <circle cx="416" cy="48" r="22" fill="#ffdd81" />
+  <path d="M0 246c87-32 157-20 239 7s158 31 241-7v74H0z" fill="#e0efde" />
+  <rect
+    x="36"
+    y="82"
+    width="112"
+    height="99"
+    rx="16"
+    fill="#fff"
+    stroke="#b8b2d8"
+    stroke-width="5"
+  />
+  <path d="M61 152q4-44 31-44t31 44z" fill="#c98261" stroke="#885b47" stroke-width="4" />
+  <path d="M174 82h101v99H174z" rx="16" fill="#fff" stroke="#b8b2d8" stroke-width="5" />
+  <circle cx="207" cy="122" r="7" fill="#bb9a5e" />
+  <circle cx="229" cy="143" r="7" fill="#bb9a5e" />
+  <circle cx="247" cy="112" r="7" fill="#bb9a5e" />
+  <path d="M291 82h151v99H291z" fill="#fff" stroke="#b8b2d8" stroke-width="5" />
+  <path
+    d="M308 104h116M308 129h116M308 154h116M333 90v83m38-83v83m33-83v83"
+    stroke="#ded9ef"
+    stroke-width="3"
+  />
+  <path
+    d="M73 198h331"
+    stroke="#8983aa"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-dasharray="5 9"
+  />
+  <circle cx="242" cy="222" r="29" fill="#fff" stroke="#8795b6" stroke-width="5" />
+  <path d="M263 244l25 24" stroke="#8795b6" stroke-width="10" stroke-linecap="round" />
+  <path
+    d="M231 222l8 8 16-18"
+    fill="none"
+    stroke="#73aa83"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M61 280h358" stroke="#b9b5ce" stroke-width="8" stroke-linecap="round" />
+</svg>

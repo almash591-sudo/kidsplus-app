@@ -1,0 +1,48 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Слои земли могут хранить порядок событий</title>
+  <desc id="desc">
+    Разрез спокойного участка земли показывает более ранний предмет в нижнем слое, а поздний осколок
+    — выше.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eaf5ff" />
+  <circle cx="413" cy="48" r="22" fill="#ffdf86" />
+  <path d="M0 147c74-17 153-11 236 0s167 16 244-1v174H0z" fill="#8cb984" />
+  <path d="M0 170c90-15 160-4 238 11 81 15 158 15 242-2v141H0z" fill="#c6a579" />
+  <path d="M0 225c76-12 155-2 238 11s162 13 242-1v87H0z" fill="#b37f5d" />
+  <path d="M0 267c82-8 157-1 238 9s161 8 242-2v46H0z" fill="#91654f" />
+  <path d="M80 151q3-24 25-24t25 24z" fill="#d89268" stroke="#875e49" stroke-width="4" />
+  <path d="M253 227l24-26 23 25z" fill="#dbb98d" stroke="#806448" stroke-width="4" />
+  <path d="M336 288l22-18 22 21z" fill="#b7d2cf" stroke="#5d817c" stroke-width="4" />
+  <path d="M54 126v151" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M44 137l10-13 10 13m-20 128 10 13 10-13"
+    fill="none"
+    stroke="#fff"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M96 115v-31h80"
+    fill="none"
+    stroke="#728ca4"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-dasharray="5 7"
+  />
+  <circle cx="181" cy="84" r="6" fill="#728ca4" />
+  <path
+    d="M278 196v-38h81"
+    fill="none"
+    stroke="#728ca4"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-dasharray="5 7"
+  />
+  <circle cx="362" cy="158" r="6" fill="#728ca4" />
+</svg>
