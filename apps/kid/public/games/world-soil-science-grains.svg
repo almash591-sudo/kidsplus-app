@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Частицы почвы разного размера</title>
+  <desc id="desc">Три увеличенных прозрачных колбы показывают крупные песчинки с широкими промежутками, смешанную почву и мелкие глинистые частицы с каплями воды.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e9f7ff"/><stop offset="1" stop-color="#fff4dc"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".86"/><stop offset="1" stop-color="#dff2f7" stop-opacity=".7"/></linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <path d="M69 62h87m109 0h87" stroke="#a8bbc2" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 9"/>
+  <g transform="translate(34 72)">
+    <path d="M9 0h94v20l-8 13v118c0 12-9 21-21 21H38c-12 0-21-9-21-21V33L9 20Z" fill="url(#glass)" stroke="#6e9dae" stroke-width="4"/>
+    <path d="M19 93h74v57c0 9-7 16-16 16H35c-9 0-16-7-16-16Z" fill="#d8b15f" opacity=".8"/>
+    <g fill="#bf8b3c" stroke="#9f7238" stroke-width="2"><circle cx="35" cy="116" r="10"/><circle cx="67" cy="116" r="11"/><circle cx="50" cy="143" r="12"/><circle cx="80" cy="149" r="9"/><circle cx="28" cy="150" r="8"/></g>
+    <path d="M29 43h52" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <g transform="translate(193 72)">
+    <path d="M9 0h94v20l-8 13v118c0 12-9 21-21 21H38c-12 0-21-9-21-21V33L9 20Z" fill="url(#glass)" stroke="#6e9dae" stroke-width="4"/>
+    <path d="M19 93h74v57c0 9-7 16-16 16H35c-9 0-16-7-16-16Z" fill="#9a744e" opacity=".85"/>
+    <g fill="#c89347"><circle cx="32" cy="119" r="7"/><circle cx="53" cy="111" r="5"/><circle cx="72" cy="126" r="6"/><circle cx="43" cy="145" r="5"/><circle cx="79" cy="150" r="5"/></g>
+    <g fill="#dbbf8f"><circle cx="58" cy="137" r="4"/><circle cx="30" cy="151" r="4"/><circle cx="68" cy="111" r="3"/></g>
+    <path d="M29 43h52" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <g transform="translate(352 72)">
+    <path d="M9 0h94v20l-8 13v118c0 12-9 21-21 21H38c-12 0-21-9-21-21V33L9 20Z" fill="url(#glass)" stroke="#6e9dae" stroke-width="4"/>
+    <path d="M19 93h74v57c0 9-7 16-16 16H35c-9 0-16-7-16-16Z" fill="#a78970" opacity=".75"/>
+    <g fill="#76604f"><circle cx="30" cy="110" r="2.5"/><circle cx="43" cy="117" r="2.5"/><circle cx="61" cy="109" r="2.5"/><circle cx="76" cy="120" r="2.5"/><circle cx="35" cy="135" r="2.5"/><circle cx="53" cy="127" r="2.5"/><circle cx="70" cy="141" r="2.5"/><circle cx="45" cy="151" r="2.5"/><circle cx="83" cy="151" r="2.5"/></g>
+    <path d="M29 43h52" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+    <path d="M60 75c-8 10-9 15 0 19 8-4 8-9 0-19Z" fill="#73b9d2"/>
+    <path d="M32 80c-5 7-6 11 0 14 6-3 6-7 0-14Z" fill="#73b9d2"/>
+  </g>
+  <g fill="#4c6470"><circle cx="88" cy="270" r="5"/><circle cx="247" cy="270" r="5"/><circle cx="406" cy="270" r="5"/></g>
+  <path d="M74 288h28m145 0h28m145 0h28" stroke="#79919b" stroke-width="3" stroke-linecap="round"/>
+</svg>
