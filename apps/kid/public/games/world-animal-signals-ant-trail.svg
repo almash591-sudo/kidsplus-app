@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Муравьи идут по запаховой дорожке</title>
+  <desc id="desc">Несколько муравьёв следуют по пунктирному запаховому следу от муравейника к ягоде.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e9f7ff"/><stop offset="1" stop-color="#fff4d8"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="414" cy="50" r="23" fill="#ffd46a"/>
+  <path d="M0 197c83-25 158-15 235 1 80 17 151 7 245-14v136H0Z" fill="#d2bb8e"/>
+  <path d="M0 197c83-25 158-15 235 1 80 17 151 7 245-14" fill="none" stroke="#8da95d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M72 196c49 2 76 31 123 26 48-5 78-39 121-34 40 4 57 19 84 7" fill="none" stroke="#d39b51" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 13"/>
+  <path d="M76 195c-20-12-20-37-4-48 18-12 44-1 45 19 16 7 14 29-2 35Z" fill="#9a7450" stroke="#705539" stroke-width="4"/>
+  <path d="M80 166c13-20 35-20 45-9m-45 19c17-17 35-16 51-5m-51 28c21-15 40-12 54 0" fill="none" stroke="#d0aa72" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#493931" stroke-width="3" fill="#685045" stroke-linecap="round">
+    <g transform="translate(179 214)"><circle cx="0" cy="0" r="5"/><ellipse cx="12" cy="0" rx="7" ry="5"/><circle cx="23" cy="0" r="5"/><path d="M8-3 1-10m1 12-7 7m17-10 2-9m0 13 4 7m4-8 8-7m-8 12 9 4" fill="none"/></g>
+    <g transform="translate(257 207)"><circle cx="0" cy="0" r="5"/><ellipse cx="12" cy="0" rx="7" ry="5"/><circle cx="23" cy="0" r="5"/><path d="M8-3 1-10m1 12-7 7m17-10 2-9m0 13 4 7m4-8 8-7m-8 12 9 4" fill="none"/></g>
+    <g transform="translate(329 202)"><circle cx="0" cy="0" r="5"/><ellipse cx="12" cy="0" rx="7" ry="5"/><circle cx="23" cy="0" r="5"/><path d="M8-3 1-10m1 12-7 7m17-10 2-9m0 13 4 7m4-8 8-7m-8 12 9 4" fill="none"/></g>
+  </g>
+  <path d="M382 156c-4-14 7-26 22-24 9-14 32-6 32 10 14 9 7 27-9 27h-31c-8 0-13-5-14-13Z" fill="#e25154"/>
+  <path d="M404 133c5 7 7 14 6 25m13-27c-3 9-3 17 0 26" stroke="#a8323a" stroke-width="3"/>
+  <path d="M392 132c-9-16-21-18-29-9 12 5 19 9 22 17" fill="#5b9b53" stroke="#477747" stroke-width="3"/>
+  <path d="M122 240c12 7 19 10 30 11m137 17c13-7 22-7 31-2" stroke="#af966e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="96" cy="254" r="4" fill="#ead5aa"/><circle cx="224" cy="267" r="4" fill="#ead5aa"/><circle cx="359" cy="248" r="4" fill="#ead5aa"/>
+</svg>
