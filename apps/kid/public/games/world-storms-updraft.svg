@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Влажный воздух поднимается и образует облако</title>
+  <desc>Тёплый влажный воздух поднимается над землёй, охлаждается и превращается в облачные капли.</desc>
+  <defs>
+    <linearGradient id="sky" x1="70" y1="30" x2="900" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8F0FF"/><stop offset="1" stop-color="#F8F3DE"/>
+    </linearGradient>
+    <linearGradient id="air" x1="352" y1="461" x2="515" y2="209" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4B862"/><stop offset="1" stop-color="#65C9C0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <circle cx="786" cy="112" r="48" fill="#FFD66E"/>
+  <path d="M0 471c151-52 288-39 431 4 172 51 325 5 529-25v150H0V471Z" fill="#87CE9C"/>
+  <path d="M0 525c152-26 296-7 440 29 159 39 320-12 520-37v83H0v-75Z" fill="#5FB78D"/>
+  <path d="M334 449c-12-47 8-81 34-117 23-32 31-63 25-97m80 215c-8-49 14-91 35-124 18-29 21-55 13-84m67 207c1-42 14-72 34-101" stroke="url(#air)" stroke-width="26" stroke-linecap="round"/>
+  <path d="m373 252 20-31 20 31m53-5 20-31 20 31m59 15 18-28 18 28" stroke="#4A9FAD" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M345 163c9-34 47-49 76-31 20-48 94-48 117-2 42-18 83 11 77 51h-270Z" fill="#FFFDF6" stroke="#6CA6B7" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="417" cy="151" r="11" fill="#79C7D4"/><circle cx="468" cy="139" r="13" fill="#79C7D4"/><circle cx="520" cy="158" r="10" fill="#79C7D4"/>
+  <path d="M190 429c-18-29-4-60 26-67 4-28 42-39 61-16 21 24 6 62-23 65-10 26-48 39-64 18Z" fill="#FFF7DF"/>
+  <path d="M207 395c13-14 28-14 44 0m-36 17c13-10 25-11 38-3" stroke="#E6A65C" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="225" cy="351" r="9" fill="#FFE07B"/><circle cx="264" cy="365" r="7" fill="#8AD3DC"/>
+</svg>

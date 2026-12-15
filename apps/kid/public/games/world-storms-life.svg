@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Рост и ослабление грозового облака</title>
+  <desc>В туче тёплый воздух поднимается, а осадки и охлаждённый воздух опускаются.</desc>
+  <defs><linearGradient id="sky" x1="78" y1="29" x2="880" y2="568" gradientUnits="userSpaceOnUse"><stop stop-color="#C8E6FA"/><stop offset="1" stop-color="#EDE9F8"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <circle cx="159" cy="125" r="45" fill="#FFD978"/>
+  <path d="M0 482c140-32 261-36 396 4 171 51 341-19 564-10v124H0V482Z" fill="#85CBA0"/>
+  <path d="M117 294c-31-54 15-103 66-91 18-68 113-81 146-24 55-33 123 10 103 72 44 38 11 103-45 99H171c-45 0-76-23-54-56Z" fill="#FBFCFF" stroke="#7294B2" stroke-width="9"/>
+  <path d="M239 334v81m0-81-23 28m23-28 23 28m78-92v-57m0 57-22-27m22 27 22-27" stroke="#45A8B9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M183 364v51m107-51v51m-135 35 13 30m72-30 13 30m93-30 13 30" stroke="#6AAED0" stroke-width="9" stroke-linecap="round"/>
+  <path d="M481 319c-28-46 6-84 50-79 18-55 91-64 117-18 47-20 98 18 77 66 40 33 11 82-33 82H520c-39 0-59-22-39-51Z" fill="#8194AF" stroke="#647992" stroke-width="8"/>
+  <path d="M589 279v-61m0 61-21-26m21 26 21-26m68 77v73m0-73-20 25m20-25 20 25" stroke="#FFF4C7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m552 365-13 30m50-30-13 30m53-30-13 30" stroke="#B6DFF1" stroke-width="9" stroke-linecap="round"/>
+  <path d="m727 202 33 29-34 29" stroke="#E5A76A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M800 294c-25-37 5-68 40-64 15-45 73-52 94-15 38-16 79 15 63 53 33 26 9 67-27 67h-136c-31 0-48-18-34-41Z" fill="#FFFDF7" stroke="#8CA4B3" stroke-width="8"/>
+  <path d="M863 351v37m42-37v37m-82 14 12 23m47-23 12 23m45-23 12 23" stroke="#77C6D0" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="886" cy="469" r="31" fill="#FFE18B"/><path d="m870 470 11 11 22-25" stroke="#579C7D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
