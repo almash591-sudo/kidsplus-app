@@ -1,0 +1,61 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Проводник и изолирующая оболочка</title>
+  <desc id="desc">Поперечный разрез показывает медный провод внутри пластиковой оболочки.</desc>
+  <rect width="480" height="320" rx="28" fill="#eff8f5" />
+  <circle cx="410" cy="51" r="22" fill="#ffe08b" />
+  <rect
+    x="39"
+    y="102"
+    width="178"
+    height="112"
+    rx="28"
+    fill="#81c7ef"
+    stroke="#4395c3"
+    stroke-width="4"
+  />
+  <rect
+    x="75"
+    y="130"
+    width="154"
+    height="56"
+    rx="27"
+    fill="#dbeefa"
+    stroke="#79b1ce"
+    stroke-width="4"
+  />
+  <rect
+    x="75"
+    y="143"
+    width="154"
+    height="30"
+    rx="15"
+    fill="#df8338"
+    stroke="#b45e26"
+    stroke-width="3"
+  />
+  <circle cx="106" cy="158" r="6" fill="#ffd09b" />
+  <circle cx="137" cy="158" r="6" fill="#ffd09b" />
+  <circle cx="168" cy="158" r="6" fill="#ffd09b" />
+  <circle cx="199" cy="158" r="6" fill="#ffd09b" />
+  <path d="M248 141h73" stroke="#7990a1" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M312 130l14 11-14 11"
+    fill="none"
+    stroke="#7990a1"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M367 97v139" stroke="#b6c8d1" stroke-width="8" stroke-linecap="round" />
+  <path d="M349 121h37m-37 90h37" stroke="#72b58c" stroke-width="7" stroke-linecap="round" />
+  <circle cx="369" cy="158" r="28" fill="#e18a43" stroke="#bd632e" stroke-width="4" />
+  <circle cx="369" cy="158" r="10" fill="#ffc889" />
+  <path d="M338 258h64" stroke="#cbdce0" stroke-width="8" stroke-linecap="round" />
+  <rect x="40" y="247" width="170" height="22" rx="11" fill="#bfe5f4" />
+  <rect x="269" y="247" width="170" height="22" rx="11" fill="#d8eee0" />
+</svg>

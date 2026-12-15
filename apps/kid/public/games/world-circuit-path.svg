@@ -1,0 +1,122 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Лампе нужен замкнутый путь</title>
+  <desc id="desc">
+    Слева полная замкнутая цепь зажигает лампу; справа разрыв оставляет лампу тёмной.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2f7ff" />
+  <rect
+    x="27"
+    y="43"
+    width="204"
+    height="232"
+    rx="22"
+    fill="#fff"
+    stroke="#d7e4f2"
+    stroke-width="3"
+  />
+  <rect
+    x="249"
+    y="43"
+    width="204"
+    height="232"
+    rx="22"
+    fill="#fff"
+    stroke="#d7e4f2"
+    stroke-width="3"
+  />
+  <text
+    x="129"
+    y="76"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#5b7189"
+  >
+    ЗАМКНУТО
+  </text>
+  <text
+    x="351"
+    y="76"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#5b7189"
+  >
+    ОТКРЫТО
+  </text>
+  <rect
+    x="50"
+    y="120"
+    width="47"
+    height="62"
+    rx="10"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="3"
+  />
+  <path d="M73 109v11" stroke="#697b91" stroke-width="6" />
+  <path
+    d="M73 182v46h114v-46m-114-62V99h114v21"
+    fill="none"
+    stroke="#48a18c"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="187" cy="150" r="22" fill="#fff1b7" stroke="#e3ae2d" stroke-width="4" />
+  <path
+    d="M178 145l9 11 9-11m-9 11v9"
+    fill="none"
+    stroke="#b98620"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <path d="M176 170h22" stroke="#8e949c" stroke-width="3" />
+  <path d="M184 121l-5-7m24 7 5-7" stroke="#efc441" stroke-width="4" stroke-linecap="round" />
+  <rect
+    x="273"
+    y="120"
+    width="47"
+    height="62"
+    rx="10"
+    fill="#b9c9d8"
+    stroke="#8092a5"
+    stroke-width="3"
+  />
+  <path
+    d="M296 109v11m0 62v46h114v-46m0-62V99h-42"
+    fill="none"
+    stroke="#a8b7c8"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M383 99h27" stroke="#a8b7c8" stroke-width="7" stroke-linecap="round" />
+  <circle cx="410" cy="99" r="6" fill="#8799ac" />
+  <circle
+    cx="187"
+    cy="150"
+    r="31"
+    fill="none"
+    stroke="#ffe17a"
+    stroke-opacity=".5"
+    stroke-width="8"
+  />
+  <circle cx="410" cy="151" r="22" fill="#e2e8ef" stroke="#9eabb8" stroke-width="4" />
+  <path
+    d="M401 146l9 11 9-11m-9 11v9"
+    fill="none"
+    stroke="#8593a1"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <rect x="68" y="244" width="126" height="12" rx="6" fill="#dff2e9" />
+  <rect x="289" y="244" width="126" height="12" rx="6" fill="#e7edf3" />
+</svg>

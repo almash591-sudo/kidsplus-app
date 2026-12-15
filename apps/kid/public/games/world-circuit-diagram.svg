@@ -1,0 +1,75 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Схема помогает найти разрыв</title>
+  <desc id="desc">
+    На простой схеме батареи, провода и лампы видно открытый разрыв, который можно отметить глазами.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff7ed" />
+  <circle cx="407" cy="50" r="22" fill="#ffe08a" />
+  <rect
+    x="49"
+    y="53"
+    width="382"
+    height="216"
+    rx="22"
+    fill="#fff"
+    stroke="#eadfce"
+    stroke-width="3"
+  />
+  <path
+    d="M105 107h267v116H105z"
+    fill="none"
+    stroke="#508e7f"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M105 151v72" stroke="#508e7f" stroke-width="7" stroke-linecap="round" />
+  <path d="M372 107v53m0 22v41" stroke="#508e7f" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M358 160l14 14m0 0 14-14"
+    fill="none"
+    stroke="#e47a56"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <rect
+    x="82"
+    y="145"
+    width="46"
+    height="56"
+    rx="10"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="3"
+  />
+  <path d="M95 145v-8m20 8v-8" stroke="#687b90" stroke-width="4" />
+  <circle cx="239" cy="107" r="27" fill="#fff1b7" stroke="#e3ae2d" stroke-width="4" />
+  <path
+    d="M227 101l12 14 12-14m-12 14v13"
+    fill="none"
+    stroke="#b98620"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M226 130h26" stroke="#8e949c" stroke-width="3" />
+  <circle cx="371" cy="171" r="28" fill="#fde5db" stroke="#e47a56" stroke-width="4" />
+  <path d="M361 161l20 20m0-20-20 20" stroke="#d45d42" stroke-width="5" stroke-linecap="round" />
+  <circle
+    cx="372"
+    cy="171"
+    r="40"
+    fill="none"
+    stroke="#f2b89f"
+    stroke-width="4"
+    stroke-dasharray="6 7"
+  />
+  <path d="M118 244h115" stroke="#d9e8f3" stroke-width="8" stroke-linecap="round" />
+  <path d="M134 231v26m-12-13h24" stroke="#528ac0" stroke-width="4" stroke-linecap="round" />
+  <path d="M280 244h104" stroke="#d9e8f3" stroke-width="8" stroke-linecap="round" />
+  <circle cx="328" cy="244" r="12" fill="#f0c04e" />
+</svg>

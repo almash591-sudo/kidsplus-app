@@ -14,6 +14,10 @@ import {
   WORLD_ADVANCED_DIGITAL_LESSONS,
 } from './world-digital-advanced-lessons';
 import {
+  WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
+  WORLD_ELECTRIC_CIRCUITS_LESSONS,
+} from './world-electric-circuits-lessons';
+import {
   WORLD_PROGRAMMING_BASICS_LESSON_KEYS,
   WORLD_PROGRAMMING_BASICS_LESSONS,
 } from './world-programming-basics-lessons';
@@ -319,6 +323,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
   ...WORLD_PROGRAMMING_BASICS_LESSON_KEYS,
   ...WORLD_ARCHAEOLOGY_LESSON_KEYS,
   ...WORLD_ROBOTICS_BASICS_LESSON_KEYS,
@@ -410,6 +415,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_ELECTRIC_CIRCUITS_LESSONS,
   ...WORLD_PROGRAMMING_BASICS_LESSONS,
   ...WORLD_ARCHAEOLOGY_LESSONS,
   ...WORLD_ROBOTICS_BASICS_LESSONS,
@@ -503,6 +509,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_ELECTRIC_CIRCUITS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PROGRAMMING_BASICS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ARCHAEOLOGY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ROBOTICS_BASICS_LESSONS.map(({ lesson }) => lesson),
