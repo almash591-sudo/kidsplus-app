@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Растительные остатки становятся компостом</title>
+  <desc id="desc">Листья и фруктовые очистки разлагаются в компостном ящике, рядом растёт зелёное растение.</desc>
+  <rect width="640" height="420" rx="34" fill="#f1f8e9"/>
+  <circle cx="320" cy="210" r="165" fill="#e2f0d7"/>
+  <path d="M58 316h524" stroke="#a5b97b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M155 175h272l-19 136H174z" fill="#b77c50" stroke="#594d71" stroke-width="5"/>
+  <path d="M145 174h292v-17H145z" fill="#d39b66" stroke="#594d71" stroke-width="5"/>
+  <path d="M180 206h212M187 235h196M194 264h180" stroke="#8e5d42" stroke-width="5" stroke-linecap="round"/>
+  <path d="M211 147q-26-23-8-43q27 2 28 27q20-20 41-5q3 27-22 34q-21 7-39-13z" fill="#75a85f" stroke="#4e7e4c" stroke-width="3"/>
+  <path d="M356 142q-22-20-7-37q23 1 24 23q18-17 36-4q2 24-19 29q-19 6-34-11z" fill="#83b96c" stroke="#4e7e4c" stroke-width="3"/>
+  <path d="M495 310V207" stroke="#558f5c" stroke-width="8" stroke-linecap="round"/>
+  <path d="M494 238q-47-2-42-43q39 0 42 43M496 265q47-2 42-43q-39 0-42 43M495 216q-7-40 23-53q17 35-23 53" fill="#73b36e" stroke="#4e7e4c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M471 310q24-37 49 0" fill="#8a6446" stroke="#594d71" stroke-width="4"/>
+  <path d="M113 136q-18-22 0-34q24 5 15 26q24-14 34 6q-7 22-29 17q-14-2-20-15z" fill="#e3ad4c"/>
+  <path d="M110 154l-7 7M132 157l2 9M151 149l8 4" stroke="#a47a46" stroke-width="4" stroke-linecap="round"/>
+</svg>

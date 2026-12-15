@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Стекло и металл получают новую форму</title>
+  <desc id="desc">Стеклянная банка и металлическая банка сортируются, затем материалы превращают в новые изделия.</desc>
+  <rect width="640" height="420" rx="34" fill="#f0f8ff"/>
+  <circle cx="320" cy="210" r="165" fill="#dff0f4"/>
+  <path d="M59 315h526" stroke="#9ab7bf" stroke-width="9" stroke-linecap="round"/>
+  <rect x="96" y="163" width="92" height="122" rx="12" fill="#a7dce0" fill-opacity=".8" stroke="#594d71" stroke-width="5"/>
+  <path d="M119 143h46v20h-46z" fill="#a7dce0" stroke="#594d71" stroke-width="5"/>
+  <path d="M112 190h60M112 203h60" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M215 216h66" stroke="#6da889" stroke-width="8" stroke-linecap="round"/><path d="M266 199l18 17-18 17" fill="none" stroke="#6da889" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M307 206h70v82h-70z" fill="#e8b04a" stroke="#594d71" stroke-width="5"/>
+  <path d="M315 197h54v10h-54z" fill="#f4d276" stroke="#594d71" stroke-width="4"/>
+  <path d="M322 226h40M322 240h40M322 254h40" stroke="#fff1c8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M388 216h60" stroke="#6da889" stroke-width="8" stroke-linecap="round"/><path d="M433 199l18 17-18 17" fill="none" stroke="#6da889" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="475" y="163" width="92" height="122" rx="12" fill="#a7dce0" fill-opacity=".8" stroke="#594d71" stroke-width="5"/>
+  <path d="M498 143h46v20h-46z" fill="#a7dce0" stroke="#594d71" stroke-width="5"/>
+  <path d="M491 190h60M491 203h60" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M301 153q19-28 38 0q19-28 38 0" fill="none" stroke="#f18b58" stroke-width="6" stroke-linecap="round"/>
+  <path d="M318 119h43M339 98v43" stroke="#e3ae44" stroke-width="5" stroke-linecap="round"/>
+</svg>
