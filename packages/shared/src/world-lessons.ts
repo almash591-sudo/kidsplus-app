@@ -41,6 +41,7 @@ import {
   WORLD_SEARCH_SORT_LESSON_KEYS,
   WORLD_SEARCH_SORT_LESSONS,
 } from './world-search-sort-lessons';
+import { WORLD_WEB_SEARCH_LESSON_KEYS, WORLD_WEB_SEARCH_LESSONS } from './world-web-search-lessons';
 import {
   WORLD_CREATIVE_RIGHTS_LESSON_KEYS,
   WORLD_CREATIVE_RIGHTS_LESSONS,
@@ -513,6 +514,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_WEB_SEARCH_LESSON_KEYS,
   ...WORLD_CREATIVE_RIGHTS_LESSON_KEYS,
   ...WORLD_SEARCH_SORT_LESSON_KEYS,
   ...WORLD_GAME_DESIGN_LESSON_KEYS,
@@ -657,6 +659,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_WEB_SEARCH_LESSONS,
   ...WORLD_CREATIVE_RIGHTS_LESSONS,
   ...WORLD_SEARCH_SORT_LESSONS,
   ...WORLD_GAME_DESIGN_LESSONS,
@@ -803,6 +806,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_WEB_SEARCH_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CREATIVE_RIGHTS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SEARCH_SORT_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_GAME_DESIGN_LESSONS.map(({ lesson }) => lesson),
