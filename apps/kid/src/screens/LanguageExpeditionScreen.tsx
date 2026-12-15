@@ -68,7 +68,7 @@ function migrateLevel(level: number | undefined, migratePreviousCeiling: boolean
   if (migratePreviousCeiling && level === 7) return 8;
   if (migratePreviousCeiling && (level === 5 || level === 6)) return 7;
   if (migratePreviousCeiling && level === 3) return 4;
-  return Math.max(1, Math.min(14, level ?? 1));
+  return Math.max(1, Math.min(16, level ?? 1));
 }
 
 function readProgress(): AdventureProgress {
@@ -363,7 +363,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     }
     const nextLevel =
       firstTryCount >= 7
-        ? Math.min(14, levelAtStart + 1)
+        ? Math.min(16, levelAtStart + 1)
         : firstTryCount <= 3
           ? Math.max(1, levelAtStart - 1)
           : levelAtStart;
@@ -457,7 +457,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
               <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
               <h1 id="language-topic-title">Выбери мир</h1>
               <span>
-                Ступень {progressLevel} из 14 ·{' '}
+                Ступень {progressLevel} из 16 ·{' '}
                 {progressLevel >= 4
                   ? 'новые истории идут первыми'
                   : 'задания станут сложнее по твоим ответам'}
@@ -572,7 +572,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             </b>
           </p>
           <p>
-            Твоя ступень: <b>{result.nextLevel} из 14</b>
+            Твоя ступень: <b>{result.nextLevel} из 16</b>
           </p>
           <div className="language-finish-actions">
             <button type="button" className="language-next" onClick={() => setPhase('topic')}>
