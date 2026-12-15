@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Покупатель и продавец на рынке</title>
+  <desc id="desc">Покупатель рассматривает яблоки и ценник у прилавка с продавцом.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff5e8"/>
+  <circle cx="320" cy="210" r="165" fill="#ffe8cb"/>
+  <path d="M88 310h464" stroke="#d4a976" stroke-width="9" stroke-linecap="round"/>
+  <path d="M230 156h292v35H230z" fill="#6ba98b" stroke="#594d71" stroke-width="5"/>
+  <path d="M230 191h292v118H230z" fill="#d68b53" stroke="#594d71" stroke-width="5"/>
+  <path d="M246 198v105M304 198v105M362 198v105M420 198v105M478 198v105" stroke="#f3c384" stroke-width="4"/>
+  <path d="M248 155l20-45h215l21 45" fill="#8ec4a5" stroke="#594d71" stroke-width="5"/>
+  <circle cx="319" cy="225" r="19" fill="#e55245"/><path d="M319 207q4-12 15-10" fill="none" stroke="#4c8b56" stroke-width="5"/>
+  <circle cx="370" cy="238" r="19" fill="#f2bd46"/><path d="M370 220q4-12 15-10" fill="none" stroke="#4c8b56" stroke-width="5"/>
+  <circle cx="421" cy="222" r="19" fill="#e55245"/><path d="M421 204q4-12 15-10" fill="none" stroke="#4c8b56" stroke-width="5"/>
+  <rect x="445" y="245" width="56" height="40" rx="6" fill="#fff" stroke="#594d71" stroke-width="4"/><path d="M457 257h30M457 269h22" stroke="#8a78ad" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="167" cy="167" r="33" fill="#c98d68" stroke="#594d71" stroke-width="4"/>
+  <path d="M133 162c5-38 49-46 67-13-20-4-38 2-53 16" fill="#514766" stroke="#443f5c" stroke-width="4"/>
+  <path d="M126 218c15-30 65-31 81 0v92h-81z" fill="#84b7e5" stroke="#594d71" stroke-width="4"/>
+  <path d="M201 249l37-21" stroke="#c98d68" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="545" cy="166" r="30" fill="#e7ae85" stroke="#594d71" stroke-width="4"/>
+  <path d="M514 160c10-35 52-38 66-6-21-5-42-1-57 12" fill="#514766"/>
+  <path d="M508 213c15-27 59-28 75 0v96h-75z" fill="#ee9daf" stroke="#594d71" stroke-width="4"/>
+  <path d="M279 126h34M294 109v34" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+</svg>

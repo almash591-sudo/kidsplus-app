@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Сравнение нехватки и лишнего запаса</title>
+  <desc id="desc">На одной стороне пустой прилавок и много желающих, на другой — много булочек и один покупатель.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff5e8"/>
+  <rect x="32" y="46" width="276" height="322" rx="24" fill="#eef7ff"/>
+  <rect x="332" y="46" width="276" height="322" rx="24" fill="#f2f8e9"/>
+  <path d="M62 291h210" stroke="#8bb4c6" stroke-width="8" stroke-linecap="round"/>
+  <rect x="93" y="225" width="152" height="66" rx="7" fill="#ce9965" stroke="#594d71" stroke-width="5"/>
+  <path d="M104 238h130M120 226v60M160 226v60M200 226v60" stroke="#a9764e" stroke-width="4"/>
+  <circle cx="78" cy="161" r="23" fill="#e7ae85"/><path d="M54 199c10-20 43-21 53 0v49H54z" fill="#ee9daf" stroke="#594d71" stroke-width="4"/>
+  <circle cx="150" cy="150" r="23" fill="#c98d68"/><path d="M126 188c10-20 43-21 53 0v49h-53z" fill="#88b8df" stroke="#594d71" stroke-width="4"/>
+  <circle cx="222" cy="161" r="23" fill="#f1c47b"/><path d="M198 199c10-20 43-21 53 0v49h-53z" fill="#8fbd9e" stroke="#594d71" stroke-width="4"/>
+  <path d="M369 291h200" stroke="#a8b785" stroke-width="8" stroke-linecap="round"/>
+  <rect x="391" y="225" width="152" height="66" rx="7" fill="#ce9965" stroke="#594d71" stroke-width="5"/>
+  <path d="M402 238h130M418 226v60M458 226v60M498 226v60" stroke="#a9764e" stroke-width="4"/>
+  <path d="M411 215q8-30 26-9q10-29 27 0q12-25 26 0q18-20 27 9" fill="#f2c578" stroke="#9b704d" stroke-width="4"/>
+  <circle cx="490" cy="160" r="26" fill="#c98d68" stroke="#594d71" stroke-width="4"/>
+  <path d="M463 154c7-31 44-35 58-8-20-4-36 1-49 13" fill="#514766"/>
+  <path d="M459 204c13-23 50-24 64 0v54h-64z" fill="#8eb3e1" stroke="#594d71" stroke-width="4"/>
+  <path d="M310 90v231" stroke="#d7c6a9" stroke-width="5" stroke-dasharray="10 12"/>
+  <path d="M84 94h165M386 94h165" stroke="#c1b09a" stroke-width="6" stroke-linecap="round"/>
+</svg>
