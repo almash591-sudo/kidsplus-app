@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Find the steady pulse in music</title>
+  <desc id="desc">A child taps an even rhythm as four glowing music beats move along a path.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF5E7"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#35536B" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/>
+  <circle cx="128" cy="105" r="58" fill="#F7D77B" opacity=".65"/><circle cx="826" cy="112" r="34" fill="#C7E9F2"/>
+  <path d="M0 442q215-62 435 2t525-8v104H0z" fill="#D9EDDF"/>
+  <g filter="url(#shade)"><rect x="72" y="128" width="570" height="208" rx="30" fill="#fff"/></g>
+  <path d="M130 234h454" stroke="#D9E7E4" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#F3C85C"><circle cx="157" cy="234" r="34"/><circle cx="295" cy="234" r="34"/><circle cx="433" cy="234" r="34"/><circle cx="571" cy="234" r="34"/></g>
+  <g fill="#fff"><path d="M150 217v32m-10-10 10 10 10-10" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M288 217v32m-10-10 10 10 10-10" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M426 217v32m-10-10 10 10 10-10" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M564 217v32m-10-10 10 10 10-10" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M124 288h66m72 0h66m72 0h66m72 0h66" stroke="#8CB99A" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(682 242)">
+    <circle cx="112" cy="96" r="75" fill="#6E9BC0"/><path d="M46 81c-15-64 19-102 67-102 50 0 84 39 68 103-22-12-47-21-66-45-18 25-43 38-69 44Z" fill="#FFF4D9"/>
+    <ellipse cx="89" cy="69" rx="9" ry="13" fill="#37454C"/><ellipse cx="136" cy="69" rx="9" ry="13" fill="#37454C"/><path d="m107 88 12 0-6 10z" fill="#E5A94F"/>
+    <path d="M73 144q39-29 78 0v93H73z" fill="#567EA0"/><path d="M70 154 33 132m121 22 38-22" stroke="#E6A77D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M46 127q13-19 27 0m70 0q14-19 27 0" fill="none" stroke="#E6A77D" stroke-width="13" stroke-linecap="round"/>
+    <path d="M68 246h98" stroke="#4A5E6A" stroke-width="10" stroke-linecap="round"/><path d="M95 246v17m48-17v17" stroke="#4A5E6A" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M685 162c-9-24 13-38 27-19 16-18 37-3 25 19l-26 24z" fill="#E98979" opacity=".85"/>
+  <text x="92" y="389" fill="#55716F" font-family="Arial,sans-serif" font-size="25" font-weight="700">РАЗ · ДВА · РАЗ · ДВА</text>
+  <path d="M462 384q18-28 36 0m12-16q17-28 34 0" fill="none" stroke="#68A780" stroke-width="7" stroke-linecap="round"/>
+</svg>

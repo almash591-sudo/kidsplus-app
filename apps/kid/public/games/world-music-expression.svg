@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Explore musical speed and loudness</title>
+  <desc id="desc">A calm snail and a lively rabbit represent slow and fast tempos, while small and large music notes show quiet and louder sounds.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F0ECFF"/><stop offset="1" stop-color="#E7F5E8"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#51526D" flood-opacity=".13"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="831" cy="97" r="51" fill="#F5D778" opacity=".7"/>
+  <path d="M0 438q208-55 434 4t526-10v108H0z" fill="#D4E9D4"/>
+  <g filter="url(#shade)"><rect x="72" y="94" width="816" height="324" rx="36" fill="#fff"/></g>
+  <path d="M480 120v266" stroke="#E5E5EC" stroke-width="5" stroke-dasharray="10 14"/>
+  <g transform="translate(107 185)">
+    <path d="M31 137h206q27 0 27 23v12H42q-30 0-30-18t19-17Z" fill="#85B985"/><ellipse cx="135" cy="113" rx="63" ry="55" fill="#E5A46F"/><path d="M105 111c3-39 62-42 64-2 2 38-61 40-64 2Z" fill="none" stroke="#9B674E" stroke-width="9"/><path d="M208 141q-1-55 20-72 26-18 41 12 13 27 4 66" fill="#9BC482"/><circle cx="254" cy="80" r="5" fill="#39454D"/><path d="M257 103q17 8 25-3" fill="none" stroke="#6B744F" stroke-width="5" stroke-linecap="round"/><path d="M237 71V51m30 18V47" stroke="#668861" stroke-width="4" stroke-linecap="round"/><path d="M23 170h231" stroke="#9FC49A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M104 44c-9-20 8-32 19-17 12-14 28-2 20 16l-20 18z" fill="#E9867D"/><text x="86" y="239" fill="#607E67" font-family="Arial,sans-serif" font-size="26" font-weight="700">МЕДЛЕННО</text>
+  </g>
+  <g transform="translate(530 166)">
+    <ellipse cx="183" cy="188" rx="108" ry="24" fill="#DDEBDD"/>
+    <path d="M82 153q4-77 90-83 85 1 101 83l-20 20H90z" fill="#D28F71"/><circle cx="180" cy="84" r="64" fill="#D99A7B"/><path d="M130 50q-28-78-63-51-13 36 6 82m126-31q34-70 64-28 4 36-25 69" fill="#F6E8D0" stroke="#C98168" stroke-width="8"/><ellipse cx="158" cy="83" rx="7" ry="10" fill="#39434B"/><ellipse cx="205" cy="83" rx="7" ry="10" fill="#39434B"/><path d="M177 100q13 14 27-1" fill="none" stroke="#915747" stroke-width="5" stroke-linecap="round"/><path d="M94 118 52 89m206 32 37-38" stroke="#D99A7B" stroke-width="18" stroke-linecap="round"/><path d="M119 182v29m116-30 4 29" stroke="#556F76" stroke-width="12" stroke-linecap="round"/>
+    <path d="M70 42h-30m13-18L35 42l18 18m227-17h30m-13-18 18 18-18 18" fill="none" stroke="#86B89A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="125" y="244" fill="#607E67" font-family="Arial,sans-serif" font-size="26" font-weight="700">БЫСТРО</text>
+  </g>
+  <g fill="#E08779"><text x="123" y="150" font-family="Arial,sans-serif" font-size="27">♪</text><text x="379" y="167" font-family="Arial,sans-serif" font-size="64">♫</text></g>
+  <g fill="#7C91C3"><path d="M770 150v59h-8v-59zm-8 0h35v8h-35z"/><circle cx="750" cy="214" r="14"/><path d="M836 121v94h-11v-94zm-11 0h50v11h-50z"/><circle cx="809" cy="229" r="22"/></g>
+</svg>

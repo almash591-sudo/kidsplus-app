@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Meet string, wind, and percussion instruments</title>
+  <desc id="desc">Three colorful instrument groups show a plucked guitar, a flute played with air, and a drum struck with soft mallets.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E6F3F4"/><stop offset="1" stop-color="#FFF1DA"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#425F67" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="820" cy="92" r="48" fill="#F5D477" opacity=".7"/><path d="M0 443q230-58 460 3t500-7v101H0z" fill="#D7E9D7"/>
+  <g filter="url(#shade)"><rect x="51" y="117" width="266" height="310" rx="28" fill="#fff"/><rect x="347" y="117" width="266" height="310" rx="28" fill="#fff"/><rect x="643" y="117" width="266" height="310" rx="28" fill="#fff"/></g>
+  <circle cx="184" cy="168" r="29" fill="#F3C75D"/><circle cx="480" cy="168" r="29" fill="#8EC5D4"/><circle cx="776" cy="168" r="29" fill="#E98E7C"/>
+  <g transform="translate(82 203)">
+    <path d="M86 10q5-17 23-14l91 13 6 22-91-8-8 91q42 3 48 41 4 28-17 50-23 24-56 13-44-14-39-55 4-35 40-45z" fill="#D58B55" stroke="#A56843" stroke-width="8"/><path d="M109-6v151" stroke="#755345" stroke-width="12"/><circle cx="102" cy="139" r="27" fill="#85543E"/><circle cx="102" cy="139" r="17" fill="#EBCB8A"/><path d="M102-7v174m7-172v176m-15-176v173" stroke="#FFF0CF" stroke-width="3"/><path d="M70 112 39 97m31 29-34-1" stroke="#E1A56F" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(373 234)">
+    <path d="M20 93q-10-18 0-35l162-53q22-6 31 16t-8 38L41 115q-14 7-21-22Z" fill="#7ABBC8" stroke="#528F9C" stroke-width="7"/><path d="m51 85 160-53" stroke="#D7F3F4" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#EAF8F7"><circle cx="69" cy="59" r="7"/><circle cx="103" cy="48" r="7"/><circle cx="137" cy="36" r="7"/><circle cx="171" cy="24" r="7"/></g>
+    <path d="M8 51q-23-15-1-29m-4 56q-30-10-8-28" fill="none" stroke="#F0B85A" stroke-width="7" stroke-linecap="round"/><path d="M220 18q26-13 37 10m-29 17q30-8 38 16" fill="none" stroke="#F0B85A" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(688 226)">
+    <ellipse cx="89" cy="43" rx="81" ry="29" fill="#F2C965" stroke="#BF8D45" stroke-width="7"/><path d="M8 43v100q4 30 81 31t81-31V43q-7 29-81 29T8 43Z" fill="#E88E7C" stroke="#BA695D" stroke-width="7"/><ellipse cx="89" cy="43" rx="73" ry="22" fill="#FFF3CE" stroke="#BF8D45" stroke-width="6"/><path d="M30 57v83m118-83v83" stroke="#D8796C" stroke-width="7"/><path d="M42 4 69 38m84-35-29 38" stroke="#8D6B5A" stroke-width="9" stroke-linecap="round"/><circle cx="40" cy="3" r="13" fill="#C8916B"/><circle cx="155" cy="2" r="13" fill="#C8916B"/>
+  </g>
+  <g fill="#58736F" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle"><text x="184" y="389">СТРУНЫ</text><text x="480" y="389">ВОЗДУХ</text><text x="776" y="389">УДАР</text></g>
+  <path d="M320 276h21m272 0h22" stroke="#90AA9E" stroke-width="8" stroke-linecap="round"/><path d="m331 264 13 12-13 12m272-24 13 12-13 12" fill="none" stroke="#90AA9E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
