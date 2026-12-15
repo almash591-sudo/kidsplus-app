@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Мышцы пищевода двигают пищу к желудку</title>
+  <desc id="desc">Пища проходит по пищеводу, а волнообразные сокращения мышц продвигают её вниз к желудку.</desc>
+  <rect width="640" height="420" rx="34" fill="#eef8ff"/>
+  <circle cx="320" cy="210" r="165" fill="#dceef8"/>
+  <path d="M70 315h500" stroke="#9ab4c2" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="280" cy="118" r="48" fill="#e7ae85" stroke="#594d71" stroke-width="5"/>
+  <path d="M235 109c8-48 73-58 94-13-27-7-58 3-76 24" fill="#514766" stroke="#443f5c" stroke-width="4"/>
+  <path d="M281 164v84" stroke="#594d71" stroke-width="23" stroke-linecap="round"/>
+  <path d="M281 164v84" stroke="#f2a4a4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M263 178q18 10 36 0M263 202q18 10 36 0M263 226q18 10 36 0" fill="none" stroke="#d8747f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M281 181l-8 8 8 8M281 209l-8 8 8 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M248 255q-30 4-35 33q-3 27 35 33q36 5 54-20q16-24-9-39q-19-12-45-7z" fill="#e88482" stroke="#594d71" stroke-width="5"/>
+  <path d="M264 263q-18 13-7 33q11 17 28 8" fill="none" stroke="#ffc0a8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="281" cy="176" r="8" fill="#f0c65c" stroke="#a77c35" stroke-width="3"/>
+  <path d="M351 173h79" stroke="#72b394" stroke-width="7" stroke-linecap="round"/><path d="M415 157l18 16-18 16" fill="none" stroke="#72b394" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M463 221q26-32 52 0M476 204q20-25 40 0" fill="none" stroke="#f0bd55" stroke-width="5" stroke-linecap="round"/>
+</svg>

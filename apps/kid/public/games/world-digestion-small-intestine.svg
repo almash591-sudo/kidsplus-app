@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Тонкая кишка передаёт питательные вещества крови</title>
+  <desc id="desc">Волнистые петли тонкой кишки поглощают яркие питательные частицы, которые затем попадают в кровеносные сосуды.</desc>
+  <rect width="640" height="420" rx="34" fill="#f3f5ff"/>
+  <circle cx="320" cy="210" r="165" fill="#e6e9fa"/>
+  <path d="M76 315h490" stroke="#acacc6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M202 133h228q30 0 30 29v111q0 27-29 27H210q-28 0-28-28V160q0-27 20-27z" fill="#ee9e9b" stroke="#594d71" stroke-width="5"/>
+  <path d="M221 164q34-24 68 0t68 0t68 0M220 192q34-24 68 0t68 0t68 0M220 220q34-24 68 0t68 0t68 0M220 248q34-24 68 0t68 0t68 0" fill="none" stroke="#ffc8ae" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="256" cy="177" r="7" fill="#f4c554"/><circle cx="326" cy="205" r="7" fill="#82c8a4"/><circle cx="390" cy="233" r="7" fill="#8bcbe2"/>
+  <path d="M255 179v73M326 206v48M390 234v22" stroke="#d7737c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M255 252h90M326 254h80M390 256h75" stroke="#d7737c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M466 255q40-20 66 0q16 13-4 23q-28 13-57-2q-20-10-5-21z" fill="#8cc5e8" stroke="#594d71" stroke-width="4"/>
+  <path d="M492 270v40M510 270v40M528 270v40" stroke="#6da5cf" stroke-width="4"/>
+  <path d="M122 196h50" stroke="#72b394" stroke-width="7" stroke-linecap="round"/><path d="M156 180l18 16-18 16" fill="none" stroke="#72b394" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M284 102l8-16 8 16 16 8-16 8-8 16-8-16-16-8zM379 98l6-12 6 12 12 6-12 6-6 12-6-12-12-6z" fill="#f0c65c"/>
+</svg>

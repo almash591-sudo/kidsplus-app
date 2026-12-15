@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Зубы и слюна начинают пищеварение</title>
+  <desc id="desc">Ребёнок жуёт кусочек моркови, а рядом показаны улыбающийся рот, зубы и капли слюны.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff2ed"/>
+  <circle cx="320" cy="210" r="165" fill="#ffe0d8"/>
+  <path d="M65 314h510" stroke="#d7a99a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="263" cy="164" r="68" fill="#e7ae85" stroke="#594d71" stroke-width="5"/>
+  <path d="M202 151c12-72 105-76 123-11-34-12-72 2-96 25" fill="#514766" stroke="#443f5c" stroke-width="4"/>
+  <circle cx="244" cy="169" r="6" fill="#443f5c"/><circle cx="285" cy="169" r="6" fill="#443f5c"/>
+  <path d="M245 200q21 19 43 0" fill="none" stroke="#9b5361" stroke-width="5" stroke-linecap="round"/>
+  <path d="M221 235c21-28 68-30 91 0v78h-91z" fill="#88b8df" stroke="#594d71" stroke-width="5"/>
+  <path d="M305 201l43 28" stroke="#e7ae85" stroke-width="12" stroke-linecap="round"/>
+  <path d="M344 217q-14-14 0-26q14 1 16 15q14-14 29-4q2 17-15 21q-17 4-30-6z" fill="#ee9c3e" stroke="#a86b32" stroke-width="3"/>
+  <path d="M355 218q-3-7-8-7M366 218q3-7 8-7" stroke="#4b895b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M419 140q-22 24 0 42q22-18 0-42zM456 160q-17 19 0 34q17-15 0-34z" fill="#8ed8dc" stroke="#4e9aab" stroke-width="3"/>
+  <path d="M401 210q27-30 53 0M410 222q18-17 36 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M414 112l8-16 8 16 16 8-16 8-8 16-8-16-16-8z" fill="#f0c65c"/>
+</svg>
