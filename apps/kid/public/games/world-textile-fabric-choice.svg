@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Подбор ткани по назначению</title>
+  <desc id="desc">Три образца тканей показаны вместе с задачами: впитать воду для полотенца, удобно растягиваться для движения и отталкивать капли для дождевика.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf6ff"/><stop offset="1" stop-color="#f5f0ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="48" cy="45" r="18" fill="#ffe08a" opacity=".85"/><circle cx="430" cy="270" r="28" fill="#d8f1e5"/>
+  <g filter="url(#shadow)">
+    <rect x="24" y="75" width="133" height="186" rx="22" fill="#fff"/>
+    <rect x="173" y="75" width="133" height="186" rx="22" fill="#fff"/>
+    <rect x="322" y="75" width="133" height="186" rx="22" fill="#fff"/>
+  </g>
+  <!-- absorbent towel -->
+  <path d="M53 109h77l-4 61q-4 13-12 7-8 9-15 0-8 9-15 0-9 9-15 0-8 9-15 0z" fill="#83c4db" stroke="#4c839b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M59 123h64m-63 13h62m-61 13h59" stroke="#d8f4ff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M73 87c0 12-10 17-10 25a10 10 0 0 0 20 0c0-8-10-13-10-25m32-4c0 10-8 14-8 21a8 8 0 0 0 16 0c0-7-8-11-8-21" fill="#65b7e5" stroke="#428ebd" stroke-width="3"/>
+  <path d="M66 197q26-12 51 0m-51 12q26-12 51 0m-51 12q26-12 51 0" fill="none" stroke="#78b9d1" stroke-width="4"/>
+  <!-- stretch fabric -->
+  <path d="M195 114h84v52q-9 18-21 1-12 15-21 0-12 16-22 0-12 17-20-1z" fill="#bdabed" stroke="#7762b4" stroke-width="4"/>
+  <path d="M195 139h-17m17 0-9-9m9 9-9 9m101-9h17m-17 0 9-9m-9 9 9 9" stroke="#7762b4" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M199 192q24-9 48 0t48 0" fill="none" stroke="#8975d2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M214 208v23m18-23v23m18-23v23m18-23v23" stroke="#8975d2" stroke-width="3"/>
+  <!-- raincoat material -->
+  <path d="M367 117q4-18 22-18t22 18l15 53-18 8-7-24v41h-29v-41l-7 24-18-8z" fill="#f0c65e" stroke="#a78235" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M389 103v91m-15-41h30" stroke="#fff1bd" stroke-width="4"/>
+  <path d="M352 87c0 8-7 12-7 18a7 7 0 0 0 14 0c0-6-7-10-7-18m80 0c0 8-7 12-7 18a7 7 0 0 0 14 0c0-6-7-10-7-18" fill="#62afe0" stroke="#438db9" stroke-width="3"/>
+  <path d="M348 202h81m-68 11 8 7m39-7-8 7m-20-7v12" stroke="#b49b54" stroke-width="4" stroke-linecap="round"/>
+  <path d="M50 249h78m46 0h78m46 0h78" stroke="#dce4ef" stroke-width="2" stroke-dasharray="4 7"/>
+</svg>

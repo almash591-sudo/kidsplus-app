@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Три источника волокон для ткани</title>
+  <desc id="desc">На трёх цветных карточках показаны хлопковые коробочки на растении, овца с густой шерстью и катушки искусственного волокна на производстве.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eef8ff"/><stop offset="1" stop-color="#fff5ea"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#38516b" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="48" cy="42" r="18" fill="#ffdf86" opacity=".8"/><circle cx="435" cy="265" r="32" fill="#d9f1e6"/>
+  <g filter="url(#shadow)">
+    <rect x="22" y="70" width="134" height="196" rx="24" fill="#fff"/>
+    <rect x="173" y="70" width="134" height="196" rx="24" fill="#fff"/>
+    <rect x="324" y="70" width="134" height="196" rx="24" fill="#fff"/>
+  </g>
+  <!-- cotton plant -->
+  <path d="M89 224V127m0 43-26-23m26 5 27-25m-27 56 29-19" fill="none" stroke="#398766" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 145q-18-22-30-4 13 24 30 4m28-15q9-26 30-19-4 25-30 19m2 38q21-21 34-4-16 21-34 4" fill="#69b889" stroke="#398766" stroke-width="3"/>
+  <path d="M80 133q-9-25 9-31 20 9 10 29-7 12-19 2m4 8q-28-4-26-23 16-11 27 9m2 9q20-22 34-5-7 19-28 15" fill="#fff" stroke="#cad8df" stroke-width="3"/>
+  <circle cx="91" cy="235" r="6" fill="#ad7c47"/><circle cx="80" cy="235" r="5" fill="#ad7c47"/><circle cx="102" cy="235" r="5" fill="#ad7c47"/>
+  <!-- sheep -->
+  <path d="M194 176q-4-19 13-27 8-20 27-15 17-17 32-1 23-6 28 16 17 8 9 27l-5 24h-99z" fill="#fff" stroke="#bbcbd4" stroke-width="4"/>
+  <path d="M260 164q22-18 37-1l6 27-15 17-23-8z" fill="#e6b49b" stroke="#8f665e" stroke-width="3"/>
+  <path d="m284 204 2 24h-12l-3-19m-49 0-3 19h-12l2-26m30 7v19h-12l-1-20" fill="#8c685d" stroke="#72554d" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="287" cy="174" r="3" fill="#35475a"/><path d="M298 187q-7 7-13 0" fill="none" stroke="#9b655c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M204 166q-10-10-1-20 12 0 12 13m26-21q-4-16 11-18 12 8 5 20m20 3q9-15 21-7 7 11-6 18" fill="#fff" stroke="#bbcbd4" stroke-width="3"/>
+  <!-- manufactured fiber spools and factory -->
+  <path d="M346 193v-55h28v55zm40 0v-72h28v72zm40 0v-46h17v46z" fill="#92c8ef" stroke="#4c84ad" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M342 139h36m4-22h36m-36 17h36m-36 17h36m-74 45h36m4 0h36m4 0h17" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M350 216q16-10 30 0t30 0 30 0" fill="none" stroke="#8b71d5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="358" cy="123" r="7" fill="#ffd36d"/><circle cx="414" cy="104" r="7" fill="#ffd36d"/>
+  <path d="M42 282h397" stroke="#d7e4ea" stroke-width="2" stroke-dasharray="5 8"/>
+</svg>

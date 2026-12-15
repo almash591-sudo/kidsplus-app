@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Путь от выкройки к одежде и повторному использованию</title>
+  <desc id="desc">Слева бумажная выкройка и ножницы, затем швейная машинка и готовая футболка. Стрелки показывают, что целую одежду можно передать дальше.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff6e8"/><stop offset="1" stop-color="#eef7ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="59" cy="50" r="20" fill="#ffe08a" opacity=".85"/><circle cx="425" cy="262" r="31" fill="#d9f1e6"/>
+  <path d="M111 153h66m-11-10 12 10-12 10m95-10h52m-11-10 12 10-12 10m94 0q20 43-17 70" fill="none" stroke="#8194aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pattern -->
+  <g filter="url(#shadow)"><path d="M38 104h64l18 20v91H38z" fill="#fff" stroke="#8a9eaf" stroke-width="4" stroke-linejoin="round"/></g>
+  <path d="M102 104v21h18m-67 13h43m-43 14h37m-37 14h33m-33 14h27" fill="none" stroke="#d28d76" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M58 90q16 4 22 17m-15-18 13 15" fill="none" stroke="#6e8eab" stroke-width="4" stroke-linecap="round"/>
+  <!-- scissors and cut pieces -->
+  <circle cx="163" cy="118" r="12" fill="#ffcf78" stroke="#967044" stroke-width="3"/><circle cx="184" cy="124" r="12" fill="#ffcf78" stroke="#967044" stroke-width="3"/>
+  <path d="m170 126 36 37m-14-36-25 38" fill="none" stroke="#6b7e8f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M204 191l25-3 9 18-17 16-18-9z" fill="#79badc" stroke="#4c7897" stroke-width="3"/>
+  <!-- sewing machine -->
+  <g filter="url(#shadow)">
+    <path d="M258 159v-38q0-12 13-12h34q14 0 14 14v20h24q12 0 12 12v15H258z" fill="#83bd9a" stroke="#4d8062" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M280 109v-21h27q15 0 15 15v20" fill="none" stroke="#4d8062" stroke-width="5"/>
+    <circle cx="277" cy="131" r="5" fill="#fff"/><path d="M357 170v39H258v-18h82v-21" fill="#f4d28a" stroke="#987b42" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <path d="M314 150v16m-3-1h6m-46 25h72" stroke="#425869" stroke-width="3" stroke-linecap="round"/>
+  <path d="M273 221v10m57-10v10" stroke="#526a7c" stroke-width="5" stroke-linecap="round"/>
+  <!-- finished shirt -->
+  <path d="M398 110q5-13 18-13t18 13l26 15-15 24-13-8v73h-54v-73l-13 8-15-24z" fill="#ee8c78" stroke="#a85f54" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M408 101q8 16 18 0m-8 24v62m-12-48h24" fill="none" stroke="#ffd8bc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M390 228q20 14 40 0m-34 9q14 9 28 0" fill="none" stroke="#64a984" stroke-width="4" stroke-linecap="round"/>
+  <path d="M400 263c-24 13-41 9-48-4m-1 0 3 12m-3-12 12-3" fill="none" stroke="#66a67f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="351" cy="258" r="6" fill="#66a67f"/><circle cx="345" cy="276" r="4" fill="#8b72d4"/><circle cx="365" cy="279" r="4" fill="#e98779"/>
+</svg>
