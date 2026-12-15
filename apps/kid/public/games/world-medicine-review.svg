@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Специалисты изучают результаты и выбирают следующий шаг</title>
+  <desc>Несколько специалистов рассматривают папку с данными; дорожка впереди ведёт к разным возможным решениям.</desc>
+  <defs><linearGradient id="bg" x1="45" y1="24" x2="910" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#DDEFFF"/><stop offset="1" stop-color="#F9EBD8"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 493c156-34 304-19 442 16 178 46 328-14 518-15v106H0V493Z" fill="#AED8AA"/>
+  <rect x="161" y="220" width="637" height="216" rx="30" fill="#FAFCF7" stroke="#7196A5" stroke-width="10"/>
+  <path d="M191 383h577" stroke="#A8C6C9" stroke-width="9" stroke-linecap="round"/>
+  <path d="M237 383V320h77v63m39 0v-91h77v91m40 0v-45h77v45" fill="#7BC7B4" stroke="#548F8B" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M487 290h30" stroke="#548F8B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="303" cy="156" r="39" fill="#EAB792"/><circle cx="478" cy="156" r="39" fill="#F1C29A"/><circle cx="653" cy="156" r="39" fill="#DEA985"/>
+  <path d="M255 212c11-22 27-34 48-34 20 0 37 12 47 34v50h-95v-50Zm175 0c11-22 27-34 48-34 20 0 37 12 47 34v50h-95v-50Zm175 0c11-22 27-34 48-34 20 0 37 12 47 34v50h-95v-50Z" fill="#758FC3"/>
+  <path d="M300 156c7 6 15 6 22 0m134 0c7 6 15 6 22 0m134 0c7 6 15 6 22 0" stroke="#A85E55" stroke-width="5" stroke-linecap="round"/>
+  <path d="M395 451h170" stroke="#708991" stroke-width="12" stroke-linecap="round"/>
+  <path d="M480 454v46m-2 0-102 55m104-55 102 55" stroke="#708991" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="376" cy="552" r="21" fill="#61B99A"/><circle cx="584" cy="552" r="21" fill="#F3B464"/><circle cx="480" cy="507" r="21" fill="#94A7D6"/>
+  <path d="M778 112c21-21 56-21 77 0m-77 0 38 38 39-38" stroke="#E5AD59" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

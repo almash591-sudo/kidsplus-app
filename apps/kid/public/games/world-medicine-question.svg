@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Вопрос и научная идея</title>
+  <desc>Учёная рассматривает образец в лаборатории; рядом вопросительный знак превращается в несколько возможных идей.</desc>
+  <defs>
+    <linearGradient id="sky" x1="72" y1="36" x2="880" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#D7F3FF"/><stop offset="1" stop-color="#FFF1D8"/></linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <circle cx="780" cy="112" r="58" fill="#FFE07A"/>
+  <path d="M0 476c138-29 261-17 383 19 156 46 341 17 577-26v131H0V476Z" fill="#A9DCA7"/>
+  <rect x="90" y="310" width="394" height="22" rx="11" fill="#6E9AB0"/>
+  <path d="M125 333h330l-24 154H148l-23-154Z" fill="#F8FBF5" stroke="#5E8799" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M143 403h294l-14 84H157l-14-84Z" fill="#B8E9E0"/>
+  <path d="M203 255h75v54h-75z" fill="#A7DCEB" stroke="#477E97" stroke-width="9"/>
+  <path d="M228 183h26v72h-26z" fill="#477E97"/>
+  <path d="M199 181h84v18h-84z" rx="9" fill="#477E97"/>
+  <path d="m218 230 37-31 34 31" stroke="#477E97" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="279" r="14" fill="#FFE07A"/>
+  <path d="M185 232c-18-42-9-98 31-121 38-22 89-9 109 26 15 26 12 63-4 86l-13 57H197l-12-48Z" fill="#F2BC93"/>
+  <path d="M188 200c-18-56 13-112 68-114 54-3 84 47 67 101-21-9-39-29-49-51-16 29-46 50-86 64Z" fill="#4F688B"/>
+  <path d="M173 267c14-25 34-33 53-32 19 1 32 12 42 29l24 49H163l10-46Z" fill="#F4A261"/>
+  <circle cx="223" cy="204" r="5" fill="#31485A"/><circle cx="271" cy="204" r="5" fill="#31485A"/>
+  <path d="M231 224c9 7 19 7 28 0" stroke="#B66352" stroke-width="5" stroke-linecap="round"/>
+  <path d="M581 246c0-25 19-44 44-44s44 19 44 44c0 20-13 32-27 44-13 12-17 21-17 36" stroke="#F08A55" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="625" cy="392" r="12" fill="#F08A55"/>
+  <path d="M700 188c18-24 58-26 78-3 18 21 9 55-16 65-10 5-23 4-33-2" stroke="#64BDB2" stroke-width="13" stroke-linecap="round"/>
+  <path d="M763 236c-7 11-11 20-11 33" stroke="#64BDB2" stroke-width="13" stroke-linecap="round"/>
+  <path d="M744 292a10 10 0 1 0 20 0 10 10 0 1 0-20 0" fill="#64BDB2"/>
+  <path d="M816 180c14-14 37-14 51 0m-52 26c15-14 38-14 53 0m-51 26c15-13 37-13 52 0" stroke="#7787CF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M530 270h39m109 0h44m47 0h47" stroke="#7795A8" stroke-width="9" stroke-linecap="round" stroke-dasharray="3 18"/>
+</svg>

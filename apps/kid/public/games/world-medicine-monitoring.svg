@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Наблюдение за лекарством продолжается</title>
+  <desc>После разрешения специалисты продолжают смотреть на новые записи; ребёнок рассказывает взрослому о самочувствии.</desc>
+  <defs><linearGradient id="bg" x1="26" y1="20" x2="934" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#D9F3F0"/><stop offset="1" stop-color="#FCE6D5"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <circle cx="814" cy="105" r="46" fill="#FFE07A"/>
+  <path d="M0 494c161-40 313-22 450 16 171 48 330-13 510-22v112H0V494Z" fill="#AED8A9"/>
+  <rect x="92" y="118" width="392" height="261" rx="28" fill="#FBFCF8" stroke="#7294A2" stroke-width="10"/>
+  <path d="M136 329h308" stroke="#A4BCC2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M155 311v-54h50v54m42 0v-96h50v96m40 0v-70h50v70m42 0v-124h50v124" fill="#88CDBA" stroke="#54948D" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M157 220c60-21 92-10 132 6 38 16 75 4 137-41" stroke="#F2AB62" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 14"/>
+  <circle cx="427" cy="185" r="26" fill="#FFF0B7" stroke="#E5B152" stroke-width="7"/>
+  <path d="m443 204 34 34" stroke="#E5B152" stroke-width="10" stroke-linecap="round"/>
+  <path d="M545 167c0-27 21-49 48-49s48 22 48 49v91c0 27-21 49-48 49s-48-22-48-49v-91Z" fill="#FFFDF7" stroke="#6B93A1" stroke-width="10"/>
+  <path d="M545 202h96m-96 40h96" stroke="#A7DAD3" stroke-width="10"/>
+  <path d="M570 116v-29m48 29V87" stroke="#6B93A1" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="692" cy="378" r="42" fill="#EAB38E"/>
+  <path d="M648 386c-14-50 13-92 59-92 46 0 70 42 57 92-31-9-48-24-59-46-12 25-30 39-57 46Z" fill="#536C85"/>
+  <path d="M621 504c8-65 32-101 70-101 43 0 71 38 78 101H621Z" fill="#F3A367"/>
+  <circle cx="679" cy="378" r="5" fill="#304A5A"/><circle cx="708" cy="378" r="5" fill="#304A5A"/>
+  <path d="M682 394c7 6 14 6 21 0" stroke="#A85D55" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="831" cy="363" r="39" fill="#E6B28F"/>
+  <path d="M790 372c-9-45 14-78 46-78 38 0 56 34 44 78-28-7-42-18-51-37-9 19-20 30-39 37Z" fill="#765D78"/>
+  <path d="M772 504c8-60 27-91 59-91 35 0 59 32 66 91H772Z" fill="#718CC3"/>
+  <circle cx="819" cy="364" r="5" fill="#304A5A"/><circle cx="842" cy="364" r="5" fill="#304A5A"/>
+  <path d="M820 380c6 5 12 5 18 0" stroke="#A85D55" stroke-width="5" stroke-linecap="round"/>
+  <path d="M735 316c21-23 47-31 73-25" stroke="#5BAE9C" stroke-width="9" stroke-linecap="round" stroke-dasharray="3 14"/>
+</svg>
