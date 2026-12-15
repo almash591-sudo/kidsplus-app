@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Разные фазы сна сменяют друг друга</title>
+  <desc id="desc">Луна и кровать окружены повторяющимися мягкими волнами, показывающими смену фаз сна.</desc>
+  <rect width="640" height="420" rx="34" fill="#f0efff" />
+  <circle cx="507" cy="94" r="52" fill="#ffdf91" />
+  <circle cx="530" cy="76" r="48" fill="#f0efff" />
+  <path d="M92 302c35-30 70-30 105 0s70 30 105 0 70-30 105 0 70 30 105 0" fill="none" stroke="#bdc6f0" stroke-width="9" stroke-linecap="round" />
+  <path d="M93 338c35-24 70-24 105 0s70 24 105 0 70-24 105 0 70 24 105 0" fill="none" stroke="#d0d5f3" stroke-width="7" stroke-linecap="round" />
+  <rect x="169" y="192" width="310" height="97" rx="31" fill="#8eb2df" stroke="#314365" stroke-width="6" />
+  <rect x="187" y="208" width="276" height="65" rx="28" fill="#fff" />
+  <rect x="199" y="199" width="116" height="45" rx="19" fill="#fff7e9" stroke="#d9d4ca" stroke-width="4" />
+  <path d="M230 224c4-16 20-22 33-15 13 7 17 21 12 35h-43z" fill="#f2c49f" stroke="#314365" stroke-width="4" />
+  <path d="M227 220c2-16 12-25 27-25 13 0 23 8 25 21-11-2-19-7-25-14-5 9-14 15-27 18" fill="#575878" stroke="#314365" stroke-width="4" />
+  <path d="M243 231c4 3 9 3 13 0" fill="none" stroke="#8f5961" stroke-width="3" stroke-linecap="round" />
+  <path d="M167 287v37M479 287v37M151 327h42M457 327h42" stroke="#314365" stroke-width="8" stroke-linecap="round" />
+  <circle cx="160" cy="139" r="27" fill="#fff" stroke="#cfd0ef" stroke-width="4" />
+  <path d="M150 140h20M160 130v20" stroke="#9b96d0" stroke-width="4" stroke-linecap="round" />
+  <circle cx="322" cy="123" r="27" fill="#fff" stroke="#cfd0ef" stroke-width="4" />
+  <path d="M311 123c7-9 15-9 22 0" fill="none" stroke="#8c83c5" stroke-width="4" stroke-linecap="round" />
+  <circle cx="480" cy="151" r="27" fill="#fff" stroke="#cfd0ef" stroke-width="4" />
+  <path d="M468 152h24M480 140v24" stroke="#9b96d0" stroke-width="4" stroke-linecap="round" />
+  <path d="M190 139h94M352 139h94" fill="none" stroke="#9b96d0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13" />
+  <path d="M270 130l12 9-12 9M431 130l12 9-12 9" fill="none" stroke="#9b96d0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="116" cy="83" r="5" fill="#fff" /><circle cx="208" cy="87" r="7" fill="#fff" /><circle cx="386" cy="75" r="6" fill="#fff" /><circle cx="565" cy="187" r="5" fill="#fff" />
+</svg>

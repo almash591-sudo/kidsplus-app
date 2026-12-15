@@ -82,6 +82,10 @@ import {
   WORLD_STRESS_AND_RECOVERY_LESSONS,
 } from './world-stress-and-recovery-lessons';
 import {
+  WORLD_SLEEP_SCIENCE_LESSON_KEYS,
+  WORLD_SLEEP_SCIENCE_LESSONS,
+} from './world-sleep-science-lessons';
+import {
   WORLD_ANIMAL_SIGNALS_LESSON_KEYS,
   WORLD_ANIMAL_SIGNALS_LESSONS,
 } from './world-animal-signals-lessons';
@@ -407,6 +411,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_SLEEP_SCIENCE_LESSON_KEYS,
   ...WORLD_STRESS_AND_RECOVERY_LESSON_KEYS,
   ...WORLD_FRICTION_LESSON_KEYS,
   ...WORLD_FLUID_FORCES_LESSON_KEYS,
@@ -523,6 +528,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_SLEEP_SCIENCE_LESSONS,
   ...WORLD_STRESS_AND_RECOVERY_LESSONS,
   ...WORLD_FRICTION_LESSONS,
   ...WORLD_FLUID_FORCES_LESSONS,
@@ -641,6 +647,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_SLEEP_SCIENCE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_STRESS_AND_RECOVERY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FRICTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FLUID_FORCES_LESSONS.map(({ lesson }) => lesson),
