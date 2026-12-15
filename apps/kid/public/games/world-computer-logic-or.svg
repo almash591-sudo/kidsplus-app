@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">The OR rule accepts either signal</title>
+  <desc id="desc">A red button and a blue button enter an OR rule. The lamp turns on if either button is on, including when both are on.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="843" cy="80" r="42" fill="#F2D477" opacity=".8"/><path d="M0 449q231-39 475 0t485-5v96H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="65" y="65" width="830" height="389" rx="34" fill="#fff"/></g>
+  <text x="190" y="137" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">КНОПКИ</text><text x="481" y="137" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">ПРАВИЛО</text><text x="771" y="137" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">ЛАМПА</text>
+  <circle cx="191" cy="217" r="46" fill="#E87868"/><circle cx="191" cy="322" r="46" fill="#5A91D2"/><text x="191" y="226" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">КРАСНАЯ</text><text x="191" y="331" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">СИНЯЯ</text>
+  <path d="M237 217h57v53h72m-175 52h103v-52" fill="none" stroke="#7893A8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="408" y="196" width="146" height="125" rx="42" fill="#E7EBF5" stroke="#8292B0" stroke-width="5"/><text x="481" y="276" text-anchor="middle" fill="#465A7C" font-family="Arial,sans-serif" font-size="29" font-weight="700">ИЛИ</text>
+  <path d="M554 258h89" stroke="#7893A8" stroke-width="7" stroke-linecap="round"/><path d="m629 243 18 15-18 15" fill="none" stroke="#7893A8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M771 177v35m-34 70h68l-15 51h-38z" fill="#F3C84C" stroke="#C9962B" stroke-width="5" stroke-linejoin="round"/><path d="M747 344h48m-40 14h32" stroke="#A67C2A" stroke-width="6" stroke-linecap="round"/><g stroke="#E3B548" stroke-width="6" stroke-linecap="round"><path d="M771 159v-12"/><path d="M727 184l-9-9"/><path d="M815 184l9-9"/></g>
+  <text x="480" y="421" text-anchor="middle" fill="#324A60" font-family="Arial,sans-serif" font-size="26" font-weight="700">ХОТЯ БЫ ОДНА КНОПКА ВКЛЮЧЕНА</text>
+</svg>

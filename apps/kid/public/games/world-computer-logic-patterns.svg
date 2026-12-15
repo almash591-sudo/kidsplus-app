@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Two bits create four patterns</title>
+  <desc id="desc">A pair of bits can be off off, off on, on off, or on on. These are four different patterns: 00, 01, 10, and 11.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="842" cy="80" r="42" fill="#F2D477" opacity=".8"/><path d="M0 451q230-38 475 0t485-5v94H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="70" y="66" width="820" height="386" rx="34" fill="#fff"/></g>
+  <g><rect x="128" y="126" width="300" height="120" rx="22" fill="#F1F4F7"/><rect x="532" y="126" width="300" height="120" rx="22" fill="#EDF5FF"/><rect x="128" y="268" width="300" height="120" rx="22" fill="#FFF2EB"/><rect x="532" y="268" width="300" height="120" rx="22" fill="#FFF7D8"/></g>
+  <g><circle cx="230" cy="176" r="27" fill="#A2AFBA"/><circle cx="322" cy="176" r="27" fill="#A2AFBA"/><circle cx="634" cy="176" r="27" fill="#A2AFBA"/><circle cx="726" cy="176" r="27" fill="#F2C94C"/><circle cx="230" cy="318" r="27" fill="#F2C94C"/><circle cx="322" cy="318" r="27" fill="#A2AFBA"/><circle cx="634" cy="318" r="27" fill="#F2C94C"/><circle cx="726" cy="318" r="27" fill="#F2C94C"/></g>
+  <g fill="#324A60" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle"><text x="278" y="225">00</text><text x="682" y="225">01</text><text x="278" y="367">10</text><text x="682" y="367">11</text></g>
+  <text x="480" y="430" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="26" font-weight="700">4 РАЗНЫЕ ПАРЫ ИЗ ДВУХ БИТОВ</text>
+</svg>
