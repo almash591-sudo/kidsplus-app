@@ -27,6 +27,10 @@ import {
   WORLD_MATTER_PARTICLE_LESSONS,
 } from './world-matter-particles-lessons';
 import {
+  WORLD_CHEMICAL_REACTION_LESSON_KEYS,
+  WORLD_CHEMICAL_REACTION_LESSONS,
+} from './world-chemical-reactions-lessons';
+import {
   WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
   WORLD_ELECTRIC_CIRCUITS_LESSONS,
 } from './world-electric-circuits-lessons';
@@ -336,6 +340,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_CHEMICAL_REACTION_LESSON_KEYS,
   ...WORLD_MATTER_PARTICLE_LESSON_KEYS,
   ...WORLD_GRAVITY_LESSON_KEYS,
   ...WORLD_ELECTROMAGNETISM_LESSON_KEYS,
@@ -432,6 +437,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_CHEMICAL_REACTION_LESSONS,
   ...WORLD_MATTER_PARTICLE_LESSONS,
   ...WORLD_GRAVITY_LESSONS,
   ...WORLD_ELECTROMAGNETISM_LESSONS,
@@ -530,6 +536,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_CHEMICAL_REACTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MATTER_PARTICLE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_GRAVITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ELECTROMAGNETISM_LESSONS.map(({ lesson }) => lesson),

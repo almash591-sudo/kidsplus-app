@@ -1,0 +1,103 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Атомы сохраняются и перестраиваются</title>
+  <desc id="desc">
+    До и после реакции на картинке одинаковое число синих и красных шариков. Меняются только их
+    пары.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f6f8fc" />
+  <rect x="20" y="24" width="182" height="272" rx="24" fill="#eaf4ff" />
+  <rect x="278" y="24" width="182" height="272" rx="24" fill="#fff0ee" />
+  <text
+    x="111"
+    y="60"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#2a628e"
+  >
+    ДО РЕАКЦИИ
+  </text>
+  <text
+    x="369"
+    y="60"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#9a4e48"
+  >
+    ПОСЛЕ
+  </text>
+  <line
+    x1="67"
+    y1="132"
+    x2="117"
+    y2="132"
+    stroke="#546578"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="62" cy="132" r="22" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <circle cx="122" cy="132" r="22" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <line
+    x1="67"
+    y1="220"
+    x2="117"
+    y2="220"
+    stroke="#546578"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="62" cy="220" r="22" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <circle cx="122" cy="220" r="22" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <text
+    x="240"
+    y="181"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="46"
+    font-weight="700"
+    fill="#748198"
+  >
+    ➡
+  </text>
+  <line
+    x1="330"
+    y1="132"
+    x2="378"
+    y2="132"
+    stroke="#546578"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="325" cy="132" r="22" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <circle cx="383" cy="132" r="22" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <line
+    x1="330"
+    y1="220"
+    x2="378"
+    y2="220"
+    stroke="#546578"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="325" cy="220" r="22" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <circle cx="383" cy="220" r="22" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <text
+    x="240"
+    y="278"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#42556b"
+  >
+    ТО ЖЕ ЧИСЛО АТОМОВ
+  </text>
+</svg>

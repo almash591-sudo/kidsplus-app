@@ -1,0 +1,120 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Физическое изменение и химическая реакция</title>
+  <desc id="desc">
+    Слева лёд тает и остаётся водой. Справа серое железо постепенно покрывается оранжевой ржавчиной.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f5f8ff" />
+  <rect x="20" y="22" width="212" height="276" rx="22" fill="#e6f5ff" />
+  <rect x="248" y="22" width="212" height="276" rx="22" fill="#fff0df" />
+  <text
+    x="126"
+    y="55"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#28608c"
+  >
+    ФИЗИЧЕСКОЕ
+  </text>
+  <text
+    x="354"
+    y="55"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#96501f"
+  >
+    ХИМИЧЕСКОЕ
+  </text>
+  <path
+    d="M72 105l42-18 40 22-4 50-42 19-40-21z"
+    fill="#a9e3ff"
+    stroke="#388db8"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M85 112l29-13 27 15-3 32-28 13-27-13z" fill="#e8faff" opacity=".8" />
+  <path d="M177 128h28" stroke="#3d8fb5" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m195 117 12 11-12 11"
+    fill="none"
+    stroke="#3d8fb5"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M114 190c-12 17-28 29-28 42a28 28 0 0 0 56 0c0-13-16-25-28-42z"
+    fill="#5fc3ec"
+    stroke="#287ca2"
+    stroke-width="4"
+  />
+  <text
+    x="126"
+    y="270"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#28608c"
+  >
+    ВОДА ОСТАЛАСЬ ВОДОЙ
+  </text>
+  <path d="M293 112h130" stroke="#596a77" stroke-width="12" stroke-linecap="round" />
+  <path d="m407 96 24 16-24 16" fill="#596a77" />
+  <circle cx="320" cy="106" r="9" fill="#bf642d" />
+  <circle cx="357" cy="120" r="8" fill="#d57c36" />
+  <circle cx="384" cy="105" r="6" fill="#a74625" />
+  <circle cx="343" cy="132" r="5" fill="#a74625" />
+  <path d="M300 180h112" stroke="#596a77" stroke-width="12" stroke-linecap="round" />
+  <path
+    d="m296 163-13 17 13 17"
+    fill="none"
+    stroke="#596a77"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="315" cy="173" r="8" fill="#d57c36" />
+  <circle cx="350" cy="186" r="10" fill="#bf642d" />
+  <circle cx="386" cy="171" r="7" fill="#a74625" />
+  <circle cx="372" cy="190" r="5" fill="#d57c36" />
+  <text
+    x="354"
+    y="230"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#96501f"
+  >
+    РЖАВЧИНА
+  </text>
+  <text
+    x="354"
+    y="255"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    fill="#96501f"
+  >
+    ПОЯВИЛОСЬ НОВОЕ
+  </text>
+  <text
+    x="354"
+    y="273"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    fill="#96501f"
+  >
+    ВЕЩЕСТВО
+  </text>
+</svg>
