@@ -1,0 +1,129 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Разные полюса притягиваются, одинаковые отталкиваются</title>
+  <desc id="desc">
+    Две пары стержневых магнитов: разные полюса направлены друг к другу, одинаковые — друг к другу с
+    отталкиванием.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2f7ff" />
+  <circle cx="420" cy="49" r="24" fill="#ffe08c" />
+  <rect x="95" y="78" width="100" height="46" rx="10" fill="#587fd1" />
+  <path d="M105 78h40v46h-40a10 10 0 0 1-10-10V88a10 10 0 0 1 10-10z" fill="#fb7185" />
+  <rect x="285" y="78" width="100" height="46" rx="10" fill="#587fd1" />
+  <path d="M295 78h40v46h-40a10 10 0 0 1-10-10V88a10 10 0 0 1 10-10z" fill="#fb7185" />
+  <text
+    x="120"
+    y="108"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    N
+  </text>
+  <text
+    x="170"
+    y="108"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    S
+  </text>
+  <text
+    x="310"
+    y="108"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    N
+  </text>
+  <text
+    x="360"
+    y="108"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    S
+  </text>
+  <path
+    d="M208 101h31m-31 0 10-9m-10 9 10 9m47-9h-31m31 0-10-9m10 9-10 9"
+    fill="none"
+    stroke="#43a982"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect x="95" y="181" width="100" height="46" rx="10" fill="#587fd1" />
+  <path d="M105 181h40v46h-40a10 10 0 0 1-10-10v-26a10 10 0 0 1 10-10z" fill="#fb7185" />
+  <rect x="285" y="181" width="100" height="46" rx="10" fill="#fb7185" />
+  <path d="M335 181h40a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-40z" fill="#587fd1" />
+  <text
+    x="120"
+    y="211"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    N
+  </text>
+  <text
+    x="170"
+    y="211"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    S
+  </text>
+  <text
+    x="310"
+    y="211"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    S
+  </text>
+  <text
+    x="360"
+    y="211"
+    text-anchor="middle"
+    font-size="19"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    N
+  </text>
+  <path
+    d="M239 204h-31m31 0-10-9m10 9-10 9m17-9h31m-31 0 10-9m-10 9 10 9"
+    fill="none"
+    stroke="#eb7d59"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M55 271h370" stroke="#d7e3f5" stroke-width="8" stroke-linecap="round" />
+  <circle cx="55" cy="271" r="13" fill="#587fd1" />
+  <circle cx="425" cy="271" r="13" fill="#fb7185" />
+</svg>

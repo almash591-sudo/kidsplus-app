@@ -1,0 +1,62 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Электромагнит притягивает стальные скрепки</title>
+  <desc id="desc">
+    Условная безопасная схема: батарея соединена с катушкой вокруг железного сердечника, который
+    притягивает скрепки.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2fbf6" />
+  <circle cx="421" cy="48" r="23" fill="#ffe08c" />
+  <rect
+    x="48"
+    y="116"
+    width="75"
+    height="96"
+    rx="15"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="4"
+  />
+  <path d="M75 102v14m22 0v-14" stroke="#667b91" stroke-width="7" stroke-linecap="round" />
+  <path d="M65 163h40" stroke="#fff" stroke-width="7" stroke-linecap="round" />
+  <path d="M85 147v32" stroke="#fff" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M123 143h44m0 0v-31h143v31m0 0h42m-42 0v54H167v-54"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="194"
+    y="130"
+    width="87"
+    height="55"
+    rx="22"
+    fill="#8b96a8"
+    stroke="#596679"
+    stroke-width="4"
+  />
+  <path d="M204 132v51m15-53v55m15-55v55m15-55v55m15-53v51" stroke="#ef7286" stroke-width="7" />
+  <path
+    d="M348 159h35m-35 0 10-9m-10 9 10 9"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g fill="none" stroke="#70839a" stroke-width="5" stroke-linecap="round">
+    <path d="M397 140v18a10 10 0 0 0 20 0v-18" />
+    <path d="M421 141v16a9 9 0 0 0 18 0v-16" />
+    <path d="M397 181v15a9 9 0 0 0 18 0v-15" />
+  </g>
+  <path d="M62 258h351" stroke="#d8e9df" stroke-width="8" stroke-linecap="round" />
+  <circle cx="62" cy="258" r="13" fill="#4b82c4" />
+  <circle cx="413" cy="258" r="13" fill="#62bf8e" />
+</svg>

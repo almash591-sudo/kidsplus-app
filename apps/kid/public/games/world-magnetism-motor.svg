@@ -1,0 +1,88 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Электрический мотор вращает колёса</title>
+  <desc id="desc">
+    Батарея подаёт энергию в мотор, который вращает вал и приводит в движение колёса маленькой
+    машинки.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f5f2ff" />
+  <circle cx="417" cy="48" r="23" fill="#ffe08c" />
+  <rect
+    x="43"
+    y="96"
+    width="69"
+    height="86"
+    rx="14"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="4"
+  />
+  <path d="M64 87v9m27 0v-9" stroke="#667b91" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M112 117h51v52h-51"
+    fill="none"
+    stroke="#51a48f"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="164"
+    y="121"
+    width="20"
+    height="45"
+    rx="8"
+    fill="#e9a1ae"
+    stroke="#bc6176"
+    stroke-width="4"
+  />
+  <rect
+    x="184"
+    y="105"
+    width="103"
+    height="77"
+    rx="18"
+    fill="#f6ca7a"
+    stroke="#c89135"
+    stroke-width="4"
+  />
+  <circle cx="235" cy="143" r="26" fill="#fff3d4" stroke="#c89135" stroke-width="4" />
+  <path
+    d="M235 121v44m-22-22h44m-37-15 30 30m0-30-30 30"
+    stroke="#947331"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M287 143h32" stroke="#53687d" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M317 143l15-11m-15 11 15 11"
+    fill="none"
+    stroke="#53687d"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="M56 228h361" stroke="#d9d3e8" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M151 220h183l-18-48h-54l-24-26h-45z"
+    fill="#69bde8"
+    stroke="#438db8"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path d="M247 152h48l12 20h-42z" fill="#d9f2ff" stroke="#438db8" stroke-width="3" />
+  <circle cx="190" cy="223" r="25" fill="#39475a" />
+  <circle cx="190" cy="223" r="11" fill="#cbd5e1" />
+  <circle cx="309" cy="223" r="25" fill="#39475a" />
+  <circle cx="309" cy="223" r="11" fill="#cbd5e1" />
+  <path
+    d="M349 151c12-12 14-26 7-39m8 43c22-13 27-32 19-49"
+    fill="none"
+    stroke="#7c74d4"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="M63 269h354" stroke="#c9c4da" stroke-width="5" stroke-linecap="round" />
+</svg>
