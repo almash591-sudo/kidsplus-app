@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">A child chooses a picture on a communication board</title>
+  <desc id="desc">A child points to a picture card showing water on a colorful board of useful symbols.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#FFF8EA"/><stop offset="1" stop-color="#E8F4F4"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#466A64" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <path d="M0 430q212-30 408 0t552-6v116H0z" fill="#D7EBDD"/>
+  <g filter="url(#shadow)">
+    <rect x="315" y="81" width="523" height="356" rx="31" fill="#fff"/>
+    <rect x="340" y="106" width="220" height="143" rx="22" fill="#E8F6F5"/>
+    <rect x="577" y="106" width="236" height="143" rx="22" fill="#FFF0D7"/>
+    <rect x="340" y="267" width="220" height="143" rx="22" fill="#F4EAF7"/>
+    <rect x="577" y="267" width="236" height="143" rx="22" fill="#EAF2FF" stroke="#64A990" stroke-width="8"/>
+  </g>
+  <circle cx="450" cy="161" r="31" fill="#F1C965"/>
+  <path d="M405 207q18-28 37-3 17-27 36-3 17-25 36 6" fill="none" stroke="#6599B5" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="690" cy="180" r="24" fill="#ED8D69"/><circle cx="736" cy="180" r="24" fill="#ED8D69"/>
+  <path d="M681 206q13-20 27-2 14-18 29 2" fill="none" stroke="#4D7B5D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M407 364q43-79 86 0v31h-86z" fill="#73B98A"/><circle cx="450" cy="312" r="25" fill="#F0B183"/>
+  <path d="M622 347q17-40 39 0 19-38 39 0 19-40 39 0v30H622z" fill="#79B9D2"/>
+  <path d="M150 207c-5-47 4-79 27-99 21-18 52-20 75-6 23 14 29 42 21 74l-10 40h-102z" fill="#D97D60"/>
+  <circle cx="201" cy="105" r="43" fill="#E8B28D"/>
+  <path d="M160 104c-1-36 24-59 54-52 23 5 33 23 29 47-18 0-32-8-44-21-8 14-20 23-39 26Z" fill="#493E37"/>
+  <path d="M187 116h4m22 0h4" stroke="#493E37" stroke-width="5" stroke-linecap="round"/>
+  <path d="M127 210v106m83-106v106" stroke="#58738B" stroke-width="15" stroke-linecap="round"/>
+  <path d="M239 177c29 6 52 20 70 40 14 16 25 25 42 26" fill="none" stroke="#E8B28D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M338 244q15-9 27-1l21 8-20 11-25-3" fill="#E8B28D"/>
+  <path d="M306 232q16 4 25 12" stroke="#E5A650" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="894" cy="102" r="10" fill="#F1C965"/><circle cx="912" cy="133" r="6" fill="#6CB799"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">A patient listener gives time for a reply</title>
+  <desc id="desc">One child selects a message while another waits kindly beside a small hourglass.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#FFF7EA"/><stop offset="1" stop-color="#EEF5FF"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#536A7A" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <path d="M0 438q203-39 396 0t564-8v110H0z" fill="#D9EBDD"/>
+  <g filter="url(#shadow)">
+    <rect x="397" y="142" width="166" height="236" rx="38" fill="#fff"/>
+  </g>
+  <path d="M438 172h84l-28 67 28 66h-84l28-66z" fill="#F1C96D"/>
+  <path d="M438 172h84m-84 133h84" stroke="#658BA4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M480 241v40" stroke="#D79C49" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="480" cy="238" r="6" fill="#D79C49"/>
+  <g transform="translate(111 192)">
+    <path d="M62 167c-5-45 3-76 25-98 20-18 49-22 73-7 23 15 29 43 20 75l-11 38H74z" fill="#D98062"/>
+    <circle cx="147" cy="70" r="43" fill="#E8B28D"/>
+    <path d="M106 68c-1-37 25-59 55-50 22 6 32 23 26 47-17-1-30-8-42-21-8 13-20 22-39 24Z" fill="#493E37"/>
+    <path d="M130 82h4m22 0h4" stroke="#493E37" stroke-width="5" stroke-linecap="round"/>
+    <path d="M132 100q12 11 25 0" fill="none" stroke="#B75B56" stroke-width="4" stroke-linecap="round"/>
+    <path d="M83 183v92m93-92v92" stroke="#5D7890" stroke-width="15" stroke-linecap="round"/>
+    <path d="M195 154h70" stroke="#E8B28D" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(620 192)">
+    <path d="M57 167c-4-45 4-76 26-98 20-18 49-22 73-7 23 15 29 43 20 75l-11 38H68z" fill="#79A4C5"/>
+    <circle cx="143" cy="70" r="43" fill="#C98662"/>
+    <path d="M101 68c-1-36 24-58 54-50 23 6 32 24 27 48-18-2-31-9-43-22-8 13-19 22-38 24Z" fill="#352F36"/>
+    <path d="M126 81h4m22 0h4" stroke="#352F36" stroke-width="5" stroke-linecap="round"/>
+    <path d="M128 99q12 10 25 0" fill="none" stroke="#A95754" stroke-width="4" stroke-linecap="round"/>
+    <path d="M78 183v92m93-92v92" stroke="#607991" stroke-width="15" stroke-linecap="round"/>
+    <path d="M60 153c-12-11-25-11-35-1m27-24c-18-17-37-18-51-3" fill="none" stroke="#E1A74F" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M472 407h16m-8-11v22" stroke="#68AD8F" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="481" cy="99" r="8" fill="#E8B15D"/><circle cx="509" cy="103" r="5" fill="#72B697"/>
+</svg>
