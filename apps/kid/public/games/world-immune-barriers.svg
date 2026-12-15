@@ -1,0 +1,112 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Кожа и дыхательные пути помогают защищать организм</title>
+  <desc id="desc">
+    Слева кожа образует внешний барьер вокруг тела. Справа слизь и реснички в носу помогают
+    задерживать часть частиц из воздуха.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f5f8ff" />
+  <rect x="18" y="22" width="214" height="276" rx="24" fill="#e9f4ff" />
+  <rect x="248" y="22" width="214" height="276" rx="24" fill="#eff9f7" />
+  <text
+    x="125"
+    y="57"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#356487"
+  >
+    КОЖА — БАРЬЕР
+  </text>
+  <text
+    x="355"
+    y="57"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#36746d"
+  >
+    НОС ЗАДЕРЖИВАЕТ ЧАСТЬ
+  </text>
+  <circle cx="125" cy="150" r="68" fill="#fff" stroke="#5d9dcc" stroke-width="8" />
+  <circle cx="125" cy="150" r="48" fill="#f8d3c3" stroke="#e9a98d" stroke-width="5" />
+  <path d="M105 128q20-18 40 0v42q-20 18-40 0z" fill="#edb49a" />
+  <path
+    d="M82 100l-18-15M168 100l18-15M80 194l-20 14M170 195l18 13"
+    stroke="#4e9ac7"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="58" cy="78" r="8" fill="#75b7db" />
+  <circle cx="191" cy="78" r="7" fill="#75b7db" />
+  <circle cx="192" cy="220" r="8" fill="#75b7db" />
+  <path d="M282 151h146" stroke="#75b8b0" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="M289 128q22 24 44 0t44 0t44 0"
+    fill="none"
+    stroke="#4a9b91"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <path
+    d="M289 167q22-23 44 0t44 0t44 0"
+    fill="none"
+    stroke="#4a9b91"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <path
+    d="M320 184v-26M355 184v-26M390 184v-26"
+    stroke="#317e75"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="m313 163 7-9 7 9M348 163l7-9 7 9M383 163l7-9 7 9"
+    fill="none"
+    stroke="#317e75"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="280" cy="111" r="7" fill="#f2a64a" />
+  <circle cx="302" cy="105" r="6" fill="#78a6d7" />
+  <circle cx="423" cy="108" r="7" fill="#f2a64a" />
+  <path d="M319 94h80" stroke="#8ab5cf" stroke-width="4" stroke-dasharray="6 9" />
+  <path
+    d="m392 87 10 7-10 7"
+    fill="none"
+    stroke="#8ab5cf"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="125"
+    y="258"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#356487"
+  >
+    ЗАКРЫВАЕТ ПОВЕРХНОСТЬ
+  </text>
+  <text
+    x="355"
+    y="258"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#36746d"
+  >
+    СЛИЗЬ И РЕСНИЧКИ
+  </text>
+</svg>
