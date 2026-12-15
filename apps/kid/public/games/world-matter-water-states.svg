@@ -1,0 +1,54 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Вода меняет состояние, сохраняя молекулы</title>
+  <desc id="desc">
+    Лёд тает в воду, затем образуется водяной пар; в каждой части показаны одинаковые модели молекул
+    воды.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#effaff" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <path
+    d="M83 171l40-70 40 70-40 28z"
+    fill="#b7e7fa"
+    stroke="#6eafd0"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path d="M96 165l27-46 27 46z" fill="#e8faff" />
+  <path d="M190 177h99l-7 58q-42 20-84 0z" fill="#fff" stroke="#77aec8" stroke-width="4" />
+  <path d="M197 199h85l-5 34q-38 17-75 0z" fill="#76c9e8" />
+  <path
+    d="M353 175q-22-21-3-41 19-17 37 0 19-18 37 0 18 20-2 41l-35 22z"
+    fill="#fff"
+    stroke="#9db6d2"
+    stroke-width="4"
+  />
+  <path
+    d="M166 162h20m-20 0 8-8m-8 8 8 8m120 0h23m-23 0 8-8m-8 8 8 8"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g stroke="#75849b" stroke-width="4" stroke-linecap="round">
+    <path d="M97 259l18-14m-18 14 18 14m-18-14h26" />
+    <path d="M220 259l18-14m-18 14 18 14m-18-14h26" />
+    <path d="M360 259l18-14m-18 14 18 14m-18-14h26" />
+  </g>
+  <g>
+    <circle cx="131" cy="254" r="12" fill="#ef777d" />
+    <circle cx="119" cy="244" r="7" fill="#e5f7ff" />
+    <circle cx="143" cy="244" r="7" fill="#e5f7ff" />
+    <circle cx="254" cy="254" r="12" fill="#ef777d" />
+    <circle cx="242" cy="244" r="7" fill="#e5f7ff" />
+    <circle cx="266" cy="244" r="7" fill="#e5f7ff" />
+    <circle cx="394" cy="254" r="12" fill="#ef777d" />
+    <circle cx="382" cy="244" r="7" fill="#e5f7ff" />
+    <circle cx="406" cy="244" r="7" fill="#e5f7ff" />
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Камень, вода и воздух состоят из маленьких частиц</title>
+  <desc id="desc">
+    Три карточки показывают камень, стакан воды и воздух; увеличенный вид открывает крошечные
+    частицы в каждом.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#effaff" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <rect
+    x="34"
+    y="76"
+    width="124"
+    height="166"
+    rx="20"
+    fill="#f2f0eb"
+    stroke="#d5d0c8"
+    stroke-width="3"
+  />
+  <path
+    d="M65 177l19-56 46 12 13 44-28 31-43-7z"
+    fill="#9299a2"
+    stroke="#66717e"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="104" cy="160" r="4" fill="#d5d9de" />
+  <rect
+    x="178"
+    y="76"
+    width="124"
+    height="166"
+    rx="20"
+    fill="#edf8ff"
+    stroke="#b7dcec"
+    stroke-width="3"
+  />
+  <path d="M211 124h59l-5 88q-25 12-50 0z" fill="#fff" stroke="#7aa9c1" stroke-width="4" />
+  <path d="M216 164h49l-3 45q-22 10-43 0z" fill="#73c7e9" />
+  <path d="M213 124h55" stroke="#7aa9c1" stroke-width="4" stroke-linecap="round" />
+  <rect
+    x="322"
+    y="76"
+    width="124"
+    height="166"
+    rx="20"
+    fill="#f3f8ff"
+    stroke="#cad8ed"
+    stroke-width="3"
+  />
+  <path
+    d="M349 151q22-22 44 0t44 0m-88 22q22-22 44 0t44 0"
+    fill="none"
+    stroke="#8eb9e0"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="75" cy="103" r="5" fill="#687381" />
+  <circle cx="96" cy="103" r="5" fill="#687381" />
+  <circle cx="117" cy="103" r="5" fill="#687381" />
+  <circle cx="220" cy="103" r="5" fill="#559fbe" />
+  <circle cx="240" cy="103" r="5" fill="#559fbe" />
+  <circle cx="260" cy="103" r="5" fill="#559fbe" />
+  <circle cx="357" cy="103" r="5" fill="#6485b9" />
+  <circle cx="378" cy="103" r="5" fill="#6485b9" />
+  <circle cx="399" cy="103" r="5" fill="#6485b9" />
+  <path d="M64 269h352" stroke="#c8dce8" stroke-width="8" stroke-linecap="round" />
+  <circle cx="64" cy="269" r="13" fill="#9299a2" />
+  <circle cx="240" cy="269" r="13" fill="#73c7e9" />
+  <circle cx="416" cy="269" r="13" fill="#8eb9e0" />
+</svg>

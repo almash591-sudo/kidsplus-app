@@ -1,0 +1,95 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Частицы расположены по-разному в твёрдом теле, жидкости и газе</title>
+  <desc id="desc">
+    Три рамки показывают частицы близко и рядами в твёрдом теле, близко и подвижно в жидкости,
+    далеко друг от друга в газе.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f6f3ff" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <rect
+    x="26"
+    y="78"
+    width="132"
+    height="190"
+    rx="20"
+    fill="#eef7ff"
+    stroke="#bad8e8"
+    stroke-width="3"
+  />
+  <rect
+    x="174"
+    y="78"
+    width="132"
+    height="190"
+    rx="20"
+    fill="#effaf7"
+    stroke="#b7e0d1"
+    stroke-width="3"
+  />
+  <rect
+    x="322"
+    y="78"
+    width="132"
+    height="190"
+    rx="20"
+    fill="#fff7ed"
+    stroke="#ebd3ae"
+    stroke-width="3"
+  />
+  <rect
+    x="65"
+    y="104"
+    width="54"
+    height="51"
+    rx="9"
+    fill="#91c8e8"
+    stroke="#5596b8"
+    stroke-width="3"
+  />
+  <path d="M195 133h90v69q-45 22-90 0z" fill="#79cce7" stroke="#54a4c5" stroke-width="3" />
+  <path
+    d="M347 132q-15-17-2-31 13-13 28 0 15-13 29 0 13 14-1 31l-26 20z"
+    fill="#fff"
+    stroke="#c5a77c"
+    stroke-width="3"
+  />
+  <g fill="#5b9fcb">
+    <circle cx="56" cy="183" r="7" />
+    <circle cx="82" cy="183" r="7" />
+    <circle cx="108" cy="183" r="7" />
+    <circle cx="134" cy="183" r="7" />
+    <circle cx="56" cy="207" r="7" />
+    <circle cx="82" cy="207" r="7" />
+    <circle cx="108" cy="207" r="7" />
+    <circle cx="134" cy="207" r="7" />
+    <circle cx="56" cy="231" r="7" />
+    <circle cx="82" cy="231" r="7" />
+    <circle cx="108" cy="231" r="7" />
+    <circle cx="134" cy="231" r="7" />
+  </g>
+  <g fill="#51a889">
+    <circle cx="196" cy="222" r="7" />
+    <circle cx="225" cy="219" r="7" />
+    <circle cx="252" cy="226" r="7" />
+    <circle cx="281" cy="218" r="7" />
+    <circle cx="204" cy="244" r="7" />
+    <circle cx="233" cy="239" r="7" />
+    <circle cx="264" cy="245" r="7" />
+    <circle cx="286" cy="239" r="7" />
+  </g>
+  <g fill="#d39b53">
+    <circle cx="346" cy="176" r="7" />
+    <circle cx="413" cy="193" r="7" />
+    <circle cx="366" cy="224" r="7" />
+    <circle cx="429" cy="239" r="7" />
+  </g>
+  <path d="M47 289h386" stroke="#d8d2e7" stroke-width="7" stroke-linecap="round" />
+  <circle cx="47" cy="289" r="11" fill="#5b9fcb" />
+  <circle cx="240" cy="289" r="11" fill="#51a889" />
+  <circle cx="433" cy="289" r="11" fill="#d39b53" />
+</svg>

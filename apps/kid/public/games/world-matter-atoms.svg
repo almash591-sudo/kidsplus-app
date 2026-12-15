@@ -1,0 +1,42 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Атомы — маленькие строительные блоки вещества</title>
+  <desc id="desc">
+    Большие условные сферы разного цвета обозначают разные виды атомов и соединяются в материалы.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff8ed" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <circle cx="112" cy="134" r="48" fill="#f27d83" stroke="#cc5867" stroke-width="5" />
+  <circle cx="112" cy="121" r="13" fill="#ffc4c6" opacity=".8" />
+  <circle cx="240" cy="134" r="48" fill="#73b9e8" stroke="#478bb8" stroke-width="5" />
+  <circle cx="240" cy="121" r="13" fill="#c7ebff" opacity=".8" />
+  <circle cx="368" cy="134" r="48" fill="#f4c652" stroke="#c9942e" stroke-width="5" />
+  <circle cx="368" cy="121" r="13" fill="#fff1bb" opacity=".8" />
+  <path
+    d="M160 134h32m96 0h32"
+    stroke="#7b8795"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-dasharray="5 8"
+  />
+  <path d="M68 226h344" stroke="#e6d9c6" stroke-width="8" stroke-linecap="round" />
+  <circle cx="147" cy="226" r="19" fill="#f27d83" />
+  <circle cx="183" cy="226" r="19" fill="#73b9e8" />
+  <circle cx="219" cy="226" r="19" fill="#f4c652" />
+  <circle cx="255" cy="226" r="19" fill="#f27d83" />
+  <circle cx="291" cy="226" r="19" fill="#73b9e8" />
+  <circle cx="327" cy="226" r="19" fill="#f4c652" />
+  <path
+    d="M147 260v20m72-20v20m72-20v20"
+    stroke="#8a95a4"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <circle cx="147" cy="282" r="6" fill="#8a95a4" />
+  <circle cx="219" cy="282" r="6" fill="#8a95a4" />
+  <circle cx="291" cy="282" r="6" fill="#8a95a4" />
+</svg>
