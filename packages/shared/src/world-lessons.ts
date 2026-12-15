@@ -98,6 +98,10 @@ import {
   WORLD_MARKET_PRICES_LESSONS,
 } from './world-market-prices-lessons';
 import {
+  WORLD_NERVOUS_SYSTEM_MESSAGES_LESSON_KEYS,
+  WORLD_NERVOUS_SYSTEM_MESSAGES_LESSONS,
+} from './world-nervous-system-messages-lessons';
+import {
   WORLD_DIGESTION_JOURNEY_LESSON_KEYS,
   WORLD_DIGESTION_JOURNEY_LESSONS,
 } from './world-digestion-journey-lessons';
@@ -431,6 +435,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_NERVOUS_SYSTEM_MESSAGES_LESSON_KEYS,
   ...WORLD_DIGESTION_JOURNEY_LESSON_KEYS,
   ...WORLD_MATERIAL_CYCLES_LESSON_KEYS,
   ...WORLD_CULTURE_AND_CURIOSITY_LESSON_KEYS,
@@ -553,6 +558,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_NERVOUS_SYSTEM_MESSAGES_LESSONS,
   ...WORLD_DIGESTION_JOURNEY_LESSONS,
   ...WORLD_MATERIAL_CYCLES_LESSONS,
   ...WORLD_CULTURE_AND_CURIOSITY_LESSONS,
@@ -677,6 +683,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_NERVOUS_SYSTEM_MESSAGES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGESTION_JOURNEY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MATERIAL_CYCLES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CULTURE_AND_CURIOSITY_LESSONS.map(({ lesson }) => lesson),

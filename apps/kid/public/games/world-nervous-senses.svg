@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Органы чувств замечают сигналы</title>
+  <desc id="desc">Глаз замечает свет, ухо — звук, а ладонь — прикосновение; цветные дорожки сходятся к мозгу.</desc>
+  <rect width="640" height="420" rx="34" fill="#f3f0ff"/>
+  <circle cx="320" cy="210" r="142" fill="#ffffff" stroke="#ddd5ff" stroke-width="8"/>
+  <path d="M192 116 C255 116 262 175 320 178 M192 210 C250 210 265 210 320 210 M192 304 C255 304 262 245 320 242" fill="none" stroke="#7881e8" stroke-width="11" stroke-linecap="round"/>
+  <path d="M320 178 C365 178 365 204 409 204 M320 210 H409 M320 242 C365 242 365 216 409 216" fill="none" stroke="#59bda7" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="192" cy="116" r="58" fill="#d9f0ff" stroke="#3f91cf" stroke-width="6"/>
+  <path d="M155 116 Q192 78 229 116 Q192 154 155 116Z" fill="#fff" stroke="#3f91cf" stroke-width="5"/>
+  <circle cx="192" cy="116" r="13" fill="#5573c7"/>
+  <circle cx="192" cy="210" r="58" fill="#fff0c8" stroke="#e3a73c" stroke-width="6"/>
+  <path d="M180 179 C156 178 156 203 167 213 C175 220 164 239 183 244 C201 249 208 234 201 219 C196 208 212 198 201 187 C195 181 188 179 180 179Z" fill="#f0ae49" stroke="#a86a1d" stroke-width="4"/>
+  <circle cx="192" cy="304" r="58" fill="#ffe0d8" stroke="#e88371" stroke-width="6"/>
+  <path d="M166 315 C169 289 174 278 182 280 C188 282 184 297 189 299 C194 301 197 279 204 280 C212 282 205 302 211 305 C217 308 220 290 226 293 C232 297 220 322 212 333 C199 350 178 340 166 315Z" fill="#ef9d88" stroke="#b45b58" stroke-width="4"/>
+  <path d="M408 186 C444 167 470 181 474 204 C483 222 466 244 440 243 C414 247 395 224 408 186Z" fill="#ffc6df" stroke="#bb6295" stroke-width="6"/>
+  <path d="M426 199 C438 190 451 191 458 201 C466 213 456 229 442 229 C430 228 422 214 426 199Z" fill="#f28abb"/>
+  <circle cx="440" cy="210" r="9" fill="#824f99"/>
+  <circle cx="320" cy="210" r="24" fill="#ffe08b" stroke="#c88b23" stroke-width="5"/>
+  <path d="M278 154 Q292 137 307 153 M333 153 Q349 136 363 154 M279 267 Q297 283 312 266 M330 266 Q347 282 363 265" fill="none" stroke="#a98be5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="93" cy="93" r="9" fill="#84d4be"/><circle cx="542" cy="316" r="12" fill="#ffbf76"/><circle cx="520" cy="91" r="7" fill="#a99ae8"/>
+</svg>

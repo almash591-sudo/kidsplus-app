@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Зрение и сигналы тела помогают точнее двигаться</title>
+  <desc id="desc">Глаза следят за мягким мячом, рука тянется к нему, а сигналы возвращаются к мозгу и помогают уточнить движение.</desc>
+  <rect width="640" height="420" rx="34" fill="#eef8f3"/>
+  <circle cx="143" cy="126" r="67" fill="#ffe3a3" stroke="#c99238" stroke-width="6"/>
+  <path d="M103 127 Q143 88 183 127 Q143 166 103 127Z" fill="#fff" stroke="#548fb4" stroke-width="5"/>
+  <circle cx="143" cy="127" r="15" fill="#5593be"/><circle cx="143" cy="127" r="6" fill="#27395b"/>
+  <path d="M218 126 C284 126 294 156 347 168" fill="none" stroke="#7188dc" stroke-width="8" stroke-linecap="round"/>
+  <path d="M322 152 L350 169 L319 179" fill="#7188dc"/>
+  <circle cx="438" cy="205" r="62" fill="#80d1bf" stroke="#408d7d" stroke-width="6"/>
+  <path d="M408 205 Q438 167 468 205 Q438 243 408 205Z" fill="#dcfff3" stroke="#408d7d" stroke-width="5"/>
+  <path d="M358 206 C324 214 302 237 274 253 C247 268 231 261 220 244" fill="none" stroke="#edb27b" stroke-width="30" stroke-linecap="round"/>
+  <path d="M221 244 C210 230 203 216 193 218 C184 221 196 240 199 247 C186 236 176 243 186 256 C199 272 217 284 231 283 C248 282 255 266 248 253" fill="#ffd9b7" stroke="#b87c57" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="145" cy="299" r="33" fill="#86d4bf" stroke="#428c7b" stroke-width="5"/>
+  <path d="M125 299 Q145 277 165 299 Q145 321 125 299Z" fill="#e4fff5" stroke="#428c7b" stroke-width="3"/>
+  <path d="M218 266 C199 309 182 318 174 314" fill="none" stroke="#de8b64" stroke-width="7" stroke-linecap="round" stroke-dasharray="5 10"/>
+  <path d="M181 304 L170 314 L185 319" fill="none" stroke="#de8b64" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="542" cy="94" r="12" fill="#ffbd6b"/><circle cx="548" cy="323" r="9" fill="#b297e4"/><circle cx="80" cy="205" r="8" fill="#ef9bc1"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Спинной мозг проходит внутри позвоночника</title>
+  <desc id="desc">Позвоночник изображён как защитная цепочка вокруг спинного мозга, который связан с мозгом и нервами тела.</desc>
+  <rect width="640" height="420" rx="34" fill="#f1f8ed"/>
+  <path d="M282 101 C254 76 212 91 206 123 C199 153 222 174 253 174 C270 173 280 164 292 149 C308 130 315 112 282 101Z" fill="#ffcf78" stroke="#bd842b" stroke-width="7"/>
+  <path d="M239 132 C251 111 275 111 287 129 C278 150 251 154 239 132Z" fill="#f1a9c5" stroke="#b35c88" stroke-width="4"/>
+  <path d="M271 172 C279 196 281 226 281 254 C282 286 277 317 282 345" fill="none" stroke="#eb8caa" stroke-width="15" stroke-linecap="round"/>
+  <path d="M245 180 C229 190 224 200 245 210 C267 220 267 230 245 240 C226 250 227 260 246 271 C268 282 266 292 246 303 C229 313 231 325 250 334" fill="none" stroke="#77a7c7" stroke-width="12" stroke-linecap="round"/>
+  <path d="M298 180 C314 190 319 200 298 210 C276 220 276 230 298 240 C317 250 316 260 297 271 C275 282 277 292 297 303 C314 313 312 325 293 334" fill="none" stroke="#77a7c7" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#f4d28d" stroke="#b88841" stroke-width="4">
+    <rect x="241" y="176" width="63" height="21" rx="10"/><rect x="238" y="205" width="68" height="21" rx="10"/>
+    <rect x="239" y="235" width="67" height="21" rx="10"/><rect x="239" y="265" width="67" height="21" rx="10"/>
+    <rect x="241" y="295" width="63" height="21" rx="10"/><rect x="244" y="325" width="58" height="21" rx="10"/>
+  </g>
+  <path d="M306 219 C360 216 385 179 430 177 M307 273 C365 279 388 316 430 317" fill="none" stroke="#4c9f8b" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="434" cy="177" r="22" fill="#9ee0c9" stroke="#388f7c" stroke-width="5"/><circle cx="434" cy="317" r="22" fill="#9ee0c9" stroke="#388f7c" stroke-width="5"/>
+  <path d="M426 177h16m-8-8v16M426 317h16m-8-8v16" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M304 184 C354 162 380 147 414 146" fill="none" stroke="#f0a64f" stroke-width="6" stroke-dasharray="8 10"/>
+  <circle cx="99" cy="103" r="12" fill="#ec9bc1"/><circle cx="505" cy="100" r="8" fill="#8ac9ae"/><circle cx="523" cy="354" r="11" fill="#ffcb76"/>
+</svg>
