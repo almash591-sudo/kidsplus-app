@@ -65,6 +65,10 @@ import {
   WORLD_HOME_COMFORT_LESSONS,
 } from './world-home-comfort-lessons';
 import {
+  WORLD_LIBRARY_QUEST_LESSON_KEYS,
+  WORLD_LIBRARY_QUEST_LESSONS,
+} from './world-library-quest-lessons';
+import {
   WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
   WORLD_ELECTRIC_CIRCUITS_LESSONS,
 } from './world-electric-circuits-lessons';
@@ -374,6 +378,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_LIBRARY_QUEST_LESSON_KEYS,
   ...WORLD_HOME_COMFORT_LESSON_KEYS,
   ...WORLD_TEXTILE_JOURNEY_LESSON_KEYS,
   ...WORLD_GPS_NAVIGATION_LESSON_KEYS,
@@ -481,6 +486,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_LIBRARY_QUEST_LESSONS,
   ...WORLD_HOME_COMFORT_LESSONS,
   ...WORLD_TEXTILE_JOURNEY_LESSONS,
   ...WORLD_GPS_NAVIGATION_LESSONS,
@@ -590,6 +596,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_LIBRARY_QUEST_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HOME_COMFORT_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_TEXTILE_JOURNEY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_GPS_NAVIGATION_LESSONS.map(({ lesson }) => lesson),

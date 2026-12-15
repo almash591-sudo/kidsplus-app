@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Семья читает в уютной библиотеке</title>
+  <desc id="desc">Дети и взрослый читают разные книги рядом с общими книжными полками.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf6ff"/><stop offset="1" stop-color="#fff3df"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="420" cy="47" r="24" fill="#ffdf8a"/>
+  <rect x="36" y="65" width="145" height="179" rx="15" fill="#fff" filter="url(#shadow)"/>
+  <path d="M52 118h113M52 171h113M52 224h113" stroke="#b8845b" stroke-width="7" stroke-linecap="round"/>
+  <g stroke="#fff" stroke-width="2">
+    <rect x="56" y="82" width="20" height="33" rx="4" fill="#e78268"/><rect x="79" y="76" width="23" height="39" rx="4" fill="#75b7a0"/><rect x="106" y="88" width="19" height="27" rx="4" fill="#f1c45d"/><rect x="129" y="79" width="26" height="36" rx="4" fill="#8b8cd4"/>
+    <rect x="57" y="133" width="26" height="34" rx="4" fill="#75b7a0"/><rect x="86" y="127" width="20" height="40" rx="4" fill="#efb35f"/><rect x="110" y="136" width="22" height="31" rx="4" fill="#e78268"/><rect x="136" y="129" width="21" height="38" rx="4" fill="#5e9fb7"/>
+    <rect x="56" y="185" width="21" height="34" rx="4" fill="#8b8cd4"/><rect x="81" y="179" width="27" height="40" rx="4" fill="#e78268"/><rect x="111" y="187" width="20" height="32" rx="4" fill="#75b7a0"/><rect x="135" y="181" width="22" height="38" rx="4" fill="#f1c45d"/>
+  </g>
+  <rect x="194" y="187" width="246" height="28" rx="14" fill="#bd8c68"/>
+  <path d="M214 215v56m206-56v56" stroke="#90664d" stroke-width="10" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <circle cx="255" cy="133" r="28" fill="#f0c49a"/><path d="M227 132q4-39 44-31l15 23-19-4-10-12-10 18z" fill="#614c61"/>
+    <path d="M222 177q33-25 66 0v38h-66z" fill="#70b6a2"/><path d="M233 182l22 21 22-21" fill="#fff"/>
+    <circle cx="357" cy="130" r="25" fill="#d99c78"/><path d="M333 127q0-34 34-32l17 24-21-5-11-11-10 20z" fill="#51475a"/>
+    <path d="M326 174q31-25 62 0v41h-62z" fill="#ed8a70"/>
+  </g>
+  <path d="M280 187q34-30 68 0l-34 18z" fill="#fff4d8" stroke="#7b6d59" stroke-width="3"/>
+  <path d="M314 190v14" stroke="#7b6d59" stroke-width="2"/>
+  <circle cx="317" cy="52" r="20" fill="#f6ca63"/><path d="M307 53q10-15 20 0-10 14-20 0" fill="#fff"/>
+</svg>

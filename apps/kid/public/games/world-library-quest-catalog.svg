@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Поиск книги в библиотечном каталоге</title>
+  <desc id="desc">Ребёнок вместе со взрослым ищет книгу о динозаврах на экране, где показаны обложка, значок полки и доступность.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eef7ff"/><stop offset="1" stop-color="#f8f0ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="68" cy="48" r="21" fill="#ffdc80"/><circle cx="425" cy="75" r="17" fill="#cce8ff"/>
+  <rect x="105" y="47" width="270" height="188" rx="18" fill="#364f6b" filter="url(#shadow)"/><rect x="118" y="60" width="244" height="160" rx="9" fill="#fff"/>
+  <rect x="139" y="80" width="155" height="31" rx="15" fill="#edf4fb" stroke="#93abc0" stroke-width="3"/><circle cx="158" cy="95" r="8" fill="none" stroke="#5387a6" stroke-width="3"/><path d="m164 101 8 7" stroke="#5387a6" stroke-width="3" stroke-linecap="round"/><path d="M182 95h94" stroke="#aec1d0" stroke-width="5" stroke-linecap="round"/>
+  <rect x="139" y="126" width="69" height="75" rx="7" fill="#74b6a3"/><path d="M149 181q9-36 24-21 7 11 19 6l12 16z" fill="#e4c96d"/><path d="M161 159q4-19 19-9l10 13-16-2-8 9" fill="#59715e"/><circle cx="180" cy="163" r="2" fill="#fff"/>
+  <rect x="222" y="134" width="116" height="11" rx="5" fill="#6b8295"/><rect x="222" y="155" width="88" height="8" rx="4" fill="#c4d2dc"/><rect x="222" y="173" width="54" height="18" rx="9" fill="#d9f1df"/><circle cx="234" cy="182" r="5" fill="#58a66f"/><path d="M245 182h19" stroke="#5d9b6e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M224 236v29m31-29v29" stroke="#536e85" stroke-width="9" stroke-linecap="round"/><path d="M194 266h91" stroke="#536e85" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="80" cy="197" r="22" fill="#f0c49a"/><path d="M58 197q0-28 29-25l14 18-21-5-9 13z" fill="#614c61"/><path d="M54 231q27-20 53 0v38H54z" fill="#ed8a70"/><path d="m96 221 24-22" stroke="#d99c78" stroke-width="10" stroke-linecap="round"/>
+  <path d="M369 253h56m-48-12v27m40-27v27" stroke="#a77b5d" stroke-width="7" stroke-linecap="round"/><path d="M382 246q10-25 21 0" fill="#e3bd61"/><circle cx="395" cy="247" r="11" fill="#87c49c"/>
+  <path d="M135 286h210" stroke="#c5d8e6" stroke-width="4" stroke-linecap="round"/>
+</svg>
