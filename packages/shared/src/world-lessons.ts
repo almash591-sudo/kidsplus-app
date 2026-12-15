@@ -49,6 +49,10 @@ import {
 } from './world-exoplanet-detection-lessons';
 import { WORLD_MARS_ROVER_LESSON_KEYS, WORLD_MARS_ROVER_LESSONS } from './world-mars-rover-lessons';
 import {
+  WORLD_SPACE_WEATHER_LESSON_KEYS,
+  WORLD_SPACE_WEATHER_LESSONS,
+} from './world-space-weather-lessons';
+import {
   WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
   WORLD_ELECTRIC_CIRCUITS_LESSONS,
 } from './world-electric-circuits-lessons';
@@ -358,6 +362,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_SPACE_WEATHER_LESSON_KEYS,
   ...WORLD_MARS_ROVER_LESSON_KEYS,
   ...WORLD_EXOPLANET_DETECTION_LESSON_KEYS,
   ...WORLD_NATURE_CONSERVATION_LESSON_KEYS,
@@ -461,6 +466,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_SPACE_WEATHER_LESSONS,
   ...WORLD_MARS_ROVER_LESSONS,
   ...WORLD_EXOPLANET_DETECTION_LESSONS,
   ...WORLD_NATURE_CONSERVATION_LESSONS,
@@ -566,6 +572,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_SPACE_WEATHER_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MARS_ROVER_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_EXOPLANET_DETECTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_NATURE_CONSERVATION_LESSONS.map(({ lesson }) => lesson),

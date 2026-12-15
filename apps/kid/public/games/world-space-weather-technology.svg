@@ -1,0 +1,77 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Космическая буря может влиять на некоторые технологии</title>
+  <desc id="desc">
+    Под солнечным ветром показаны спутник, радиосвязь, навигация и линия электропередачи; защитные
+    щиты отмечают, что инженеры готовятся к рискам.
+  </desc>
+  <defs>
+    <linearGradient id="space" x2="0" y2="1">
+      <stop stop-color="#192854" />
+      <stop offset="1" stop-color="#374d7b" />
+    </linearGradient>
+    <linearGradient id="earth" x2="0" y2="1">
+      <stop stop-color="#74d8e6" />
+      <stop offset="1" stop-color="#2861aa" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#space)" />
+  <g fill="#fff" opacity=".65">
+    <circle cx="49" cy="42" r="2" />
+    <circle cx="200" cy="44" r="1.5" />
+    <circle cx="428" cy="52" r="2" />
+    <circle cx="405" cy="266" r="1.5" />
+  </g>
+  <circle cx="79" cy="87" r="37" fill="#ffb958" />
+  <circle cx="79" cy="87" r="27" fill="#ffdd74" />
+  <path
+    d="M79 45V34m0 106v-11m42-42h11M26 87h11"
+    stroke="#ffe793"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <path
+    d="M128 76q105-33 233-1M132 94q116-20 240 0"
+    fill="none"
+    stroke="#ffca74"
+    stroke-width="2"
+    stroke-dasharray="4 8"
+  />
+  <circle cx="245" cy="200" r="83" fill="url(#earth)" />
+  <path
+    d="M197 175q21-29 44-15l-2 22 17 8-9 17-22 1-11 27-17-13 6-17-14-10zM267 153l22 10-4 17-19-6z"
+    fill="#8bd58b"
+  />
+  <g transform="translate(320 105)">
+    <path
+      d="M21 27 3 12l18-6 28 18m0 0L75 5l19 11-41 19"
+      fill="#6ea9e4"
+      stroke="#d7e7ff"
+      stroke-width="2"
+    />
+    <path d="M45 31v21m-10 0h20" stroke="#e7f2ff" stroke-width="3" />
+    <circle cx="49" cy="25" r="7" fill="#ffe08b" />
+  </g>
+  <g fill="none" stroke="#d5e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 242h78m-62-4v-44l-14 48m14-48 14 48m-27-33h27m-23-9 19 1m-15-7 11 1" />
+    <path d="M166 254v-26q0-20 20-20t20 20v26m-29-29h18" />
+    <path d="M293 253h77m-66-1v-42m55 42v-42m-55 12h55m-55 14h55m-62-28 7-11 8 11m40 0 7-11 8 11" />
+  </g>
+  <path d="m374 102 13 20-14 4 14 21-25-27 14-3-11-15z" fill="#ffe17b" />
+  <rect x="48" y="276" width="384" height="29" rx="14" fill="#f2f5ff" />
+  <text
+    x="240"
+    y="295"
+    fill="#293b63"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Инженеры следят за риском и готовят защиту
+  </text>
+</svg>
