@@ -38,6 +38,10 @@ import {
   WORLD_GAME_DESIGN_LESSONS,
 } from './world-game-design-lessons';
 import {
+  WORLD_SEARCH_SORT_LESSON_KEYS,
+  WORLD_SEARCH_SORT_LESSONS,
+} from './world-search-sort-lessons';
+import {
   WORLD_MOVEMENT_LAB_LESSON_KEYS,
   WORLD_MOVEMENT_LAB_LESSONS,
 } from './world-movement-lab-lessons';
@@ -505,6 +509,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_SEARCH_SORT_LESSON_KEYS,
   ...WORLD_GAME_DESIGN_LESSON_KEYS,
   ...WORLD_NUMBER_PATTERNS_LESSON_KEYS,
   ...WORLD_COMPUTER_LOGIC_LESSON_KEYS,
@@ -647,6 +652,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_SEARCH_SORT_LESSONS,
   ...WORLD_GAME_DESIGN_LESSONS,
   ...WORLD_NUMBER_PATTERNS_LESSONS,
   ...WORLD_COMPUTER_LOGIC_LESSONS,
@@ -791,6 +797,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_SEARCH_SORT_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_GAME_DESIGN_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_NUMBER_PATTERNS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_COMPUTER_LOGIC_LESSONS.map(({ lesson }) => lesson),
