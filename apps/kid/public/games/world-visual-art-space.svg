@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Use overlap and size to show near and far</title>
+  <desc id="desc">A large tree in the foreground overlaps a small house and distant hills, making the landscape feel deep.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#DDF0FF"/><stop offset="1" stop-color="#FFF5DD"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#486276" flood-opacity=".13"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><circle cx="812" cy="96" r="50" fill="#F5D474" opacity=".72"/><path d="M0 336q137-93 278-2t285-5q147-115 397-21v232H0z" fill="#A7C9B8"/><path d="M0 383q170-85 326 10t305-5q168-74 329-25v177H0z" fill="#8FBA92"/>
+  <g filter="url(#shade)" transform="translate(-115 0)"><path d="M508 268h171v143H508z" fill="#F6E3BD"/><path d="m488 273 104-90 108 90z" fill="#C97C63"/><rect x="575" y="324" width="39" height="87" rx="7" fill="#8A6550"/><rect x="529" y="300" width="37" height="38" rx="5" fill="#A6D3E0"/><rect x="625" y="300" width="37" height="38" rx="5" fill="#A6D3E0"/></g>
+  <path d="M0 447q228-54 470 2t490-8v99H0z" fill="#74A982"/>
+  <g filter="url(#shade)"><path d="M284 444V244" stroke="#8D5D43" stroke-width="42" stroke-linecap="round"/><circle cx="280" cy="220" r="111" fill="#5D9A69"/><circle cx="211" cy="249" r="68" fill="#72AE76"/><circle cx="342" cy="250" r="74" fill="#4F8D61"/><circle cx="280" cy="159" r="71" fill="#77B47C"/></g>
+  <path d="M83 433h773" stroke="#BBD9AF" stroke-width="7" stroke-linecap="round"/><circle cx="194" cy="407" r="6" fill="#F5D16B"/><circle cx="717" cy="421" r="7" fill="#F5D16B"/><circle cx="759" cy="394" r="5" fill="#E98178"/>
+  <g transform="translate(701 176)"><circle cx="46" cy="38" r="28" fill="#fff" opacity=".88"/><path d="M35 42h22m-11-11v22" stroke="#7189A1" stroke-width="5" stroke-linecap="round"/></g>
+  <path d="M736 280q64-63 118-10m-57-28 15 28 24-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+  <path d="M210 458h165m143-61h130m87-37h101" stroke="#547D66" stroke-width="6" stroke-linecap="round" opacity=".55"/><circle cx="210" cy="458" r="9" fill="#F2C85D"/><circle cx="508" cy="397" r="8" fill="#F2C85D"/><circle cx="675" cy="360" r="7" fill="#F2C85D"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Notice large shapes before drawing small details</title>
+  <desc id="desc">A child studies an owl made from simple circles and triangles, then adds smaller features to a finished drawing.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#425A71" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="128" cy="99" r="53" fill="#F5D778" opacity=".7"/><path d="M0 447q221-60 440 2t520-8v99H0z" fill="#D9EBDD"/>
+  <g filter="url(#shade)"><rect x="67" y="118" width="375" height="310" rx="30" fill="#fff"/><rect x="518" y="118" width="375" height="310" rx="30" fill="#fff"/></g>
+  <text x="255" y="165" text-anchor="middle" fill="#718A9A" font-family="Arial,sans-serif" font-size="24" font-weight="700">БОЛЬШИЕ ФОРМЫ</text>
+  <g stroke="#8DB6C5" stroke-width="6" stroke-dasharray="12 10" fill="none"><ellipse cx="250" cy="291" rx="103" ry="108"/><circle cx="206" cy="253" r="40"/><circle cx="294" cy="253" r="40"/><path d="m250 165 38 40h-76z"/></g>
+  <ellipse cx="250" cy="294" rx="92" ry="104" fill="#B28BB7"/><path d="m176 225 33-61 36 53m-2 0 39-53 34 64" fill="#B28BB7"/><ellipse cx="212" cy="258" rx="39" ry="44" fill="#F8EBD6"/><ellipse cx="289" cy="258" rx="39" ry="44" fill="#F8EBD6"/><circle cx="216" cy="262" r="10" fill="#343F49"/><circle cx="286" cy="262" r="10" fill="#343F49"/><path d="m240 288 20 0-10 15z" fill="#E6A94F"/><ellipse cx="250" cy="341" rx="50" ry="31" fill="#E8C56F"/><path d="m224 387-10 23m65-23 10 23" stroke="#A8774C" stroke-width="9" stroke-linecap="round"/>
+  <path d="M454 272h52m-18-18 20 18-20 18" fill="none" stroke="#8DB6A3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="704" y="165" text-anchor="middle" fill="#718A9A" font-family="Arial,sans-serif" font-size="24" font-weight="700">МЕЛКИЕ ДЕТАЛИ</text>
+  <g transform="translate(620 190)"><ellipse cx="83" cy="117" rx="78" ry="95" fill="#D59C72"/><path d="m25 50 31-53 36 49m10 0 37-49 29 59" fill="#D59C72"/><ellipse cx="58" cy="81" rx="29" ry="33" fill="#FFF0D7"/><ellipse cx="110" cy="81" rx="29" ry="33" fill="#FFF0D7"/><circle cx="61" cy="84" r="8" fill="#343F49"/><circle cx="107" cy="84" r="8" fill="#343F49"/><path d="m74 103 18 0-9 13z" fill="#E9A64C"/><ellipse cx="83" cy="156" rx="43" ry="25" fill="#F1D27E"/><path d="M48 193q34 15 70 0m-89-69 12-6m94 6 13-7" fill="none" stroke="#A67455" stroke-width="5" stroke-linecap="round"/><circle cx="147" cy="205" r="7" fill="#E58479"/><path d="M56 207h52" stroke="#739E87" stroke-width="7" stroke-linecap="round"/></g>
+  <g fill="#E98E7C"><circle cx="760" cy="215" r="5"/><circle cx="775" cy="225" r="4"/><circle cx="642" cy="388" r="5"/></g>
+</svg>

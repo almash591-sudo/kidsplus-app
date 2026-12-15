@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Revise a drawing so the viewer notices the main idea</title>
+  <desc id="desc">Three small sketches show a lighthouse first hidden among many buildings, then made larger and clearer with open space around it.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#FFF1E4"/><stop offset="1" stop-color="#EAF3FF"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C5C6B" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="830" cy="94" r="50" fill="#F3D276" opacity=".72"/><path d="M0 440q220-57 460 3t500-7v104H0z" fill="#D7E9DE"/>
+  <g filter="url(#shade)"><rect x="57" y="115" width="248" height="315" rx="28" fill="#fff"/><rect x="356" y="115" width="248" height="315" rx="28" fill="#fff"/><rect x="655" y="115" width="248" height="315" rx="28" fill="#fff"/></g>
+  <g fill="#728895" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle"><text x="181" y="158">ЧЕРНОВИК</text><text x="480" y="158">ПРОВЕРКА</text><text x="779" y="158">НОВАЯ ИДЕЯ</text></g>
+  <g transform="translate(86 188)" fill="#9CB6BA"><path d="M7 139h45v82H7zM61 126h48v95H61zM124 144h38v77h-38zM168 125h48v96h-48z"/><path d="M85 65h44v146H85z" fill="#E58E78"/><path d="m80 68 27-43 28 43z" fill="#E9BD59"/><rect x="96" y="91" width="22" height="36" rx="4" fill="#DCECF0"/><path d="M0 221h226" stroke="#70A2AB" stroke-width="8"/></g>
+  <path d="M307 270h42m-16-16 18 16-18 16m256-16h43m-17-16 18 16-18 16" fill="none" stroke="#86AA9A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(388 197)" fill="#A7BDC0"><path d="M5 142h37v77H5zM52 136h39v83H52zM142 145h34v74h-34zM187 133h39v86h-39z"/><path d="M89 77h48v139H89z" fill="#E38C77"/><path d="m84 80 29-46 29 46z" fill="#E7BD5C"/><rect x="102" y="101" width="22" height="38" rx="4" fill="#DCECF0"/><path d="M0 220h226" stroke="#70A2AB" stroke-width="8"/></g>
+  <g transform="translate(684 189)"><path d="M10 222h195" stroke="#70A2AB" stroke-width="8" stroke-linecap="round"/><path d="M84 101h55v121H84z" fill="#E98C77"/><path d="m77 104 34-57 35 57z" fill="#E9BE58"/><rect x="97" y="121" width="30" height="36" rx="5" fill="#DCECF0"/><path d="M74 103 51 90m96 12 23-14" stroke="#F1CA61" stroke-width="9" stroke-linecap="round"/><path d="M41 222h39v-66H41zM153 222h40v-63h-40z" fill="#A8C6C1"/><circle cx="194" cy="48" r="23" fill="#F2D477"/><path d="M29 135q27-29 48-5m86 17q22-23 42-7" fill="none" stroke="#BBD8EC" stroke-width="10" stroke-linecap="round"/></g>
+  <path d="M708 411h139" stroke="#8BB59B" stroke-width="5" stroke-linecap="round"/><circle cx="777" cy="411" r="11" fill="#E88878"/><path d="m771 411 5 5 9-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -9,6 +9,10 @@ import {
   WORLD_MUSIC_WORKSHOP_LESSONS,
 } from './world-music-workshop-lessons';
 import {
+  WORLD_VISUAL_ART_STUDIO_LESSON_KEYS,
+  WORLD_VISUAL_ART_STUDIO_LESSONS,
+} from './world-visual-art-studio-lessons';
+import {
   WORLD_COMMUNICATION_ACCESS_LESSON_KEYS,
   WORLD_COMMUNICATION_ACCESS_LESSONS,
 } from './world-communication-access-lessons';
@@ -464,6 +468,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_VISUAL_ART_STUDIO_LESSON_KEYS,
   ...WORLD_MUSIC_WORKSHOP_LESSON_KEYS,
   ...WORLD_FILE_CARE_LESSON_KEYS,
   ...WORLD_COMMUNICATION_ACCESS_LESSON_KEYS,
@@ -595,6 +600,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_VISUAL_ART_STUDIO_LESSONS,
   ...WORLD_MUSIC_WORKSHOP_LESSONS,
   ...WORLD_FILE_CARE_LESSONS,
   ...WORLD_COMMUNICATION_ACCESS_LESSONS,
@@ -728,6 +734,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_VISUAL_ART_STUDIO_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MUSIC_WORKSHOP_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FILE_CARE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_COMMUNICATION_ACCESS_LESSONS.map(({ lesson }) => lesson),

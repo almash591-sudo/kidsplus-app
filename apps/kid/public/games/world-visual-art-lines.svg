@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Lines can suggest different movements</title>
+  <desc id="desc">A ribbon and a drifting leaf follow a smooth wave, with straight, curved and zigzag line examples nearby.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EFF4FF"/><stop offset="1" stop-color="#E9F5E8"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#495E76" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="826" cy="96" r="50" fill="#F4D276" opacity=".72"/><path d="M0 432q215-46 433 5t527-8v111H0z" fill="#D8E9D7"/>
+  <g filter="url(#shade)"><rect x="64" y="112" width="470" height="323" rx="32" fill="#fff"/><rect x="577" y="112" width="320" height="323" rx="32" fill="#fff"/></g>
+  <path d="M109 177h102" stroke="#6D9DB1" stroke-width="9" stroke-linecap="round"/><path d="M109 240c42-60 60 60 102 0" fill="none" stroke="#927DB5" stroke-width="9" stroke-linecap="round"/><path d="M109 304q25-42 51 0t51 0" fill="none" stroke="#E88778" stroke-width="9" stroke-linecap="round"/><path d="m109 378 26-40 26 40 26-40 26 40" fill="none" stroke="#E5B54E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#617A86" font-family="Arial,sans-serif" font-size="21" font-weight="700"><text x="244" y="184">ПРЯМАЯ</text><text x="244" y="247">ДУГА</text><text x="244" y="311">ВОЛНА</text><text x="244" y="375">ЗИГЗАГ</text></g>
+  <path d="M367 177h119m-119 63h112m-112 64h116m-116 64h112" stroke="#DDE8E4" stroke-width="4" stroke-linecap="round"/>
+  <text x="737" y="157" text-anchor="middle" fill="#718A9A" font-family="Arial,sans-serif" font-size="22" font-weight="700">ПУТЬ ЛЕНТЫ</text>
+  <path d="M619 251c31-53 61 54 92 0s61 54 92 0" fill="none" stroke="#E78B7A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M638 251q20-48 38 0m-38 0q20 48 38 0" fill="#F5C45A" stroke="#D79C42" stroke-width="5"/><path d="M840 212q26-7 32 19-9 31-43 25-14-19 11-44z" fill="#8EC58E"/><path d="M830 247q21-17 37-16" stroke="#5A9767" stroke-width="4"/>
+  <circle cx="639" cy="210" r="5" fill="#93C3D0"/><circle cx="671" cy="199" r="5" fill="#93C3D0"/><circle cx="701" cy="207" r="5" fill="#93C3D0"/><circle cx="730" cy="201" r="5" fill="#93C3D0"/><circle cx="761" cy="209" r="5" fill="#93C3D0"/>
+  <path d="M674 318q60 43 118 0" fill="none" stroke="#B6D7BC" stroke-width="6" stroke-dasharray="3 15" stroke-linecap="round"/><path d="M722 335v41" stroke="#7BA890" stroke-width="6" stroke-linecap="round"/><path d="m708 364 14 14 14-14" fill="none" stroke="#7BA890" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
