@@ -1,0 +1,94 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Переменная хранит значение</title>
+  <desc id="desc">Счётчик звёзд меняется с одного на два после того, как герой собрал звезду.</desc>
+  <rect width="480" height="320" rx="28" fill="#f4f0ff" />
+  <circle cx="414" cy="52" r="22" fill="#ffe08a" />
+  <rect
+    x="42"
+    y="91"
+    width="128"
+    height="130"
+    rx="20"
+    fill="#d8c8ff"
+    stroke="#9170dc"
+    stroke-width="4"
+  />
+  <path
+    d="M58 91v-16h96v16"
+    fill="#b79bf2"
+    stroke="#9170dc"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <rect x="63" y="122" width="86" height="69" rx="14" fill="#fff" />
+  <circle cx="106" cy="156" r="21" fill="#ffd256" />
+  <text
+    x="106"
+    y="164"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="27"
+    font-weight="700"
+    fill="#57491f"
+  >
+    1
+  </text>
+  <path d="M170 155h76" stroke="#7863b4" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M234 143l15 12-15 12"
+    fill="none"
+    stroke="#7863b4"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M205 102l8 17 19 3-14 13 4 19-17-10-17 10 4-19-14-13 19-3z"
+    fill="#ffc842"
+    stroke="#e0aa2a"
+    stroke-width="3"
+  />
+  <rect
+    x="266"
+    y="91"
+    width="154"
+    height="130"
+    rx="20"
+    fill="#d8c8ff"
+    stroke="#9170dc"
+    stroke-width="4"
+  />
+  <path
+    d="M285 91v-16h116v16"
+    fill="#b79bf2"
+    stroke="#9170dc"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <rect x="286" y="122" width="114" height="69" rx="14" fill="#fff" />
+  <circle cx="343" cy="156" r="21" fill="#ffd256" />
+  <text
+    x="343"
+    y="164"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="27"
+    font-weight="700"
+    fill="#57491f"
+  >
+    2
+  </text>
+  <g transform="translate(71 249)">
+    <path d="M0 26h338" stroke="#d7d0ed" stroke-width="8" stroke-linecap="round" />
+    <circle cx="41" cy="26" r="15" fill="#7acb9a" />
+    <circle cx="104" cy="26" r="15" fill="#7acb9a" />
+    <path d="M168 5l6 13 14 2-10 9 2 14-12-7-12 7 2-14-10-9 14-2z" fill="#ffc842" />
+    <circle cx="246" cy="26" r="15" fill="#7acb9a" />
+    <circle cx="309" cy="26" r="15" fill="#7acb9a" />
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Цикл повторяет команду</title>
+  <desc id="desc">Зелёный блок с четырьмя повторами ставит четыре звезды в ряд.</desc>
+  <rect width="480" height="320" rx="28" fill="#edf8f2" />
+  <circle cx="409" cy="56" r="23" fill="#ffe08b" />
+  <rect
+    x="36"
+    y="55"
+    width="171"
+    height="76"
+    rx="18"
+    fill="#d1f1dc"
+    stroke="#45a878"
+    stroke-width="4"
+  />
+  <path
+    d="M61 94a27 27 0 1 1 9 20"
+    fill="none"
+    stroke="#23845b"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M60 106l3 13 13-3"
+    fill="none"
+    stroke="#23845b"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="137" cy="81" r="17" fill="#fff" stroke="#45a878" stroke-width="3" />
+  <path d="M137 70v22m-11-11h22" stroke="#23845b" stroke-width="4" stroke-linecap="round" />
+  <path d="M207 93h39" stroke="#4b8d72" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M238 82l14 11-14 11"
+    fill="none"
+    stroke="#4b8d72"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="254"
+    y="55"
+    width="188"
+    height="76"
+    rx="18"
+    fill="#fff"
+    stroke="#d9e8dc"
+    stroke-width="3"
+  />
+  <circle cx="286" cy="93" r="20" fill="#ffd45b" />
+  <path d="M286 78l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" fill="#f8b927" />
+  <path d="M321 76v34M347 76v34M373 76v34M399 76v34" stroke="#d1e4d7" stroke-width="3" />
+  <circle cx="321" cy="93" r="10" fill="#ffcf4f" />
+  <circle cx="347" cy="93" r="10" fill="#ffcf4f" />
+  <circle cx="373" cy="93" r="10" fill="#ffcf4f" />
+  <circle cx="399" cy="93" r="10" fill="#ffcf4f" />
+  <path d="M67 188h346" stroke="#5d9f7b" stroke-width="7" stroke-linecap="round" />
+  <circle cx="91" cy="188" r="11" fill="#23845b" />
+  <circle cx="389" cy="188" r="11" fill="#23845b" />
+  <g fill="#ffd04d" stroke="#e4a927" stroke-width="2">
+    <path d="M114 217l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" />
+    <path d="M198 217l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" />
+    <path d="M282 217l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" />
+    <path d="M366 217l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" />
+  </g>
+  <rect x="34" y="274" width="412" height="20" rx="10" fill="#d2ecdc" />
+</svg>
