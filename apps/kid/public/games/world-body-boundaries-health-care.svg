@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Врач объясняет помощь ребёнку и взрослому</title>
+  <desc id="desc">
+    Ребёнок полностью одет, рядом с ним близкий взрослый, а врач показывает карточку с
+    вопросительным знаком и простым планом.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 257q120-34 240 0t240 0v63H0" fill="#d3e8d2" />
+  <rect
+    x="196"
+    y="60"
+    width="124"
+    height="135"
+    rx="14"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="5"
+  />
+  <path
+    d="M220 93h75m-75 28h75m-75 28h46"
+    stroke="#9db9c4"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="250" cy="133" r="38" fill="#d3e8d2" opacity="0.7" />
+  <path d="M250 116v22m0 14v2" stroke="#668399" stroke-width="7" stroke-linecap="round" />
+  <circle cx="94" cy="183" r="25" fill="#efb995" />
+  <path d="M59 280q3-73 35-73t35 73" fill="#e98d68" />
+  <path d="M77 165q3-29 20-29t19 29" fill="#704f3c" />
+  <circle cx="158" cy="178" r="25" fill="#d99a76" />
+  <path d="M123 280q3-73 35-73t35 73" fill="#6c89c4" />
+  <path d="M141 160q3-29 18-29t20 29" fill="#53485a" />
+  <circle cx="382" cy="171" r="26" fill="#efb995" />
+  <path d="M344 280q3-79 38-79t38 79" fill="#fff" stroke="#76ad78" stroke-width="6" />
+  <path d="M360 149q3-31 22-31t22 31" fill="#4b4352" />
+  <path
+    d="M365 178h7m19 0h7m-22 11q7 5 14 0"
+    fill="none"
+    stroke="#4b4352"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M359 211v25q0 20 23 20t23-20v-12"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="M175 185h18m127 0h20" stroke="#668399" stroke-width="5" stroke-linecap="round" />
+</svg>

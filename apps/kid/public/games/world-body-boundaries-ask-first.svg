@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Дети спрашивают и уважают слово «стоп»</title>
+  <desc id="desc">
+    Ребёнок поднимает ладонь со знаком остановки, а второй ребёнок отступает и оставляет ему место.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 258q120-32 240 0t240 0v62H0" fill="#d3e8d2" />
+  <circle cx="133" cy="177" r="30" fill="#efb995" />
+  <path d="M91 277q3-70 42-70t42 70" fill="#e9c46a" />
+  <path d="M108 157q3-32 27-32t28 32" fill="#704f3c" />
+  <path
+    d="M119 181h7m22 0h7m-24 13q7 6 14 0"
+    fill="none"
+    stroke="#4b4352"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M168 225q17-14 22-38m-2-13 12-10 9 11-12 15"
+    fill="none"
+    stroke="#efb995"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M203 157h47"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-dasharray="8 9"
+    stroke-linecap="round"
+  />
+  <circle cx="344" cy="177" r="30" fill="#d99a76" />
+  <path d="M302 277q3-70 42-70t42 70" fill="#6c89c4" />
+  <path d="M317 157q3-32 27-32t28 32" fill="#53485a" />
+  <path
+    d="M330 181h7m22 0h7m-24 13q7 6 14 0"
+    fill="none"
+    stroke="#4b4352"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M305 224q-19-11-17-35"
+    fill="none"
+    stroke="#d99a76"
+    stroke-width="12"
+    stroke-linecap="round"
+  />
+  <path
+    d="M207 90q6-23 31-23h75q22 0 26 23l-4 33h-124z"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M239 88h59" stroke="#9db9c4" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M207 109h-18l-16 13v-36"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M244 83v29" stroke="#e98d68" stroke-width="6" stroke-linecap="round" />
+  <path d="M237 89h14" stroke="#e98d68" stroke-width="6" stroke-linecap="round" />
+</svg>
