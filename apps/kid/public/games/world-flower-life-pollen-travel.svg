@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Пчела переносит пыльцу между цветами</title>
+  <desc id="desc">Пчела летит от одного розового цветка к другому; жёлтые частицы пыльцы прилипли к её телу.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf7ff"/><stop offset="1" stop-color="#fff6d8"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".15"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="406" cy="53" r="24" fill="#ffdc7d"/><path d="M0 273q120-23 245 0t235 0v47H0z" fill="#d7ecd8"/>
+  <g stroke="#5e9d69" stroke-width="11" stroke-linecap="round"><path d="M94 207v68m0-45q-28-28-47 2 24 24 47-2"/><path d="M391 200v75m0-49q26-30 47-1-24 24-47 1"/></g>
+  <g fill="#ef91ad" stroke="#bd6286" stroke-width="3"><circle cx="94" cy="164" r="18"/><ellipse cx="94" cy="136" rx="14" ry="27"/><ellipse cx="94" cy="192" rx="14" ry="27"/><ellipse cx="66" cy="164" rx="27" ry="14"/><ellipse cx="122" cy="164" rx="27" ry="14"/><circle cx="391" cy="157" r="18"/><ellipse cx="391" cy="129" rx="14" ry="27"/><ellipse cx="391" cy="185" rx="14" ry="27"/><ellipse cx="363" cy="157" rx="27" ry="14"/><ellipse cx="419" cy="157" rx="27" ry="14"/></g>
+  <circle cx="94" cy="164" r="12" fill="#f5c951" stroke="#aa7e37" stroke-width="3"/><circle cx="391" cy="157" r="12" fill="#f5c951" stroke="#aa7e37" stroke-width="3"/>
+  <path d="M128 94q89-47 171 8t-6 69" fill="none" stroke="#70aeca" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/><path d="m282 161 14 12-16 5" fill="#70aeca"/>
+  <g filter="url(#shadow)"><ellipse cx="251" cy="151" rx="43" ry="27" fill="#f4c64e" stroke="#98753d" stroke-width="4"/><path d="M231 127v48m22-51v54" stroke="#413d42" stroke-width="8"/><circle cx="285" cy="146" r="16" fill="#413d42"/><circle cx="291" cy="142" r="3" fill="#fff"/><ellipse cx="239" cy="115" rx="18" ry="28" transform="rotate(-36 239 115)" fill="#fff" fill-opacity=".78" stroke="#7bacc1" stroke-width="3"/><ellipse cx="269" cy="112" rx="18" ry="28" transform="rotate(30 269 112)" fill="#fff" fill-opacity=".78" stroke="#7bacc1" stroke-width="3"/><path d="M295 134q7-15 18-11m-21 8q12-19 25-15" fill="none" stroke="#413d42" stroke-width="3" stroke-linecap="round"/></g>
+  <g fill="#f4c64e" stroke="#aa8039" stroke-width="2"><circle cx="229" cy="143" r="6"/><circle cx="244" cy="174" r="6"/><circle cx="265" cy="134" r="6"/><circle cx="277" cy="163" r="6"/></g>
+  <circle cx="160" cy="125" r="4" fill="#f4c64e"/><circle cx="183" cy="105" r="5" fill="#f4c64e"/><circle cx="311" cy="192" r="4" fill="#f4c64e"/>
+</svg>

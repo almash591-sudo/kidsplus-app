@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Семя прорастает и становится цветущим растением</title>
+  <desc id="desc">Последовательность показывает семя в почве, первый корешок, зелёный росток и взрослое цветущее растение.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf7ff"/><stop offset="1" stop-color="#fff2de"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#344963" flood-opacity=".13"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="419" cy="47" r="24" fill="#ffdc7c"/><path d="M0 227q105-21 220 0t260 0v93H0z" fill="#9d7958"/><path d="M0 223q100-15 210 0t270 0v22q-112-18-225 0T0 245z" fill="#6ead6b"/>
+  <g fill="#fff" filter="url(#shadow)"><circle cx="86" cy="77" r="18"/><circle cx="107" cy="72" r="22"/><circle cx="129" cy="78" r="17"/></g><path d="M108 104v42" stroke="#64a8c0" stroke-width="5" stroke-linecap="round"/><path d="m99 137 9 12 9-12" fill="none" stroke="#64a8c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- seed -->
+  <ellipse cx="83" cy="202" rx="19" ry="12" transform="rotate(-25 83 202)" fill="#b67843" stroke="#754b34" stroke-width="3"/><path d="M76 205q12-10 20-9" fill="none" stroke="#e9bb78" stroke-width="3"/>
+  <!-- root -->
+  <ellipse cx="204" cy="204" rx="18" ry="11" fill="#b67843" stroke="#754b34" stroke-width="3"/><path d="M203 210q-2 26 4 41t-4 28m1-24-13 12m14-2 13 9" fill="none" stroke="#f0dcad" stroke-width="5" stroke-linecap="round"/>
+  <!-- sprout -->
+  <path d="M326 226v-57q0-24 19-31" fill="none" stroke="#438c56" stroke-width="9" stroke-linecap="round"/><path d="M325 190q-32-37-52-9 17 28 52 9m15-22q16-33 42-15-9 29-42 15" fill="#82c775" stroke="#4b965d" stroke-width="4"/>
+  <!-- flowering adult plant -->
+  <path d="M421 226v-99" fill="none" stroke="#478f55" stroke-width="9" stroke-linecap="round"/><path d="M420 181q-33-36-51-7 17 26 51 7m0-21q31-31 45-4-20 24-45 4" fill="#7fbe75" stroke="#4a9258" stroke-width="4"/>
+  <g fill="#ef90ad" stroke="#bd6085" stroke-width="2"><circle cx="421" cy="105" r="14"/><ellipse cx="421" cy="83" rx="11" ry="20"/><ellipse cx="421" cy="127" rx="11" ry="20"/><ellipse cx="399" cy="105" rx="20" ry="11"/><ellipse cx="443" cy="105" rx="20" ry="11"/></g><circle cx="421" cy="105" r="9" fill="#f5cb55"/>
+  <path d="M119 204h44m59 0h48m67 0h36" fill="none" stroke="#6aa7bc" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 8"/><path d="m154 196 10 8-10 8m38-16 10 8-10 8m65-16 10 8-10 8m27-16 10 8-10 8m35-16 10 8-10 8" fill="none" stroke="#6aa7bc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 291h410" stroke="#78573f" stroke-width="4" stroke-linecap="round"/>
+</svg>
