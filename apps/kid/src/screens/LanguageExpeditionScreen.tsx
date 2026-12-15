@@ -37,6 +37,7 @@ interface AdventureProgress {
 
 const STORAGE_KEY = 'kidsplus-language-expedition-v1';
 const PROGRESS_MIGRATION_VERSION = 1;
+const MAX_LANGUAGE_LEVEL = 18;
 const DEFAULT_PROGRESS: AdventureProgress = {
   migrationVersion: PROGRESS_MIGRATION_VERSION,
   levels: { en: 1, zh: 1 },
@@ -68,7 +69,7 @@ function migrateLevel(level: number | undefined, migratePreviousCeiling: boolean
   if (migratePreviousCeiling && level === 7) return 8;
   if (migratePreviousCeiling && (level === 5 || level === 6)) return 7;
   if (migratePreviousCeiling && level === 3) return 4;
-  return Math.max(1, Math.min(16, level ?? 1));
+  return Math.max(1, Math.min(MAX_LANGUAGE_LEVEL, level ?? 1));
 }
 
 function readProgress(): AdventureProgress {
@@ -363,7 +364,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     }
     const nextLevel =
       firstTryCount >= 7
-        ? Math.min(16, levelAtStart + 1)
+        ? Math.min(MAX_LANGUAGE_LEVEL, levelAtStart + 1)
         : firstTryCount <= 3
           ? Math.max(1, levelAtStart - 1)
           : levelAtStart;
@@ -457,7 +458,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
               <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
               <h1 id="language-topic-title">Выбери мир</h1>
               <span>
-                Ступень {progressLevel} из 16 ·{' '}
+                Ступень {progressLevel} из {MAX_LANGUAGE_LEVEL} ·{' '}
                 {progressLevel >= 4
                   ? 'новые истории идут первыми'
                   : 'задания станут сложнее по твоим ответам'}
@@ -572,7 +573,10 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             </b>
           </p>
           <p>
-            Твоя ступень: <b>{result.nextLevel} из 16</b>
+            Твоя ступень:{' '}
+            <b>
+              {result.nextLevel} из {MAX_LANGUAGE_LEVEL}
+            </b>
           </p>
           <div className="language-finish-actions">
             <button type="button" className="language-next" onClick={() => setPhase('topic')}>
