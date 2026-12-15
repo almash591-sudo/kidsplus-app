@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">A butterfly shows mirror symmetry</title>
+  <desc id="desc">A butterfly with matching left and right wing outlines sits across a dotted vertical fold line.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="89" r="44" fill="#F2D477" opacity=".8"/><path d="M0 441q240-39 475 2t485-3v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <path d="M480 127v282" stroke="#8BA7B9" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14"/>
+  <path d="M464 265C418 164 299 143 241 192c-53 45-18 134 35 142-39 16-47 67-8 84 54 24 150-30 196-111z" fill="#F18B99" stroke="#CA6174" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M496 265c46-101 165-122 223-73 53 45 18 134-35 142 39 16 47 67 8 84-54 24-150-30-196-111z" fill="#F18B99" stroke="#CA6174" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M464 265C418 164 299 143 241 192c-53 45-18 134 35 142-39 16-47 67-8 84 54 24 150-30 196-111z" fill="none" stroke="#fff3d4" stroke-width="5" stroke-dasharray="11 12" stroke-linejoin="round"/>
+  <path d="M496 265c46-101 165-122 223-73 53 45 18 134-35 142 39 16 47 67 8 84-54 24-150-30-196-111z" fill="none" stroke="#fff3d4" stroke-width="5" stroke-dasharray="11 12" stroke-linejoin="round"/>
+  <ellipse cx="480" cy="290" rx="20" ry="82" fill="#465E73"/><circle cx="480" cy="194" r="19" fill="#465E73"/><path d="M474 180q-34-37-54-29m66 29q34-37 54-29" fill="none" stroke="#465E73" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#F7D36E"><circle cx="343" cy="228" r="16"/><circle cx="617" cy="228" r="16"/><circle cx="320" cy="336" r="13"/><circle cx="640" cy="336" r="13"/></g><g fill="#FFFFFF"><circle cx="343" cy="228" r="6"/><circle cx="617" cy="228" r="6"/><circle cx="320" cy="336" r="5"/><circle cx="640" cy="336" r="5"/></g>
+</svg>

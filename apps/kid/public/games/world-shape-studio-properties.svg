@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Shapes keep their properties when turned</title>
+  <desc id="desc">A triangle, an upright square and the same square turned like a diamond show how sides and corners identify a shape.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="836" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 447q230-40 474 0t486-4v97H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <g stroke="#D9E5EE" stroke-width="3"><rect x="116" y="126" width="210" height="272" rx="24" fill="#F8FBFF"/><rect x="375" y="126" width="210" height="272" rx="24" fill="#F8FBFF"/><rect x="634" y="126" width="210" height="272" rx="24" fill="#F8FBFF"/></g>
+  <path d="M154 311l65-113 65 113z" fill="#FFCE73" stroke="#DE9F3F" stroke-width="9" stroke-linejoin="round"/><circle cx="154" cy="323" r="10" fill="#5186B7"/><circle cx="284" cy="323" r="10" fill="#5186B7"/><circle cx="219" cy="210" r="10" fill="#5186B7"/>
+  <rect x="418" y="206" width="124" height="124" rx="4" fill="#8EC8B3" stroke="#4D9A7F" stroke-width="9"/><path d="M418 345h124" stroke="#73A898" stroke-width="7" stroke-linecap="round"/><circle cx="418" cy="345" r="9" fill="#F0BE56"/><circle cx="542" cy="345" r="9" fill="#F0BE56"/>
+  <path d="M735 191l73 73-73 73-73-73z" fill="#9DBAF4" stroke="#6689CF" stroke-width="9" stroke-linejoin="round"/><path d="M673 359q62 35 124 0" fill="none" stroke="#73A898" stroke-width="7" stroke-linecap="round"/><path d="M737 343v26" stroke="#73A898" stroke-width="6" stroke-linecap="round"/><path d="M762 337l-25 31-25-31" fill="none" stroke="#73A898" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F5CD63"><circle cx="365" cy="265" r="8"/><circle cx="603" cy="265" r="8"/></g><path d="M349 265h28M587 265h28" stroke="#A3B5C5" stroke-width="5" stroke-linecap="round"/>
+</svg>

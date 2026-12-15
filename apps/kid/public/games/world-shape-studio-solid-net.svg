@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Fold six squares into a cube</title>
+  <desc id="desc">A six-square cube net with dashed fold lines points toward an isometric cube showing three of its six square faces.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q233-39 474 0t486-4v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <g stroke="#587FAE" stroke-width="5" stroke-linejoin="round"><rect x="183" y="230" width="86" height="86" fill="#A8C9F0"/><rect x="269" y="230" width="86" height="86" fill="#81B7D7"/><rect x="355" y="230" width="86" height="86" fill="#A8C9F0"/><rect x="441" y="230" width="86" height="86" fill="#81B7D7"/><rect x="269" y="144" width="86" height="86" fill="#C0DDF0"/><rect x="269" y="316" width="86" height="86" fill="#C0DDF0"/></g>
+  <g stroke="#fff" stroke-width="5" stroke-dasharray="7 8"><path d="M269 230v86m86-86v86m86-86v86M269 230h86m-86 86h86"/></g>
+  <path d="M577 272h81m-30-27 30 27-30 27" fill="none" stroke="#E2B74E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M747 156l95 55v111l-95 55-95-55V211z" fill="#83B9D7" stroke="#587FAE" stroke-width="8" stroke-linejoin="round"/><path d="M747 156v111m95-56-95 56-95-56" fill="none" stroke="#587FAE" stroke-width="8" stroke-linejoin="round"/><path d="M747 267v110" stroke="#587FAE" stroke-width="8"/><path d="M674 217l73 42 73-42" fill="none" stroke="#D6ECF7" stroke-width="5" opacity=".8"/>
+  <circle cx="696" cy="195" r="8" fill="#F2D477"/><circle cx="810" cy="321" r="8" fill="#F2D477"/>
+</svg>
