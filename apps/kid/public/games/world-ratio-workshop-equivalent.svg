@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Equivalent groups keep the same ratio</title>
+  <desc id="desc">One red and blue group has two red counters and three blue counters. Repeating the whole group makes four red and six blue counters, keeping the same ratio.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E8F5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="840" cy="82" r="43" fill="#F2D477" opacity=".8"/><path d="M0 447q230-38 475 0t485-5v98H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="66" y="70" width="828" height="380" rx="34" fill="#fff"/></g>
+  <text x="480" y="127" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="26" font-weight="700">ОДНА КОМАНДА</text>
+  <circle cx="367" cy="190" r="28" fill="#E87868"/><circle cx="425" cy="190" r="28" fill="#E87868"/><circle cx="513" cy="190" r="25" fill="#5A91D2"/><circle cx="563" cy="190" r="25" fill="#5A91D2"/><circle cx="613" cy="190" r="25" fill="#5A91D2"/>
+  <path d="M480 239v42m-16-16 16 16 16-16" fill="none" stroke="#E3A94F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="480" y="321" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="26" font-weight="700">ДВЕ ТАКИЕ КОМАНДЫ</text>
+  <circle cx="301" cy="374" r="25" fill="#E87868"/><circle cx="353" cy="374" r="25" fill="#E87868"/><circle cx="405" cy="374" r="25" fill="#E87868"/><circle cx="457" cy="374" r="25" fill="#E87868"/>
+  <circle cx="518" cy="374" r="23" fill="#5A91D2"/><circle cx="564" cy="374" r="23" fill="#5A91D2"/><circle cx="610" cy="374" r="23" fill="#5A91D2"/><circle cx="656" cy="374" r="23" fill="#5A91D2"/><circle cx="702" cy="374" r="23" fill="#5A91D2"/><circle cx="748" cy="374" r="23" fill="#5A91D2"/>
+  <text x="480" y="430" text-anchor="middle" fill="#324A60" font-family="Arial,sans-serif" font-size="28" font-weight="700">2 : 3 = 4 : 6</text>
+</svg>

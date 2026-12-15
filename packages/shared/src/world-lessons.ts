@@ -22,6 +22,10 @@ import {
   WORLD_FRACTION_WORKSHOP_LESSONS,
 } from './world-fraction-workshop-lessons';
 import {
+  WORLD_RATIO_WORKSHOP_LESSON_KEYS,
+  WORLD_RATIO_WORKSHOP_LESSONS,
+} from './world-ratio-workshop-lessons';
+import {
   WORLD_MOVEMENT_LAB_LESSON_KEYS,
   WORLD_MOVEMENT_LAB_LESSONS,
 } from './world-movement-lab-lessons';
@@ -489,6 +493,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_RATIO_WORKSHOP_LESSON_KEYS,
   ...WORLD_FRACTION_WORKSHOP_LESSON_KEYS,
   ...WORLD_SHAPE_STUDIO_LESSON_KEYS,
   ...WORLD_HEALTHY_TEETH_LESSON_KEYS,
@@ -627,6 +632,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_RATIO_WORKSHOP_LESSONS,
   ...WORLD_FRACTION_WORKSHOP_LESSONS,
   ...WORLD_SHAPE_STUDIO_LESSONS,
   ...WORLD_HEALTHY_TEETH_LESSONS,
@@ -767,6 +773,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_RATIO_WORKSHOP_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FRACTION_WORKSHOP_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SHAPE_STUDIO_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_HEALTHY_TEETH_LESSONS.map(({ lesson }) => lesson),
