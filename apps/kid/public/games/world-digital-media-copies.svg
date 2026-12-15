@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Сохрани работу и её копию</title>
+  <desc id="desc">
+    Ребёнок рисует, сохраняет работу в папку вместе со взрослым, а взрослый помогает сделать копию.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eff8f4" />
+  <circle cx="422" cy="50" r="22" fill="#ffdf86" />
+  <path d="M0 246c82-29 159-22 236 7s157 33 244-8v75H0z" fill="#d8ecd9" />
+  <rect
+    x="24"
+    y="83"
+    width="117"
+    height="104"
+    rx="13"
+    fill="#fff"
+    stroke="#abc9ba"
+    stroke-width="5"
+  />
+  <path d="M39 163l25-31 20 19 15-17 27 30v10H39z" fill="#7acb9b" />
+  <circle cx="111" cy="105" r="10" fill="#ffcf71" />
+  <path
+    d="M148 137h37"
+    stroke="#708b7c"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="6 8"
+  />
+  <path
+    d="M194 122h69l18 17h45a13 13 0 0 1 13 13v59H194z"
+    fill="#ffd47f"
+    stroke="#a88145"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M195 151h132l-14 48a13 13 0 0 1-12 9h-94a13 13 0 0 1-13-13z" fill="#ffe7ac" />
+  <path
+    d="M350 157h27"
+    stroke="#708b7c"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="6 8"
+  />
+  <rect
+    x="386"
+    y="105"
+    width="66"
+    height="98"
+    rx="13"
+    fill="#fff"
+    stroke="#91a8c8"
+    stroke-width="5"
+  />
+  <rect x="395" y="116" width="48" height="66" rx="6" fill="#d7efff" />
+  <path d="M402 164l12-16 9 10 7-8 13 14v18h-41z" fill="#85cda1" />
+  <circle cx="419" cy="192" r="4" fill="#9babbd" />
+  <path
+    d="M83 205q20 13 38 0M236 226q24 15 48 0"
+    fill="none"
+    stroke="#9bcab0"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="92" cy="222" r="16" fill="#f1bf9c" />
+  <path d="M69 256q4-27 23-27t25 27z" fill="#7ea6dd" />
+  <circle cx="296" cy="235" r="16" fill="#d39b7c" />
+  <path d="M272 270q4-26 24-26t25 26z" fill="#db91a3" />
+  <path d="M68 285h266" stroke="#b4cbbd" stroke-width="8" stroke-linecap="round" />
+</svg>

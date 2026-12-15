@@ -1,0 +1,66 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Сжатие уменьшает размер файла</title>
+  <desc id="desc">
+    Большая фотография проходит через устройство сжатия, а справа появляется файл меньшего размера.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f4f0ff" />
+  <circle cx="420" cy="51" r="23" fill="#ffe08b" />
+  <path d="M0 248c81-24 160-30 238 4s157 32 242-4v72H0z" fill="#e1f1e4" />
+  <rect
+    x="34"
+    y="85"
+    width="119"
+    height="139"
+    rx="16"
+    fill="#fff"
+    stroke="#bdb3da"
+    stroke-width="5"
+  />
+  <rect x="47" y="99" width="93" height="98" rx="9" fill="#c3e9f8" />
+  <circle cx="120" cy="119" r="12" fill="#ffda7c" />
+  <path d="M47 166l26-28 23 21 18-17 26 25v30H47z" fill="#78c795" />
+  <path
+    d="M169 153h39"
+    stroke="#7c759a"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="6 8"
+  />
+  <path
+    d="M219 110l30 40-30 40h45l30-40-30-40z"
+    fill="#dfb1ee"
+    stroke="#866399"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <circle cx="240" cy="149" r="8" fill="#fff" />
+  <circle cx="256" cy="149" r="8" fill="#fff" />
+  <path
+    d="M302 153h32"
+    stroke="#7c759a"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="6 8"
+  />
+  <rect
+    x="348"
+    y="104"
+    width="92"
+    height="104"
+    rx="15"
+    fill="#fff"
+    stroke="#bdb3da"
+    stroke-width="5"
+  />
+  <path d="M368 128h50M368 145h34" stroke="#b5a9d2" stroke-width="7" stroke-linecap="round" />
+  <rect x="366" y="165" width="57" height="27" rx="8" fill="#b8e4c3" />
+  <path d="M70 239h340" stroke="#bdb3da" stroke-width="7" stroke-linecap="round" />
+  <circle cx="84" cy="265" r="7" fill="#aaa0c5" />
+  <circle cx="108" cy="265" r="7" fill="#aaa0c5" />
+  <circle cx="132" cy="265" r="7" fill="#aaa0c5" />
+</svg>

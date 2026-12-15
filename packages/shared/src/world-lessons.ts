@@ -14,6 +14,10 @@ import {
   WORLD_ADVANCED_DIGITAL_LESSONS,
 } from './world-digital-advanced-lessons';
 import {
+  WORLD_DIGITAL_MEDIA_BASICS_LESSON_KEYS,
+  WORLD_DIGITAL_MEDIA_BASICS_LESSONS,
+} from './world-digital-media-basics-lessons';
+import {
   WORLD_DIGITAL_ACCOUNT_SAFETY_LESSON_KEYS,
   WORLD_DIGITAL_ACCOUNT_SAFETY_LESSONS,
 } from './world-digital-account-safety-lessons';
@@ -303,6 +307,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_DIGITAL_MEDIA_BASICS_LESSON_KEYS,
   ...WORLD_DIGITAL_ACCOUNT_SAFETY_LESSON_KEYS,
   ...WORLD_MICROBE_RESISTANCE_LESSON_KEYS,
   ...WORLD_LIFE_CHANGE_LESSON_KEYS,
@@ -390,6 +395,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_DIGITAL_MEDIA_BASICS_LESSONS,
   ...WORLD_DIGITAL_ACCOUNT_SAFETY_LESSONS,
   ...WORLD_MICROBE_RESISTANCE_LESSONS,
   ...WORLD_LIFE_CHANGE_LESSONS,
@@ -479,6 +485,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_DIGITAL_MEDIA_BASICS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_DIGITAL_ACCOUNT_SAFETY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MICROBE_RESISTANCE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_LIFE_CHANGE_LESSONS.map(({ lesson }) => lesson),
