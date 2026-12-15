@@ -1,0 +1,116 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Образец марсианского камня запечатан в трубке</title>
+  <desc id="desc">
+    Роботизированная рука берёт керн из красного камня, помещает его в подписанную герметичную
+    трубку и сохраняет сведения о месте отбора.
+  </desc>
+  <defs>
+    <linearGradient id="mars" x2="0" y2="1">
+      <stop stop-color="#f1c798" />
+      <stop offset="1" stop-color="#af594c" />
+    </linearGradient>
+    <linearGradient id="tube" x2="0" y2="1">
+      <stop stop-color="#f7fbff" />
+      <stop offset="1" stop-color="#b8cee9" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#mars)" />
+  <circle cx="400" cy="61" r="23" fill="#fff0c6" />
+  <path d="M0 197q67-29 132 0t128-1 220 0v124H0z" fill="#b56552" />
+  <path d="M0 247q99-31 202 0t278-3v76H0z" fill="#8d4945" />
+  <path
+    d="m64 210 26-49 57-10 33 33-13 45-62 18z"
+    fill="#8e594c"
+    stroke="#673f3e"
+    stroke-width="3"
+  />
+  <path d="m104 184 26-10 27 10-6 26-38 7z" fill="#e3bb91" />
+  <circle
+    cx="132"
+    cy="199"
+    r="17"
+    fill="none"
+    stroke="#fff0c8"
+    stroke-width="3"
+    stroke-dasharray="4 4"
+  />
+  <g transform="translate(218 126)">
+    <rect
+      x="14"
+      y="4"
+      width="62"
+      height="19"
+      rx="6"
+      fill="#d6e5f7"
+      stroke="#8096b5"
+      stroke-width="2"
+    />
+    <path
+      d="M27 23v49l24 18 16-21-19-15V23"
+      fill="none"
+      stroke="#e9f1fb"
+      stroke-width="11"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="52" cy="55" r="8" fill="#7891b4" />
+    <path
+      d="m66 68 13 18 8 18"
+      fill="none"
+      stroke="#e9f1fb"
+      stroke-width="8"
+      stroke-linecap="round"
+    />
+    <path d="m83 102 11 5-10 8" fill="#31435d" />
+  </g>
+  <path
+    d="M149 197q52-29 91-18"
+    fill="none"
+    stroke="#fff1ca"
+    stroke-width="2"
+    stroke-dasharray="5 5"
+  />
+  <g transform="translate(330 103)">
+    <rect
+      x="20"
+      y="3"
+      width="44"
+      height="135"
+      rx="19"
+      fill="url(#tube)"
+      stroke="#7187a6"
+      stroke-width="3"
+    />
+    <rect
+      x="24"
+      y="-6"
+      width="36"
+      height="17"
+      rx="6"
+      fill="#596d8a"
+      stroke="#dbe8fa"
+      stroke-width="2"
+    />
+    <path d="M26 69h32v47q-16 15-32 0z" fill="#c97757" opacity=".92" />
+    <path d="M29 81h26m-26 18h26" stroke="#f5c996" stroke-width="2" />
+    <rect x="29" y="31" width="26" height="25" rx="4" fill="#fff" />
+    <path d="M34 38h16m-16 7h12" stroke="#7e91ae" stroke-width="2" />
+  </g>
+  <rect x="45" y="270" width="390" height="33" rx="16" fill="#fff5e7" />
+  <text
+    x="240"
+    y="292"
+    fill="#573b40"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Образец сохраняют вместе с записью о месте
+  </text>
+</svg>

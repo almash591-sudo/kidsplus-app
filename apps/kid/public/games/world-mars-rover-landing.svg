@@ -1,0 +1,92 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Парашют и ракетная платформа помогают марсоходу сесть</title>
+  <desc id="desc">
+    Три шага посадки: защитная капсула спускается под парашютом, ракеты замедляют платформу, затем
+    платформа осторожно опускает марсоход на тросах.
+  </desc>
+  <defs>
+    <linearGradient id="mars-sky" x2="0" y2="1">
+      <stop stop-color="#334a7e" />
+      <stop offset="1" stop-color="#eaa46e" />
+    </linearGradient>
+    <linearGradient id="soil" x2="0" y2="1">
+      <stop stop-color="#ca7759" />
+      <stop offset="1" stop-color="#854642" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#mars-sky)" />
+  <path d="M0 235q92-37 177 0t160-4 143 7v82H0z" fill="url(#soil)" />
+  <circle cx="402" cy="60" r="21" fill="#ffe0b0" opacity=".8" />
+  <g
+    fill="#f7f8ff"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    <circle cx="91" cy="45" r="16" fill="#ffc764" />
+    <text x="91" y="50" fill="#403957">1</text>
+    <circle cx="240" cy="45" r="16" fill="#ffc764" />
+    <text x="240" y="50" fill="#403957">2</text>
+    <circle cx="389" cy="45" r="16" fill="#ffc764" />
+    <text x="389" y="50" fill="#403957">3</text>
+  </g>
+  <g transform="translate(61 78)">
+    <path d="M30 3q34-37 68 0l-9 11H39z" fill="#ed6772" stroke="#ffe0df" stroke-width="2" />
+    <path d="M39 14 57 53m32-39L71 53" stroke="#f9edf1" stroke-width="2" />
+    <path d="M53 51h25l-4 31H57z" fill="#e6edf9" stroke="#9fb3d2" stroke-width="2" />
+    <path d="m57 82-8 9m26-9 8 9" stroke="#ffc962" stroke-width="4" />
+    <path d="M50 101h31l-4 12H54z" fill="#9bb1d3" />
+    <circle cx="65" cy="119" r="14" fill="#263654" />
+    <path d="M58 132v12m14-12v12" stroke="#ffb36b" stroke-width="4" />
+  </g>
+  <path
+    d="M151 146h29m-8-7 8 7-8 7"
+    fill="none"
+    stroke="#fff0c8"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g transform="translate(195 99)">
+    <path d="M19 11h56l9 54H10z" fill="#dfe9f8" stroke="#91a7ca" stroke-width="3" />
+    <path d="M28 11q19-22 38 0" fill="#8eb0de" stroke="#dce9ff" stroke-width="2" />
+    <path d="M25 67v18m44-18v18" stroke="#ffbd68" stroke-width="4" />
+    <path d="m20 85-8 16m62-16 8 16" stroke="#ff8e5e" stroke-width="5" />
+    <path d="M12 43H0m94 0H82" stroke="#fff0c8" stroke-width="3" />
+  </g>
+  <path
+    d="M300 146h29m-8-7 8 7-8 7"
+    fill="none"
+    stroke="#fff0c8"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g transform="translate(344 117)">
+    <path d="M13 11h75l7 28H5z" fill="#a9bbd7" stroke="#e6edfa" stroke-width="2" />
+    <path d="M24 39v50m50-50v50" stroke="#ffdb91" stroke-width="2" stroke-dasharray="5 4" />
+    <path d="M28 54h44l12 17H16z" fill="#dce7f5" stroke="#7188ab" stroke-width="2" />
+    <path d="M20 70h56l10 15H11z" fill="#4b5872" />
+    <circle cx="27" cy="85" r="8" fill="#1f2e49" stroke="#a8bfdc" stroke-width="2" />
+    <circle cx="56" cy="85" r="8" fill="#1f2e49" stroke="#a8bfdc" stroke-width="2" />
+    <circle cx="82" cy="85" r="8" fill="#1f2e49" stroke="#a8bfdc" stroke-width="2" />
+  </g>
+  <rect x="40" y="269" width="400" height="32" rx="16" fill="#fff1df" />
+  <text
+    x="240"
+    y="291"
+    fill="#623b3b"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Парашют замедляет, тросы опускают
+  </text>
+</svg>

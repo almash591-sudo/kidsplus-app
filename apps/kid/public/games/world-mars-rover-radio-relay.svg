@@ -1,0 +1,118 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Орбитальный аппарат передаёт данные марсохода на Землю</title>
+  <desc id="desc">
+    Ровер посылает радиосигнал к спутнику на орбите Марса, который передаёт его дальше к Земле;
+    значок часов напоминает о задержке сигнала.
+  </desc>
+  <defs>
+    <linearGradient id="deep" x2="0" y2="1">
+      <stop stop-color="#1a2c5a" />
+      <stop offset="1" stop-color="#394c7c" />
+    </linearGradient>
+    <radialGradient id="mars">
+      <stop stop-color="#ef9a6c" />
+      <stop offset="1" stop-color="#a34f49" />
+    </radialGradient>
+    <linearGradient id="earth" x2="0" y2="1">
+      <stop stop-color="#74d8df" />
+      <stop offset="1" stop-color="#2863b2" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#deep)" />
+  <g fill="#fff" opacity=".68">
+    <circle cx="43" cy="50" r="2" />
+    <circle cx="135" cy="44" r="1.5" />
+    <circle cx="334" cy="49" r="2" />
+    <circle cx="443" cy="124" r="1.5" />
+    <circle cx="258" cy="256" r="1.5" />
+    <circle cx="92" cy="250" r="1.5" />
+  </g>
+  <circle cx="93" cy="162" r="53" fill="url(#mars)" />
+  <path
+    d="M43 154q37-23 85 0M51 177q37-18 79 0"
+    fill="none"
+    stroke="#f6bd8b"
+    stroke-width="6"
+    opacity=".7"
+  />
+  <ellipse
+    cx="93"
+    cy="161"
+    rx="75"
+    ry="72"
+    fill="none"
+    stroke="#7aa4e8"
+    stroke-width="2"
+    stroke-dasharray="5 7"
+  />
+  <g transform="translate(54 184)">
+    <path d="M3 9h37l8 12H1z" fill="#e3ecf8" />
+    <circle cx="10" cy="22" r="5" fill="#253753" />
+    <circle cx="25" cy="22" r="5" fill="#253753" />
+    <path d="M21 7V-7h10" stroke="#d9e6f8" stroke-width="3" />
+    <circle cx="32" cy="-8" r="4" fill="#58d0d5" />
+  </g>
+  <g transform="translate(241 92)">
+    <path d="M30 40 15 26l31-5 15 14z" fill="#aabddd" stroke="#eef4ff" stroke-width="2" />
+    <path
+      d="m15 26-18-17 19-4 30 16m0 0L70 3l18 10-27 22"
+      fill="#6ca0df"
+      stroke="#c9dcf9"
+      stroke-width="2"
+    />
+    <path d="M39 42v14m-9-1h18" stroke="#ebf4ff" stroke-width="3" />
+    <circle cx="46" cy="21" r="6" fill="#ffdc89" />
+  </g>
+  <circle cx="401" cy="162" r="43" fill="url(#earth)" />
+  <path
+    d="M374 147q12-18 23-8l-1 13 11 4-5 12-15 2-8 14-9-9 6-12-9-6zM411 127l12 8-2 12-10-4z"
+    fill="#82d28c"
+  />
+  <path
+    d="M145 145q42-54 91-25"
+    fill="none"
+    stroke="#ffc66d"
+    stroke-width="3"
+    stroke-dasharray="7 6"
+  />
+  <path
+    d="M329 129q31-25 44 2"
+    fill="none"
+    stroke="#81e4de"
+    stroke-width="3"
+    stroke-dasharray="7 6"
+  />
+  <path
+    d="m222 114 9 2-6 7m108 2 9-2-2 8"
+    fill="none"
+    stroke="#fff0bc"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="240" cy="225" r="25" fill="#fff2cf" />
+  <path d="M240 209v16l11 8" fill="none" stroke="#655681" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M240 194v6m0 50v6m-31-31h6m50 0h6"
+    stroke="#8a79a1"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <rect x="88" y="272" width="304" height="30" rx="15" fill="#f1f4ff" />
+  <text
+    x="240"
+    y="292"
+    fill="#293b63"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Сигнал идёт далеко и приходит не сразу
+  </text>
+</svg>

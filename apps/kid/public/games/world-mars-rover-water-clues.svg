@@ -1,0 +1,81 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Марсоход изучает слоистые камни в древнем русле</title>
+  <desc id="desc">
+    Небольшой марсоход едет по красной равнине к слоистым скалам и веерообразному древнему руслу,
+    которое хранит подсказки о прошлом Марса.
+  </desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#6c7ca9" />
+      <stop offset="1" stop-color="#f5c995" />
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#c97558" />
+      <stop offset="1" stop-color="#8d453d" />
+    </linearGradient>
+    <linearGradient id="rover" x2="0" y2="1">
+      <stop stop-color="#edf4fb" />
+      <stop offset="1" stop-color="#8ca6c8" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)" />
+  <circle cx="390" cy="61" r="24" fill="#ffe0ac" opacity=".9" />
+  <path d="M0 173q65-38 130 0t130 0 110-3v150H0z" fill="#b35e4e" />
+  <path d="M0 225q85-34 160 0t160 0 160-3v98H0z" fill="url(#ground)" />
+  <path d="M27 196q43-43 83-1l21 32H5zm236-24q46-57 96-3l27 46H244z" fill="#9e5145" />
+  <path
+    d="M26 198h100m-93 10h111m154-35h47m-67 13h78m-92 14h115"
+    stroke="#e7a16d"
+    stroke-width="6"
+    opacity=".8"
+  />
+  <path d="M153 229q40-23 76-5t76 1q-25 34-71 30t-81-26" fill="#4d7894" opacity=".8" />
+  <path
+    d="M157 235q42-13 81 0m-68 9q38-9 68 0"
+    fill="none"
+    stroke="#c6edf0"
+    stroke-width="3"
+    opacity=".85"
+  />
+  <g transform="translate(75 200)">
+    <path d="M10 24h79l12 19H6z" fill="#293955" />
+    <circle cx="25" cy="44" r="10" fill="#25324d" stroke="#99bad7" stroke-width="3" />
+    <circle cx="57" cy="44" r="10" fill="#25324d" stroke="#99bad7" stroke-width="3" />
+    <circle cx="89" cy="44" r="10" fill="#25324d" stroke="#99bad7" stroke-width="3" />
+    <path d="M22 18 42 3h37l15 18z" fill="url(#rover)" stroke="#647d9f" stroke-width="2" />
+    <path
+      d="M56 3V-17m0 0h22l12 10"
+      fill="none"
+      stroke="#d5e5f7"
+      stroke-width="5"
+      stroke-linecap="round"
+    />
+    <circle cx="91" cy="-7" r="5" fill="#78d8e2" />
+    <path d="M43 18 28 3l9-10" fill="none" stroke="#e7f2ff" stroke-width="4" />
+    <circle cx="36" cy="-8" r="5" fill="#ffc861" />
+  </g>
+  <path
+    d="M175 198q31-26 60-7"
+    fill="none"
+    stroke="#fff0c3"
+    stroke-width="2"
+    stroke-dasharray="4 5"
+  />
+  <rect x="42" y="267" width="396" height="34" rx="17" fill="#fff4e6" opacity=".96" />
+  <text
+    x="240"
+    y="290"
+    fill="#603d3b"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Слои камня хранят подсказки о прошлом
+  </text>
+</svg>
