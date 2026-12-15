@@ -1,0 +1,69 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Свет проходит через атмосферу экзопланеты</title>
+  <desc id="desc">
+    Во время транзита часть света звезды проходит через тонкий голубой слой атмосферы планеты, а
+    спектр показывает цветные линии-подсказки о газах.
+  </desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#1c2b5b" />
+      <stop offset="1" stop-color="#3b5285" />
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fff7c5" />
+      <stop offset=".72" stop-color="#ffd168" />
+      <stop offset="1" stop-color="#ff9864" />
+    </radialGradient>
+    <linearGradient id="rainbow">
+      <stop stop-color="#f06b77" />
+      <stop offset=".2" stop-color="#ffca70" />
+      <stop offset=".4" stop-color="#f2ee9b" />
+      <stop offset=".6" stop-color="#7cdfbb" />
+      <stop offset=".8" stop-color="#71c9e8" />
+      <stop offset="1" stop-color="#ad91ef" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)" />
+  <g fill="#fff" opacity=".6">
+    <circle cx="44" cy="48" r="1.8" />
+    <circle cx="104" cy="68" r="1.4" />
+    <circle cx="407" cy="50" r="1.8" />
+    <circle cx="443" cy="201" r="1.4" />
+  </g>
+  <circle cx="103" cy="145" r="53" fill="url(#sun)" />
+  <path d="M156 133h93m-93 12h93m-93 12h93" stroke="#fff0ad" stroke-width="3" opacity=".8" />
+  <circle cx="282" cy="145" r="55" fill="#3584c5" stroke="#b3f3e7" stroke-width="2" />
+  <circle cx="282" cy="145" r="66" fill="none" stroke="#91ece2" stroke-width="9" opacity=".35" />
+  <path d="M264 99q35 13 54 46t-2 49" fill="none" stroke="#c6fff1" stroke-width="4" opacity=".8" />
+  <path d="M345 145h92" stroke="#fff5c3" stroke-width="3" stroke-dasharray="7 6" />
+  <rect x="95" y="237" width="290" height="44" rx="16" fill="#f2f5ff" />
+  <rect x="121" y="253" width="238" height="12" rx="6" fill="url(#rainbow)" />
+  <path
+    d="M178 249v20m62-20v20m60-20v20"
+    stroke="#28395e"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M175 239v-15m65 15v-25m62 25v-12"
+    stroke="#a8badc"
+    stroke-width="1.5"
+    stroke-dasharray="3 4"
+  />
+  <text
+    x="240"
+    y="302"
+    fill="#f3f5ff"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Узор света — подсказка о газах, не доказательство жизни
+  </text>
+</svg>
