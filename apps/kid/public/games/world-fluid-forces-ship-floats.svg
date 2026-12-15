@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Широкий корпус корабля оттесняет воду</title>
+  <desc id="desc">Разрез полого корабля с воздухом внутри показывает, как его широкий корпус оттесняет воду и получает выталкивающий толчок вверх.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9eaff"/><stop offset="1" stop-color="#f2fbff"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#55c3dc"/><stop offset="1" stop-color="#16649c"/></linearGradient>
+    <marker id="lift" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto"><path d="M0 6 5 0 10 6Z" fill="#ffe06a"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="407" cy="50" r="26" fill="#ffd76d"/>
+  <path d="M0 146c45-12 90 12 135 0s90 12 135 0 90 12 135 0 90 12 135 0v174H0Z" fill="url(#sea)"/>
+  <path d="M0 147c45-12 90 12 135 0s90 12 135 0 90 12 135 0 90 12 135 0" fill="none" stroke="#d7fbff" stroke-width="8"/>
+  <path d="M80 119h320l-38 91c-9 23-25 34-51 34H171c-28 0-48-13-59-38Z" fill="#e78e50" stroke="#814c39" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M102 154h277l-29 57c-6 13-16 20-34 20H170c-19 0-31-8-39-25Z" fill="#dff7e7" stroke="#a65e3b" stroke-width="3"/>
+  <path d="M123 119v-35h46v35m16 0V67h55v52m22 0V88h47v31" fill="#fff5d8" stroke="#8a5a45" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M184 92h56m-56 13h56m22-7h47" stroke="#e6b353" stroke-width="5" stroke-linecap="round"/>
+  <path d="M112 279v-36m61 38v-30m125 30v-30m62 28v-37" stroke="#ffe06a" stroke-width="8" stroke-linecap="round" marker-end="url(#lift)"/>
+  <path d="M52 269c18-12 37-12 55 0m267 0c18-12 37-12 55 0" fill="none" stroke="#bbf3ef" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#eaffff" opacity=".7"><circle cx="59" cy="183" r="5"/><circle cx="427" cy="206" r="4"/><circle cx="76" cy="221" r="3"/></g>
+</svg>

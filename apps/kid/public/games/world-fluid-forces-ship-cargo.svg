@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Груз заставляет корабль сидеть ниже в воде</title>
+  <desc id="desc">Два одинаковых корабля показаны рядом: лёгкий без груза сидит выше, а загруженный сильнее погружён и оттесняет больше воды.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c8ecff"/><stop offset="1" stop-color="#f6fcff"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#64cae1"/><stop offset="1" stop-color="#2076a9"/></linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="74" cy="53" r="23" fill="#ffd66b"/>
+  <path d="M0 145c42-10 84 10 126 0s84 10 126 0 84 10 126 0 84 10 126 0v175H0Z" fill="url(#sea)"/>
+  <path d="M0 145c42-10 84 10 126 0s84 10 126 0 84 10 126 0 84 10 126 0" fill="none" stroke="#e4fdff" stroke-width="7"/>
+  <path d="M43 118h164l-18 54c-5 15-17 23-35 23H92c-17 0-29-8-36-23Z" fill="#f0a451" stroke="#8e5638" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 118v-30h42v30m11 0V75h42v43m13 0V93h30v25" fill="#fff4d5" stroke="#8e5638" stroke-width="3"/>
+  <path d="M277 145h164l-18 54c-5 15-17 23-35 23h-62c-17 0-29-8-36-23Z" fill="#e58245" stroke="#8e5638" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M296 145v-30h42v30m11 0v-43h42v43m13 0v-25h30v25" fill="#fff4d5" stroke="#8e5638" stroke-width="3"/>
+  <g fill="#bd7545" stroke="#825039" stroke-width="2"><rect x="316" y="103" width="25" height="22" rx="3"/><rect x="345" y="103" width="25" height="22" rx="3"/><rect x="374" y="103" width="25" height="22" rx="3"/></g>
+  <path d="M88 265c20-12 40-12 60 0m183 18c20-12 40-12 60 0" fill="none" stroke="#c6f3f5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M245 103v168" stroke="#fff" stroke-width="2" stroke-dasharray="4 8" opacity=".65"/>
+  <g fill="#fff" opacity=".9"><path d="M94 239c-9 13-10 20-2 24 8 5 17-2 12-11l-10-13Z"/><path d="M390 265c-8 12-10 18-2 23 8 4 16-2 11-10l-9-13Z"/></g>
+</svg>

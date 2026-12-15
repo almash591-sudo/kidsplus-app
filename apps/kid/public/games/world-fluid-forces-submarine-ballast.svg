@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Вода и воздух в балластных цистернах меняют плавучесть подлодки</title>
+  <desc id="desc">Слева вода заполняет цистерны и подлодка уходит глубже; справа воздух вытесняет воду и подлодка поднимается.</desc>
+  <defs>
+    <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#66c9e0"/><stop offset="1" stop-color="#123d70"/></linearGradient>
+    <marker id="rise" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#ffe16d"/></marker>
+    <marker id="down" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#a8efff"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#ocean)"/>
+  <path d="M0 57c42-11 84 11 126 0s84 11 126 0 84 11 126 0 84 11 126 0" fill="none" stroke="#d8fbff" stroke-width="8"/>
+  <path d="M240 69v225" stroke="#d8f8ff" stroke-width="2" stroke-dasharray="5 8" opacity=".6"/>
+  <g fill="#e2faff" opacity=".6"><circle cx="70" cy="104" r="4"/><circle cx="412" cy="103" r="5"/><circle cx="86" cy="274" r="3"/><circle cx="392" cy="240" r="4"/></g>
+  <g transform="translate(24 0)">
+    <path d="M19 143h174c17 0 29 9 36 22l13 22-13 22c-7 13-19 22-36 22H19c-10 0-17-8-17-17v-54c0-9 7-17 17-17Z" fill="#e9b55b" stroke="#684f40" stroke-width="4"/>
+    <path d="M91 143v-27h43v27m-62 77v-51h29v51m49-51v51h29v-51" fill="#f3d87c" stroke="#684f40" stroke-width="3"/>
+    <rect x="105" y="166" width="49" height="41" rx="12" fill="#3398c4" stroke="#e9faff" stroke-width="3"/>
+    <path d="M110 189h39v12h-39Z" fill="#52c4e6"/>
+    <path d="M111 161c8-11 14-11 22 0m5-5c8-11 14-11 22 0" fill="none" stroke="#dffaff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M227 126v45" stroke="#a8efff" stroke-width="7" stroke-linecap="round" marker-end="url(#down)"/>
+  </g>
+  <g transform="translate(253 0)">
+    <path d="M19 105h174c17 0 29 9 36 22l13 22-13 22c-7 13-19 22-36 22H19c-10 0-17-8-17-17v-54c0-9 7-17 17-17Z" fill="#e9b55b" stroke="#684f40" stroke-width="4"/>
+    <path d="M91 105V78h43v27m-62 77v-51h29v51m49-51v51h29v-51" fill="#f3d87c" stroke="#684f40" stroke-width="3"/>
+    <rect x="105" y="127" width="49" height="41" rx="12" fill="#f6e5ad" stroke="#fff9e8" stroke-width="3"/>
+    <path d="M112 145c7-11 13-11 20 0m6-6c8-11 14-11 22 0" fill="none" stroke="#6fc5e1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M226 210v-45" stroke="#ffe16d" stroke-width="7" stroke-linecap="round" marker-end="url(#rise)"/>
+  </g>
+  <path d="M40 293h164m77 0h155" stroke="#a9e3ed" stroke-width="2" opacity=".5"/>
+</svg>
