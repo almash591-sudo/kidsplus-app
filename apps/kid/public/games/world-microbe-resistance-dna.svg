@@ -1,0 +1,53 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Бактерии иногда передают инструкции ДНК</title>
+  <desc id="desc">
+    Две бактерии соединены стрелкой, по которой небольшое кольцо ДНК передаётся от одной к другой.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef8f3" />
+  <circle cx="86" cy="58" r="22" fill="#ffd166" />
+  <g fill="#75b7df" stroke="#4d91ba" stroke-width="5">
+    <rect x="48" y="128" width="117" height="60" rx="30" transform="rotate(-9 106 158)" />
+    <rect x="320" y="128" width="117" height="60" rx="30" transform="rotate(9 378 158)" />
+  </g>
+  <g stroke="#8bb4ca" stroke-width="5" stroke-linecap="round">
+    <path
+      d="m61 131-15-13m30 9-5-19m74 61 18 5m-6-20 15-8m151-28-14-13m28 10-4-19m72 62 18 5m-6-19 15-9"
+    />
+  </g>
+  <g fill="#243b53">
+    <circle cx="100" cy="154" r="5" />
+    <circle cx="371" cy="154" r="5" />
+  </g>
+  <path
+    d="M173 158h133m-22-20 22 20-22 20"
+    fill="none"
+    stroke="#6e81aa"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="239" cy="158" r="27" fill="#fff0c1" stroke="#e0aa43" stroke-width="5" />
+  <path
+    d="M222 151c32 4-10 14 18 15m-18-15c-28 3 12 13-17 15"
+    fill="none"
+    stroke="#d86a73"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="m219 152 12 2m-18 5 24 1m-19 5 11-1"
+    stroke="#7084b5"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <path d="M0 266q132-29 240 0t240 0v54H0" fill="#d9eccf" />
+  <g fill="#9cc78c">
+    <path d="M65 260q4-42 30-45-3 29-30 45m9 0q21-29 45-22-17 23-45 22" />
+    <path d="M368 258q7-38 30-41-4 27-30 41m11 0q23-27 44-18-18 21-44 18" />
+  </g>
+</svg>

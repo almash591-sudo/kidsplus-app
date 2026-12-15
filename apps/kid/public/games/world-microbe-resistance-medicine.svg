@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Лекарство действует по-разному на бактерии</title>
+  <desc id="desc">
+    Голубые бактерии бледнеют рядом с лекарством, а розовая бактерия с щитом остаётся.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff5e5" />
+  <circle cx="79" cy="58" r="23" fill="#ffd166" />
+  <path d="M0 269q130-35 245 0t235 0v51H0" fill="#e2edcf" />
+  <g fill="#dbe9f5" stroke="#a9bfd5" stroke-width="4" opacity=".8">
+    <rect x="70" y="103" width="73" height="36" rx="18" transform="rotate(15 106 121)" />
+    <rect x="139" y="206" width="73" height="36" rx="18" transform="rotate(-12 175 224)" />
+    <rect x="254" y="83" width="73" height="36" rx="18" transform="rotate(-8 290 101)" />
+  </g>
+  <g stroke="#8aa9c3" stroke-width="5" stroke-linecap="round" opacity=".8">
+    <path d="m76 104-12-9m25 8-4-15m92 117-12-10m24 8-4-14m91-108-13-9m26 7-4-14" />
+  </g>
+  <g fill="#f49a93" stroke="#d86a73" stroke-width="4">
+    <rect x="346" y="178" width="80" height="39" rx="20" transform="rotate(-14 386 197)" />
+  </g>
+  <path
+    d="m379 140 18 7 15-9 13 15-7 17 8 15-15 12-16-8-17 7-12-15 8-15-7-15z"
+    fill="#fff0c1"
+    stroke="#e9ae43"
+    stroke-width="4"
+  />
+  <path
+    d="m380 168 11 11 18-22"
+    fill="none"
+    stroke="#bc8530"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g transform="rotate(-35 228 162)">
+    <rect
+      x="192"
+      y="135"
+      width="118"
+      height="54"
+      rx="27"
+      fill="#8ac5e8"
+      stroke="#527fa7"
+      stroke-width="5"
+    />
+    <path d="M251 137v50" stroke="#fff" stroke-width="5" />
+    <path d="M194 162a27 27 0 0 1 27-27h30v54h-30a27 27 0 0 1-27-27" fill="#f2a0a0" />
+  </g>
+  <path
+    d="M110 160h65m160 0h44"
+    fill="none"
+    stroke="#9ca9ba"
+    stroke-width="5"
+    stroke-dasharray="7 9"
+  />
+  <path
+    d="m172 150 14 10-14 10m143-20 14 10-14 10"
+    fill="none"
+    stroke="#9ca9ba"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g stroke="#7786a3" stroke-width="5" stroke-linecap="round">
+    <path d="m97 168-17 17m17 0-17-17" />
+    <path d="m165 250-17 17m17 0-17-17" />
+    <path d="m282 137-17 17m17 0-17-17" />
+  </g>
+</svg>
