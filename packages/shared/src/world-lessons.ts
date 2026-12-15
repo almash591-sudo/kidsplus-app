@@ -10,6 +10,10 @@ import {
 } from './world-idea-sharing-lessons';
 import { WORLD_EVOLUTION_LESSON_KEYS, WORLD_EVOLUTION_LESSONS } from './world-evolution-lessons';
 import {
+  WORLD_HEALTHY_TEETH_LESSON_KEYS,
+  WORLD_HEALTHY_TEETH_LESSONS,
+} from './world-healthy-teeth-lessons';
+import {
   WORLD_MOVEMENT_LAB_LESSON_KEYS,
   WORLD_MOVEMENT_LAB_LESSONS,
 } from './world-movement-lab-lessons';
@@ -477,6 +481,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_HEALTHY_TEETH_LESSON_KEYS,
   ...WORLD_EVOLUTION_LESSON_KEYS,
   ...WORLD_IDEA_SHARING_LESSON_KEYS,
   ...WORLD_MOVEMENT_LAB_LESSON_KEYS,
@@ -612,6 +617,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_HEALTHY_TEETH_LESSONS,
   ...WORLD_EVOLUTION_LESSONS,
   ...WORLD_IDEA_SHARING_LESSONS,
   ...WORLD_MOVEMENT_LAB_LESSONS,
@@ -749,6 +755,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_HEALTHY_TEETH_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_EVOLUTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_IDEA_SHARING_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MOVEMENT_LAB_LESSONS.map(({ lesson }) => lesson),
