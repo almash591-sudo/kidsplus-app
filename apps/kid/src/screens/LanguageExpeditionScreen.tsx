@@ -159,8 +159,9 @@ function makeSession(
   level: number,
   progress: AdventureProgress,
 ): Round[] {
+  const availableWords = LANGUAGE_WORDS.filter((word) => (word.minLevel ?? 1) <= level);
   const wordPool =
-    topic === 'mix' ? LANGUAGE_WORDS : LANGUAGE_WORDS.filter((word) => word.topic === topic);
+    topic === 'mix' ? availableWords : availableWords.filter((word) => word.topic === topic);
   const phrasePool =
     topic === 'mix'
       ? LANGUAGE_PHRASES.filter((phrase) => (phrase.minLevel ?? 2) <= level)
@@ -170,12 +171,24 @@ function makeSession(
   const desiredPhraseCount = level === 1 ? 0 : level === 2 ? 2 : level >= 5 ? 5 : 3;
   const phraseCount = Math.min(desiredPhraseCount, phrasePool.length);
   const wordCount = SESSION_SIZE - phraseCount;
-  const words = weightedSample(
-    wordPool,
-    wordCount,
-    (word) => cardKey(language, 'word', word.id),
-    progress,
+  const freshAdvancedWords = wordPool
+    .filter((word) => word.minLevel && !progress.cards[cardKey(language, 'word', word.id)]?.last)
+    .sort((a, b) => (b.minLevel ?? 0) - (a.minLevel ?? 0));
+  const featuredWords = freshAdvancedWords.slice(0, wordCount);
+  const featuredWordIds = new Set(featuredWords.map((word) => word.id));
+  const pendingAdvancedWordIds = new Set(freshAdvancedWords.map((word) => word.id));
+  const familiarWords = wordPool.filter(
+    (word) => !featuredWordIds.has(word.id) && !pendingAdvancedWordIds.has(word.id),
   );
+  const words = [
+    ...featuredWords,
+    ...weightedSample(
+      familiarWords,
+      wordCount - featuredWords.length,
+      (word) => cardKey(language, 'word', word.id),
+      progress,
+    ),
+  ];
   // Newly introduced stories go first. If there are more fresh stories than this session can hold,
   // leave the rest for the next expedition instead of mixing them behind familiar cards.
   const freshAdvanced = phrasePool
@@ -200,20 +213,31 @@ function makeSession(
   ];
   const availablePhrases = LANGUAGE_PHRASES.filter((phrase) => (phrase.minLevel ?? 2) <= level);
   const choiceCount = level === 1 ? 3 : level === 2 ? 4 : 5;
-  const rounds: Round[] = featuredPhrases.map((target) => ({
-    kind: 'phrase',
-    key: cardKey(language, 'phrase', target.id),
-    target,
-    choices: makeChoices(target, availablePhrases, choiceCount),
-  }));
-  const remainingPhrases = phrases.slice(featuredPhrases.length);
-  words.forEach((target, i) => {
-    rounds.push({
-      kind: 'word',
+  const rounds: Round[] = [
+    ...featuredPhrases.map((target) => ({
+      kind: 'phrase' as const,
+      key: cardKey(language, 'phrase', target.id),
+      target,
+      choices: makeChoices(target, availablePhrases, choiceCount),
+    })),
+    ...featuredWords.map((target) => ({
+      kind: 'word' as const,
       key: cardKey(language, 'word', target.id),
       target,
       choices: makeChoices(target, wordPool, choiceCount),
-    });
+    })),
+  ];
+  const remainingPhrases = phrases.slice(featuredPhrases.length);
+  const remainingWords = words.slice(featuredWords.length);
+  for (let i = 0; i < Math.max(remainingWords.length, remainingPhrases.length); i++) {
+    const word = remainingWords[i];
+    if (word)
+      rounds.push({
+        kind: 'word',
+        key: cardKey(language, 'word', word.id),
+        target: word,
+        choices: makeChoices(word, wordPool, choiceCount),
+      });
     const phrase = remainingPhrases[i];
     if (phrase)
       rounds.push({
@@ -222,7 +246,7 @@ function makeSession(
         target: phrase,
         choices: makeChoices(phrase, availablePhrases, choiceCount),
       });
-  });
+  }
   return rounds.slice(0, SESSION_SIZE);
 }
 
