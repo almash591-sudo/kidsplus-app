@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Понятные правила движения</title>
+  <desc id="desc">Стрелка показывает один шаг героя по свободной клетке, а стена останавливает путь.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#F3EFFF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="130" cy="82" r="40" fill="#F2D477" opacity=".8"/><path d="M0 454q240-30 475 0t485-8v94H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="70" y="58" width="820" height="404" rx="34" fill="#fff"/></g>
+  <text x="480" y="108" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">ОДНО ДЕЙСТВИЕ — ОДИН ПОНЯТНЫЙ ШАГ</text>
+  <g stroke="#D4E0E8" stroke-width="4"><rect x="166" y="171" width="160" height="105" rx="15" fill="#E5F4E9"/><rect x="326" y="171" width="160" height="105" rx="15" fill="#F4F8FB"/><rect x="486" y="171" width="160" height="105" rx="15" fill="#F4F8FB"/><rect x="646" y="171" width="160" height="105" rx="15" fill="#FBE8E2"/></g>
+  <circle cx="242" cy="218" r="28" fill="#FFCE74"/><path d="M220 254q22-28 44 0" fill="#5A91D2"/><path d="M353 223h105" stroke="#4F9B6F" stroke-width="14" stroke-linecap="round"/><path d="M448 197l32 26-32 26" fill="none" stroke="#4F9B6F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="688" y="188" width="78" height="72" rx="10" fill="#B58369"/><path d="M688 210h78m-78 24h78m-53-46v72m30-72v72" stroke="#E3B18D" stroke-width="7"/>
+  <text x="242" y="319" text-anchor="middle" fill="#315C46" font-family="Arial,sans-serif" font-size="21" font-weight="700">СТАРТ</text><text x="405" y="319" text-anchor="middle" fill="#315C46" font-family="Arial,sans-serif" font-size="21" font-weight="700">ОДИН ШАГ</text><text x="727" y="319" text-anchor="middle" fill="#9D5149" font-family="Arial,sans-serif" font-size="21" font-weight="700">СТЕНА</text>
+  <path d="M646 223h27" stroke="#E87868" stroke-width="8" stroke-linecap="round"/><path d="M661 209l15 14-15 14" fill="none" stroke="#E87868" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="480" y="402" text-anchor="middle" fill="#324A60" font-family="Arial,sans-serif" font-size="27" font-weight="700">ПРАВИЛО НЕ МЕНЯЕТСЯ ВНЕЗАПНО</text>
+</svg>

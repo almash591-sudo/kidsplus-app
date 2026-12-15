@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Понятная цель игры</title>
+  <desc id="desc">Герой проходит по дорожке к флажку, чтобы собрать звезду и завершить уровень.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="842" cy="80" r="42" fill="#F2D477" opacity=".8"/><path d="M0 448q230-38 475 0t485-4v96H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="70" y="58" width="820" height="404" rx="34" fill="#fff"/></g>
+  <text x="480" y="111" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">У ИГРЫ ЕСТЬ ПОНЯТНЫЙ ФИНИШ</text>
+  <path d="M180 323h576" stroke="#A5B6C5" stroke-width="18" stroke-linecap="round" stroke-dasharray="3 34"/><rect x="128" y="266" width="130" height="112" rx="24" fill="#E5F4E9" stroke="#76B48C" stroke-width="5"/><text x="193" y="333" text-anchor="middle" fill="#315C46" font-family="Arial,sans-serif" font-size="25" font-weight="700">СТАРТ</text>
+  <circle cx="328" cy="322" r="34" fill="#FFCE74"/><circle cx="328" cy="301" r="17" fill="#F3A55E"/><path d="M298 345q30-42 60 0" fill="#5A91D2"/>
+  <path d="M750 306v-91" stroke="#647D91" stroke-width="11" stroke-linecap="round"/><path d="M758 220l74 22-74 25z" fill="#E87868"/><path d="M757 269l-15 17 10 2-7 14 20-21-11-1 8-11z" fill="#F2C94C" stroke="#C9962B" stroke-width="3"/>
+  <text x="480" y="411" text-anchor="middle" fill="#324A60" font-family="Arial,sans-serif" font-size="28" font-weight="700">СОБЕРИ ЗВЕЗДУ И ДОЙДИ ДО ФЛАЖКА</text>
+</svg>
