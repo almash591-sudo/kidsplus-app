@@ -72,6 +72,10 @@ import {
   WORLD_BODY_BOUNDARIES_LESSONS,
 } from './world-body-boundaries-lessons';
 import {
+  WORLD_LIFE_CHANGE_LESSON_KEYS,
+  WORLD_LIFE_CHANGE_LESSONS,
+} from './world-life-change-lessons';
+import {
   WORLD_CURRENCY_EXCHANGE_LESSON_KEYS,
   WORLD_CURRENCY_EXCHANGE_LESSONS,
 } from './world-currency-exchange-lessons';
@@ -291,6 +295,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_LIFE_CHANGE_LESSON_KEYS,
   ...WORLD_BODY_BOUNDARIES_LESSON_KEYS,
   ...WORLD_ELECTIONS_LITERACY_LESSON_KEYS,
   ...WORLD_FAIR_PROCESS_LESSON_KEYS,
@@ -375,6 +380,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_LIFE_CHANGE_LESSONS,
   ...WORLD_BODY_BOUNDARIES_LESSONS,
   ...WORLD_ELECTIONS_LITERACY_LESSONS,
   ...WORLD_FAIR_PROCESS_LESSONS,
@@ -461,6 +467,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_LIFE_CHANGE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_BODY_BOUNDARIES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ELECTIONS_LITERACY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FAIR_PROCESS_LESSONS.map(({ lesson }) => lesson),
