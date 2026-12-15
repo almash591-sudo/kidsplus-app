@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">One half, two fourths and four eighths match</title>
+  <desc id="desc">Three equal-length bars show one half, two fourths and four eighths shaded to exactly the same length.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q231-39 475 0t485-4v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <g font-family="Nunito,Arial,sans-serif" font-size="36" font-weight="800" fill="#40576B"><text x="142" y="177">1/2</text><text x="142" y="270">2/4</text><text x="142" y="363">4/8</text></g>
+  <rect x="250" y="136" width="540" height="54" rx="10" fill="#EDF2F5" stroke="#587FAE" stroke-width="5"/><rect x="255" y="141" width="265" height="44" rx="6" fill="#69B89B"/>
+  <path d="M520 136v54" stroke="#fff" stroke-width="5"/>
+  <rect x="250" y="229" width="540" height="54" rx="10" fill="#EDF2F5" stroke="#587FAE" stroke-width="5"/><rect x="255" y="234" width="265" height="44" rx="6" fill="#8FB8E8"/>
+  <path d="M387.5 229v54m132.5-54v54m132.5-54v54" stroke="#fff" stroke-width="5"/>
+  <rect x="250" y="322" width="540" height="54" rx="10" fill="#EDF2F5" stroke="#587FAE" stroke-width="5"/><rect x="255" y="327" width="265" height="44" rx="6" fill="#F2B774"/>
+  <path d="M321.25 322v54m66.25-54v54m66.25-54v54m66.25-54v54m66.25-54v54m66.25-54v54m66.25-54v54" stroke="#fff" stroke-width="5"/>
+  <path d="M804 164v186" stroke="#A8B9C8" stroke-width="5" stroke-dasharray="6 12" stroke-linecap="round"/><circle cx="804" cy="163" r="8" fill="#F0C759"/><circle cx="804" cy="257" r="8" fill="#F0C759"/><circle cx="804" cy="350" r="8" fill="#F0C759"/>
+</svg>
