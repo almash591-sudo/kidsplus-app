@@ -1,0 +1,99 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Занесённый вид не всегда становится инвазивным</title>
+  <desc id="desc">
+    На одной поляне новое растение растёт рядом с другими, на другой отдельный пример показывает
+    быстро распространяющееся растение, которое вытесняет местные виды.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f4f8e9" />
+  <rect
+    x="22"
+    y="45"
+    width="208"
+    height="218"
+    rx="23"
+    fill="#e0f0d7"
+    stroke="#8ab17d"
+    stroke-width="5"
+  />
+  <rect
+    x="250"
+    y="45"
+    width="208"
+    height="218"
+    rx="23"
+    fill="#f9ebdc"
+    stroke="#d2a274"
+    stroke-width="5"
+  />
+  <path d="M40 218h171m57 0h171" stroke="#8e6e52" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M76 217v-53m-21 53v-39m112 39v-46m82 46v-57m68 57v-45m43 45v-52"
+    stroke="#4e9764"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <circle cx="76" cy="157" r="13" fill="#f5cc61" />
+  <circle cx="55" cy="175" r="11" fill="#9fc8eb" />
+  <circle cx="167" cy="167" r="12" fill="#ef9cb6" />
+  <path
+    d="M282 217v-40m42 40v-61m43 61v-55m41 55v-73m-126 73 18-21m84 21 17-18"
+    stroke="#528f57"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+  <path
+    d="M282 177q-19-9-24 3m24-3q17-13 24-2m18-19q-17-10-25 0m25 0q17-13 25-2m20 7q-17-11-25 1m25-1q17-12 25-1m16-13q-19-12-27 1m27-1q17-12 24 0"
+    fill="none"
+    stroke="#71ad66"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <circle cx="143" cy="91" r="20" fill="#fff" stroke="#6b92a3" stroke-width="4" />
+  <path d="M134 91h18m-9-9v18" stroke="#6b92a3" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M345 71v39m-15-23 15-16 15 16"
+    fill="none"
+    stroke="#bf8150"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="126"
+    y="247"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#4f7560"
+  >
+    НОВЫЙ ВИД СОСЕДСТВУЕТ
+  </text>
+  <text
+    x="354"
+    y="247"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#8b6040"
+  >
+    НЕКОТОРЫЕ ВИДЫ РАСПРОСТРАНЯЮТСЯ
+  </text>
+  <text
+    x="240"
+    y="296"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#5c6e50"
+  >
+    ВАЖНО СМОТРЕТЬ НА ПОСЛЕДСТВИЯ
+  </text>
+</svg>

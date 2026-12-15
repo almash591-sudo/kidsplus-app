@@ -1,0 +1,68 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">На лугу живут разные растения, животные и грибы</title>
+  <desc id="desc">
+    Лесная поляна с несколькими видами деревьев, трав, цветов, птицей, бабочкой, грибами и лягушкой
+    показывает разнообразие жизни.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eaf7ff" />
+  <circle cx="390" cy="66" r="28" fill="#ffd978" />
+  <path d="M0 205q80-34 160 0t160 0 160 0v115H0z" fill="#a8d58a" />
+  <path d="M0 246q100-32 195 3t285-5v76H0z" fill="#6eaf76" />
+  <path d="M61 220V96" stroke="#805c43" stroke-width="18" stroke-linecap="round" />
+  <circle cx="61" cy="91" r="42" fill="#58a878" />
+  <circle cx="33" cy="109" r="27" fill="#71bd7b" />
+  <circle cx="86" cy="111" r="31" fill="#3e9564" />
+  <path d="M389 218V124" stroke="#805c43" stroke-width="13" stroke-linecap="round" />
+  <path d="M344 146q5-42 45-43 42 1 47 43-17 19-46 17-28 2-46-17" fill="#5a9e71" />
+  <path
+    d="M140 230v-48m-13 22h26m-26 13h26"
+    stroke="#4c915f"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="140" cy="174" r="9" fill="#f2a9c1" />
+  <circle cx="127" cy="178" r="8" fill="#f8d474" />
+  <circle cx="153" cy="178" r="8" fill="#91c8ef" />
+  <path d="M228 232v-59m-12 26h25" stroke="#4d9660" stroke-width="6" stroke-linecap="round" />
+  <circle cx="228" cy="165" r="13" fill="#f4c458" />
+  <ellipse cx="267" cy="156" rx="15" ry="10" fill="#f5a85e" />
+  <ellipse cx="258" cy="147" rx="10" ry="8" fill="#fff" />
+  <ellipse cx="276" cy="147" rx="10" ry="8" fill="#fff" />
+  <circle cx="263" cy="147" r="3" fill="#4b5666" />
+  <circle cx="272" cy="147" r="3" fill="#4b5666" />
+  <path
+    d="M251 160q-15 8-7 14m38-14q15 8 7 14"
+    fill="none"
+    stroke="#4b805e"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M326 216v-30" stroke="#875842" stroke-width="7" stroke-linecap="round" />
+  <path d="M307 190q1-21 19-21 18 0 19 21z" fill="#e98266" />
+  <path d="M305 192h42" stroke="#fff0cb" stroke-width="7" stroke-linecap="round" />
+  <circle cx="184" cy="131" r="6" fill="#334958" />
+  <path d="M176 131q8-11 16 0m-16 0q8 11 16 0" fill="none" stroke="#334958" stroke-width="3" />
+  <path d="M184 138v18" stroke="#334958" stroke-width="3" />
+  <path
+    d="M208 112q10-12 20 0-10 12-20 0m20 0h8"
+    fill="#6d9fc6"
+    stroke="#4f7697"
+    stroke-width="3"
+  />
+  <text
+    x="240"
+    y="297"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#416756"
+  >
+    РАЗНЫЕ ФОРМЫ ЖИЗНИ
+  </text>
+</svg>

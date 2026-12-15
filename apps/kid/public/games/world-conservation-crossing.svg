@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Подземный переход помогает маленьким животным пересечь дорогу</title>
+  <desc id="desc">
+    Под широкой дорогой виден безопасный тоннель с землёй и растениями, ведущий от лесного участка к
+    другому.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eaf7ff" />
+  <path d="M0 194q58-31 117 0v126H0zm363 0q58-31 117 0v126H363z" fill="#a6d88e" />
+  <path d="M0 255q58-25 117 0v65H0zm363 0q58-25 117 0v65H363z" fill="#70b879" />
+  <path
+    d="M31 221V131m53 91v-76m342 77v-91m-52 90v-75"
+    stroke="#805d46"
+    stroke-width="13"
+    stroke-linecap="round"
+  />
+  <circle cx="31" cy="129" r="29" fill="#56a96f" />
+  <circle cx="84" cy="143" r="27" fill="#68b879" />
+  <circle cx="426" cy="129" r="29" fill="#56a96f" />
+  <circle cx="374" cy="143" r="27" fill="#68b879" />
+  <rect x="101" y="155" width="278" height="100" rx="13" fill="#5e6876" />
+  <path d="M101 220h278" stroke="#f6d875" stroke-width="7" stroke-dasharray="21 19" />
+  <path
+    d="M142 255v-28q0-38 38-38h119q38 0 38 38v28"
+    fill="#d6e5e9"
+    stroke="#526a74"
+    stroke-width="8"
+  />
+  <path d="M147 246h185" stroke="#80ba7c" stroke-width="13" stroke-linecap="round" />
+  <path
+    d="M165 246v-14m18 14v-19m112 19v-15m18 15v-22"
+    stroke="#4c9a63"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <ellipse cx="220" cy="234" rx="23" ry="15" fill="#9f704d" />
+  <circle cx="240" cy="230" r="12" fill="#bf906a" />
+  <circle cx="243" cy="227" r="2.5" fill="#262c33" />
+  <path
+    d="M201 233q-8-12-13-3m50 6q10-8 12-1"
+    fill="none"
+    stroke="#805738"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M66 180l-12-16m15 17 10-19m-14 18v-22"
+    stroke="#4c9a63"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M412 180l-12-16m15 17 10-19m-14 18v-22"
+    stroke="#4c9a63"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <text
+    x="240"
+    y="294"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#3e6174"
+  >
+    ПЕРЕХОД ПОД ДОРОГОЙ
+  </text>
+</svg>
