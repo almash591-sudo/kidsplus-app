@@ -1,0 +1,106 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Вход в знакомый аккаунт</title>
+  <desc id="desc">
+    Ребёнок открывает знакомое приложение, взрослый помогает проверить вход, а игровой сундук
+    открывается после защиты аккаунта.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef4ff" />
+  <circle cx="415" cy="55" r="24" fill="#ffe08a" />
+  <path d="M0 245c76-32 136-21 208 8s168 34 272-6v73H0z" fill="#d9f3e7" />
+  <rect
+    x="46"
+    y="72"
+    width="132"
+    height="176"
+    rx="24"
+    fill="#fff"
+    stroke="#b6c8ec"
+    stroke-width="5"
+  />
+  <rect x="58" y="91" width="108" height="122" rx="14" fill="#e6f4ff" />
+  <circle cx="112" cy="229" r="8" fill="#a2b3d2" />
+  <rect x="76" y="112" width="72" height="58" rx="16" fill="#b9e8dc" />
+  <path
+    d="M91 150v-12a21 21 0 0 1 42 0v12"
+    fill="none"
+    stroke="#397a73"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <rect
+    x="85"
+    y="145"
+    width="54"
+    height="43"
+    rx="11"
+    fill="#fff"
+    stroke="#397a73"
+    stroke-width="5"
+  />
+  <circle cx="112" cy="163" r="5" fill="#397a73" />
+  <path d="M112 165v9" stroke="#397a73" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M190 154h51"
+    stroke="#8c9fc4"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-dasharray="3 12"
+  />
+  <circle cx="270" cy="169" r="45" fill="#c7b5ee" />
+  <path d="M232 168c4-37 69-49 78 0v37h-78z" fill="#8872bc" />
+  <ellipse cx="254" cy="168" rx="12" ry="15" fill="#fff" />
+  <ellipse cx="286" cy="168" rx="12" ry="15" fill="#fff" />
+  <circle cx="257" cy="170" r="5" fill="#263650" />
+  <circle cx="283" cy="170" r="5" fill="#263650" />
+  <path d="m270 180-8 9h16z" fill="#ffbc67" />
+  <path
+    d="M235 201c-14 3-19 18-21 32 12 2 22-4 28-14M305 201c14 3 19 18 21 32-12 2-22-4-28-14"
+    fill="#a793d7"
+  />
+  <path
+    d="M250 217c8 10 32 10 40 0"
+    fill="none"
+    stroke="#ffcf76"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <path
+    d="M337 163h44"
+    stroke="#8c9fc4"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-dasharray="3 12"
+  />
+  <rect
+    x="383"
+    y="146"
+    width="63"
+    height="58"
+    rx="14"
+    fill="#ffca74"
+    stroke="#d8903c"
+    stroke-width="5"
+  />
+  <path
+    d="M394 148v-12a20 20 0 0 1 40 0v12"
+    fill="none"
+    stroke="#d8903c"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="414" cy="172" r="6" fill="#76512a" />
+  <path d="M414 177v10" stroke="#76512a" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m376 103 8 8 15-17"
+    fill="none"
+    stroke="#53ad87"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

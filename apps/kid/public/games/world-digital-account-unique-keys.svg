@@ -1,0 +1,70 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">У каждого аккаунта свой пароль</title>
+  <desc id="desc">
+    Три разноцветных замка и три разные ключа показывают, что у разных аккаунтов должны быть разные
+    длинные пароли.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff5e8" />
+  <circle cx="62" cy="55" r="26" fill="#ffe08a" />
+  <path d="M0 240c86-28 168-19 243 5 77 25 153 23 237-5v80H0z" fill="#e4f2dc" />
+  <g transform="translate(64 83)">
+    <path
+      d="M21 65V47a28 28 0 0 1 56 0v18"
+      fill="none"
+      stroke="#d98563"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <rect y="59" width="100" height="93" rx="20" fill="#ffb49a" stroke="#d98563" stroke-width="5" />
+    <circle cx="50" cy="96" r="9" fill="#884b3c" />
+    <path d="M50 104v18" stroke="#884b3c" stroke-width="7" stroke-linecap="round" />
+    <path d="M4 163h92" stroke="#cfd8e9" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <g transform="translate(190 68)">
+    <path
+      d="M24 70V50a29 29 0 0 1 58 0v20"
+      fill="none"
+      stroke="#5d9b8c"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <rect y="64" width="106" height="99" rx="21" fill="#9ad7c2" stroke="#5d9b8c" stroke-width="5" />
+    <circle cx="53" cy="105" r="9" fill="#356d65" />
+    <path d="M53 113v18" stroke="#356d65" stroke-width="7" stroke-linecap="round" />
+    <path d="M4 174h98" stroke="#cfd8e9" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <g transform="translate(329 88)">
+    <path
+      d="M18 60V44a27 27 0 0 1 54 0v16"
+      fill="none"
+      stroke="#7c79b6"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <rect y="54" width="96" height="89" rx="19" fill="#bdb3ee" stroke="#7c79b6" stroke-width="5" />
+    <circle cx="48" cy="93" r="9" fill="#514a87" />
+    <path d="M48 101v17" stroke="#514a87" stroke-width="7" stroke-linecap="round" />
+    <path d="M3 154h90" stroke="#cfd8e9" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M78 266h58v-11h13v11h10" stroke="#d98563" />
+    <circle cx="72" cy="266" r="12" stroke="#d98563" />
+    <path d="M201 266h54v-12h14v12h11" stroke="#5d9b8c" />
+    <circle cx="195" cy="266" r="12" stroke="#5d9b8c" />
+    <path d="M343 266h51v-11h14v11h8" stroke="#7c79b6" />
+    <circle cx="337" cy="266" r="12" stroke="#7c79b6" />
+  </g>
+  <path
+    d="m157 201 10 10 18-21M297 201l10 10 18-21"
+    fill="none"
+    stroke="#4ea77f"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
