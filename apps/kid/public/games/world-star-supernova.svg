@@ -1,0 +1,152 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">После сверхновой могут остаться разные ядра</title>
+  <desc id="desc">
+    Очень массивная звезда расширяется и становится сверхновой. После неё может остаться нейтронная
+    звезда или чёрная дыра — исход зависит от массы ядра.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#111a38" />
+  <text
+    x="240"
+    y="36"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    ВОЗМОЖНЫЙ ПУТЬ МАССИВНОЙ ЗВЕЗДЫ
+  </text>
+  <circle cx="76" cy="151" r="31" fill="#84c4ff" />
+  <circle cx="76" cy="151" r="20" fill="#d6ecff" />
+  <path d="M112 151h65" stroke="#a9b9dc" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m166 140 12 11-12 11"
+    fill="none"
+    stroke="#a9b9dc"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="220" cy="151" r="46" fill="#f18d68" opacity=".84" />
+  <circle cx="220" cy="151" r="31" fill="#ffd58b" />
+  <path
+    d="M183 115l-20-19M257 114l22-21M184 189l-22 20M255 190l24 21M220 98V72M220 229v-25"
+    stroke="#ffd58b"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M271 151h45" stroke="#a9b9dc" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m306 140 12 11-12 11"
+    fill="none"
+    stroke="#a9b9dc"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M318 151l45-48M318 151l45 48" fill="none" stroke="#a9b9dc" stroke-width="4" />
+  <circle cx="395" cy="103" r="19" fill="#8cc9e6" />
+  <circle cx="395" cy="103" r="9" fill="#eaf8ff" />
+  <ellipse
+    cx="395"
+    cy="103"
+    rx="34"
+    ry="12"
+    fill="none"
+    stroke="#83d4eb"
+    stroke-width="4"
+    transform="rotate(-22 395 103)"
+  />
+  <circle cx="395" cy="199" r="24" fill="#05060d" stroke="#697aab" stroke-width="5" />
+  <ellipse
+    cx="395"
+    cy="199"
+    rx="39"
+    ry="10"
+    fill="none"
+    stroke="#be79e3"
+    stroke-width="4"
+    transform="rotate(-22 395 199)"
+  />
+  <text
+    x="76"
+    y="220"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    МАССИВНАЯ
+  </text>
+  <text
+    x="76"
+    y="237"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    ЗВЕЗДА
+  </text>
+  <text
+    x="220"
+    y="245"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    СВЕРХНОВАЯ
+  </text>
+  <text
+    x="395"
+    y="153"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="12"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    НЕЙТРОННАЯ
+  </text>
+  <text
+    x="395"
+    y="168"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="12"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    ЗВЕЗДА
+  </text>
+  <text
+    x="395"
+    y="251"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    ЧЁРНАЯ ДЫРА
+  </text>
+  <text
+    x="240"
+    y="292"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    fill="#c9d4e8"
+  >
+    ОДИН ИЗ ДВУХ ИСХОДОВ ЯДРА
+  </text>
+</svg>

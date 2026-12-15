@@ -1,0 +1,108 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Менее массивные звёзды обычно живут дольше</title>
+  <desc id="desc">
+    Небольшая красноватая звезда проходит длинную дорожку времени. Большая голубая звезда проходит
+    более короткую дорожку, потому что быстрее расходует топливо.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f6f7fc" />
+  <rect x="20" y="24" width="205" height="270" rx="24" fill="#fff0e8" />
+  <rect x="255" y="24" width="205" height="270" rx="24" fill="#eaf4ff" />
+  <text
+    x="122"
+    y="57"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#9d5940"
+  >
+    МЕНЬШЕ МАССА
+  </text>
+  <text
+    x="357"
+    y="57"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#3976a3"
+  >
+    БОЛЬШЕ МАССА
+  </text>
+  <path
+    d="M122 91l7 17 18 2-14 12 5 18-16-9-16 9 5-18-14-12 18-2z"
+    fill="#f3a06a"
+    stroke="#bf6743"
+    stroke-width="3"
+  />
+  <circle cx="325" cy="116" r="31" fill="#a9d8ff" />
+  <circle cx="325" cy="116" r="22" fill="#6eaff0" />
+  <path d="M55 184h132" stroke="#cb8060" stroke-width="8" stroke-linecap="round" />
+  <path d="M55 184h132" stroke="#fff" stroke-width="3" stroke-dasharray="3 12" />
+  <path d="M290 184h91" stroke="#5589bf" stroke-width="8" stroke-linecap="round" />
+  <path d="M290 184h91" stroke="#fff" stroke-width="3" stroke-dasharray="3 12" />
+  <circle cx="58" cy="184" r="8" fill="#9d5940" />
+  <circle cx="187" cy="184" r="8" fill="#9d5940" />
+  <circle cx="293" cy="184" r="8" fill="#3976a3" />
+  <circle cx="379" cy="184" r="8" fill="#3976a3" />
+  <text
+    x="122"
+    y="229"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#9d5940"
+  >
+    РАСХОДУЕТ ТОПЛИВО
+  </text>
+  <text
+    x="122"
+    y="252"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#9d5940"
+  >
+    МЕДЛЕННЕЕ
+  </text>
+  <text
+    x="357"
+    y="229"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#3976a3"
+  >
+    РАСХОДУЕТ ТОПЛИВО
+  </text>
+  <text
+    x="357"
+    y="252"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#3976a3"
+  >
+    БЫСТРЕЕ
+  </text>
+  <text
+    x="240"
+    y="283"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#4e5e73"
+  >
+    ОБЕ ЗВЕЗДЫ МОГУТ ЖИТЬ ОЧЕНЬ ДОЛГО
+  </text>
+</svg>

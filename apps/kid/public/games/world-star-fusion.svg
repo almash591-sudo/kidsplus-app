@@ -1,0 +1,65 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ядерный синтез даёт звезде энергию и свет</title>
+  <desc id="desc">
+    В центре звезды две светлые частицы водорода соединяются в жёлтую частицу гелия. Лучи направлены
+    наружу, а гравитация тянет внутрь.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff8e9" />
+  <circle cx="240" cy="164" r="111" fill="#ffd978" stroke="#e79e3d" stroke-width="7" />
+  <circle cx="240" cy="164" r="78" fill="#ffb84c" />
+  <circle cx="240" cy="164" r="44" fill="#fff1b7" stroke="#f0963d" stroke-width="5" />
+  <circle cx="220" cy="159" r="12" fill="#fff" stroke="#7aa6cb" stroke-width="3" />
+  <circle cx="260" cy="159" r="12" fill="#fff" stroke="#7aa6cb" stroke-width="3" />
+  <path d="M231 159h18" stroke="#776f67" stroke-width="4" stroke-linecap="round" />
+  <path d="m240 180 14 15-14 15-14-15z" fill="#e7a839" stroke="#a9761d" stroke-width="3" />
+  <path
+    d="M94 163h56M386 163h-56M240 34v54M240 294v-54"
+    stroke="#df8b35"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="m136 151 14 12-14 12M344 151l-14 12 14 12M228 72l12 16 12-16M228 265l12-16 12 16"
+    fill="none"
+    stroke="#df8b35"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M74 230h63M406 230h-63" stroke="#8178aa" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m83 221-10 9 10 9M397 221l10 9-10 9"
+    fill="none"
+    stroke="#8178aa"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="240"
+    y="30"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#8e5a29"
+  >
+    ГОРЯЧЕЕ ЯДРО
+  </text>
+  <text
+    x="240"
+    y="307"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#6c568e"
+  >
+    СИНТЕЗ ВНУТРИ • СВЕТ СНАРУЖИ
+  </text>
+</svg>

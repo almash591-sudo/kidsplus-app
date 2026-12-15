@@ -1,0 +1,60 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Молодая звезда формируется в облаке газа и пыли</title>
+  <desc id="desc">
+    Пурпурное облако газа и пыли сжимается гравитацией вокруг яркого сгустка, из которого
+    формируется протозвезда.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#111a38" />
+  <ellipse cx="232" cy="159" rx="187" ry="101" fill="#493e86" opacity=".8" />
+  <ellipse cx="203" cy="161" rx="141" ry="82" fill="#774f9b" opacity=".68" />
+  <ellipse cx="255" cy="156" rx="83" ry="57" fill="#bb77aa" opacity=".54" />
+  <circle cx="225" cy="157" r="37" fill="#fff0bd" />
+  <circle cx="225" cy="157" r="27" fill="#ffbf55" />
+  <circle cx="225" cy="157" r="17" fill="#fff9da" />
+  <path
+    d="M72 157h74M385 157h-74M228 60v47M228 258v-46"
+    stroke="#b6c4ff"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="m135 147 12 10-12 10M320 147l-12 10 12 10M218 95l10 12 10-12M218 224l10-12 10 12"
+    fill="none"
+    stroke="#b6c4ff"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="97" cy="110" r="5" fill="#f0d7ff" />
+  <circle cx="130" cy="216" r="6" fill="#e6d9ff" />
+  <circle cx="320" cy="91" r="6" fill="#f7d8ff" />
+  <circle cx="363" cy="205" r="5" fill="#f7d8ff" />
+  <circle cx="280" cy="234" r="4" fill="#d5e0ff" />
+  <text
+    x="240"
+    y="34"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#fff"
+  >
+    ОБЛАКО ГАЗА И ПЫЛИ
+  </text>
+  <text
+    x="240"
+    y="297"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#fff0bd"
+  >
+    ГРАВИТАЦИЯ СОБИРАЕТ ВЕЩЕСТВО
+  </text>
+</svg>

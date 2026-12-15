@@ -1,0 +1,135 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Будущий путь звезды, похожей на Солнце</title>
+  <desc id="desc">
+    Четыре этапа пути: Солнце, расширившийся красный гигант, облако сброшенных внешних слоёв и
+    оставшийся белый карлик.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#10182f" />
+  <path
+    d="M89 151h70M225 151h55M360 151h40"
+    stroke="#b2c3dd"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="m147 141 12 10-12 10M268 141l12 10-12 10M388 141l12 10-12 10"
+    fill="none"
+    stroke="#b2c3dd"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="57" cy="151" r="29" fill="#ffd75b" />
+  <path
+    d="M57 108v-12M57 206v-12M14 151H2M112 151h-12M27 121l-9-9M96 190l-9-9M87 121l9-9M27 181l-9 9"
+    stroke="#ffd75b"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <circle cx="192" cy="151" r="49" fill="#e97951" />
+  <circle cx="192" cy="151" r="38" fill="#ffad5c" />
+  <ellipse
+    cx="321"
+    cy="151"
+    rx="38"
+    ry="48"
+    fill="none"
+    stroke="#69cde0"
+    stroke-width="4"
+    opacity=".9"
+  />
+  <ellipse
+    cx="321"
+    cy="151"
+    rx="53"
+    ry="63"
+    fill="none"
+    stroke="#b37ce2"
+    stroke-width="4"
+    opacity=".7"
+  />
+  <ellipse
+    cx="321"
+    cy="151"
+    rx="66"
+    ry="76"
+    fill="none"
+    stroke="#f28db6"
+    stroke-width="3"
+    opacity=".58"
+  />
+  <circle cx="321" cy="151" r="10" fill="#fff3d3" />
+  <circle cx="433" cy="151" r="22" fill="#f4f1ff" />
+  <circle cx="433" cy="151" r="13" fill="#fff" />
+  <text
+    x="57"
+    y="231"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#fff"
+  >
+    СЕЙЧАС
+  </text>
+  <text
+    x="192"
+    y="231"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#fff"
+  >
+    КРАСНЫЙ ГИГАНТ
+  </text>
+  <text
+    x="321"
+    y="246"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#fff"
+  >
+    ТУМАННОСТЬ — ГАЗ
+  </text>
+  <text
+    x="433"
+    y="231"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#fff"
+  >
+    БЕЛЫЙ
+  </text>
+  <text
+    x="433"
+    y="248"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#fff"
+  >
+    КАРЛИК
+  </text>
+  <text
+    x="240"
+    y="293"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#c9d4e8"
+  >
+    «ПЛАНЕТНАЯ ТУМАННОСТЬ» — ЭТО НЕ ПЛАНЕТА
+  </text>
+</svg>
