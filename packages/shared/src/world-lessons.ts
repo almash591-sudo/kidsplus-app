@@ -251,6 +251,10 @@ import {
 } from './world-strong-structures-lessons';
 import { WORLD_EARTH_TIME_LESSON_KEYS, WORLD_EARTH_TIME_LESSONS } from './world-earth-time-lessons';
 import {
+  WORLD_TIME_COORDINATION_LESSON_KEYS,
+  WORLD_TIME_COORDINATION_LESSONS,
+} from './world-time-coordination-lessons';
+import {
   WORLD_CIVIC_PARTICIPATION_LESSON_KEYS,
   WORLD_CIVIC_PARTICIPATION_LESSONS,
 } from './world-civic-participation-lessons';
@@ -514,6 +518,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_TIME_COORDINATION_LESSON_KEYS,
   ...WORLD_WEB_SEARCH_LESSON_KEYS,
   ...WORLD_CREATIVE_RIGHTS_LESSON_KEYS,
   ...WORLD_SEARCH_SORT_LESSON_KEYS,
@@ -659,6 +664,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_TIME_COORDINATION_LESSONS,
   ...WORLD_WEB_SEARCH_LESSONS,
   ...WORLD_CREATIVE_RIGHTS_LESSONS,
   ...WORLD_SEARCH_SORT_LESSONS,
@@ -806,6 +812,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_TIME_COORDINATION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_WEB_SEARCH_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CREATIVE_RIGHTS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_SEARCH_SORT_LESSONS.map(({ lesson }) => lesson),

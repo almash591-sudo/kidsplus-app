@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Планирование времени перелёта между часовыми поясами</title>
+  <desc id="desc">Самолёт соединяет часы вылета, шкалу UTC и местные часы прилёта на следующий день.</desc>
+  <rect width="640" height="360" rx="28" fill="#eff8ff"/>
+  <path d="M54 183h532" stroke="#a3c6df" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <path d="M147 181c51-53 92-59 151-2s105 56 196-2" fill="none" stroke="#72b6d5" stroke-width="4" stroke-dasharray="9 9"/>
+  <circle cx="108" cy="182" r="61" fill="#fff" stroke="#5aa6c8" stroke-width="5"/>
+  <circle cx="320" cy="182" r="61" fill="#fff" stroke="#7582c4" stroke-width="5"/>
+  <circle cx="532" cy="182" r="61" fill="#fff" stroke="#e6a446" stroke-width="5"/>
+  <path d="M108 147v35l26 16M320 147v35l20 14M532 147v35l-25 16" fill="none" stroke="#304b70" stroke-width="6" stroke-linecap="round"/>
+  <text x="108" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#285570">город +2</text>
+  <text x="320" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#4e5e9d">UTC</text>
+  <text x="532" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#87591d">город +5</text>
+  <text x="108" y="207" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#243b6b">20:00</text>
+  <text x="320" y="207" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#243b6b">18:00</text>
+  <text x="532" y="207" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#243b6b">02:00</text>
+  <text x="320" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#325d81">✈️ 3 часа в пути</text>
+  <rect x="470" y="283" width="124" height="43" rx="15" fill="#fff0d5"/>
+  <text x="532" y="312" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#855619">следующий день</text>
+</svg>

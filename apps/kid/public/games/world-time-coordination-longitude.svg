@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Примерные часовые зоны по долготе</title>
+  <desc id="desc">Глобус разделён на полосы долготы, а одна полоса выделена как примерно пятнадцать градусов.</desc>
+  <rect width="640" height="360" rx="28" fill="#eff8ff"/>
+  <circle cx="320" cy="176" r="127" fill="#91d7e9" stroke="#397da1" stroke-width="6"/>
+  <path d="M320 49a127 127 0 0 0 0 254z" fill="#5991c3" opacity=".65"/>
+  <path d="M320 49v254M254 67c-38 61-38 157 0 218M386 67c38 61 38 157 0 218M212 93c-24 49-24 117 0 166M428 93c24 49 24 117 0 166" fill="none" stroke="#fff" stroke-width="3" opacity=".85"/>
+  <path d="M320 49c43 35 65 78 65 127s-22 92-65 127c-43-35-65-78-65-127S277 84 320 49z" fill="#ffd66f" fill-opacity=".68" stroke="#fff6d5" stroke-width="3"/>
+  <path d="M193 176h254" stroke="#fff" stroke-width="3" stroke-dasharray="8 9" opacity=".9"/>
+  <rect x="247" y="13" width="146" height="45" rx="16" fill="#fff" stroke="#d8a43e" stroke-width="3"/>
+  <text x="320" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#795b1e">примерно 15°</text>
+  <path d="M320 59v24" stroke="#d8a43e" stroke-width="4" stroke-linecap="round"/>
+  <rect x="92" y="303" width="456" height="42" rx="16" fill="#fff"/>
+  <text x="320" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#31536b">настоящие границы учитывают страны и людей</text>
+</svg>

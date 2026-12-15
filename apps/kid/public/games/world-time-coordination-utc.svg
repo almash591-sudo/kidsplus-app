@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Всемирная шкала UTC и часы городов</title>
+  <desc id="desc">Земной шар соединяет общие часы UTC с двумя местными часами.</desc>
+  <defs>
+    <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#b9ecf4"/><stop offset="1" stop-color="#65c8dc"/></linearGradient>
+    <linearGradient id="night" x2="1" y2="1"><stop stop-color="#213d78"/><stop offset="1" stop-color="#425991"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="#f2f8ff"/>
+  <circle cx="320" cy="182" r="113" fill="url(#ocean)" stroke="#24749a" stroke-width="5"/>
+  <path d="M320 69a113 113 0 0 1 0 226z" fill="url(#night)"/>
+  <path d="M241 121l29-21 27 10 5 23-19 9-8 22-25-3-7-17-20-4zm84 71 30-12 20 12-6 28-23 23-18-14zm-66 44 17-11 20 9 2 28-19 20-20-12z" fill="#4baf78" opacity=".95"/>
+  <path d="M320 69v226" stroke="#fff" stroke-width="3" stroke-dasharray="7 8" opacity=".8"/>
+  <circle cx="106" cy="175" r="56" fill="#fff" stroke="#3769a7" stroke-width="5"/>
+  <path d="M106 137v39l27 17" fill="none" stroke="#233c66" stroke-width="7" stroke-linecap="round"/>
+  <text x="106" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#23436c">UTC</text>
+  <circle cx="525" cy="101" r="47" fill="#fff" stroke="#f3a43a" stroke-width="5"/>
+  <path d="M525 72v29l21 14" fill="none" stroke="#7c531d" stroke-width="6" stroke-linecap="round"/>
+  <text x="525" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#70461a">+3 ч</text>
+  <circle cx="525" cy="250" r="47" fill="#fff" stroke="#5d72bd" stroke-width="5"/>
+  <path d="M525 221v29l-21 14" fill="none" stroke="#354982" stroke-width="6" stroke-linecap="round"/>
+  <text x="525" y="319" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#354982">−4 ч</text>
+  <path d="M164 175h36m244-45-39 24m39 75-39-22" stroke="#4673a5" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 8"/>
+  <circle cx="209" cy="175" r="7" fill="#f1a33f"/><circle cx="405" cy="154" r="7" fill="#f1a33f"/><circle cx="405" cy="227" r="7" fill="#f1a33f"/>
+</svg>
