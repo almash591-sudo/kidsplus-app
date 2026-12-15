@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Оперативная память — рабочее место</title>
+  <desc id="desc">На временном рабочем столе устройства лежат детали пазла, которые нужны для текущей задачи.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff5e7"/>
+  <circle cx="320" cy="211" r="164" fill="#ffe9c9"/>
+  <rect x="91" y="92" width="458" height="238" rx="24" fill="#fdfcf9" stroke="#805f74" stroke-width="6"/>
+  <rect x="113" y="116" width="414" height="188" rx="16" fill="#e8f4ef"/>
+  <rect x="143" y="143" width="151" height="128" rx="14" fill="#c5b4eb" stroke="#554d83" stroke-width="4"/>
+  <path d="M143 183h151M143 228h151M194 143v128M244 143v128" stroke="#fff" stroke-width="5"/>
+  <path d="M318 179c0-15 24-15 24 0v10h15c15 0 15 23 0 23h-15v18h-24v-18h-15c-15 0-15-23 0-23h15z" fill="#ffd978" stroke="#8b713f" stroke-width="4"/>
+  <path d="M398 164h88M398 194h68M398 224h81" stroke="#78ab9a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M190 330v24M450 330v24M159 354h322" stroke="#805f74" stroke-width="9" stroke-linecap="round"/>
+  <rect x="264" y="41" width="112" height="54" rx="18" fill="#b9a6e8" stroke="#554d83" stroke-width="4"/>
+  <path d="M285 57h70M285 68h70M285 79h70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M320 97v27" stroke="#8b78bc" stroke-width="5" stroke-dasharray="3 7"/>
+  <circle cx="510" cy="94" r="18" fill="#ffdd81"/>
+  <path d="M510 80v28M496 94h28" stroke="#a27c38" stroke-width="4" stroke-linecap="round"/>
+</svg>

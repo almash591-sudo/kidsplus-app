@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Части устройства работают вместе</title>
+  <desc id="desc">Касание проходит через программу и процессор, а затем экран и динамик показывают результат.</desc>
+  <rect width="640" height="420" rx="34" fill="#f3efff"/>
+  <circle cx="320" cy="210" r="164" fill="#e5ddfb"/>
+  <rect x="54" y="156" width="102" height="108" rx="18" fill="#fff" stroke="#685c91" stroke-width="5"/>
+  <path d="M97 184c-6-12-21-9-21 4v30c0 10 8 18 18 18h25c10 0 18-8 18-18v-14c0-9-13-10-13 0v5-12c0-9-13-10-13 0v-8c0-9-12-10-12-1z" fill="#f0c39e" stroke="#69516b" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="211" y="145" width="109" height="130" rx="17" fill="#fff" stroke="#685c91" stroke-width="5"/>
+  <path d="M232 173h67M232 197h67M232 221h67" stroke="#ad9bd6" stroke-width="7" stroke-linecap="round"/>
+  <rect x="374" y="145" width="98" height="130" rx="17" fill="#bba9e8" stroke="#544b80" stroke-width="5"/>
+  <path d="M393 176h60M393 200h60M393 224h60M352 171h22M352 199h22M352 227h22M472 171h22M472 199h22M472 227h22" stroke="#544b80" stroke-width="5" stroke-linecap="round"/>
+  <rect x="516" y="152" width="74" height="105" rx="12" fill="#34445f" stroke="#24354d" stroke-width="5"/>
+  <rect x="525" y="162" width="56" height="76" rx="7" fill="#dff5ee"/>
+  <circle cx="553" cy="249" r="4" fill="#d4ddeb"/>
+  <path d="M155 210h46M320 210h42M473 210h36" stroke="#7bb69f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M193 210l-12-9v18zM354 210l-12-9v18zM501 210l-12-9v18z" fill="#7bb69f"/>
+  <path d="M548 287c15 9 32 9 44 0M540 302c20 17 44 17 61 0" fill="none" stroke="#e1a95e" stroke-width="5" stroke-linecap="round"/>
+  <text x="105" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314365">ВХОД</text>
+  <text x="265" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314365">ПРОГРАММА</text>
+  <text x="423" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314365">ПРОЦЕССОР</text>
+  <text x="553" y="316" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#314365">РЕЗУЛЬТАТ</text>
+</svg>
