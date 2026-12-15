@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Дыхание помогает мышцам во время движения</title>
+  <desc id="desc">Ребёнок бежит, а условные изображения лёгких, сердца и мышц связаны цветными дорожками обмена газов.</desc>
+  <rect width="640" height="420" rx="34" fill="#f0f8f0"/>
+  <circle cx="174" cy="93" r="38" fill="#ffd7ad" stroke="#b77a57" stroke-width="6"/>
+  <path d="M145 90 C146 52 201 46 220 74 C200 67 183 75 174 90 C164 100 156 103 145 101Z" fill="#6c5677"/>
+  <path d="M166 135 C142 161 129 194 127 224 L112 277 C107 298 127 307 140 290 L166 249 L197 283 C211 299 228 284 216 268 L192 218 L204 170" fill="#7db8d8" stroke="#447b9d" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M154 161 L100 199 L73 176 M198 162 L241 195 L259 173" fill="none" stroke="#ffd7ad" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140 283 L106 331 L72 330 M203 282 L235 320 L273 312" fill="none" stroke="#6279ba" stroke-width="24" stroke-linecap="round"/>
+  <path d="M165 153 C182 145 196 152 200 171 C201 184 195 199 182 204 C168 198 160 185 161 170Z" fill="#f39cb9" stroke="#b65382" stroke-width="5"/>
+  <path d="M188 184 C181 174 166 179 169 192 C171 201 183 209 189 214 C197 207 208 198 207 189 C206 178 194 176 188 184Z" fill="#eb8181" stroke="#a84555" stroke-width="4"/>
+  <path d="M302 157 C343 119 365 115 396 127" fill="none" stroke="#468fc2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M394 120 L412 134 L390 141" fill="#468fc2"/>
+  <path d="M411 197 C375 227 357 236 324 234" fill="none" stroke="#e36967" stroke-width="10" stroke-linecap="round"/>
+  <path d="M330 225 L312 235 L333 244" fill="#e36967"/>
+  <circle cx="449" cy="132" r="40" fill="#f7b6cd" stroke="#bd678e" stroke-width="5"/>
+  <path d="M449 103 V132 M449 132 C436 120 423 133 428 146 C432 157 445 163 449 166 C456 159 470 151 472 140 C475 127 461 122 449 132" fill="#ed8aa9" stroke="#b65b83" stroke-width="4"/>
+  <circle cx="450" cy="229" r="42" fill="#ffdc8d" stroke="#d19b41" stroke-width="5"/>
+  <path d="M427 228 Q450 204 473 228 Q450 252 427 228Z" fill="#fff5d4"/>
+  <path d="M97 118 L80 101 M248 112 L266 96 M292 287 L311 277" stroke="#eaa34e" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="534" cy="91" r="10" fill="#90cbae"/><circle cx="545" cy="332" r="11" fill="#b39be3"/><circle cx="337" cy="338" r="8" fill="#ed9ac2"/>
+</svg>

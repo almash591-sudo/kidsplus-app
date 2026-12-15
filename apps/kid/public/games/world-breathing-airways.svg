@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Путь воздуха от носа к лёгким</title>
+  <desc id="desc">Голубой путь проходит от носа по дыхательной трубке, разветвляется в лёгких и заканчивается маленькими воздушными мешочками.</desc>
+  <rect width="640" height="420" rx="34" fill="#edf8ff"/>
+  <path d="M104 116 C79 89 47 103 47 131 C47 152 67 160 86 158 C98 177 119 177 132 166 C147 151 139 126 119 119Z" fill="#ffd7b6" stroke="#b97856" stroke-width="6"/>
+  <path d="M107 135 C125 132 134 140 140 149" fill="none" stroke="#b97856" stroke-width="5" stroke-linecap="round"/>
+  <path d="M139 151 C174 151 188 164 203 184" fill="none" stroke="#58a9d2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M209 164 C229 164 232 184 232 205 L232 239" fill="none" stroke="#58a9d2" stroke-width="17" stroke-linecap="round"/>
+  <path d="M232 236 C225 255 191 265 177 286 M232 236 C241 258 276 264 290 286" fill="none" stroke="#58a9d2" stroke-width="13" stroke-linecap="round"/>
+  <path d="M199 192 L228 193" stroke="#d5f4ff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M205 211 L229 212" stroke="#d5f4ff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M184 237 C155 224 129 250 129 292 C129 330 157 343 192 319 C211 306 218 275 208 253Z" fill="#f7b3c9" stroke="#bb678d" stroke-width="6"/>
+  <path d="M279 237 C308 224 334 250 334 292 C334 330 306 343 271 319 C252 306 245 275 255 253Z" fill="#f7b3c9" stroke="#bb678d" stroke-width="6"/>
+  <path d="M178 285 C158 278 154 265 150 252 M178 285 C159 296 157 310 158 320 M178 285 C188 273 195 264 201 254 M285 285 C304 278 308 265 312 252 M285 285 C304 296 306 310 305 320 M285 285 C275 273 268 264 262 254" fill="none" stroke="#58a9d2" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="420" cy="182" r="93" fill="#fff" stroke="#a8d7e9" stroke-width="8"/>
+  <circle cx="420" cy="182" r="48" fill="#dff7ff" stroke="#5caac5" stroke-width="7"/>
+  <g fill="#a8dff0" stroke="#5caac5" stroke-width="3">
+    <circle cx="390" cy="105" r="19"/><circle cx="441" cy="109" r="22"/><circle cx="472" cy="150" r="19"/>
+    <circle cx="471" cy="207" r="22"/><circle cx="437" cy="250" r="21"/><circle cx="386" cy="237" r="22"/><circle cx="368" cy="165" r="18"/>
+  </g>
+  <path d="M345 237 C362 224 373 215 389 205" fill="none" stroke="#58a9d2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M379 205 L395 202 L388 218" fill="#58a9d2"/>
+  <circle cx="89" cy="286" r="9" fill="#ffbc6e"/><circle cx="531" cy="312" r="12" fill="#9ac8ef"/><circle cx="522" cy="87" r="8" fill="#d59aca"/>
+</svg>

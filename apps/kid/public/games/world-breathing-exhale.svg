@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Воздух выходит на выдохе</title>
+  <desc id="desc">Диафрагма расслабляется и поднимается, а воздух выходит из лёгких через дыхательные пути.</desc>
+  <rect width="640" height="420" rx="34" fill="#f6f1ff"/>
+  <path d="M239 89 C208 111 188 156 185 219 C182 279 216 307 320 307 C424 307 458 279 455 219 C452 156 432 111 401 89" fill="#fff" stroke="#8c83bf" stroke-width="8"/>
+  <path d="M280 122 C251 124 225 159 222 210 C219 256 248 272 291 268 C312 258 315 232 314 198 C313 157 306 125 280 122Z" fill="#f5b5c9" stroke="#b75f8e" stroke-width="6"/>
+  <path d="M360 122 C389 124 415 159 418 210 C421 256 392 272 349 268 C328 258 325 232 326 198 C327 157 334 125 360 122Z" fill="#f5b5c9" stroke="#b75f8e" stroke-width="6"/>
+  <path d="M320 102 L320 218" stroke="#6e9fc3" stroke-width="15" stroke-linecap="round"/>
+  <path d="M320 181 C303 195 287 206 270 218 M320 181 C337 195 353 206 370 218" fill="none" stroke="#6e9fc3" stroke-width="12" stroke-linecap="round"/>
+  <path d="M271 281 Q320 220 369 281" fill="none" stroke="#da9a55" stroke-width="17" stroke-linecap="round"/>
+  <path d="M284 312 L284 345 M320 313 L320 351 M356 312 L356 345" fill="none" stroke="#da9a55" stroke-width="7" stroke-linecap="round"/>
+  <path d="M220 141 L156 141 M420 141 L484 141" stroke="#9874ce" stroke-width="10" stroke-linecap="round"/>
+  <path d="M175 125 L155 141 L175 157 M465 125 L485 141 L465 157" fill="none" stroke="#9874ce" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M311 117 C311 91 296 79 277 72 M329 117 C329 91 344 79 363 72" fill="none" stroke="#9874ce" stroke-width="6" stroke-linecap="round" stroke-dasharray="5 12"/>
+  <circle cx="106" cy="278" r="11" fill="#81c8b1"/><circle cx="521" cy="297" r="13" fill="#f6bd6d"/><circle cx="509" cy="89" r="8" fill="#d49ad1"/>
+</svg>
