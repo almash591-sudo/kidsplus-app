@@ -1,0 +1,144 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Приёмник определяет положение, приложение показывает карту</title>
+  <desc id="desc">
+    Слева спутник посылает сигнал приёмнику и появляется точка положения. Справа отдельная карта
+    показывает улицы, дома и возможный маршрут.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#edf5ff" />
+      <stop offset="1" stop-color="#f7f7ff" />
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#334c6b" flood-opacity=".14" />
+    </filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)" />
+  <rect
+    x="24"
+    y="34"
+    width="202"
+    height="249"
+    rx="22"
+    fill="#f0f8ff"
+    stroke="#d5e4f0"
+    stroke-width="3"
+  />
+  <rect
+    x="254"
+    y="34"
+    width="202"
+    height="249"
+    rx="22"
+    fill="#f2f8ed"
+    stroke="#d9e7ce"
+    stroke-width="3"
+  />
+  <text
+    x="125"
+    y="62"
+    text-anchor="middle"
+    fill="#426686"
+    font-family="sans-serif"
+    font-size="16"
+    font-weight="700"
+  >
+    СИГНАЛЫ
+  </text>
+  <text
+    x="355"
+    y="62"
+    text-anchor="middle"
+    fill="#527649"
+    font-family="sans-serif"
+    font-size="16"
+    font-weight="700"
+  >
+    ДАННЫЕ КАРТЫ
+  </text>
+  <g transform="translate(82 112)" filter="url(#shadow)">
+    <rect
+      x="-19"
+      y="-17"
+      width="38"
+      height="34"
+      rx="9"
+      fill="#efad50"
+      stroke="#a7733d"
+      stroke-width="3"
+    />
+    <rect
+      x="-54"
+      y="-12"
+      width="28"
+      height="24"
+      rx="3"
+      fill="#5f9ddd"
+      stroke="#3b679e"
+      stroke-width="3"
+    />
+    <path d="M-49-6h17m-17 7h17m36-13h28v24H4z" stroke="#d6eaff" stroke-width="3" />
+    <circle r="6" fill="#fff0b9" />
+  </g>
+  <path d="M121 111h40" stroke="#796dd4" stroke-width="4" stroke-dasharray="6 6" />
+  <g transform="translate(184 134)" filter="url(#shadow)">
+    <rect x="-25" y="-43" width="50" height="86" rx="13" fill="#2e4664" />
+    <rect x="-19" y="-36" width="38" height="66" rx="7" fill="#fff" />
+    <circle cy="-4" r="15" fill="#e8f5ff" />
+    <circle r="6" cy="-4" fill="#3287d5" />
+    <circle cy="37" r="2.5" fill="#d5dfea" />
+  </g>
+  <text x="125" y="223" text-anchor="middle" fill="#5d7390" font-family="sans-serif" font-size="14">
+    оценка положения 📍
+  </text>
+  <path
+    d="M278 195c35-25 45 14 78-14s43 16 74-15M270 114c32 17 40 4 57 21s49 8 93-5"
+    fill="none"
+    stroke="#fff"
+    stroke-width="17"
+    stroke-linecap="round"
+  />
+  <path
+    d="M278 195c35-25 45 14 78-14s43 16 74-15M270 114c32 17 40 4 57 21s49 8 93-5"
+    fill="none"
+    stroke="#cfdae3"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <g fill="#d9c9a8" stroke="#b8a47f" stroke-width="2">
+    <rect x="280" y="81" width="31" height="23" rx="4" />
+    <rect x="345" y="82" width="35" height="22" rx="4" />
+    <rect x="397" y="218" width="31" height="22" rx="4" />
+    <rect x="275" y="218" width="28" height="22" rx="4" />
+    <rect x="382" y="153" width="35" height="22" rx="4" />
+  </g>
+  <path
+    d="M304 250c18-20 19-25 23-45s25-27 29-46 17-19 29-29"
+    fill="none"
+    stroke="#67ad73"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-dasharray="2 10"
+  />
+  <g transform="translate(384 131)" filter="url(#shadow)">
+    <path d="M0-19c11 0 18 7 18 17C18 12 0 28 0 28S-18 12-18-2c0-10 7-17 18-17z" fill="#ed7174" />
+    <circle cy="-2" r="6" fill="#fff" />
+  </g>
+  <text x="355" y="268" text-anchor="middle" fill="#5d7390" font-family="sans-serif" font-size="14">
+    улицы + названия + путь
+  </text>
+  <path d="M230 158h20" stroke="#8d9cb0" stroke-width="3" stroke-dasharray="4 4" />
+  <path
+    d="M241 151l8 7-8 7"
+    fill="none"
+    stroke="#8d9cb0"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,95 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Спутник отправляет радиосигнал с отметкой времени</title>
+  <desc id="desc">
+    Небольшой спутник посылает волнистый сигнал к телефону над поверхностью Земли. Телефон принимает
+    сигнал и вычисляет положение.
+  </desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e7f2ff" />
+      <stop offset="1" stop-color="#f7f6ff" />
+    </linearGradient>
+    <linearGradient id="planet" x2="0" y2="1">
+      <stop stop-color="#73d1ca" />
+      <stop offset="1" stop-color="#4088c5" />
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#31456d" flood-opacity=".18" />
+    </filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)" />
+  <circle cx="90" cy="72" r="24" fill="#ffd66f" opacity=".8" />
+  <path d="M0 279 Q100 240 214 270 T480 250 V320 H0Z" fill="url(#planet)" />
+  <path
+    d="M0 291 Q110 255 220 285 T480 267"
+    fill="none"
+    stroke="#b8f1e4"
+    stroke-width="3"
+    opacity=".8"
+  />
+  <g transform="translate(104 123)" filter="url(#shadow)">
+    <rect
+      x="-28"
+      y="-23"
+      width="56"
+      height="46"
+      rx="12"
+      fill="#f2a94a"
+      stroke="#9f6b3b"
+      stroke-width="3"
+    />
+    <rect
+      x="-74"
+      y="-17"
+      width="36"
+      height="34"
+      rx="4"
+      fill="#6099df"
+      stroke="#37649e"
+      stroke-width="3"
+    />
+    <path
+      d="M-67-11h22M-67-2h22M-67 7h22M38-17h36v34H38zM45-11h22M45-2h22M45 7h22"
+      stroke="#d5eaff"
+      stroke-width="3"
+    />
+    <path
+      d="M0 23l-10 20h20L0 23zm0-67v-13m-9 0h18"
+      fill="#f2a94a"
+      stroke="#9f6b3b"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+    <circle cy="-1" r="8" fill="#fff2bd" stroke="#9f6b3b" stroke-width="2" />
+  </g>
+  <g fill="none" stroke="#8e75df" stroke-width="5" stroke-linecap="round">
+    <path d="M152 123c18-17 36-17 54 0" />
+    <path d="M158 143c14-12 28-12 42 0" />
+    <path d="M164 162c10-8 20-8 30 0" />
+  </g>
+  <path d="M212 140H310" stroke="#8e75df" stroke-width="4" stroke-dasharray="7 8" />
+  <g transform="translate(355 153)" filter="url(#shadow)">
+    <rect x="-35" y="-58" width="70" height="116" rx="16" fill="#253957" />
+    <rect x="-29" y="-49" width="58" height="96" rx="10" fill="#fff" />
+    <rect x="-9" y="-54" width="18" height="3" rx="2" fill="#92a6bd" />
+    <circle cy="0" r="18" fill="#e5f4ff" />
+    <path d="M0-15l7 18-7-4-7 4z" fill="#287fd0" />
+    <circle cy="0" r="3" fill="#287fd0" />
+    <circle cx="1" cy="54" r="3" fill="#d5e2ef" />
+  </g>
+  <g transform="translate(245 82)">
+    <circle r="24" fill="#fff" stroke="#b9acd9" stroke-width="3" />
+    <path d="M0-15v15l11 7" fill="none" stroke="#6e5cad" stroke-width="3" stroke-linecap="round" />
+    <circle r="3" fill="#6e5cad" />
+  </g>
+  <g fill="#f6fbff" opacity=".9">
+    <circle cx="180" cy="59" r="3" />
+    <circle cx="414" cy="89" r="4" />
+    <circle cx="292" cy="218" r="3" />
+  </g>
+</svg>
