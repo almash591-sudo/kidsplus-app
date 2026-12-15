@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Специальные тренажёры помогают поддерживать тело в микрогравитации</title>
+  <desc id="desc">
+    Космонавт тренируется на закреплённой беговой дорожке с ремнями и использует эластичную систему
+    сопротивления внутри станции.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eff8f2" />
+  <path d="M34 238h412" stroke="#9bb5a4" stroke-width="7" stroke-linecap="round" />
+  <rect x="64" y="180" width="203" height="28" rx="14" fill="#536e82" />
+  <path d="M84 210v24m159-24v24" stroke="#536e82" stroke-width="8" stroke-linecap="round" />
+  <path d="M109 177 94 105m124 72 20-72" stroke="#6e8798" stroke-width="8" stroke-linecap="round" />
+  <circle cx="168" cy="85" r="28" fill="#f2c5a1" stroke="#805e55" stroke-width="4" />
+  <path d="M141 80q3-34 28-34 29 0 30 34l-8 8h-44z" fill="#fff" stroke="#718b9b" stroke-width="5" />
+  <path
+    d="M168 115v53m0-34-36 25m36-25 32 22m-32 12-20 35m20-35 31 17"
+    fill="none"
+    stroke="#5877ab"
+    stroke-width="12"
+    stroke-linecap="round"
+  />
+  <path d="M137 124q31-18 62 0" fill="none" stroke="#e79e3d" stroke-width="6" />
+  <path d="M302 102h116v125H302z" fill="#fff" stroke="#72899a" stroke-width="6" />
+  <path d="M324 125h72v52h-72z" fill="#d9eff6" stroke="#82b4c6" stroke-width="4" />
+  <circle cx="350" cy="148" r="9" fill="#5575a8" />
+  <path
+    d="M350 157v30m0-18-16 19m16-19 18 16m-18 2-13 21m13-21 17 20"
+    fill="none"
+    stroke="#5575a8"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <path d="M315 196h92" stroke="#e7a64e" stroke-width="6" stroke-linecap="round" />
+  <circle cx="405" cy="249" r="22" fill="#cce8d9" stroke="#60a582" stroke-width="5" />
+  <path d="M405 231v36m-18-18h36" stroke="#60a582" stroke-width="5" stroke-linecap="round" />
+  <text
+    x="164"
+    y="267"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#496778"
+  >
+    ДОРОЖКА С РЕМНЯМИ
+  </text>
+  <text
+    x="360"
+    y="267"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#496778"
+  >
+    СОПРОТИВЛЕНИЕ
+  </text>
+  <text
+    x="240"
+    y="300"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#416756"
+  >
+    ДВИЖЕНИЕ ПОМОГАЕТ ТЕЛУ
+  </text>
+</svg>

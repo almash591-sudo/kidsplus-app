@@ -36,6 +36,10 @@ import {
 } from './world-immune-defense-lessons';
 import { WORLD_STAR_LIFE_LESSON_KEYS, WORLD_STAR_LIFE_LESSONS } from './world-star-life-lessons';
 import {
+  WORLD_SPACE_HABITAT_LESSON_KEYS,
+  WORLD_SPACE_HABITAT_LESSONS,
+} from './world-space-habitat-lessons';
+import {
   WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
   WORLD_ELECTRIC_CIRCUITS_LESSONS,
 } from './world-electric-circuits-lessons';
@@ -345,6 +349,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_SPACE_HABITAT_LESSON_KEYS,
   ...WORLD_STAR_LIFE_LESSON_KEYS,
   ...WORLD_IMMUNE_DEFENSE_LESSON_KEYS,
   ...WORLD_CHEMICAL_REACTION_LESSON_KEYS,
@@ -444,6 +449,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_SPACE_HABITAT_LESSONS,
   ...WORLD_STAR_LIFE_LESSONS,
   ...WORLD_IMMUNE_DEFENSE_LESSONS,
   ...WORLD_CHEMICAL_REACTION_LESSONS,
@@ -545,6 +551,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_SPACE_HABITAT_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_STAR_LIFE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_IMMUNE_DEFENSE_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_CHEMICAL_REACTION_LESSONS.map(({ lesson }) => lesson),

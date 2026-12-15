@@ -1,0 +1,117 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Водная система станции собирает, очищает и проверяет воду</title>
+  <desc id="desc">
+    Капли поступают в несколько фильтров, затем проверяются прибором и направляются в чистый
+    резервуар для повторного использования.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#effaff" />
+  <path
+    d="M105 96c0 26-21 45-45 45S15 122 15 96c0-25 45-75 45-75s45 50 45 75"
+    transform="translate(34 64)"
+    fill="#5bc2e8"
+    stroke="#3288b4"
+    stroke-width="6"
+  />
+  <path
+    d="M91 166h75m-8-12 13 12-13 12"
+    fill="none"
+    stroke="#438da8"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="177"
+    y="92"
+    width="106"
+    height="139"
+    rx="19"
+    fill="#fff"
+    stroke="#718b9b"
+    stroke-width="6"
+  />
+  <rect
+    x="194"
+    y="111"
+    width="72"
+    height="29"
+    rx="10"
+    fill="#d8f1f8"
+    stroke="#79b6cc"
+    stroke-width="4"
+  />
+  <path
+    d="M199 162h62m-62 23h62m-62 23h62"
+    stroke="#83a9b8"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+  <circle cx="214" cy="162" r="5" fill="#48a778" />
+  <circle cx="242" cy="185" r="5" fill="#48a778" />
+  <circle cx="224" cy="208" r="5" fill="#48a778" />
+  <path
+    d="M287 166h62m-11-12 13 12-13 12"
+    fill="none"
+    stroke="#438da8"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="360"
+    y="108"
+    width="82"
+    height="118"
+    rx="18"
+    fill="#c9f0e2"
+    stroke="#53957c"
+    stroke-width="6"
+  />
+  <path d="M367 177h68v33q0 10-10 10h-48q-10 0-10-10z" fill="#66c7e4" />
+  <path
+    d="M385 150l12 12 23-26"
+    fill="none"
+    stroke="#3d986a"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="230"
+    y="258"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#496778"
+  >
+    ФИЛЬТРЫ
+  </text>
+  <text
+    x="401"
+    y="250"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#496778"
+  >
+    ПРОВЕРКА
+  </text>
+  <text
+    x="240"
+    y="296"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#3e6174"
+  >
+    СОБРАТЬ → ОЧИСТИТЬ → ИСПОЛЬЗОВАТЬ
+  </text>
+</svg>
