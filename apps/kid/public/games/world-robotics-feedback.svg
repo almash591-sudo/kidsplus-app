@@ -1,0 +1,80 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Робот проверяет путь и меняет движение</title>
+  <desc id="desc">
+    Датчик замечает коробку, и робот останавливается, чтобы выбрать свободный объезд.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef8f3" />
+  <circle cx="415" cy="50" r="23" fill="#ffdc84" />
+  <path d="M0 245c91-34 157-22 237 7s159 30 243-5v73H0z" fill="#d7eedc" />
+  <path
+    d="M74 230h214v-73h70"
+    fill="none"
+    stroke="#fff"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M74 230h214v-73h70"
+    fill="none"
+    stroke="#72b990"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-dasharray="9 11"
+  />
+  <rect
+    x="346"
+    y="105"
+    width="69"
+    height="69"
+    rx="10"
+    fill="#d5b083"
+    stroke="#856846"
+    stroke-width="5"
+  />
+  <path d="M346 124h69m-36-19v69" stroke="#f1d4ae" stroke-width="4" />
+  <path
+    d="M107 202h81l14 31H93z"
+    fill="#8acbab"
+    stroke="#507766"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="125"
+    y="178"
+    width="43"
+    height="28"
+    rx="9"
+    fill="#fff"
+    stroke="#507766"
+    stroke-width="4"
+  />
+  <circle cx="147" cy="187" r="6" fill="#719ad1" />
+  <rect x="110" y="229" width="82" height="27" rx="13" fill="#465977" />
+  <circle cx="128" cy="242" r="10" fill="#c2cfe1" />
+  <circle cx="175" cy="242" r="10" fill="#c2cfe1" />
+  <path
+    d="M192 192q55-40 96 4m-87-1q42-27 72 3"
+    fill="none"
+    stroke="#6e93d2"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 8"
+  />
+  <path
+    d="M266 189l15 15 27-34"
+    fill="none"
+    stroke="#60a876"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M65 269h339" stroke="#b7ceb9" stroke-width="7" stroke-linecap="round" />
+</svg>

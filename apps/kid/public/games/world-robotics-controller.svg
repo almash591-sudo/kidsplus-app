@@ -1,0 +1,81 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Контроллер выполняет программу робота</title>
+  <desc id="desc">
+    Показание датчика поступает в контроллер, который выполняет инструкцию и отправляет команду
+    колёсам.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f1f3ff" />
+  <circle cx="58" cy="54" r="22" fill="#ffdc81" />
+  <path d="M0 246c86-28 160-23 237 5s153 31 243-7v76H0z" fill="#e1f1e4" />
+  <rect
+    x="28"
+    y="126"
+    width="76"
+    height="72"
+    rx="17"
+    fill="#fff"
+    stroke="#98a8d1"
+    stroke-width="5"
+  />
+  <path
+    d="M40 163h10l10-17 12 34 10-28 10 11h10"
+    fill="none"
+    stroke="#6699d4"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M110 162h37"
+    stroke="#7f8cad"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 8"
+  />
+  <rect
+    x="155"
+    y="91"
+    width="160"
+    height="143"
+    rx="22"
+    fill="#fff"
+    stroke="#969ec7"
+    stroke-width="5"
+  />
+  <rect x="181" y="115" width="108" height="94" rx="12" fill="#dfe8ff" />
+  <path
+    d="M194 137h79m-79 22h66m-66 22h53"
+    stroke="#7e95d0"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="235" cy="220" r="4" fill="#7d8cb0" />
+  <path
+    d="M320 162h38"
+    stroke="#7f8cad"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 8"
+  />
+  <rect
+    x="367"
+    y="131"
+    width="76"
+    height="64"
+    rx="15"
+    fill="#fff"
+    stroke="#98a8d1"
+    stroke-width="5"
+  />
+  <circle cx="391" cy="163" r="12" fill="#e7b66c" />
+  <circle cx="420" cy="163" r="12" fill="#e7b66c" />
+  <path d="M391 163h29m-14-14v28" stroke="#fff8e9" stroke-width="4" stroke-linecap="round" />
+  <path d="M60 221h356" stroke="#b5bfdc" stroke-width="8" stroke-linecap="round" />
+  <path d="M136 104v-22h77" fill="none" stroke="#c2c9e2" stroke-width="5" stroke-linecap="round" />
+  <circle cx="214" cy="82" r="6" fill="#a6b0d1" />
+</svg>

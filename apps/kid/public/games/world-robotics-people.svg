@@ -1,0 +1,59 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Люди испытывают робота безопасно</title>
+  <desc id="desc">Взрослый и ребёнок смотрят, как игрушечный робот едет по дорожке на столе.</desc>
+  <rect width="480" height="320" rx="28" fill="#edf5ff" />
+  <circle cx="416" cy="49" r="23" fill="#ffde82" />
+  <path d="M0 242c82-29 164-19 239 8s160 31 241-6v76H0z" fill="#dceddf" />
+  <rect
+    x="60"
+    y="176"
+    width="355"
+    height="91"
+    rx="17"
+    fill="#d6b28b"
+    stroke="#92714f"
+    stroke-width="5"
+  />
+  <path d="M80 194h317" stroke="#f0d7b6" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="M93 231h255"
+    stroke="#fff"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-dasharray="15 13"
+  />
+  <path
+    d="M251 184h79l15 31h-107z"
+    fill="#8acbab"
+    stroke="#507766"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="273"
+    y="159"
+    width="37"
+    height="27"
+    rx="9"
+    fill="#fff"
+    stroke="#507766"
+    stroke-width="4"
+  />
+  <circle cx="291" cy="168" r="6" fill="#6b92cc" />
+  <rect x="250" y="211" width="81" height="24" rx="12" fill="#465978" />
+  <circle cx="268" cy="223" r="9" fill="#c5d1e2" />
+  <circle cx="314" cy="223" r="9" fill="#c5d1e2" />
+  <circle cx="130" cy="91" r="27" fill="#e2ae89" />
+  <path d="M94 158q7-50 36-50t39 50z" fill="#7c9bd4" />
+  <path d="M112 92q-8-30 20-37 25 9 23 33-14-14-43 4" fill="#614e55" />
+  <circle cx="370" cy="101" r="31" fill="#ca9578" />
+  <path d="M330 164q8-46 40-46t43 46z" fill="#d98fa0" />
+  <path d="M344 83q7-33 42-19 18 12 12 36-17-14-54-4" fill="#51536b" />
+  <path d="M163 133l51 26m115-14-22 20" stroke="#e2ae89" stroke-width="13" stroke-linecap="round" />
+  <path d="M60 280h354" stroke="#b3c9b9" stroke-width="8" stroke-linecap="round" />
+</svg>
