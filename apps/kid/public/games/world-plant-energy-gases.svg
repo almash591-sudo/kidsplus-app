@@ -1,0 +1,94 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Лист обменивается газами</title>
+  <desc id="desc">
+    Увеличенное устьице на листе: углекислый газ входит, кислород выходит во время фотосинтеза.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f0f8e9" />
+  <path
+    d="M59 190c6-82 57-121 152-109-3 80-53 121-152 109z"
+    fill="#75c979"
+    stroke="#448e50"
+    stroke-width="5"
+  />
+  <path d="M67 184l112-86" stroke="#448e50" stroke-width="4" />
+  <circle cx="265" cy="152" r="89" fill="#fff" stroke="#78a77e" stroke-width="5" />
+  <path
+    d="M245 99c-31 21-31 77 0 101m40-101c31 21 31 77 0 101"
+    fill="#a4d990"
+    stroke="#5d9c67"
+    stroke-width="5"
+  />
+  <path d="M260 118v64m11-64v64" stroke="#f4f9ee" stroke-width="8" stroke-linecap="round" />
+  <path d="M39 71h155" stroke="#60afd1" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M179 60l16 11-16 11"
+    fill="none"
+    stroke="#60afd1"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="42"
+    y="43"
+    width="90"
+    height="48"
+    rx="16"
+    fill="#d8f2ff"
+    stroke="#76bdd5"
+    stroke-width="3"
+  />
+  <text
+    x="87"
+    y="74"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#32768f"
+  >
+    CO₂
+  </text>
+  <path d="M323 101h117" stroke="#c5a6de" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M335 90l-16 11 16 11"
+    fill="none"
+    stroke="#c5a6de"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="350"
+    y="76"
+    width="86"
+    height="48"
+    rx="16"
+    fill="#f0e2ff"
+    stroke="#b393d3"
+    stroke-width="3"
+  />
+  <text
+    x="393"
+    y="107"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#73528e"
+  >
+    O₂
+  </text>
+  <circle cx="216" cy="267" r="15" fill="#ffc94d" />
+  <path
+    d="M216 238v-9m0 76v-9m-29-29h-10m68 0h-10"
+    stroke="#e1ac32"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+</svg>
