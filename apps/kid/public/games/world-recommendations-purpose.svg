@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Предложения бывают для разных целей</title>
+  <desc>На витрине рядом с образовательной карточкой стоит товарная реклама, а взрослый и ребёнок вместе задаются вопросом, кто и зачем показал каждое предложение.</desc>
+  <defs><linearGradient id="bg" x1="10" y1="5" x2="947" y2="590" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF3FF"/><stop offset="1" stop-color="#FCE8D4"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 496c173-42 314-22 454 15 166 45 315-15 506-22v111H0V496Z" fill="#AED8AA"/>
+  <rect x="105" y="120" width="320" height="300" rx="28" fill="#FBFCF7" stroke="#7395A1" stroke-width="10"/>
+  <rect x="134" y="151" width="261" height="142" rx="20" fill="#C2E8F0"/>
+  <path d="m171 259 54-66 43 45 35-33 63 54H171Z" fill="#7FC6AB"/>
+  <circle cx="350" cy="178" r="16" fill="#FFE07A"/>
+  <rect x="137" y="316" width="173" height="15" rx="7" fill="#8DA8B1"/><rect x="137" y="347" width="220" height="12" rx="6" fill="#B4C7C9"/>
+  <rect x="521" y="139" width="301" height="271" rx="28" fill="#FFF6E6" stroke="#D3AA5B" stroke-width="10"/>
+  <path d="M561 214h220" stroke="#D3AA5B" stroke-width="11" stroke-linecap="round"/>
+  <path d="M604 213v-45h135v45m-109-46c0-25 19-44 42-44s42 19 42 44" stroke="#D3AA5B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="581" y="253" width="69" height="94" rx="17" fill="#90CDBC"/><path d="M596 279h39m-39 19h39m-39 19h29" stroke="#F7FFF8" stroke-width="7" stroke-linecap="round"/>
+  <rect x="676" y="253" width="69" height="94" rx="17" fill="#F4C678"/><circle cx="711" cy="283" r="15" fill="#FFF3CA"/><path d="M693 322h36" stroke="#B58443" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="476" cy="220" r="31" fill="#FFF0B7"/><path d="M476 199v42m-21-21h42" stroke="#C89138" stroke-width="9" stroke-linecap="round"/>
+  <path d="M457 318c11-21 27-32 48-32s37 11 48 32" stroke="#6C9C9F" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="446" cy="430" r="37" fill="#E9B18D"/><path d="M408 437c-10-44 15-74 41-74 37 0 54 32 43 74-24-8-37-19-46-36-8 18-20 29-38 36Z" fill="#576A85"/><path d="M394 515c7-49 23-73 52-73 31 0 50 24 56 73H394Z" fill="#F1A267"/>
+  <circle cx="532" cy="430" r="37" fill="#F0BB94"/><path d="M494 437c-9-44 14-74 42-74 36 0 53 32 42 74-24-8-37-19-46-36-8 18-20 29-38 36Z" fill="#80617A"/><path d="M480 515c7-49 23-73 52-73 31 0 50 24 56 73H480Z" fill="#7894CA"/>
+  <path d="M467 431c10-9 24-9 35 0m-8 0h8" stroke="#6C9C9F" stroke-width="8" stroke-linecap="round"/>
+</svg>

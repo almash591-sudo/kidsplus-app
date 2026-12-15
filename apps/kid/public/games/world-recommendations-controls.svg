@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Взрослый и ребёнок меняют настройки вместе</title>
+  <desc>Взрослый помогает ребёнку рассмотреть переключатели и значок скрытия предложения; рядом открыта другая тема в книге.</desc>
+  <defs><linearGradient id="bg" x1="20" y1="20" x2="930" y2="585" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF3FF"/><stop offset="1" stop-color="#FCE8D4"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 499c168-47 314-16 455 20 165 42 313-19 505-22v103H0V499Z" fill="#ACD9A8"/>
+  <rect x="276" y="116" width="408" height="300" rx="38" fill="#FBFCF8" stroke="#708F9C" stroke-width="10"/>
+  <rect x="310" y="150" width="340" height="64" rx="20" fill="#EAF3F0"/>
+  <circle cx="352" cy="182" r="17" fill="#77C6B3"/><path d="M388 174h218m-218 17h174" stroke="#819DA4" stroke-width="8" stroke-linecap="round"/>
+  <rect x="310" y="232" width="340" height="64" rx="20" fill="#EAF3F0"/>
+  <circle cx="352" cy="264" r="17" fill="#E9A85F"/><path d="M388 256h218m-218 17h174" stroke="#819DA4" stroke-width="8" stroke-linecap="round"/>
+  <rect x="310" y="314" width="340" height="64" rx="20" fill="#EAF3F0"/>
+  <circle cx="352" cy="346" r="17" fill="#8FA4DC"/><path d="M388 338h218m-218 17h174" stroke="#819DA4" stroke-width="8" stroke-linecap="round"/>
+  <rect x="580" y="161" width="47" height="24" rx="12" fill="#72C1AB"/><circle cx="615" cy="173" r="9" fill="#FBFCF8"/>
+  <rect x="580" y="243" width="47" height="24" rx="12" fill="#A6B5C9"/><circle cx="592" cy="255" r="9" fill="#FBFCF8"/>
+  <circle cx="208" cy="368" r="43" fill="#EAB591"/><path d="M164 375c-10-48 15-83 48-83 41 0 59 36 47 83-27-8-42-21-52-40-9 20-23 33-43 40Z" fill="#526A88"/><path d="M145 501c8-65 27-96 63-96s61 32 68 96H145Z" fill="#F0A064"/>
+  <circle cx="759" cy="368" r="39" fill="#F0BA95"/><path d="M719 375c-9-44 15-75 43-75 37 0 55 33 43 75-24-7-39-19-48-36-8 18-20 29-38 36Z" fill="#84617B"/><path d="M700 501c8-62 26-92 59-92 36 0 56 30 63 92H700Z" fill="#7892C5"/>
+  <path d="M252 265h25m407 0h25" stroke="#6D9EA1" stroke-width="9" stroke-linecap="round" stroke-dasharray="3 14"/>
+  <path d="M432 464c21-25 43-38 66-38s45 13 66 38" stroke="#61A994" stroke-width="10" stroke-linecap="round"/>
+  <path d="M446 481h104v63H446z" fill="#E7BE78"/><path d="M498 481v63m-52-31h104" stroke="#FFF8E8" stroke-width="7"/>
+</svg>

@@ -114,6 +114,10 @@ import {
   WORLD_MEDICINE_RESEARCH_LESSONS,
 } from './world-medicine-research-lessons';
 import {
+  WORLD_RECOMMENDATION_SYSTEMS_LESSON_KEYS,
+  WORLD_RECOMMENDATION_SYSTEMS_LESSONS,
+} from './world-recommendation-systems-lessons';
+import {
   WORLD_NERVOUS_SYSTEM_MESSAGES_LESSON_KEYS,
   WORLD_NERVOUS_SYSTEM_MESSAGES_LESSONS,
 } from './world-nervous-system-messages-lessons';
@@ -451,6 +455,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_RECOMMENDATION_SYSTEMS_LESSON_KEYS,
   ...WORLD_MEDICINE_RESEARCH_LESSON_KEYS,
   ...WORLD_STORMS_AND_THUNDERSTORMS_LESSON_KEYS,
   ...WORLD_ROCKS_AND_MINERALS_LESSON_KEYS,
@@ -578,6 +583,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_RECOMMENDATION_SYSTEMS_LESSONS,
   ...WORLD_MEDICINE_RESEARCH_LESSONS,
   ...WORLD_STORMS_AND_THUNDERSTORMS_LESSONS,
   ...WORLD_ROCKS_AND_MINERALS_LESSONS,
@@ -707,6 +713,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_RECOMMENDATION_SYSTEMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_MEDICINE_RESEARCH_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_STORMS_AND_THUNDERSTORMS_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ROCKS_AND_MINERALS_LESSONS.map(({ lesson }) => lesson),

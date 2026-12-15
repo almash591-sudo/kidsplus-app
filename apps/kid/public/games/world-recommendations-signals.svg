@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Действия могут стать сигналами для рекомендаций</title>
+  <desc>Рука нажимает паузу на видео, а значки просмотра, поиска и отметки превращаются в подсказки для условной программы.</desc>
+  <defs><linearGradient id="bg" x1="35" y1="35" x2="915" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#DBF2FF"/><stop offset="1" stop-color="#FCE9D4"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 493c176-47 321-13 463 22 161 40 310-20 497-22v107H0V493Z" fill="#A8D9A7"/>
+  <rect x="92" y="140" width="352" height="246" rx="28" fill="#FAFCF7" stroke="#6F91A1" stroke-width="10"/>
+  <rect x="116" y="164" width="304" height="178" rx="18" fill="#BFEAF3"/>
+  <circle cx="335" cy="208" r="28" fill="#FFE07A"/>
+  <path d="M116 309c75-51 121-17 177-55 38-25 84-23 127 4v84H116v-33Z" fill="#73BFA7"/>
+  <path d="m220 234 68 42-68 42v-84Z" fill="#FFFDF7"/>
+  <path d="M138 362h260" stroke="#6F91A1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M138 362h132" stroke="#F1AD62" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="272" cy="362" r="15" fill="#F1AD62"/>
+  <path d="M492 222h60m116 0h55" stroke="#7197A3" stroke-width="12" stroke-linecap="round" stroke-dasharray="3 18"/>
+  <circle cx="591" cy="222" r="57" fill="#ECF4F4" stroke="#7197A3" stroke-width="9"/>
+  <path d="M576 191v62m30-62v62" stroke="#579B91" stroke-width="13" stroke-linecap="round"/>
+  <rect x="748" y="137" width="143" height="90" rx="24" fill="#F4C776"/>
+  <path d="m781 166 32-16 32 16v32l-32 16-32-16v-32Z" fill="#FFF4CF" stroke="#BD8A43" stroke-width="6"/>
+  <rect x="748" y="258" width="143" height="90" rx="24" fill="#8FD1C1"/>
+  <circle cx="794" cy="304" r="20" fill="#EDFBF5"/><path d="M809 319l23 18" stroke="#4A9186" stroke-width="8" stroke-linecap="round"/>
+  <rect x="748" y="379" width="143" height="74" rx="24" fill="#A5B6E5"/>
+  <path d="M779 416h79" stroke="#FFFDF7" stroke-width="10" stroke-linecap="round"/><path d="m806 391 27 25-27 25" stroke="#FFFDF7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M465 430c25-41 57-60 93-57m25 57c27-32 56-46 88-43" stroke="#75A5A9" stroke-width="9" stroke-linecap="round" stroke-dasharray="3 16"/>
+</svg>

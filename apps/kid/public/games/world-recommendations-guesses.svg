@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Рекомендация — только предположение</title>
+  <desc>Дружелюбный экран предлагает одну из карточек, а большой вопросительный знак напоминает, что предположение может оказаться неверным.</desc>
+  <defs><linearGradient id="bg" x1="50" y1="10" x2="930" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#DFF3FF"/><stop offset="1" stop-color="#FCE9D5"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 493c181-42 308-18 451 20 164 44 320-17 509-22v109H0V493Z" fill="#AFD9AA"/>
+  <rect x="112" y="124" width="426" height="340" rx="36" fill="#FBFCF8" stroke="#7295A3" stroke-width="10"/>
+  <rect x="144" y="156" width="175" height="120" rx="22" fill="#BCE8EF"/>
+  <circle cx="270" cy="190" r="20" fill="#FFE07A"/><path d="M144 253c42-41 76-11 110-35 22-16 41-15 65-5v63H144v-23Z" fill="#71BEA4"/>
+  <path d="m213 186 45 30-45 30v-60Z" fill="#FFFDF7"/>
+  <rect x="339" y="159" width="164" height="117" rx="22" fill="#F7D8AA"/>
+  <path d="m374 240 34-48 31 33 25-26 22 41H374Z" fill="#8FC7C0"/>
+  <circle cx="468" cy="186" r="13" fill="#FFF1B9"/>
+  <rect x="147" y="304" width="356" height="116" rx="24" fill="#EFF5F3"/>
+  <path d="M183 344h134m-134 33h95" stroke="#7997A0" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="453" cy="360" r="27" fill="#8CCEBF"/><path d="m440 360 10 10 18-21" stroke="#FFFDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M676 193c0-37 29-66 66-66s66 29 66 66c0 31-20 48-40 66-20 17-26 31-26 55" stroke="#EE9858" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="742" cy="356" r="14" fill="#EE9858"/>
+  <path d="M609 428h264" stroke="#7895A1" stroke-width="11" stroke-linecap="round" stroke-dasharray="3 18"/>
+  <circle cx="622" cy="429" r="19" fill="#FFE07A"/><circle cx="742" cy="429" r="19" fill="#8CCEBF"/><circle cx="862" cy="429" r="19" fill="#A6B6E3"/>
+  <path d="M625 500c37-26 78-36 123-29 46 7 87 2 123-23" stroke="#6DA7A1" stroke-width="9" stroke-linecap="round" stroke-dasharray="3 17"/>
+</svg>
