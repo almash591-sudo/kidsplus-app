@@ -36,8 +36,8 @@ interface AdventureProgress {
 }
 
 const STORAGE_KEY = 'kidsplus-language-expedition-v1';
-const PROGRESS_MIGRATION_VERSION = 2;
-const MAX_LANGUAGE_LEVEL = 20;
+const PROGRESS_MIGRATION_VERSION = 3;
+const MAX_LANGUAGE_LEVEL = 22;
 const DEFAULT_PROGRESS: AdventureProgress = {
   migrationVersion: PROGRESS_MIGRATION_VERSION,
   levels: { en: 1, zh: 1 },
@@ -63,13 +63,14 @@ const shuffle = <T,>(items: readonly T[]): T[] => {
 const cardKey = (language: AdventureLanguage, kind: 'word' | 'phrase', id: string) =>
   `${language}:${kind}:${id}`;
 
-function migrateLevel(level: number | undefined, migratePreviousCeiling: boolean) {
-  if (migratePreviousCeiling && level === 18) return 19;
-  if (migratePreviousCeiling && level === 11) return 12;
-  if (migratePreviousCeiling && level === 9) return 10;
-  if (migratePreviousCeiling && level === 7) return 8;
-  if (migratePreviousCeiling && (level === 5 || level === 6)) return 7;
-  if (migratePreviousCeiling && level === 3) return 4;
+function migrateLevel(level: number | undefined, migrationVersion: number) {
+  if (migrationVersion < 3 && level === 20) return 21;
+  if (migrationVersion < 2 && level === 18) return 19;
+  if (migrationVersion < 2 && level === 11) return 12;
+  if (migrationVersion < 2 && level === 9) return 10;
+  if (migrationVersion < 2 && level === 7) return 8;
+  if (migrationVersion < 2 && (level === 5 || level === 6)) return 7;
+  if (migrationVersion < 2 && level === 3) return 4;
   return Math.max(1, Math.min(MAX_LANGUAGE_LEVEL, level ?? 1));
 }
 
@@ -79,13 +80,13 @@ function readProgress(): AdventureProgress {
       localStorage.getItem(STORAGE_KEY) ?? 'null',
     ) as Partial<AdventureProgress> | null;
     if (!stored) return DEFAULT_PROGRESS;
-    const migratePreviousCeiling = (stored.migrationVersion ?? 0) < PROGRESS_MIGRATION_VERSION;
+    const storedMigrationVersion = stored.migrationVersion ?? 0;
     return {
       migrationVersion: PROGRESS_MIGRATION_VERSION,
       levels: {
         // Children who mastered the previous final step meet new phrases immediately.
-        en: migrateLevel(stored.levels?.en, migratePreviousCeiling),
-        zh: migrateLevel(stored.levels?.zh, migratePreviousCeiling),
+        en: migrateLevel(stored.levels?.en, storedMigrationVersion),
+        zh: migrateLevel(stored.levels?.zh, storedMigrationVersion),
       },
       cards: stored.cards ?? {},
       recent: stored.recent ?? [],
