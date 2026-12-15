@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Трение мешает предметам скользить друг по другу</title>
+  <desc id="desc">Деревянный брусок движется вправо по столу, а стрелка трения направлена влево.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#d7f0ff"/><stop offset="1" stop-color="#fff5df"/></linearGradient>
+    <marker id="blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#4b98c4"/></marker>
+    <marker id="orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#e8844a"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#wall)"/>
+  <circle cx="390" cy="66" r="31" fill="#ffd978"/>
+  <path d="M49 222h380v34H49Z" fill="#b9865e" stroke="#805a45" stroke-width="4"/>
+  <path d="M82 256v37m314-37v37" stroke="#805a45" stroke-width="10" stroke-linecap="round"/>
+  <path d="M152 139h155l28 66H124Z" fill="#e9b56b" stroke="#8d6346" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M153 141 179 110h120l9 31" fill="#f2cf8a" stroke="#8d6346" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="184" cy="169" r="6" fill="#9c704b"/><circle cx="238" cy="183" r="5" fill="#9c704b"/><circle cx="285" cy="159" r="5" fill="#9c704b"/>
+  <path d="M116 112h92" stroke="#4b98c4" stroke-width="8" stroke-linecap="round" marker-end="url(#blue)"/>
+  <path d="M345 112h-88" stroke="#e8844a" stroke-width="8" stroke-linecap="round" marker-end="url(#orange)"/>
+  <path d="M106 216h258" stroke="#d7a170" stroke-width="3" stroke-dasharray="5 8"/>
+  <g fill="#a6d9e8"><circle cx="73" cy="92" r="6"/><circle cx="97" cy="72" r="4"/><circle cx="350" cy="91" r="5"/></g>
+</svg>

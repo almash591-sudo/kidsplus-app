@@ -76,6 +76,7 @@ import {
   WORLD_FLUID_FORCES_LESSON_KEYS,
   WORLD_FLUID_FORCES_LESSONS,
 } from './world-fluid-forces-lessons';
+import { WORLD_FRICTION_LESSON_KEYS, WORLD_FRICTION_LESSONS } from './world-friction-lessons';
 import {
   WORLD_ANIMAL_SIGNALS_LESSON_KEYS,
   WORLD_ANIMAL_SIGNALS_LESSONS,
@@ -402,6 +403,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_FRICTION_LESSON_KEYS,
   ...WORLD_FLUID_FORCES_LESSON_KEYS,
   ...WORLD_WATER_JOURNEY_LESSON_KEYS,
   ...WORLD_ANIMAL_SIGNALS_LESSON_KEYS,
@@ -516,6 +518,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_FRICTION_LESSONS,
   ...WORLD_FLUID_FORCES_LESSONS,
   ...WORLD_WATER_JOURNEY_LESSONS,
   ...WORLD_ANIMAL_SIGNALS_LESSONS,
@@ -632,6 +635,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_FRICTION_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_FLUID_FORCES_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_WATER_JOURNEY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ANIMAL_SIGNALS_LESSONS.map(({ lesson }) => lesson),

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Инженеры выбирают сцепление для каждой задачи</title>
+  <desc id="desc">Слева подошва с рельефом цепляется за дорожку, справа колесо свободно вращается на смазанной оси.</desc>
+  <defs>
+    <linearGradient id="split" x2="0" y2="1"><stop stop-color="#e2f5ff"/><stop offset="1" stop-color="#fff3d9"/></linearGradient>
+    <marker id="turn" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#4f9db6"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#split)"/>
+  <path d="M240 35v250" stroke="#fff" stroke-width="7" stroke-dasharray="7 9"/>
+  <circle cx="123" cy="75" r="29" fill="#ffdb75"/>
+  <path d="M62 258h142" stroke="#96724f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M72 245c27-4 50-8 66-20l15-36c4-9 12-12 19-7 6 6 3 16 0 24l-7 16c24 1 40 8 56 18 8 6 11 12 7 18l-5 7H83c-10 0-14-8-11-20Z" fill="#5aafcf" stroke="#3d6274" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M82 265h139m-117-1 5 7m22-8 5 7m22-8 5 7m22-8 5 7" stroke="#324a55" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#8ebc7a"><circle cx="78" cy="225" r="7"/><circle cx="201" cy="226" r="7"/></g>
+  <circle cx="348" cy="176" r="69" fill="#edf8f7" stroke="#526f7c" stroke-width="12"/>
+  <circle cx="348" cy="176" r="13" fill="#e6a658" stroke="#78573c" stroke-width="4"/>
+  <g stroke="#9ab4b7" stroke-width="4"><path d="M348 107v56m0 26v56M279 176h56m26 0h56M299 127l39 39m19 19 39 39m-97 0 39-39m19-19 39-39"/></g>
+  <path d="M302 75c44-24 102-5 122 39" fill="none" stroke="#4f9db6" stroke-width="7" stroke-linecap="round" marker-end="url(#turn)"/>
+  <path d="M323 176h50" stroke="#edbb53" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#edbb53"><circle cx="338" cy="176" r="6"/><circle cx="354" cy="176" r="6"/><circle cx="370" cy="176" r="6"/></g>
+  <path d="M270 267h155" stroke="#9caeaa" stroke-width="5" stroke-linecap="round"/>
+</svg>

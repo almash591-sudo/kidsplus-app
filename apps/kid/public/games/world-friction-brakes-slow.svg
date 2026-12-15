@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Тормозные колодки замедляют вращающееся колесо</title>
+  <desc id="desc">Тормозные колодки прижимаются к ободу рядом с колесом велосипеда, а короткие штрихи показывают тепло после торможения.</desc>
+  <defs>
+    <linearGradient id="back" x2="0" y2="1"><stop stop-color="#dff4ff"/><stop offset="1" stop-color="#fff2da"/></linearGradient>
+    <marker id="turn" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#4c9ebd"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#back)"/>
+  <circle cx="240" cy="174" r="105" fill="#edf8fb" stroke="#536e7b" stroke-width="12"/>
+  <circle cx="240" cy="174" r="14" fill="#e9a656" stroke="#76563d" stroke-width="4"/>
+  <g stroke="#8ba4aa" stroke-width="4"><path d="M240 69v91m0 29v90M135 174h91m29 0h90M166 100l65 65m19 19 65 65m-175 0 65-65m19-19 65-65"/></g>
+  <path d="M239 42c60 0 112 39 130 93" fill="none" stroke="#4c9ebd" stroke-width="7" stroke-linecap="round" marker-end="url(#turn)"/>
+  <path d="M156 108 190 139l-14 18-40-26Z" fill="#d97948" stroke="#854f3e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M325 108 291 139l14 18 40-26Z" fill="#d97948" stroke="#854f3e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M176 144h35m58 0h35" stroke="#efb252" stroke-width="5" stroke-linecap="round"/>
+  <path d="M128 81c-12-10-12-22 0-32m18 27c-12-10-12-22 0-32m192 37c12-10 12-22 0-32m-18 27c12-10 12-22 0-32" fill="none" stroke="#ed9e54" stroke-width="5" stroke-linecap="round"/>
+  <path d="M87 287h306" stroke="#9db5b8" stroke-width="5" stroke-linecap="round"/>
+</svg>

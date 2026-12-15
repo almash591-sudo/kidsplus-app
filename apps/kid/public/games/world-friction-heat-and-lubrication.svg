@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Смазка уменьшает трение между движущимися шестерёнками</title>
+  <desc id="desc">Две шестерёнки сцеплены зубцами, а золотые капли смазки покрывают место соприкосновения и защищают детали.</desc>
+  <defs>
+    <linearGradient id="bench" x2="0" y2="1"><stop stop-color="#e1f3fc"/><stop offset="1" stop-color="#fff4df"/></linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bench)"/>
+  <path d="M57 259h366" stroke="#85674e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M106 239v20m268-20v20" stroke="#85674e" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#7bb5c7" stroke="#476b7a" stroke-width="5">
+    <path d="M171 59h28l8 24 20 9 22-10 20 20-10 23 8 20 24 8v28l-24 8-8 20 10 23-20 20-22-10-20 8-8 24h-28l-8-24-20-8-23 10-19-20 9-23-8-20-24-8v-28l24-8 8-20-9-23 19-20 23 10 20-9Z"/>
+    <path d="M307 111h23l7 19 15 7 18-8 16 16-8 18 7 15 19 7v23l-19 7-7 15 8 18-16 16-18-8-15 7-7 19h-23l-7-19-15-7-18 8-16-16 8-18-7-15-19-7v-23l19-7 7-15-8-18 16-16 18 8 15-7Z"/>
+  </g>
+  <circle cx="185" cy="160" r="35" fill="#d9f0f3" stroke="#476b7a" stroke-width="5"/>
+  <circle cx="319" cy="176" r="29" fill="#d9f0f3" stroke="#476b7a" stroke-width="5"/>
+  <path d="M236 105c-13 18-15 27-4 34 11 6 24-3 17-15l-13-19Zm-10 89c-11 16-13 24-3 30 10 6 22-3 16-14l-13-16Zm70-61c-8 13-9 19-2 24 8 4 17-2 12-11l-10-13Z" fill="#ffd25f" stroke="#b98234" stroke-width="3"/>
+  <path d="M77 91c15-17 30-17 44 0m242-17c15-16 30-16 44 0" fill="none" stroke="#75aeb8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 282h340" stroke="#d9c4a4" stroke-width="3" stroke-dasharray="6 9"/>
+</svg>
