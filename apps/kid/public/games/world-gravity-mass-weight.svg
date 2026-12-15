@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Масса та же, а вес на Луне меньше</title>
+  <desc id="desc">
+    Один и тот же ребёнок показан на Земле и Луне; одинаковые метки массы и разное притяжение у
+    весов.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f3ff" />
+  <circle cx="126" cy="92" r="57" fill="#75c8e8" stroke="#4d9fca" stroke-width="4" />
+  <path
+    d="M93 72q17-19 35-9l7 17-13 13-16-3-10 14-18-7zm62 14 20 9 4 21-17 11-2 17-23 7-10-13 4-23-13-13 8-20z"
+    fill="#71bd82"
+    stroke="#4eaa6e"
+    stroke-width="3"
+  />
+  <circle cx="355" cy="95" r="49" fill="#d5d9e8" stroke="#9ca3b8" stroke-width="4" />
+  <circle cx="338" cy="80" r="7" fill="#aeb5c8" />
+  <circle cx="371" cy="104" r="11" fill="#aeb5c8" />
+  <circle cx="342" cy="118" r="5" fill="#aeb5c8" />
+  <g transform="translate(126 180)">
+    <circle cx="0" cy="0" r="17" fill="#ffd2ad" />
+    <path d="M-24 55q4-37 24-37t24 37z" fill="#f47d82" stroke="#ca5d6e" stroke-width="3" />
+    <path d="M0 55v20m-18 0h36" stroke="#58657a" stroke-width="5" stroke-linecap="round" />
+    <path d="M-17 34l-22 16m56-16 22 16" stroke="#58657a" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <g transform="translate(355 180)">
+    <circle cx="0" cy="0" r="17" fill="#ffd2ad" />
+    <path d="M-24 55q4-37 24-37t24 37z" fill="#f47d82" stroke="#ca5d6e" stroke-width="3" />
+    <path d="M0 55v20m-18 0h36" stroke="#58657a" stroke-width="5" stroke-linecap="round" />
+    <path d="M-17 34l-22 16m56-16 22 16" stroke="#58657a" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <path
+    d="M82 259h88m-63 0 19-25 19 25m-19-25v-21m-25 8h50"
+    fill="none"
+    stroke="#64748b"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M311 259h88m-63 0 19-25 19 25m-19-25v-21m-25 8h50"
+    fill="none"
+    stroke="#64748b"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect x="75" y="280" width="102" height="27" rx="13" fill="#d9f3e4" />
+  <rect x="304" y="280" width="102" height="27" rx="13" fill="#eee9fb" />
+  <path d="M109 293h34" stroke="#43a982" stroke-width="5" stroke-linecap="round" />
+  <path d="M337 293h34" stroke="#867ac6" stroke-width="5" stroke-linecap="round" />
+  <path d="M82 282v-12m88 12v-12m134 12v-12m102 12v-12" stroke="#64748b" stroke-width="4" />
+</svg>

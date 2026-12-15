@@ -21,6 +21,7 @@ import {
   WORLD_ELECTROMAGNETISM_LESSON_KEYS,
   WORLD_ELECTROMAGNETISM_LESSONS,
 } from './world-electromagnetism-lessons';
+import { WORLD_GRAVITY_LESSON_KEYS, WORLD_GRAVITY_LESSONS } from './world-gravity-lessons';
 import {
   WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
   WORLD_ELECTRIC_CIRCUITS_LESSONS,
@@ -331,6 +332,7 @@ import {
 } from './world-emergency-calls-lessons';
 
 export const WORLD_FEATURED_LESSON_KEYS = [
+  ...WORLD_GRAVITY_LESSON_KEYS,
   ...WORLD_ELECTROMAGNETISM_LESSON_KEYS,
   ...WORLD_PLANT_ENERGY_LESSON_KEYS,
   ...WORLD_ELECTRIC_CIRCUITS_LESSON_KEYS,
@@ -425,6 +427,7 @@ export const WORLD_FEATURED_LESSON_KEYS = [
 ];
 
 export const WORLD_ILLUSTRATED_LESSONS = [
+  ...WORLD_GRAVITY_LESSONS,
   ...WORLD_ELECTROMAGNETISM_LESSONS,
   ...WORLD_PLANT_ENERGY_LESSONS,
   ...WORLD_ELECTRIC_CIRCUITS_LESSONS,
@@ -521,6 +524,7 @@ export const WORLD_ILLUSTRATED_LESSONS = [
 ];
 
 export const WORLD_LESSONS: readonly WorldLesson[] = [
+  ...WORLD_GRAVITY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ELECTROMAGNETISM_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_PLANT_ENERGY_LESSONS.map(({ lesson }) => lesson),
   ...WORLD_ELECTRIC_CIRCUITS_LESSONS.map(({ lesson }) => lesson),

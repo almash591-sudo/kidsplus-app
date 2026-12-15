@@ -1,0 +1,45 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Земля притягивает мяч и яблоко</title>
+  <desc id="desc">Мяч и яблоко падают к поверхности большой планеты под действием гравитации.</desc>
+  <rect width="480" height="320" rx="28" fill="#effaff" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <circle cx="238" cy="351" r="177" fill="#79c9e8" stroke="#4c9fca" stroke-width="6" />
+  <path
+    d="M124 244q22-34 51-18l16 27 31 4 11 28-19 26h-54l-14 23h-45l10-37-22-19zm203-13 36 7 9 35-27 21 5 31-37 16-21-19 6-36-17-20 21-26z"
+    fill="#69bd83"
+    stroke="#4eaa6e"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M145 83v68m0 0-12-14m12 14 12-14"
+    fill="none"
+    stroke="#ef7b63"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="145" cy="62" r="25" fill="#f2a13f" stroke="#db7e2a" stroke-width="4" />
+  <path
+    d="M143 38q3-18 17-21m-5 5q11 0 15 7-11 5-18-1"
+    fill="#68b77a"
+    stroke="#4f9d66"
+    stroke-width="3"
+  />
+  <path
+    d="M339 86v63m0 0-12-14m12 14 12-14"
+    fill="none"
+    stroke="#ef7b63"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="339" cy="64" r="24" fill="#f4c652" stroke="#cf9d30" stroke-width="4" />
+  <path d="M324 50l30 28m0-28-30 28" stroke="#fff4cb" stroke-width="3" />
+  <circle cx="250" cy="263" r="10" fill="#fff" opacity=".8" />
+</svg>

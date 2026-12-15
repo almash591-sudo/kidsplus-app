@@ -1,0 +1,72 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Корабль и космонавт вместе падают вокруг Земли</title>
+  <desc id="desc">
+    Космонавт находится внутри орбитального корабля; оба движутся по одной орбите и падают к Земле
+    вместе.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#192448" />
+  <circle cx="75" cy="53" r="3" fill="#fff" />
+  <circle cx="421" cy="77" r="4" fill="#ffe08c" />
+  <circle cx="70" cy="250" r="4" fill="#b9d7ff" />
+  <ellipse
+    cx="240"
+    cy="173"
+    rx="178"
+    ry="104"
+    fill="none"
+    stroke="#8995c9"
+    stroke-width="3"
+    stroke-dasharray="9 9"
+  />
+  <circle cx="222" cy="187" r="67" fill="#79c9e8" stroke="#4c9fca" stroke-width="5" />
+  <path
+    d="M185 153q17-15 32-6l8 16-14 12-17-4-10 14-16-8zm60 24 22 8 7 23-18 13 2 17-23 13-13-14 5-25-16-15 8-18z"
+    fill="#6dc18a"
+    stroke="#4faa70"
+    stroke-width="3"
+  />
+  <g transform="translate(342 117) rotate(15)">
+    <path d="M-48-29h96l23 38-23 38h-96L-71 9z" fill="#b5d8ed" stroke="#fff" stroke-width="4" />
+    <rect
+      x="-25"
+      y="-16"
+      width="50"
+      height="35"
+      rx="16"
+      fill="#d9f5ff"
+      stroke="#7aa9c1"
+      stroke-width="3"
+    />
+    <path d="M-62-23h-37v64h37m124-64h37v64H62" fill="#6b77c2" stroke="#9da8ec" stroke-width="4" />
+    <circle cx="0" cy="-2" r="13" fill="#f6ca7a" stroke="#fff" stroke-width="3" />
+    <path
+      d="M-11-8q11-16 22 0"
+      fill="none"
+      stroke="#dc7f87"
+      stroke-width="6"
+      stroke-linecap="round"
+    />
+    <path d="M-9 17q0-12 9-12t9 12" fill="#5b78b9" stroke="#fff" stroke-width="3" />
+  </g>
+  <path
+    d="M316 151l-37 18m0 0 7-13m-7 13 14 1"
+    fill="none"
+    stroke="#f89b73"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M365 143l22 21m0 0-13-4m13 4-4-13"
+    fill="none"
+    stroke="#f2d889"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

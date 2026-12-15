@@ -1,0 +1,63 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Планеты обращаются вокруг Солнца</title>
+  <desc id="desc">
+    Солнце находится в центре, а планеты движутся по орбитам вокруг него под действием его
+    гравитации.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#172446" />
+  <circle cx="62" cy="50" r="3" fill="#fff" />
+  <circle cx="412" cy="67" r="4" fill="#ffe08c" />
+  <circle cx="405" cy="259" r="3" fill="#fff" />
+  <ellipse cx="240" cy="160" rx="92" ry="61" fill="none" stroke="#6880bd" stroke-width="2" />
+  <ellipse
+    cx="240"
+    cy="160"
+    rx="167"
+    ry="105"
+    fill="none"
+    stroke="#8594ca"
+    stroke-width="2"
+    stroke-dasharray="7 7"
+  />
+  <ellipse
+    cx="240"
+    cy="160"
+    rx="218"
+    ry="137"
+    fill="none"
+    stroke="#556995"
+    stroke-width="2"
+    stroke-dasharray="4 8"
+  />
+  <circle cx="240" cy="160" r="39" fill="#ffd466" stroke="#f4a93f" stroke-width="5" />
+  <path
+    d="M240 101v-17m0 152v-17m59-59h17m-152 0h17m101-42 12-12m-108 108 12-12m84 0 12 12m-108-108 12 12"
+    stroke="#ffdf83"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="332" cy="160" r="9" fill="#9da9c0" stroke="#fff" stroke-width="2" />
+  <circle cx="396" cy="160" r="13" fill="#71c6e8" stroke="#fff" stroke-width="2" />
+  <circle cx="240" cy="265" r="12" fill="#eaa17d" stroke="#fff" stroke-width="2" />
+  <path
+    d="M298 104l12 14m-12-14 1 12m-1-12 12 3"
+    fill="none"
+    stroke="#f2d889"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M391 40l12 14m-12-14 1 12m-1-12 12 3"
+    fill="none"
+    stroke="#f2d889"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
