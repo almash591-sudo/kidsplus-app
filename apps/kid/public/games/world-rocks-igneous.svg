@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Магма остывает и образует породу</title>
+  <desc id="desc">В разрезе вулкана виден расплав под землёй и поток лавы на склоне, который остывает и становится тёмной твёрдой породой.</desc>
+  <rect width="640" height="420" rx="34" fill="#eff7ff"/>
+  <circle cx="525" cy="75" r="36" fill="#ffe4a0"/>
+  <path d="M0 270 Q136 225 245 263 T640 251 V420 H0Z" fill="#b8d7c3"/>
+  <path d="M37 273 L185 73 L244 145 L298 111 L430 271Z" fill="#8a7f78" stroke="#5d5860" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M156 112 L185 73 L215 109 L197 128Z" fill="#5d5860"/>
+  <path d="M183 79 C192 112 204 139 223 160 C240 179 267 190 288 221" fill="none" stroke="#ff8356" stroke-width="24" stroke-linecap="round"/>
+  <path d="M221 254 C244 222 275 207 309 210 C343 214 362 242 390 263 L420 278 H212Z" fill="#f4884d" stroke="#cb573e" stroke-width="7"/>
+  <path d="M286 234 C307 251 320 268 333 291" fill="none" stroke="#ffd66f" stroke-width="13" stroke-linecap="round"/>
+  <path d="M431 282 L495 245 L551 261 L596 304 L578 344 L473 349 L425 322Z" fill="#536675" stroke="#374c5b" stroke-width="7" stroke-linejoin="round"/>
+  <g fill="#dce4df" stroke="#405665" stroke-width="4">
+    <path d="M459 278 L479 261 L496 278 L485 295Z"/><path d="M512 277 L535 270 L544 291 L526 301Z"/>
+    <path d="M471 316 L491 300 L506 319 L492 333Z"/><path d="M531 314 L551 300 L565 317 L550 335Z"/>
+  </g>
+  <path d="M390 296 C408 296 419 296 439 299" fill="none" stroke="#4f99b3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M429 288 L444 299 L428 307" fill="#4f99b3"/>
+  <g fill="#fff" opacity=".8"><circle cx="374" cy="124" r="17"/><circle cx="401" cy="98" r="12"/><circle cx="420" cy="130" r="10"/></g>
+  <path d="M314 175 L302 151 M344 186 L350 158 M372 205 L390 184" stroke="#f5a550" stroke-width="7" stroke-linecap="round"/>
+</svg>

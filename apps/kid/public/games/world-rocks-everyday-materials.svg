@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Материалы Земли в повседневных предметах</title>
+  <desc id="desc">Природные материалы превращаются в грифель карандаша, медный провод и стеклянную банку; стрелка показывает, что часть использованных вещей можно переработать.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff7e8"/>
+  <circle cx="86" cy="83" r="35" fill="#ffe3a2"/>
+  <path d="M0 250 L102 118 L174 226 L242 137 L339 257Z" fill="#99b9bb"/>
+  <path d="M66 164 L102 118 L136 169 L111 163 L97 178Z" fill="#f7f2e7"/>
+  <path d="M211 178 L242 137 L277 186 L253 177 L241 192Z" fill="#f7f2e7"/>
+  <path d="M0 240 Q125 215 260 245 V420 H0Z" fill="#cce5cb"/>
+  <path d="M264 215 C305 202 322 195 350 186 M266 246 C304 250 319 255 349 263 M264 278 C303 296 321 302 351 312" fill="none" stroke="#88aeb4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M343 177 L366 184 L346 198 M342 254 L365 263 L342 271 M344 303 L366 313 L344 322" fill="#88aeb4"/>
+  <g transform="rotate(-22 432 130)">
+    <rect x="377" y="91" width="110" height="30" rx="12" fill="#f5bd61" stroke="#a56d46" stroke-width="5"/>
+    <path d="M487 91 L516 106 L487 121Z" fill="#f0d7b6" stroke="#a56d46" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M507 102 L520 106 L507 112Z" fill="#41434e"/>
+    <path d="M390 93 V119" stroke="#e78983" stroke-width="7"/>
+  </g>
+  <path d="M385 197 C397 177 417 177 430 197 C443 217 462 217 475 197 C488 177 507 177 520 197" fill="none" stroke="#c78250" stroke-width="12" stroke-linecap="round"/>
+  <path d="M385 220 C398 200 417 200 430 220 C443 240 462 240 475 220 C488 200 507 200 520 220" fill="none" stroke="#dfae78" stroke-width="7" stroke-linecap="round"/>
+  <path d="M416 287 Q416 269 435 269 H480 Q499 269 499 287 V343 Q499 357 484 357 H431 Q416 357 416 343Z" fill="#9dd6e4" fill-opacity=".72" stroke="#43899b" stroke-width="6"/>
+  <path d="M421 288 Q457 299 494 288" fill="none" stroke="#e6fbff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M537 286 C565 298 573 321 565 340 M565 340 L548 331 M565 340 L577 325" fill="none" stroke="#5caa7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M544 366 C530 344 551 336 545 319 C570 335 580 355 566 371 C583 363 596 371 590 385 H548 C539 381 539 372 544 366Z" fill="#76bc88"/>
+  <g fill="#927359"><circle cx="361" cy="130" r="7"/><circle cx="350" cy="337" r="9"/><circle cx="320" cy="350" r="6"/></g>
+</svg>
