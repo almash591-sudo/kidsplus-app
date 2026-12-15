@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Пауза и ориентиры вокруг</title>
+  <desc id="desc">Ребёнок стоит на дорожке, чувствует опору под ногами и замечает дерево, облако и птицу.</desc>
+  <rect width="640" height="420" rx="34" fill="#effaf5" />
+  <circle cx="510" cy="91" r="40" fill="#ffe69d" />
+  <path d="M0 278c87-51 152-26 236-15 76 10 146-35 237-10 73 20 112 9 167-8v175H0z" fill="#cfeedd" />
+  <path d="M0 331c110-24 185 11 293-4 114-16 198-34 347-3" fill="none" stroke="#a5d6bc" stroke-width="6" />
+  <path d="M94 288c-1-63 2-112 13-145" stroke="#8d6447" stroke-width="17" stroke-linecap="round" />
+  <circle cx="107" cy="113" r="47" fill="#73c998" /><circle cx="75" cy="144" r="37" fill="#8bd7a6" /><circle cx="141" cy="148" r="39" fill="#65bd8d" />
+  <path d="M451 114c20-25 43-25 61-1 16-18 44-11 48 10" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" />
+  <path d="M468 99c8 2 14 7 19 16M510 99c8-1 15 3 19 10" fill="none" stroke="#b2cad6" stroke-width="3" stroke-linecap="round" />
+  <path d="M448 177c12-12 24-12 36 0M465 175c10-9 19-9 29 0" fill="none" stroke="#4e8193" stroke-width="5" stroke-linecap="round" />
+  <ellipse cx="324" cy="341" rx="80" ry="13" fill="#add4bd" />
+  <path d="M280 242c4-37 23-58 52-58 32 0 50 24 53 60l-6 69h-94z" fill="#f3a965" stroke="#314365" stroke-width="6" />
+  <path d="M294 208c-15 14-22 29-24 48M370 211c15 12 22 28 24 45" fill="none" stroke="#314365" stroke-width="9" stroke-linecap="round" />
+  <path d="M303 306l-4 31M360 306l8 31M293 340h-21M371 340h20" stroke="#314365" stroke-width="10" stroke-linecap="round" />
+  <circle cx="332" cy="130" r="54" fill="#f6c59e" stroke="#314365" stroke-width="6" />
+  <path d="M280 124c0-37 21-61 55-61 31 0 51 20 52 50-16-6-31-17-40-29-16 18-38 27-66 26" fill="#49577c" stroke="#314365" stroke-width="6" stroke-linejoin="round" />
+  <circle cx="315" cy="130" r="5" fill="#314365" /><circle cx="349" cy="130" r="5" fill="#314365" />
+  <path d="M320 151c7 5 15 5 22 0" fill="none" stroke="#a95055" stroke-width="4" stroke-linecap="round" />
+  <path d="M297 274l-55 12M377 273l51 10" stroke="#314365" stroke-width="8" stroke-linecap="round" />
+  <circle cx="195" cy="212" r="35" fill="#fff" stroke="#b9daca" stroke-width="4" />
+  <path d="M181 211h28M195 197v28" stroke="#6bab84" stroke-width="5" stroke-linecap="round" />
+  <circle cx="428" cy="238" r="32" fill="#fff" stroke="#b9daca" stroke-width="4" />
+  <path d="M416 240l8 8 16-18" fill="none" stroke="#6bab84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="514" cy="239" r="27" fill="#fff" stroke="#b9daca" stroke-width="4" />
+  <path d="M503 239h22M514 228v22" stroke="#6bab84" stroke-width="4" stroke-linecap="round" />
+  <path d="M274 358h100" stroke="#75b989" stroke-width="8" stroke-linecap="round" />
+</svg>

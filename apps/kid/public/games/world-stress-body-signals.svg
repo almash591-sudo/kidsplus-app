@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Тело замечает нагрузку</title>
+  <desc id="desc">Ребёнок замечает сердцебиение и дыхание рядом с новой задачей.</desc>
+  <rect width="640" height="420" rx="34" fill="#f2f7ff" />
+  <circle cx="320" cy="200" r="158" fill="#e2f0ff" />
+  <path d="M52 345h536" stroke="#d5e0ec" stroke-width="8" stroke-linecap="round" />
+  <rect x="395" y="94" width="155" height="184" rx="22" fill="#fff" stroke="#bfd0e1" stroke-width="5" />
+  <rect x="417" y="118" width="111" height="92" rx="14" fill="#e7f6ff" />
+  <path d="M436 182l25-30 20 18 28-37" fill="none" stroke="#6da5cf" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M440 235h67M440 254h47" stroke="#dae4ed" stroke-width="7" stroke-linecap="round" />
+  <ellipse cx="229" cy="323" rx="76" ry="15" fill="#d5e0ec" />
+  <path d="M177 239c5-45 33-68 69-68 40 0 67 26 70 68l-9 68H187z" fill="#54b9a2" stroke="#314365" stroke-width="6" />
+  <path d="M196 193c-21 7-35 22-43 43M292 198c19 10 30 25 36 42" fill="none" stroke="#314365" stroke-width="9" stroke-linecap="round" />
+  <path d="M199 289l-14 40M290 289l17 40" stroke="#314365" stroke-width="10" stroke-linecap="round" />
+  <path d="M185 331h-23M311 331h-23" stroke="#314365" stroke-width="9" stroke-linecap="round" />
+  <circle cx="246" cy="116" r="62" fill="#f6c59e" stroke="#314365" stroke-width="6" />
+  <path d="M187 116c-6-44 21-74 60-74 37 0 61 24 61 59-12-11-25-18-43-20-16 17-44 25-78 24z" fill="#49577c" stroke="#314365" stroke-width="6" stroke-linejoin="round" />
+  <circle cx="225" cy="119" r="5" fill="#314365" /><circle cx="264" cy="119" r="5" fill="#314365" />
+  <path d="M231 140c9 8 20 8 29 0" fill="none" stroke="#a95055" stroke-width="5" stroke-linecap="round" />
+  <path d="M262 209c-16-9-33 7-17 23l24 22 25-24c15-16-3-31-18-21l-7 6z" fill="#ef7890" stroke="#fff" stroke-width="4" />
+  <path d="M276 219h18l8-12 9 23 8-11h14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="344" cy="121" r="25" fill="#fff" stroke="#bdd5e8" stroke-width="4" />
+  <path d="M343 111c-10-10-18 5-9 12l9 9 10-10c8-8-2-18-10-11z" fill="#f07c91" />
+  <path d="M335 149c-7 11-7 19 0 25M352 151c-5 10-5 16 1 21" fill="none" stroke="#74a7c7" stroke-width="5" stroke-linecap="round" />
+  <path d="M338 87c-4-10-2-19 4-25M357 91c5-8 7-14 6-21" fill="none" stroke="#f2ad54" stroke-width="5" stroke-linecap="round" />
+  <path d="M148 165l-18 8M156 186l-18 9M370 199l17 7" stroke="#f2ad54" stroke-width="6" stroke-linecap="round" />
+  <circle cx="113" cy="96" r="18" fill="#ffe39d" /><path d="M113 83v26M100 96h26" stroke="#d8943e" stroke-width="4" stroke-linecap="round" />
+</svg>

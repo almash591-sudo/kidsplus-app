@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Отдых, игра, движение и разговор</title>
+  <desc id="desc">Четыре тёплых сцены показывают обычные способы восстановиться после трудного дня.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff7ef" />
+  <circle cx="320" cy="210" r="164" fill="#ffecd9" />
+  <rect x="52" y="67" width="244" height="132" rx="24" fill="#e9f1ff" stroke="#bdcce6" stroke-width="5" />
+  <rect x="344" y="67" width="244" height="132" rx="24" fill="#edf8e9" stroke="#c3d9b8" stroke-width="5" />
+  <rect x="52" y="222" width="244" height="132" rx="24" fill="#fff2d8" stroke="#e7d09f" stroke-width="5" />
+  <rect x="344" y="222" width="244" height="132" rx="24" fill="#f3eaff" stroke="#d3bee8" stroke-width="5" />
+  <path d="M104 146h143M117 129h53" stroke="#9db3d5" stroke-width="7" stroke-linecap="round" />
+  <path d="M107 154v24M242 154v24" stroke="#8c6f63" stroke-width="9" stroke-linecap="round" />
+  <path d="M130 112c-16-17 5-35 18-19 13-16 34 2 18 19l-18 18z" fill="#fff" stroke="#bed0e6" stroke-width="4" />
+  <circle cx="213" cy="101" r="14" fill="#ffdd81" />
+  <path d="M405 151c10-37 22-59 46-61 22-2 34 21 40 59" fill="none" stroke="#77b87e" stroke-width="8" stroke-linecap="round" />
+  <circle cx="452" cy="101" r="14" fill="#f4bf91" />
+  <path d="M420 151l-16 25M485 150l17 27M440 132l-9 20M465 133l10 19" stroke="#4c9d7c" stroke-width="7" stroke-linecap="round" />
+  <circle cx="176" cy="287" r="25" fill="#f6c59e" stroke="#314365" stroke-width="4" />
+  <path d="M176 286l17-12M175 288l-4 20" stroke="#314365" stroke-width="4" stroke-linecap="round" />
+  <path d="M105 327c18-21 35-21 53 0 16-21 33-21 51 0" fill="none" stroke="#e99f57" stroke-width="8" stroke-linecap="round" />
+  <path d="M424 300c12-29 30-42 50-37 18 4 25 23 22 48-3 18-18 31-37 31-24 0-40-16-35-42z" fill="#70bda4" stroke="#314365" stroke-width="5" />
+  <circle cx="452" cy="276" r="27" fill="#f6c59e" stroke="#314365" stroke-width="5" />
+  <path d="M427 272c2-21 14-33 33-33 16 0 28 10 29 27-12-4-21-12-27-19-8 14-20 22-35 25" fill="#49577c" stroke="#314365" stroke-width="5" />
+  <path d="M490 299c16-16 31-13 44 2M435 326l-5 14M476 329l6 13" fill="none" stroke="#314365" stroke-width="6" stroke-linecap="round" />
+  <circle cx="537" cy="278" r="8" fill="#f7cc63" /><circle cx="526" cy="300" r="6" fill="#f7cc63" />
+</svg>
