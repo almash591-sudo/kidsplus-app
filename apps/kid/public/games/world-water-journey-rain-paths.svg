@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Пути дождевой воды на склоне</title>
+  <desc id="desc">Дождевая вода стекает с зелёного склона в ручей и реку, часть уходит в почву к корням растений.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b7e7ff"/><stop offset="1" stop-color="#f5fbff"/></linearGradient>
+    <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#268cbe"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <path d="M0 184 100 76l74 77 92-105 105 122 42-38 67 52v116H0Z" fill="#88c878"/>
+  <path d="m100 76 29 32-29-13-25 16Zm166-28 37 45-42-21-32 19Z" fill="#fff"/>
+  <path d="M0 208c76-6 129-3 184 9 55 12 111 2 171-12 44-10 84-8 125 2v113H0Z" fill="#bd9866"/>
+  <path d="M0 264c76-16 134-4 194 3 69 8 128-17 184-20 38-2 68 8 102 2v71H0Z" fill="#62bce6"/>
+  <path d="M58 141c18 29 23 48 48 62 17 10 44 14 72 26 35 14 57 20 84 19 31 0 53-10 79-2" fill="none" stroke="#3ca8dc" stroke-width="12" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+  <path d="M202 169c-3 19-2 37 5 51m26-48c-3 20-3 37 2 51" fill="none" stroke="#268cbe" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 9" marker-end="url(#blueArrow)"/>
+  <g stroke="#43834d" stroke-width="6" stroke-linecap="round">
+    <path d="M359 196v-45m0 23-18-15m18 23 20-18"/><path d="M393 202v-36m0 18-13-12m13 19 15-12"/>
+  </g>
+  <g fill="#55a967"><circle cx="359" cy="143" r="17"/><circle cx="341" cy="155" r="12"/><circle cx="379" cy="155" r="12"/><circle cx="393" cy="159" r="14"/></g>
+  <g fill="#fff" stroke="#70afd0" stroke-width="2"><path d="M316 46c0-12 9-21 21-21 6-15 28-17 36-4 15-5 29 6 29 20 13 8 10 25-6 28h-65c-17-1-24-16-15-23Z"/></g>
+  <g fill="#278cbe"><path d="M339 78v15a5 5 0 0 1-10 0V78a5 5 0 0 1 10 0Zm24 0v15a5 5 0 0 1-10 0V78a5 5 0 0 1 10 0Z"/></g>
+  <circle cx="102" cy="260" r="5" fill="#fff" opacity=".8"/><circle cx="276" cy="287" r="4" fill="#fff" opacity=".8"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Путь сточной воды на очистные сооружения</title>
+  <desc id="desc">Вода из дома идёт по канализационной трубе к очистным резервуарам, где убирают мусор и часть загрязнений, после чего её могут вернуть в водоём.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bde8ff"/><stop offset="1" stop-color="#effaff"/></linearGradient>
+    <marker id="flow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#338fb7"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <path d="M0 244c79-11 133 5 205-2 78-8 151-3 275-7v85H0Z" fill="#65bde5"/>
+  <path d="M0 258c67-12 119 6 193-1" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+  <g transform="translate(24 95)">
+    <path d="M0 48h78v78H0Z" fill="#fff" stroke="#63839a" stroke-width="4"/>
+    <path d="M-7 48 39 12l47 36" fill="#edb566" stroke="#8f7340" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="30" y="80" width="18" height="46" fill="#9ed6e7"/>
+    <path d="M33 62h25m-7-13v13" fill="none" stroke="#54727b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M49 63v9" stroke="#36a3cd" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M63 226v31h60v-36h39v35h44v-35h45v35h38v-35h47v35h38" fill="none" stroke="#566a76" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M65 225v30h58v-35h39v35h44v-35h45v35h38v-35h47v35h38" fill="none" stroke="#56bce1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#flow)"/>
+  <g transform="translate(172 114)">
+    <path d="M0 28h55v100H0Z" fill="#d9f2f5" stroke="#547f91" stroke-width="4"/>
+    <path d="M7 67h41v61H7Z" fill="#b3d4c0"/>
+    <path d="M10 45 45 45M17 37v20m10-20v20m10-20v20" stroke="#455e69" stroke-width="4" stroke-linecap="round"/>
+    <path d="M12 79c11-8 24-8 34 0" fill="none" stroke="#78bca7" stroke-width="4"/>
+  </g>
+  <g transform="translate(254 110)">
+    <path d="M0 32h58v96H0Z" fill="#dff4e5" stroke="#547f91" stroke-width="4"/>
+    <path d="M5 72h48v56H5Z" fill="#8fc6bd"/>
+    <g fill="#f7db68"><circle cx="15" cy="89" r="5"/><circle cx="29" cy="101" r="4"/><circle cx="44" cy="85" r="5"/></g>
+    <g fill="#fff" opacity=".9"><circle cx="17" cy="61" r="4"/><circle cx="29" cy="51" r="4"/><circle cx="41" cy="63" r="4"/></g>
+    <path d="M20 125v-23m18 23V96" stroke="#4e948a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(347 132)">
+    <path d="M0 34h80v82H0Z" fill="#fff" stroke="#63839a" stroke-width="4"/>
+    <path d="M-7 34 40 0l47 34" fill="#e8b457" stroke="#8f7340" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M17 56h46" stroke="#4ba8c9" stroke-width="7" stroke-linecap="round"/>
+    <path d="m48 48 13 8-13 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M118 165h42m68 0h23m70 0h23" fill="none" stroke="#338fb7" stroke-width="5" stroke-linecap="round" marker-end="url(#flow)"/>
+  <g fill="#fff" opacity=".75"><circle cx="120" cy="286" r="4"/><circle cx="400" cy="276" r="5"/></g>
+</svg>
