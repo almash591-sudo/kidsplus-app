@@ -36,8 +36,8 @@ interface AdventureProgress {
 }
 
 const STORAGE_KEY = 'kidsplus-language-expedition-v1';
-const PROGRESS_MIGRATION_VERSION = 7;
-const MAX_LANGUAGE_LEVEL = 30;
+const PROGRESS_MIGRATION_VERSION = 8;
+const MAX_LANGUAGE_LEVEL = 32;
 const DEFAULT_PROGRESS: AdventureProgress = {
   migrationVersion: PROGRESS_MIGRATION_VERSION,
   levels: { en: 1, zh: 1 },
@@ -64,6 +64,7 @@ const cardKey = (language: AdventureLanguage, kind: 'word' | 'phrase', id: strin
   `${language}:${kind}:${id}`;
 
 function migrateLevel(level: number | undefined, migrationVersion: number) {
+  if (migrationVersion < 8 && level === 30) return 31;
   if (migrationVersion < 7 && level === 28) return 29;
   if (migrationVersion < 6 && level === 26) return 27;
   if (migrationVersion < 5 && level === 24) return 25;
