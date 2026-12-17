@@ -325,20 +325,20 @@ export function GameScreen(props: {
   };
 
   return (
-    <div
-      className={`game-screen fairy-game-screen${lock === 'none' ? '' : ` kp-${lock}`}`}
-      data-testid="game"
-      data-lock={lock}
-      data-kind={spec.kind}
-      data-bg={backdropOf(spec.kind)}
-      data-level={level}
-      // След пальца — в любой игре, пока палец на экране.
-      onPointerMoveCapture={(e) => e.buttons && trail(e.clientX, e.clientY)}
-    >
-      {finished ? (
-        <Celebrate testId="game-finished" onDone={onDone} />
-      ) : (
-        <Suspense fallback={<div className="screen center" data-testid="game-loading" />}>
+    <Suspense fallback={<div className="screen center" data-testid="game-loading" />}>
+      <div
+        className={`game-screen fairy-game-screen${lock === 'none' ? '' : ` kp-${lock}`}`}
+        data-testid="game"
+        data-lock={lock}
+        data-kind={spec.kind}
+        data-bg={backdropOf(spec.kind)}
+        data-level={level}
+        // След пальца — в любой игре, пока палец на экране.
+        onPointerMoveCapture={(e) => e.buttons && trail(e.clientX, e.clientY)}
+      >
+        {finished ? (
+          <Celebrate testId="game-finished" onDone={onDone} />
+        ) : (
           <Game
             spec={spec}
             phrases={props.phrases}
@@ -361,51 +361,51 @@ export function GameScreen(props: {
               setFinished(true);
             }}
           />
-        </Suspense>
-      )}
-      {lock === 'think' && (
-        <div className="game-think" data-testid="game-think" aria-hidden="true">
-          <img src="/owl/point.webp" alt="" draggable={false} />
-        </div>
-      )}
-      {/* Где совёнок сам в игре (робот, ракета, лодка), второй в углу путал бы. */}
-      {!finished &&
-        !OWL_INSIDE.includes(spec.kind) &&
-        !['memory', 'puzzle'].includes(spec.kind) && <Mascot room />}
-      {!finished && <IdleHint onIdle={remind} first={6000} />}
-      {!finished &&
-        !['coloring', 'drawing', 'sorting', 'memory', 'puzzle', 'world'].includes(spec.kind) && (
-          <button
-            type="button"
-            className="corner-button ear"
-            aria-label="Повторить задание"
-            onClick={remind}
-            data-testid="ear"
-          >
-            <Icon name="ear" size={32} />
-          </button>
         )}
-      <button
-        type="button"
-        className="corner-button home"
-        aria-label="Домой"
-        onClick={() => {
-          active.current = false;
-          // Ушёл, не пройдя, — дорожка уроков это запомнит и не будет звать сюда без конца.
-          if (!finished) {
-            markTried(id);
-            sendEvent({
-              type: 'interactive_exit',
-              interactiveId: id,
-              payload: { ...about, seconds: seconds() },
-            });
-          }
-          props.onExit();
-        }}
-        data-testid="go-home"
-      >
-        <Icon name="home" size={34} stroke={2.6} />
-      </button>
-    </div>
+        {lock === 'think' && (
+          <div className="game-think" data-testid="game-think" aria-hidden="true">
+            <img src="/owl/point.webp" alt="" draggable={false} />
+          </div>
+        )}
+        {/* Где совёнок сам в игре (робот, ракета, лодка), второй в углу путал бы. */}
+        {!finished &&
+          !OWL_INSIDE.includes(spec.kind) &&
+          !['memory', 'puzzle'].includes(spec.kind) && <Mascot room />}
+        {!finished && <IdleHint onIdle={remind} first={6000} />}
+        {!finished &&
+          !['coloring', 'drawing', 'sorting', 'memory', 'puzzle', 'world'].includes(spec.kind) && (
+            <button
+              type="button"
+              className="corner-button ear"
+              aria-label="Повторить задание"
+              onClick={remind}
+              data-testid="ear"
+            >
+              <Icon name="ear" size={32} />
+            </button>
+          )}
+        <button
+          type="button"
+          className="corner-button home"
+          aria-label="Домой"
+          onClick={() => {
+            active.current = false;
+            // Ушёл, не пройдя, — дорожка уроков это запомнит и не будет звать сюда без конца.
+            if (!finished) {
+              markTried(id);
+              sendEvent({
+                type: 'interactive_exit',
+                interactiveId: id,
+                payload: { ...about, seconds: seconds() },
+              });
+            }
+            props.onExit();
+          }}
+          data-testid="go-home"
+        >
+          <Icon name="home" size={34} stroke={2.6} />
+        </button>
+      </div>
+    </Suspense>
   );
 }
