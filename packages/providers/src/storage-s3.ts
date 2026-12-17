@@ -1,3 +1,4 @@
+import { Readable } from 'node:stream';
 import {
   DeleteObjectCommand,
   GetObjectCommand,
@@ -7,7 +8,7 @@ import {
   PutObjectCommand,
   S3Client,
 } from '@aws-sdk/client-s3';
-import { assertStorageKey, type MediaStorage } from './storage';
+import { assertStorageKey, type MediaStorage, type MediaStream } from './storage';
 
 export interface S3StorageConfig {
   endpoint: string;
@@ -55,6 +56,25 @@ export class S3Storage implements MediaStorage {
         new GetObjectCommand({ Bucket: this.config.bucket, Key: this.key(key) }),
       );
       return res.Body ? await res.Body.transformToByteArray() : null;
+    } catch (err) {
+      if (err instanceof NoSuchKey || err instanceof NotFound) return null;
+      throw err;
+    }
+  }
+
+  async getStream(key: string): Promise<MediaStream | null> {
+    try {
+      const res = await this.client.send(
+        new GetObjectCommand({ Bucket: this.config.bucket, Key: this.key(key) }),
+      );
+      if (!res.Body) return null;
+      const stream =
+        res.Body instanceof Readable
+          ? res.Body
+          : Readable.fromWeb(
+              res.Body.transformToWebStream() as Parameters<typeof Readable.fromWeb>[0],
+            );
+      return { stream, bytes: res.ContentLength };
     } catch (err) {
       if (err instanceof NoSuchKey || err instanceof NotFound) return null;
       throw err;

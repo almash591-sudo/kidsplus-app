@@ -33,6 +33,7 @@ export interface ParentPrincipal {
 export interface DevicePrincipal {
   id: string;
   childId: string;
+  familyId: string;
   /** Просмотр из кабинета: ничего не записывается (этап 16а). */
   preview: boolean;
 }
@@ -92,7 +93,7 @@ export function requireParent(ctx: Ctx) {
 const ADMIN_ONLY = /^\/api\/parent\/(moderation|llm-usage|backup|families|videos)(\/|$)/;
 /** Что остальные семьи могут менять: своих детей, телефоны, звонки, голос, аудиотеку. Библиотека — только смотреть. */
 const FAMILY_WRITABLE =
-  /^\/api\/(calls|parent\/(children|curricula|curriculum-drafts|devices|pairings|captures|family-phrases|audio|push|me|invites|logout|media\/audio))(\/|$)/;
+  /^\/api\/(calls|parent\/(children|curricula|curriculum-drafts|devices|pairings|captures|family-phrases|audio|push|me|invites|logout|media\/audio|settings\/pin))(\/|$)/;
 
 /** PUT общего материала: семье без прав администратора применяется только «каким детям показывать». */
 const ASSIGN_ONLY = /^\/api\/parent\/(decks|games|segments)\/:id$/;
@@ -222,10 +223,12 @@ export function requireDevice(ctx: Ctx) {
       .select({
         id: devices.id,
         childId: devices.childId,
+        familyId: children.familyId,
         lastSeenAt: devices.lastSeenAt,
         preview: devices.preview,
       })
       .from(devices)
+      .innerJoin(children, eq(children.id, devices.childId))
       // Просмотр из кабинета отзывается заранее (revokedAt — через 2 часа) и до того работает.
       .where(
         and(
@@ -242,7 +245,12 @@ export function requireDevice(ctx: Ctx) {
       await ctx.db.update(devices).set({ lastSeenAt: now }).where(eq(devices.id, row.id));
       setDeviceCookie(reply, token); // продлеваем срок cookie
     }
-    request.device = { id: row.id, childId: row.childId, preview: row.preview };
+    request.device = {
+      id: row.id,
+      childId: row.childId,
+      familyId: row.familyId,
+      preview: row.preview,
+    };
   };
 }
 

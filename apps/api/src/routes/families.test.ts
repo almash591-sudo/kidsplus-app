@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { cookieFrom, makeApp, setupParent, type TestApp } from '../test/helpers';
+import { cookieFrom, makeApp, pairDevice, setupParent, type TestApp } from '../test/helpers';
 
 let t: TestApp;
 beforeEach(async () => {
@@ -104,5 +104,142 @@ describe('семьи (этап 23)', () => {
       ['Основная семья', 1],
       ['Сестра', 1],
     ]);
+  });
+
+  it('изоляция аудиотеки, голоса семьи, PIN, push, квоты снимков и childIds (этап 60)', async () => {
+    const { admin, sister } = await twoFamilies();
+    const mine = (await req('POST', '/api/parent/children', admin, child)).json<{ id: string }>();
+    const theirs = (await req('POST', '/api/parent/children', sister, child)).json<{
+      id: string;
+    }>();
+    const adminDevice = await pairDevice(t, admin, mine.id);
+    const sisterDevice = await pairDevice(t, sister, theirs.id);
+
+    // 1. childIds на общих материалах не утекают в чужую семью, чужой childId нельзя назначить.
+    const deck = (
+      await req('POST', '/api/parent/decks', admin, {
+        title: 'Цвета',
+        lang: 'ru',
+        category: 'english',
+        childIds: [mine.id],
+      })
+    ).json<{ id: string; childIds: string[] }>();
+    expect(deck.childIds).toEqual([mine.id]);
+    const sisterDecks = (await req('GET', '/api/parent/decks', sister)).json<
+      { id: string; childIds: string[] }[]
+    >();
+    expect(sisterDecks[0]!.childIds).toEqual([]);
+    expect(
+      (
+        await req('PUT', `/api/parent/decks/${deck.id}`, sister, {
+          title: 'Цвета',
+          lang: 'ru',
+          category: 'english',
+          childIds: [mine.id],
+        })
+      ).statusCode,
+    ).toBe(400);
+
+    // 2. Приватный трек аудиотеки (даже forKids=true) недоступен чужой семье и её устройствам.
+    const mp3 = Buffer.from([0x49, 0x44, 0x33, ...Array.from({ length: 997 }, (_, i) => i % 256)]);
+    const trackRes = await t.app.inject({
+      method: 'POST',
+      url: `/api/parent/audio?title=${encodeURIComponent('Сказка')}&forKids=1`,
+      cookies: admin,
+      headers: { 'content-type': 'audio/mpeg' },
+      payload: mp3,
+    });
+    expect(trackRes.statusCode).toBe(201);
+    const track = trackRes.json<{ url: string }>();
+    expect((await req('GET', track.url, admin)).statusCode).toBe(200);
+    expect((await req('GET', track.url, adminDevice)).statusCode).toBe(200);
+    expect((await req('GET', track.url, sister)).statusCode).toBe(404);
+    expect((await req('GET', track.url, sisterDevice)).statusCode).toBe(404);
+
+    // 3. Запись «маминого голоса» (family_phrases) через /api/media/:id недоступна чужой семье.
+    const voiceUpload = await t.app.inject({
+      method: 'POST',
+      url: '/api/parent/media/audio',
+      cookies: admin,
+      headers: { 'content-type': 'audio/mpeg' },
+      payload: mp3,
+    });
+    expect(voiceUpload.statusCode).toBe(201);
+    const voiceRef = voiceUpload.json<{ id: string; url: string }>();
+    expect(
+      (
+        await req('POST', '/api/parent/family-phrases', admin, {
+          kind: 'correct',
+          label: 'Молодец',
+          audioId: voiceRef.id,
+        })
+      ).statusCode,
+    ).toBe(201);
+    expect((await req('GET', voiceRef.url, admin)).statusCode).toBe(200);
+    expect((await req('GET', voiceRef.url, adminDevice)).statusCode).toBe(200);
+    expect((await req('GET', voiceRef.url, sister)).statusCode).toBe(404);
+    expect((await req('GET', voiceRef.url, sisterDevice)).statusCode).toBe(404);
+
+    // 4. PIN детского режима — раздельный у каждой семьи.
+    expect((await req('PUT', '/api/parent/settings/pin', admin, { pin: '1111' })).statusCode).toBe(
+      200,
+    );
+    expect((await req('GET', '/api/parent/settings/pin', sister)).json()).toEqual({
+      pinSet: false,
+    });
+    expect((await req('PUT', '/api/parent/settings/pin', sister, { pin: '2222' })).statusCode).toBe(
+      200,
+    );
+    expect((await req('POST', '/api/kid/unlock', adminDevice, { pin: '1111' })).json()).toEqual({
+      ok: true,
+    });
+    expect((await req('POST', '/api/kid/unlock', adminDevice, { pin: '2222' })).json()).toEqual({
+      ok: false,
+    });
+    expect((await req('POST', '/api/kid/unlock', sisterDevice, { pin: '2222' })).json()).toEqual({
+      ok: true,
+    });
+    expect((await req('POST', '/api/kid/unlock', sisterDevice, { pin: '1111' })).json()).toEqual({
+      ok: false,
+    });
+
+    // 5. Push-подписка другой семьи не читается, не перезаписывается и не удаляется.
+    const sub = {
+      endpoint: 'https://fcm.googleapis.com/fcm/send/admin-secret-endpoint',
+      keys: { p256dh: 'BPx'.padEnd(80, 'x'), auth: 'auth-secret-16' },
+      kinds: ['day_done'],
+    };
+    expect((await req('PUT', '/api/parent/push/subscription', admin, sub)).statusCode).toBe(200);
+    expect(
+      (await req('POST', '/api/parent/push/status', sister, { endpoint: sub.endpoint })).json(),
+    ).toEqual({ kinds: null });
+    expect((await req('PUT', '/api/parent/push/subscription', sister, sub)).statusCode).toBe(403);
+    expect(
+      (await req('POST', '/api/parent/push/unsubscribe', sister, { endpoint: sub.endpoint }))
+        .statusCode,
+    ).toBe(204);
+    expect(
+      (await req('POST', '/api/parent/push/status', admin, { endpoint: sub.endpoint })).json(),
+    ).toEqual({ kinds: ['day_done'] });
+
+    // 6. Квота и объём снимков камеры считаются отдельно на каждую семью.
+    const jpg = Buffer.alloc(1000, 7);
+    jpg.set([0xff, 0xd8, 0xff, 0xe0]);
+    const capRes = await t.app.inject({
+      method: 'POST',
+      url: '/api/kid/captures?kind=photo&mime=image/jpeg',
+      cookies: adminDevice,
+      headers: { 'content-type': 'application/octet-stream' },
+      payload: jpg,
+    });
+    expect(capRes.statusCode).toBe(201);
+    const adminUsage = (await req('GET', '/api/parent/captures/usage', admin)).json<{
+      bytes: number;
+    }>();
+    const sisterUsage = (await req('GET', '/api/parent/captures/usage', sister)).json<{
+      bytes: number;
+    }>();
+    expect(adminUsage.bytes).toBe(jpg.byteLength);
+    expect(sisterUsage.bytes).toBe(0);
   });
 });

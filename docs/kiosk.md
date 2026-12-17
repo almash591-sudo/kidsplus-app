@@ -57,7 +57,9 @@ APK: `apps/kiosk/android/app/build/outputs/apk/release/app-release.apk`.
 
 ## Меню родителя на телефоне
 
-Удержите **правый верхний угол** экрана 3 секунды:
+Удержите **правый верхний угол** экрана 3 секунды. На экране луны зона удержания увеличена, а
+жест обрабатывается Android напрямую (работает без интернета). Если удалённая страница зависла
+или вернула ошибку сервера, удержите угол **7 секунд** — настройки телефона откроются нативно:
 
 - в детском приложении — PIN кабинета → «Настройки телефона (VPN, Wi-Fi)» → PIN телефона;
 - если связи нет (экран с луной) — сразу PIN телефона.
@@ -209,7 +211,7 @@ powershell -ExecutionPolicy Bypass -File scripts\publish-kiosk.ps1 -Mirror
 Модель (~45 МБ в APK) в git не хранится — перед сборкой:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scriptsetch-vosk-model.ps1
+powershell -ExecutionPolicy Bypass -File scripts\fetch-vosk-model.ps1
 ```
 
 Без модели киоск собирается и работает, только без голоса (в журнале `KidsPlusVoice` —

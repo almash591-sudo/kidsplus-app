@@ -150,12 +150,13 @@ export async function flushOutbox(): Promise<void> {
   if (flushing) return;
   flushing = true;
   try {
-    let pending = readOutbox();
-    while (pending.length) {
-      const r = await post(pending[0]!);
+    while (true) {
+      const head = readOutbox()[0];
+      if (!head) break;
+      const r = await post(head);
       if (r.status >= 500) break;
-      pending = pending.slice(1);
-      writeOutbox(pending);
+      // Перечитываем актуальную очередь, чтобы не затереть события, добавленные за время запроса.
+      writeOutbox(readOutbox().slice(1));
     }
   } catch {
     // нет сети — в следующий раз

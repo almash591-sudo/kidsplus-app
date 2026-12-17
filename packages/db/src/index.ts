@@ -12,7 +12,15 @@ export type Schema = typeof schema;
 export type Db = PgDatabase<PgQueryResultHKT, Schema>;
 
 export function createDb(connectionString: string) {
-  const pool = new pg.Pool({ connectionString, max: 10 });
+  const pool = new pg.Pool({
+    connectionString,
+    max: 10,
+    connectionTimeoutMillis: 10_000,
+    idleTimeoutMillis: 30_000,
+  });
+  pool.on('error', (err) => {
+    console.error('[db] unexpected idle client error:', err);
+  });
   const db = drizzle({ client: pool, schema, casing: 'snake_case' });
   return { db: db as unknown as Db, pool };
 }

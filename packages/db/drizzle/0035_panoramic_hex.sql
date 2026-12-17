@@ -1,0 +1,1 @@
+ALTER TABLE "families" ADD COLUMN "kid_pin_hash" text;

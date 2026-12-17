@@ -33,7 +33,7 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
   const { db } = ctx;
   const parentOnly = requireParent(ctx);
 
-  async function loadSegments(where?: ReturnType<typeof eq>): Promise<Segment[]> {
+  async function loadSegments(familyId: string, where?: ReturnType<typeof eq>): Promise<Segment[]> {
     const rows = await db
       .select({ segment: videoSegments, source: videoSources })
       .from(videoSegments)
@@ -42,7 +42,7 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
       .orderBy(desc(videoSegments.createdAt));
     if (!rows.length) return [];
     const ids = rows.map((r) => r.segment.id);
-    const childIds = await childIdsByRef(db, 'segment', ids);
+    const childIds = await childIdsByRef(db, 'segment', ids, familyId);
     const questionCounts = await db
       .select({ segmentId: quizQuestions.segmentId, n: count() })
       .from(quizQuestions)
@@ -81,7 +81,9 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
     },
   );
 
-  app.get('/api/parent/segments', { preHandler: parentOnly }, () => loadSegments());
+  app.get('/api/parent/segments', { preHandler: parentOnly }, (request) =>
+    loadSegments(request.parent!.familyId),
+  );
 
   app.post(
     '/api/parent/segments',
@@ -117,7 +119,7 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
       });
 
       reply.code(201);
-      return (await loadSegments(eq(videoSegments.id, id)))[0]!;
+      return (await loadSegments(request.parent!.familyId, eq(videoSegments.id, id)))[0]!;
     },
   );
 
@@ -129,7 +131,7 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
       const body = parse(segmentUpdateRequest, request.body);
       if (!request.parent!.isAdmin) {
         await assignOnly(db, 'segment', id, body.childIds, request.parent!.familyId);
-        return (await loadSegments(eq(videoSegments.id, id)))[0]!;
+        return (await loadSegments(request.parent!.familyId, eq(videoSegments.id, id)))[0]!;
       }
       await db.transaction(async (tx) => {
         const [row] = await tx
@@ -145,7 +147,7 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
         if (!row) throw notFound('фрагмент не найден');
         await syncChildItems(tx, 'segment', id, body.childIds, request.parent!.familyId);
       });
-      return (await loadSegments(eq(videoSegments.id, id)))[0]!;
+      return (await loadSegments(request.parent!.familyId, eq(videoSegments.id, id)))[0]!;
     },
   );
 
@@ -270,7 +272,7 @@ export function videosRoutes(app: FastifyInstance, ctx: Ctx) {
               },
         )
         .where(eq(videoSources.id, row.sourceId));
-      return (await loadSegments(eq(videoSegments.id, id)))[0]!;
+      return (await loadSegments(request.parent!.familyId, eq(videoSegments.id, id)))[0]!;
     },
   );
 }

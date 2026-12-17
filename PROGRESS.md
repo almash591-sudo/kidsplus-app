@@ -837,6 +837,23 @@
 - Добавлены шесть новых иллюстрированных уроков и 12 заданий: воображаемая сетка, широта, долгота, пара координат, масштаб и выбор карты с нужными подробностями.
 - Ребёнок проходит путь от простых направлений к точному поиску точки и учится переводить расстояние на карте в расстояние на местности.
 - Материалы сверялись с [объяснением NOAA о широте и долготе](https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts02_information_2b.html) и [пособием USGS о карте, компасе и масштабе](https://www.usgs.gov/educational-resources/finding-your-way-map-and-compass).
+## 2026-12-17 — этап 60: изоляция семей, закрытие обходов детского режима и укрепление киоска
+
+- **Мультитенантная безопасность (API + БД):**
+  - Закрыта межсемейная изоляция в `GET /api/audio/:id/file` и `GET /api/media/:id` (приватные записи `family_phrases`), убрана утечка `childIds` других семей в `childIdsByRef`/`syncChildItems`, изолированы push-подписки (`push.ts`) и квота/статистика снимков камеры (`captures.ts`) по семьям.
+  - PIN выхода из детского режима перенесён на уровень каждой семьи (`families.kid_pin_hash`, миграция `0035_panoramic_hex.sql`) с обратной совместимостью для основной семьи; обычные семьи получили право задавать свой PIN.
+  - Закрыт анонимный DoS на 150 МБ RAM в `POST /api/kiosk/releases` (проверка строгого `Bearer`-токена в `preParsing` + rate-limit), добавлено потоковое чтение `getStream` в `FsStorage`/`S3Storage` для APK, аудио и снимков.
+  - В `packages/db/src/index.ts` добавлены обработчик `pool.on('error')` и таймауты пула.
+  - В `families.test.ts` и `kiosk-update.test.ts` добавлены негативные тесты изоляции семей и `preParsing`-авторизации.
+- **Детский режим, CSP и разводка доменов:**
+  - Убран обход «Завершить на сегодня» и расписания в `LanguageExpeditionScreen` и `AlbumScreen` (`apps/kid/src/App.tsx`).
+  - Добавлена защита от бесконечных циклов ошибок в `BabyScreen.tsx` и исправлена гонка очереди событий в `offline.ts`.
+  - В `rutube-iframe.ts` убраны `fullscreen`/`picture-in-picture` и inline-стили, конфликтующие со строгим `csp-kid`.
+  - В `deploy/web/Caddyfile` лендинг `/start` и `/guide` ограничен доменом `parent-web` (убран с детского домена), сужен `trusted_proxies` до `private_ranges 100.64.0.0/10`, добавлены HSTS и `Permissions-Policy`.
+- **Android-киоск (`apps/kiosk`):**
+  - В `MainActivity.java` добавлено нативное удержание правого верхнего угла (3 с на `offline.html` и 7 с как аварийный выход при 502/сбое JS) с отменой при сдвиге пальца и поддержкой `OnBackPressedDispatcher` для Android 14–16.
+  - В `Store.java` и `SettingsActivity.java` PIN переведён на PBKDF2-HMAC-SHA256 (с плавной миграцией со старого SHA-256), добавлена защита от перебора (cooldown после 5/8/10 попыток), ограничение длины ввода и кнопка «Вернуть детский режим сейчас».
+  - В `Updater.java` гарантировано возвращение `DISALLOW_INSTALL_APPS` при ошибке и удаление временного `update.apk`; в `KioskVpnService.java` синхронизирован доступ к состоянию и понижен уровень файла лога с `info` до `warn`; в `offline.html` добавлен мягкий backoff при повторных проверках.
 
 ## 2026-12-14 — исследуем спутниковые системы
 
