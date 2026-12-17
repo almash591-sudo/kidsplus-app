@@ -5,11 +5,17 @@ plugins {
 def webApps = [
     kid: [
         name: 'KidsPlus — детям',
-        host: 'kid-web-production.up.railway.app',
+        host: providers.gradleProperty('kidsplusKidHost').getOrElse('kid-web-production.up.railway.app'),
+        themeColor: '#FFB347',
+        backgroundColor: '#FFF4DE',
+        iconFgColor: '#FFF4DE',
     ],
     parent: [
         name: 'KidsPlus — родителям',
-        host: 'parent-web-production-d797.up.railway.app',
+        host: providers.gradleProperty('kidsplusParentHost').getOrElse('parent-web-production-d797.up.railway.app'),
+        themeColor: '#3B5BDB',
+        backgroundColor: '#FFFFFF',
+        iconFgColor: '#FFFFFF',
     ],
 ]
 
@@ -29,7 +35,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = providers.gradleProperty('kidsplusVersionCode').getOrElse('1') as int
-        versionName = '1.0'
+        versionName = providers.gradleProperty('kidsplusVersionName').getOrElse('1.0.0')
     }
 
     signingConfigs {
@@ -45,6 +51,7 @@ android {
 
     buildTypes {
         release {
+            minifyEnabled = false
             if (canSign) {
                 signingConfig = signingConfigs.release
             }
@@ -60,6 +67,12 @@ android {
                 manifestPlaceholders = [webHost: webApp.host]
                 resValue 'string', 'app_name', webApp.name
                 resValue 'string', 'launch_url', "https://${webApp.host}/"
+                resValue 'string', 'providerAuthority', "app.kidsplus.${role}.fileprovider"
+                resValue 'color', 'colorPrimary', webApp.themeColor
+                resValue 'color', 'navigationColor', webApp.backgroundColor
+                resValue 'color', 'backgroundColor', webApp.backgroundColor
+                resValue 'color', 'ic_launcher_background', webApp.themeColor
+                resValue 'color', 'ic_launcher_foreground_fill', webApp.iconFgColor
 
                 def statements = groovy.json.JsonOutput.toJson([[
                     relation: ['delegate_permission/common.handle_all_urls'],
@@ -69,9 +82,14 @@ android {
             }
         }
     }
+
+    lint {
+        abortOnError = true
+        checkReleaseBuilds = true
+    }
 }
 
-abstract class CopyLauncherIcon extends DefaultTask {
+abstract class CopySplashImage extends DefaultTask {
     @InputFile
     @PathSensitive(PathSensitivity.NONE)
     abstract RegularFileProperty getImage()
@@ -81,19 +99,19 @@ abstract class CopyLauncherIcon extends DefaultTask {
 
     @TaskAction
     void generate() {
-        def icon = resourceDirectory.file('drawable-nodpi/ic_launcher.png').get().asFile.toPath()
-        java.nio.file.Files.createDirectories(icon.parent)
-        java.nio.file.Files.copy(image.get().asFile.toPath(), icon, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+        def splash = resourceDirectory.file('drawable-nodpi/splash.png').get().asFile.toPath()
+        java.nio.file.Files.createDirectories(splash.parent)
+        java.nio.file.Files.copy(image.get().asFile.toPath(), splash, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
     }
 }
 
 androidComponents {
     onVariants(selector().all()) { variant ->
         def role = variant.flavorName
-        def copyIcon = tasks.register("copy${variant.name.capitalize()}LauncherIcon", CopyLauncherIcon) {
-            image.set(rootProject.file("../${role}/public/icon-192.png"))
+        def copySplash = tasks.register("copy${variant.name.capitalize()}SplashImage", CopySplashImage) {
+            image.set(rootProject.file("../${role}/public/icon-512.png"))
         }
-        variant.sources.res.addGeneratedSourceDirectory(copyIcon) { it.resourceDirectory }
+        variant.sources.res.addGeneratedSourceDirectory(copySplash) { it.resourceDirectory }
     }
 }
 

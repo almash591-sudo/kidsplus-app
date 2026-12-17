@@ -29,7 +29,7 @@ export default defineConfig({
         // Новая версия сразу берёт управление открытыми страницами.
         skipWaiting: true,
         clientsClaim: true,
-        navigateFallbackDenylist: [/^\/api\//, /^\/start/, /^\/guide/],
+        navigateFallbackDenylist: [/^\/api\//, /^\/\.well-known\//, /^\/start/, /^\/guide/],
         // Обработчик push-уведомлений (public/push-sw.js).
         importScripts: ['push-sw.js'],
       },

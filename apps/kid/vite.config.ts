@@ -49,7 +49,7 @@ export default defineConfig({
         // Новая версия сразу берёт управление открытыми страницами.
         skipWaiting: true,
         clientsClaim: true,
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/\.well-known\//],
         // Работа без интернета (этап 15г): картинки и озвучка не меняются по id — берём из кэша;
         // список занятий — из сети, а без неё (4 с) — последний сохранённый.
         runtimeCaching: [

@@ -10,8 +10,9 @@ export default tseslint.config(
       '**/dev-dist/**',
       '**/coverage/**',
       'packages/db/drizzle/**',
-      // Android-проект киоска (Java, Gradle) — не JS.
+      // Android-проекты (Java/Gradle/TWA) — не JS.
       'apps/kiosk/android/**',
+      'apps/android/**',
       // Локальные промо-материалы и маркетинг (не входят в код приложения).
       '.promo/**',
       'marketing/**',
