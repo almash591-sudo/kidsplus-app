@@ -49,8 +49,6 @@ export default defineConfig({
         // Новая версия сразу берёт управление открытыми страницами.
         skipWaiting: true,
         clientsClaim: true,
-        // The eager entry chunk exceeds Workbox's default 2 MiB size cap.
-        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallbackDenylist: [/^\/api\//],
         // Работа без интернета (этап 15г): картинки и озвучка не меняются по id — берём из кэша;
         // список занятий — из сети, а без неё (4 с) — последний сохранённый.
