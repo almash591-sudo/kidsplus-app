@@ -13,7 +13,7 @@ import type { Ctx } from '../context';
 import { HttpError, idFrom, notFound, parse } from '../lib/http';
 import { saveEmoji, saveUpload, toMediaRef } from '../services/media';
 
-const { mediaAssets } = schema;
+const { familyPhrases, mediaAssets } = schema;
 
 /** Медиа не должны исполняться как страница, даже если их открыть напрямую. */
 const SAFE_HEADERS = {
@@ -37,6 +37,15 @@ export function mediaRoutes(app: FastifyInstance, ctx: Ctx) {
     const id = idFrom(request.params);
     const [asset] = await db.select().from(mediaAssets).where(eq(mediaAssets.id, id));
     if (!asset || asset.status !== 'ready' || !asset.storageKey) throw notFound('файл не найден');
+    // Записи голоса семьи (family_phrases) доступны только её родителям и детским устройствам.
+    const owners = await db
+      .select({ familyId: familyPhrases.familyId })
+      .from(familyPhrases)
+      .where(eq(familyPhrases.audioId, asset.id));
+    const callerFamilyId = request.parent?.familyId ?? request.device!.familyId;
+    if (owners.length && !owners.some((o) => o.familyId === callerFamilyId)) {
+      throw notFound('файл не найден');
+    }
     const data = await storage.get(asset.storageKey);
     if (!data) throw notFound('файл не найден');
     return reply

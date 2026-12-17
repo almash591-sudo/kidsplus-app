@@ -43,9 +43,21 @@ describe('обновление киоска без кабеля', () => {
     expect(file.rawPayload.equals(apk())).toBe(true);
   });
 
-  it('без токена, со старой версией или не APK — отказ', async () => {
+  it('без токена, без префикса Bearer, со старой версией или не APK — отказ', async () => {
     t = await makeApp({ kioskPublishToken: TOKEN });
     expect((await publish(5, apk(), 'x'.repeat(40))).statusCode).toBe(401);
+    // Без префикса Bearer — отказ ещё до разбора тела.
+    const rawAuth = await t.app.inject({
+      method: 'POST',
+      url: '/api/kiosk/releases',
+      headers: {
+        authorization: TOKEN,
+        'x-version-code': '5',
+        'content-type': 'application/vnd.android.package-archive',
+      },
+      payload: apk(),
+    });
+    expect(rawAuth.statusCode).toBe(401);
     expect((await publish(5, Buffer.from('not a zip'))).statusCode).toBe(415);
     expect((await publish(10)).statusCode).toBe(201);
     expect((await publish(10)).statusCode).toBe(409);

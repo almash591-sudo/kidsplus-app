@@ -39,7 +39,7 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
   const { db } = ctx;
   const preHandler = requireParent(ctx);
 
-  const load = async (id?: string): Promise<Game[]> => {
+  const load = async (familyId: string, id?: string): Promise<Game[]> => {
     const rows = await db
       .select()
       .from(interactives)
@@ -49,6 +49,7 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
       db,
       'interactive',
       rows.map((r) => r.id),
+      familyId,
     );
     return rows.flatMap((r) => {
       const spec = gameSpec.safeParse({ ...(r.params as object), kind: r.kind });
@@ -65,13 +66,13 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
         : [];
     });
   };
-  const one = async (id: string) => {
-    const [game] = await load(id);
+  const one = async (id: string, familyId: string) => {
+    const [game] = await load(familyId, id);
     if (!game) throw notFound('игра не найдена');
     return game;
   };
 
-  app.get('/api/parent/games', { preHandler }, () => load());
+  app.get('/api/parent/games', { preHandler }, (request) => load(request.parent!.familyId));
 
   app.post('/api/parent/games/world-library', { preHandler }, async (request) => {
     const now = ctx.now().getTime();
@@ -172,7 +173,7 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
       return row!.id;
     });
     reply.code(201);
-    return one(id);
+    return one(id, request.parent!.familyId);
   });
 
   app.put('/api/parent/games/:id', { preHandler }, async (request): Promise<Game> => {
@@ -180,7 +181,7 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
     const body = parse(gameInput, request.body);
     if (!request.parent!.isAdmin) {
       await assignOnly(db, 'interactive', id, body.childIds, request.parent!.familyId);
-      return one(id);
+      return one(id, request.parent!.familyId);
     }
     const { kind, ...params } = body.spec;
     await db.transaction(async (tx) => {
@@ -193,7 +194,7 @@ export function gamesRoutes(app: FastifyInstance, ctx: Ctx) {
       if (!row) throw notFound('игра не найдена');
       await syncChildItems(tx, 'interactive', id, body.childIds, request.parent!.familyId);
     });
-    return one(id);
+    return one(id, request.parent!.familyId);
   });
 
   app.delete('/api/parent/games/:id', { preHandler }, async (request, reply) => {

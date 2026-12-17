@@ -58,8 +58,10 @@ const {
   dayControls,
   devices,
   events,
+  families,
   flashcardDecks,
   interactives,
+  MAIN_FAMILY_ID,
   quizQuestions,
   videoSegments,
   weeklyReports,
@@ -235,18 +237,32 @@ export function dayRoutes(app: FastifyInstance, ctx: Ctx) {
     return reply;
   });
 
+  const familyPinHash = async (familyId: string): Promise<string | null> => {
+    const [fam] = await db
+      .select({ kidPinHash: families.kidPinHash })
+      .from(families)
+      .where(eq(families.id, familyId));
+    if (fam?.kidPinHash) return fam.kidPinHash;
+    // Обратная совместимость: PIN основной семьи до миграции этапа 60 хранился в app_meta.
+    if (familyId === MAIN_FAMILY_ID) {
+      const [legacy] = await db.select().from(appMeta).where(eq(appMeta.key, PIN_KEY));
+      if (legacy) return legacy.value;
+    }
+    return null;
+  };
+
   /** Выход из детского режима: проверка PIN родителя. */
   app.post(
     '/api/kid/unlock',
     { preHandler: deviceOnly, config: { rateLimit: { max: 5, timeWindow: '1 minute' } } },
     async (request): Promise<{ ok: boolean }> => {
       const { pin } = parse(pinRequest, request.body);
-      const [row] = await db.select().from(appMeta).where(eq(appMeta.key, PIN_KEY));
-      if (!row) {
+      const hash = await familyPinHash(request.device!.familyId);
+      if (!hash) {
         await verifyDummy(pin);
         return { ok: false };
       }
-      return { ok: await verifyPassword(row.value, pin) };
+      return { ok: await verifyPassword(hash, pin) };
     },
   );
 
@@ -625,21 +641,17 @@ export function dayRoutes(app: FastifyInstance, ctx: Ctx) {
 
   // ─── Родитель: PIN детского режима ────────────────────────────────────────
 
-  app.get('/api/parent/settings/pin', { preHandler: parentOnly }, async () => {
-    const [row] = await db
-      .select({ key: appMeta.key })
-      .from(appMeta)
-      .where(eq(appMeta.key, PIN_KEY));
-    return { pinSet: Boolean(row) };
-  });
+  app.get('/api/parent/settings/pin', { preHandler: parentOnly }, async (request) => ({
+    pinSet: Boolean(await familyPinHash(request.parent!.familyId)),
+  }));
 
   app.put('/api/parent/settings/pin', { preHandler: parentOnly }, async (request) => {
     const { pin } = parse(pinRequest, request.body);
     const value = await hashPassword(pin);
     await db
-      .insert(appMeta)
-      .values({ key: PIN_KEY, value, updatedAt: ctx.now() })
-      .onConflictDoUpdate({ target: appMeta.key, set: { value, updatedAt: ctx.now() } });
+      .update(families)
+      .set({ kidPinHash: value })
+      .where(eq(families.id, request.parent!.familyId));
     return { pinSet: true };
   });
 }

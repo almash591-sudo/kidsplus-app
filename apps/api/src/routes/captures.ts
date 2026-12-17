@@ -74,16 +74,20 @@ export function capturesRoutes(app: FastifyInstance, ctx: Ctx) {
     };
   }
 
-  /** Сверх квоты — удаляем самые старые копии (на телефоне они остаются). */
-  async function enforceQuota() {
+  /** Сверх квоты семьи — удаляем самые старые копии этой семьи (на телефоне они остаются). */
+  async function enforceQuota(familyId: string) {
     const [{ total }] = (await db
       .select({ total: sql<number>`coalesce(sum(${kidCaptures.bytes}), 0)::bigint` })
-      .from(kidCaptures)) as [{ total: number }];
+      .from(kidCaptures)
+      .innerJoin(children, eq(children.id, kidCaptures.childId))
+      .where(eq(children.familyId, familyId))) as [{ total: number }];
     let excess = Number(total) - quota;
     if (excess <= 0) return;
     const oldest = await db
       .select({ id: kidCaptures.id, key: kidCaptures.storageKey, bytes: kidCaptures.bytes })
       .from(kidCaptures)
+      .innerJoin(children, eq(children.id, kidCaptures.childId))
+      .where(eq(children.familyId, familyId))
       .orderBy(asc(kidCaptures.takenAt))
       .limit(500);
     for (const o of oldest) {
@@ -141,7 +145,7 @@ export function capturesRoutes(app: FastifyInstance, ctx: Ctx) {
         // Время с телефона — не из будущего.
         takenAt: takenAt > ctx.now() ? ctx.now() : takenAt,
       });
-      await enforceQuota();
+      await enforceQuota(request.device!.familyId);
       reply.code(201);
       return { id, today: await today(childId) };
     },
@@ -169,10 +173,12 @@ export function capturesRoutes(app: FastifyInstance, ctx: Ctx) {
   app.get(
     '/api/parent/captures/usage',
     { preHandler: parentOnly },
-    async (): Promise<CaptureUsage> => {
+    async (request): Promise<CaptureUsage> => {
       const [{ total }] = (await db
         .select({ total: sql<number>`coalesce(sum(${kidCaptures.bytes}), 0)::bigint` })
-        .from(kidCaptures)) as [{ total: number }];
+        .from(kidCaptures)
+        .innerJoin(children, eq(children.id, kidCaptures.childId))
+        .where(eq(children.familyId, request.parent!.familyId))) as [{ total: number }];
       return { bytes: Number(total), quotaBytes: quota };
     },
   );
@@ -183,17 +189,23 @@ export function capturesRoutes(app: FastifyInstance, ctx: Ctx) {
       .from(kidCaptures)
       .where(eq(kidCaptures.id, idFrom(request.params)));
     if (!row) throw notFound('снимок не найден');
+    const headers = {
+      'content-type': row.mimeType,
+      'x-content-type-options': 'nosniff',
+      'content-security-policy': "default-src 'none'; sandbox",
+      'cache-control': 'private, max-age=86400',
+      'content-disposition': `inline; filename="kidsplus-${row.takenAt.toISOString().slice(0, 19).replace(/[:T]/g, '-')}.${EXT[row.mimeType] ?? 'bin'}"`,
+    };
+    if (storage.getStream) {
+      const res = await storage.getStream(row.storageKey);
+      if (!res) throw notFound('файл не найден');
+      return reply
+        .headers({ ...headers, 'content-length': String(res.bytes ?? row.bytes) })
+        .send(res.stream);
+    }
     const data = await storage.get(row.storageKey);
     if (!data) throw notFound('файл не найден');
-    return reply
-      .headers({
-        'content-type': row.mimeType,
-        'x-content-type-options': 'nosniff',
-        'content-security-policy': "default-src 'none'; sandbox",
-        'cache-control': 'private, max-age=86400',
-        'content-disposition': `inline; filename="kidsplus-${row.takenAt.toISOString().slice(0, 19).replace(/[:T]/g, '-')}.${EXT[row.mimeType] ?? 'bin'}"`,
-      })
-      .send(Buffer.from(data));
+    return reply.headers(headers).send(Buffer.from(data));
   });
 
   app.delete('/api/parent/captures/:id', { preHandler: parentOnly }, async (request, reply) => {

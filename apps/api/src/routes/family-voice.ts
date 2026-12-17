@@ -97,7 +97,7 @@ export function familyVoiceRoutes(app: FastifyInstance, ctx: Ctx) {
       .where(eq(flashcards.id, id))
       .returning({ deckId: flashcards.deckId });
     if (!row) throw notFound('карточка');
-    const [deck] = await loadDecks(db, eq(flashcardDecks.id, row.deckId));
+    const [deck] = await loadDecks(db, request.parent!.familyId, eq(flashcardDecks.id, row.deckId));
     return deck!;
   });
 }

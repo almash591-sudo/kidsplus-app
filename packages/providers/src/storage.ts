@@ -2,11 +2,18 @@
  * Хранилище медиа (озвучка, картинки). Локально — файловая система,
  * на Railway — S3-совместимый bucket, общий для api и worker.
  */
+export interface MediaStream {
+  stream: NodeJS.ReadableStream;
+  bytes?: number | undefined;
+}
+
 export interface MediaStorage {
   put(key: string, data: Uint8Array, mimeType: string): Promise<void>;
   get(key: string): Promise<Uint8Array | null>;
   exists(key: string): Promise<boolean>;
   delete(key: string): Promise<void>;
+  /** Потоковое чтение (APK, аудио, видео), чтобы не держать десятки мегабайт в RAM. */
+  getStream?(key: string): Promise<MediaStream | null>;
   /** Часть файла (байты start…end включительно) — для перемотки аудио; нет — читается целиком. */
   getRange?(key: string, start: number, end: number): Promise<Uint8Array | null>;
 }
