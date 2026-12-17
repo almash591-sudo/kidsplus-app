@@ -26,7 +26,6 @@ export default defineConfig({
         'habits/*.webp',
         'playroom/*.webp',
         'games/*.webp',
-        'games/*.svg',
         'poems/*.webp',
       ],
       manifest: {
@@ -50,7 +49,7 @@ export default defineConfig({
         // Новая версия сразу берёт управление открытыми страницами.
         skipWaiting: true,
         clientsClaim: true,
-        // Полная библиотека иллюстрированных уроков входит в основной офлайн-пакет.
+        // The eager entry chunk exceeds Workbox's default 2 MiB size cap.
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallbackDenylist: [/^\/api\//],
         // Работа без интернета (этап 15г): картинки и озвучка не меняются по id — берём из кэша;
@@ -74,6 +73,28 @@ export default defineConfig({
               cacheName: 'kidsplus-books',
               expiration: { maxEntries: 600, maxAgeSeconds: 120 * 24 * 3600 },
               cacheableResponse: { statuses: [200], headers: { 'content-type': 'image/webp' } },
+            },
+          },
+          {
+            urlPattern: ({ url, sameOrigin }) =>
+              sameOrigin && url.pathname.startsWith('/games/') && url.pathname.endsWith('.svg'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'kidsplus-world-svg',
+              expiration: { maxEntries: 1000, maxAgeSeconds: 60 * 24 * 3600 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+          {
+            urlPattern: ({ url, sameOrigin }) =>
+              sameOrigin &&
+              url.pathname.startsWith('/language-packs/') &&
+              url.pathname.endsWith('.json'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'kidsplus-language-packs',
+              expiration: { maxEntries: 20, maxAgeSeconds: 60 * 24 * 3600 },
+              cacheableResponse: { statuses: [200] },
             },
           },
           {
