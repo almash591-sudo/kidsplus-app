@@ -208,41 +208,45 @@ export async function loadBedtime(
 export async function loadDay(db: Db, childId: string, now: Date): Promise<Day> {
   const schedule = await loadSchedule(db, childId);
   const clock = localClock(now, schedule.timezone);
-  const curriculum = await activeCurriculum(db, childId, clock.date);
+  const [curriculum, controlRows, usage, lessons, childRows, sleep] = await Promise.all([
+    activeCurriculum(db, childId, clock.date),
+    db
+      .select()
+      .from(dayControls)
+      .where(and(eq(dayControls.childId, childId), eq(dayControls.date, clock.date))),
+    db
+      .select()
+      .from(dayUsage)
+      .where(and(eq(dayUsage.childId, childId), eq(dayUsage.date, clock.date))),
+    lessonsToday(db, childId, {
+      date: clock.date,
+      timezone: schedule.timezone,
+      now,
+    }),
+    db
+      .select({
+        volume: children.volume,
+        rest: children.rest,
+        eyeBreakEvery: children.eyeBreakEvery,
+        eyeBreakRest: children.eyeBreakRest,
+        eyeBreakAt: children.eyeBreakAt,
+        eyeBreakUntil: children.eyeBreakUntil,
+        eyeBreakAsk: children.eyeBreakAsk,
+      })
+      .from(children)
+      .where(eq(children.id, childId)),
+    loadBedtime(db, childId),
+  ]);
   const pool = curriculum
     ? await curriculumSubjects(db, childId, curriculum, clock.date)
     : await assignedSubjects(db, childId);
-  const [control] = await db
-    .select()
-    .from(dayControls)
-    .where(and(eq(dayControls.childId, childId), eq(dayControls.date, clock.date)));
-  const usage = await db
-    .select()
-    .from(dayUsage)
-    .where(and(eq(dayUsage.childId, childId), eq(dayUsage.date, clock.date)));
+  const control = controlRows[0];
+  const child = childRows[0];
   const used = Object.fromEntries(usage.map((u) => [u.activity, u.seconds]));
-  const lessons = await lessonsToday(db, childId, {
-    date: clock.date,
-    timezone: schedule.timezone,
-    now,
-  });
   const extend = control?.openUntil
     ? Math.max(0, Math.floor((control.openUntil.getTime() - now.getTime()) / 1000))
     : 0;
-  const [child] = await db
-    .select({
-      volume: children.volume,
-      rest: children.rest,
-      eyeBreakEvery: children.eyeBreakEvery,
-      eyeBreakRest: children.eyeBreakRest,
-      eyeBreakAt: children.eyeBreakAt,
-      eyeBreakUntil: children.eyeBreakUntil,
-      eyeBreakAsk: children.eyeBreakAsk,
-    })
-    .from(children)
-    .where(eq(children.id, childId));
   const rest = (child?.rest ?? null) as KidToday['rest'];
-  const sleep = await loadBedtime(db, childId);
   const bedtime = bedtimeAt(clock, sleep.settings, sleep.skipNight);
   const night = bedtime?.phase === 'night';
   const today: KidToday = {
@@ -357,14 +361,16 @@ export async function recordBeat(
     !today.paused &&
     gap <= BEAT_GAP_MS;
   if (counts) {
-    const seconds = Math.min(BEAT_MAX_S, Math.round(gap / 1000));
-    await db
-      .insert(dayUsage)
-      .values({ childId, date: clock.date, activity: beat.activity!, seconds })
-      .onConflictDoUpdate({
-        target: [dayUsage.childId, dayUsage.date, dayUsage.activity],
-        set: { seconds: sql`${dayUsage.seconds} + ${seconds}`, updatedAt: now },
-      });
+    const seconds = Math.max(0, Math.min(BEAT_MAX_S, Math.round(gap / 1000)));
+    if (seconds > 0) {
+      await db
+        .insert(dayUsage)
+        .values({ childId, date: clock.date, activity: beat.activity!, seconds })
+        .onConflictDoUpdate({
+          target: [dayUsage.childId, dayUsage.date, dayUsage.activity],
+          set: { seconds: sql`${dayUsage.seconds} + ${seconds}`, updatedAt: now },
+        });
+    }
   }
   await db
     .insert(dayControls)
@@ -431,12 +437,27 @@ export async function applyControl(db: Db, childId: string, now: Date, action: C
     }
     case 'add': {
       const add = action.minutes * 60;
-      set.extraSeconds = (day.control?.extraSeconds ?? 0) + add;
-      set.ended = false;
       // Окно закончится раньше, чем добавленное время, — продлеваем окно.
       const windowLeft = day.today.windowSecondsLeft ?? Infinity;
-      if (windowLeft < add) set.openUntil = new Date(now.getTime() + (windowLeft + add) * 1000);
-      break;
+      const openUntil =
+        windowLeft < add ? new Date(now.getTime() + (windowLeft + add) * 1000) : undefined;
+      await db
+        .insert(dayControls)
+        .values({
+          ...key,
+          extraSeconds: add,
+          ended: false,
+          ...(openUntil ? { openUntil } : {}),
+        })
+        .onConflictDoUpdate({
+          target: [dayControls.childId, dayControls.date],
+          set: {
+            extraSeconds: sql`${dayControls.extraSeconds} + ${add}`,
+            ended: false,
+            ...(openUntil ? { openUntil } : {}),
+          },
+        });
+      return;
     }
   }
   await db

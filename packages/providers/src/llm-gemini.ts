@@ -37,6 +37,7 @@ export class GeminiLlmProvider implements LlmProvider {
         config: {
           responseMimeType: 'application/json',
           responseJsonSchema: r.jsonSchema,
+          abortSignal: AbortSignal.timeout(r.videoUrl ? 180_000 : 60_000),
           ...(r.videoUrl ? { mediaResolution: MediaResolution.MEDIA_RESOLUTION_LOW } : {}),
         },
       });

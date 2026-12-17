@@ -14,6 +14,7 @@ import { PALETTE } from './common';
 import { PICTURES } from './pictures';
 import { CachedImg } from '../ui/CachedImg';
 import { TRACES } from './traceShapes';
+import './book.css';
 import './game-previews.css';
 
 /** Запасной значок-эмодзи (подпись для озвучки и тестов); на экране — глиняная картинка. */

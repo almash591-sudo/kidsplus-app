@@ -201,7 +201,10 @@ export function CallLayer() {
     void request('GET', '/calls/me')
       .then((r: { id: Peer }) => {
         if (cancelled) return;
-        engine ??= new CallEngine(r.id, request);
+        // При смене родительского аккаунта без перезагрузки создаём свежий CallEngine.
+        if (!engine || engine.me !== r.id) {
+          engine = new CallEngine(r.id, request);
+        }
         const e = engine;
         setMe(r.id);
         listeners.forEach((fn) => fn(e));

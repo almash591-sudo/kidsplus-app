@@ -567,45 +567,51 @@
       s: 0.6 + Math.random() * 1.6,
     }));
   };
-  const drawStars = (t) => {
-    if (heroOn) {
-      sx.clearRect(0, 0, sc.width, sc.height);
-      for (const s of stars) {
-        sx.globalAlpha = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(s.p + (t / 1000) * s.s));
-        sx.fillStyle = '#fff';
-        sx.beginPath();
-        sx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-        sx.fill();
-      }
-      if (!shoot && Math.random() < 0.004)
-        shoot = { x: Math.random() * sc.width * 0.7, y: Math.random() * sc.height * 0.4, l: 0 };
-      if (shoot) {
-        shoot.l += 0.02;
-        const d = shoot.l * 420 * devicePixelRatio;
-        const g = sx.createLinearGradient(
-          shoot.x + d - 120,
-          shoot.y + d * 0.4 - 48,
-          shoot.x + d,
-          shoot.y + d * 0.4,
-        );
-        g.addColorStop(0, 'rgba(255,255,255,0)');
-        g.addColorStop(1, 'rgba(255,240,210,0.9)');
-        sx.globalAlpha = 1 - shoot.l;
-        sx.strokeStyle = g;
-        sx.lineWidth = 1.6 * devicePixelRatio;
-        sx.beginPath();
-        sx.moveTo(shoot.x + d - 120, shoot.y + d * 0.4 - 48);
-        sx.lineTo(shoot.x + d, shoot.y + d * 0.4);
-        sx.stroke();
-        if (shoot.l >= 1) shoot = null;
-      }
-    }
-    if (!calm) requestAnimationFrame(drawStars);
+  const heroEl = $('.hero');
+  const heroActive = () => heroOn && !document.hidden;
+  let starRaf = 0;
+  let parallaxRaf = 0;
+  let starsDrawn = false;
+
+  const scheduleStars = () => {
+    if (!starRaf && heroActive()) starRaf = requestAnimationFrame(drawStars);
   };
-  sizeStars();
-  addEventListener('resize', sizeStars);
-  requestAnimationFrame(drawStars);
-  whenVisible($('.hero'), (v) => (heroOn = v), 0);
+  function drawStars(t) {
+    starRaf = 0;
+    if (!heroActive()) return;
+    starsDrawn = true;
+    sx.clearRect(0, 0, sc.width, sc.height);
+    for (const s of stars) {
+      sx.globalAlpha = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(s.p + (t / 1000) * s.s));
+      sx.fillStyle = '#fff';
+      sx.beginPath();
+      sx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      sx.fill();
+    }
+    if (!shoot && Math.random() < 0.004)
+      shoot = { x: Math.random() * sc.width * 0.7, y: Math.random() * sc.height * 0.4, l: 0 };
+    if (shoot) {
+      shoot.l += 0.02;
+      const d = shoot.l * 420 * devicePixelRatio;
+      const g = sx.createLinearGradient(
+        shoot.x + d - 120,
+        shoot.y + d * 0.4 - 48,
+        shoot.x + d,
+        shoot.y + d * 0.4,
+      );
+      g.addColorStop(0, 'rgba(255,255,255,0)');
+      g.addColorStop(1, 'rgba(255,240,210,0.9)');
+      sx.globalAlpha = 1 - shoot.l;
+      sx.strokeStyle = g;
+      sx.lineWidth = 1.6 * devicePixelRatio;
+      sx.beginPath();
+      sx.moveTo(shoot.x + d - 120, shoot.y + d * 0.4 - 48);
+      sx.lineTo(shoot.x + d, shoot.y + d * 0.4);
+      sx.stroke();
+      if (shoot.l >= 1) shoot = null;
+    }
+    if (!calm) scheduleStars();
+  }
 
   // Параллакс: устройства и уведомления «плавают» за пальцем/мышью и при прокрутке.
   const layers = $$('[data-depth]', $('#heroStage'));
@@ -613,23 +619,64 @@
   let py = 0;
   let tx = 0;
   let ty = 0;
+  const scheduleParallax = () => {
+    if (!calm && !parallaxRaf && heroActive()) parallaxRaf = requestAnimationFrame(loop);
+  };
+  function loop() {
+    parallaxRaf = 0;
+    if (calm || !heroActive()) return;
+    tx += (px - tx) * 0.06;
+    ty += (py - ty) * 0.06;
+    const s = Math.min(scrollY, 900) / 900;
+    for (const l of layers) {
+      const d = Number(l.dataset.depth);
+      l.style.translate = `${(tx * d * 8).toFixed(1)}px ${(ty * d * 8 - s * d * 60).toFixed(1)}px`;
+    }
+    scheduleParallax();
+  }
   if (!calm) {
-    $('.hero').addEventListener('pointermove', (e) => {
+    heroEl.addEventListener('pointermove', (e) => {
       px = (e.clientX / innerWidth - 0.5) * 2;
       py = (e.clientY / innerHeight - 0.5) * 2;
     });
-    const loop = () => {
-      tx += (px - tx) * 0.06;
-      ty += (py - ty) * 0.06;
-      const s = Math.min(scrollY, 900) / 900;
-      for (const l of layers) {
-        const d = Number(l.dataset.depth);
-        l.style.translate = `${(tx * d * 8).toFixed(1)}px ${(ty * d * 8 - s * d * 60).toFixed(1)}px`;
-      }
-      requestAnimationFrame(loop);
-    };
-    requestAnimationFrame(loop);
   }
+
+  const startHeroAnim = () => {
+    if (!heroActive()) return;
+    if (!calm || !starsDrawn) scheduleStars();
+    scheduleParallax();
+  };
+  const stopHeroAnim = () => {
+    if (starRaf) {
+      cancelAnimationFrame(starRaf);
+      starRaf = 0;
+    }
+    if (parallaxRaf) {
+      cancelAnimationFrame(parallaxRaf);
+      parallaxRaf = 0;
+    }
+  };
+
+  sizeStars();
+  addEventListener('resize', () => {
+    starsDrawn = false;
+    sizeStars();
+    if (calm) startHeroAnim();
+  });
+  startHeroAnim();
+  whenVisible(
+    heroEl,
+    (v) => {
+      heroOn = v;
+      if (heroActive()) startHeroAnim();
+      else stopHeroAnim();
+    },
+    0,
+  );
+  document.addEventListener('visibilitychange', () => {
+    if (heroActive()) startHeroAnim();
+    else stopHeroAnim();
+  });
 
   // ════════════════ Боль: карточки переворачиваются ════════════════
   $$('.pcard').forEach((c) =>
@@ -1219,7 +1266,7 @@
   });
   renderCard();
 
-  // ════════════════ 35 игр: бесконечная лента ════════════════
+  // ════════════════ 75+ игр: бесконечная лента ════════════════
   $$('.mq-row').forEach((row) => row.append(...[...row.children].map((n) => n.cloneNode(true))));
   const num = $('.big-num');
   whenVisible(
@@ -1228,10 +1275,11 @@
       if (!v || num.dataset.done) return;
       num.dataset.done = '1';
       const to = Number(num.dataset.count);
+      const suffix = num.dataset.suffix || '';
       const t0 = performance.now();
       const step = (t) => {
         const k = Math.min(1, (t - t0) / 1200);
-        num.textContent = String(Math.round(to * (1 - (1 - k) ** 3)));
+        num.textContent = `${Math.round(to * (1 - (1 - k) ** 3))}${suffix}`;
         if (k < 1) requestAnimationFrame(step);
       };
       requestAnimationFrame(step);

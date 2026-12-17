@@ -9533,6 +9533,7 @@ test.describe('буквы О, А, У (этап 56)', () => {
     await expect(page.getByTestId('lesson-path')).toBeVisible();
     const field = page.getByTestId('game-letters');
     const play = async (check?: () => Promise<void>) => {
+      await expect(field).toBeVisible();
       for (let round = 0; round < 2; round++) {
         await check?.();
         const answer = (await field.getAttribute('data-answer'))!;
@@ -9573,6 +9574,7 @@ test.describe('буквы О, А, У (этап 56)', () => {
     await expect(page.getByTestId('lesson-path')).toBeVisible();
     const field = page.getByTestId('game-letters');
     const play = async (check?: () => Promise<void>) => {
+      await expect(field).toBeVisible();
       for (let round = 0; round < 2; round++) {
         await check?.();
         const answer = (await field.getAttribute('data-answer'))!;
