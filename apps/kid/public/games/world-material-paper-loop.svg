@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Бумага возвращается в новый лист</title>
+  <desc id="desc">Чистые листы проходят переработку и превращаются в новый блокнот.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff8e9"/>
+  <circle cx="320" cy="210" r="165" fill="#f7eccd"/>
+  <path d="M74 315h494" stroke="#c9b481" stroke-width="9" stroke-linecap="round"/>
+  <path d="M81 160h101v127H81z" fill="#fff" stroke="#594d71" stroke-width="5"/>
+  <path d="M103 182h56M103 203h56M103 224h43M103 246h51" stroke="#9eabc0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M202 211h63" stroke="#79ad8c" stroke-width="8" stroke-linecap="round"/><path d="M250 194l18 17-18 17" fill="none" stroke="#79ad8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M284 162h106v125H284z" fill="#a9d8d1" stroke="#594d71" stroke-width="5"/>
+  <path d="M299 190q38 26 76 0M299 212q38 26 76 0M299 234q38 26 76 0" fill="none" stroke="#6e9d9a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M410 211h52" stroke="#79ad8c" stroke-width="8" stroke-linecap="round"/><path d="M448 194l18 17-18 17" fill="none" stroke="#79ad8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M482 153h84v137h-84z" fill="#f0c967" stroke="#594d71" stroke-width="5"/>
+  <path d="M499 177h50M499 200h50M499 223h50M499 246h38" stroke="#fff8e9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M472 153h16v137h-16z" fill="#8c78b4"/>
+  <circle cx="131" cy="122" r="22" fill="#4c9a70"/><path d="M120 122l8 9 16-19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M325 117q15-24 30 0" fill="none" stroke="#e1ab42" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,78 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Датчики собирают сведения вокруг робота</title>
+  <desc id="desc">
+    Датчик расстояния направляет сигналы к стене, а робот получает показание о препятствии.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f0f7ff" />
+  <circle cx="418" cy="50" r="23" fill="#ffdf88" />
+  <path d="M0 245c76-34 160-23 233 6s155 32 247-6v75H0z" fill="#e0f0e2" />
+  <rect
+    x="353"
+    y="93"
+    width="72"
+    height="147"
+    rx="12"
+    fill="#b9c9de"
+    stroke="#7c8da7"
+    stroke-width="5"
+  />
+  <path
+    d="M363 116h52m-52 17h52m-52 17h52m-52 17h52m-52 17h52"
+    stroke="#dce6f3"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M84 190h113l19 46H65z"
+    fill="#a7d8c0"
+    stroke="#507566"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="112"
+    y="150"
+    width="62"
+    height="42"
+    rx="13"
+    fill="#fff"
+    stroke="#507566"
+    stroke-width="5"
+  />
+  <circle cx="143" cy="163" r="9" fill="#7ea9db" stroke="#4d6e9a" stroke-width="4" />
+  <rect x="88" y="233" width="104" height="32" rx="16" fill="#425779" />
+  <circle cx="108" cy="249" r="12" fill="#a7bad8" stroke="#40516e" stroke-width="4" />
+  <circle cx="172" cy="249" r="12" fill="#a7bad8" stroke="#40516e" stroke-width="4" />
+  <path
+    d="M179 174q51-39 91 0m-78 3q38-27 68 0m-54 4q23-15 41 0"
+    fill="none"
+    stroke="#638fce"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 8"
+  />
+  <rect
+    x="255"
+    y="145"
+    width="64"
+    height="56"
+    rx="14"
+    fill="#fff"
+    stroke="#a8b8d2"
+    stroke-width="5"
+  />
+  <path d="M270 172h34m-17-16v32" stroke="#75a0d8" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M320 173h25"
+    stroke="#8799b2"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 7"
+  />
+  <path d="M73 279h291" stroke="#b6c8bc" stroke-width="8" stroke-linecap="round" />
+</svg>

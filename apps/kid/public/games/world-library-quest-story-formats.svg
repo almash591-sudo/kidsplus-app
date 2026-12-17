@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Одна история доступна в разных форматах</title>
+  <desc id="desc">На столе лежат бумажная книга, наушники для аудиоистории и электронная книга с крупными буквами.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf6ff"/><stop offset="1" stop-color="#f9f0ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="408" cy="52" r="24" fill="#ffdb7d"/><path d="M0 247q108-19 240 0t240 0v73H0z" fill="#d9eadf"/>
+  <rect x="62" y="99" width="112" height="133" rx="9" fill="#ed886f" stroke="#9b5b4e" stroke-width="4" filter="url(#shadow)"/><path d="M76 120h82v91H76z" fill="#fff5d7"/><path d="M91 166q18-36 37 0t19 0" fill="none" stroke="#76b59d" stroke-width="7" stroke-linecap="round"/><circle cx="117" cy="149" r="18" fill="#f1c75e"/><path d="M111 153q6-8 12 0" fill="none" stroke="#785f43" stroke-width="3"/>
+  <path d="M213 110q-4-39 28-40t29 40" fill="none" stroke="#594f70" stroke-width="12" stroke-linecap="round"/><rect x="205" y="104" width="24" height="47" rx="12" fill="#806fc3"/><rect x="254" y="104" width="24" height="47" rx="12" fill="#806fc3"/><path d="M218 162q20 16 40 0" fill="none" stroke="#74b59d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="316" y="91" width="93" height="142" rx="14" fill="#526b83" filter="url(#shadow)"/><rect x="326" y="102" width="73" height="116" rx="6" fill="#fffdf5"/><path d="M338 123h48m-48 18h42m-42 18h47" stroke="#67839a" stroke-width="5" stroke-linecap="round"/><path d="M338 184h34" stroke="#ed886f" stroke-width="8" stroke-linecap="round"/><circle cx="362" cy="226" r="3" fill="#d6e5ec"/>
+  <path d="M90 251h300" stroke="#b89b78" stroke-width="12" stroke-linecap="round"/><circle cx="236" cy="186" r="20" fill="#fff" stroke="#89b9c9" stroke-width="3"/><path d="m232 176 16 10-16 10z" fill="#66a787"/>
+  <path d="M105 273h270" stroke="#a7c7b1" stroke-width="4" stroke-linecap="round"/>
+</svg>

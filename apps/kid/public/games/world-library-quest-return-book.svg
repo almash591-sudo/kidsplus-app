@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Книга возвращается, чтобы её нашёл следующий читатель</title>
+  <desc id="desc">Ребёнок аккуратно кладёт книгу в библиотечный возвратный ящик, а другой ребёнок ждёт свою очередь у полки.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf8ff"/><stop offset="1" stop-color="#fff1e0"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="72" cy="49" r="21" fill="#ffdb7b"/>
+  <rect x="302" y="68" width="137" height="156" rx="14" fill="#fff" filter="url(#shadow)"/><path d="M319 123h104m-104 49h104" stroke="#ad805f" stroke-width="7" stroke-linecap="round"/><rect x="324" y="83" width="25" height="36" rx="5" fill="#ed8a70"/><rect x="354" y="88" width="25" height="31" rx="5" fill="#70b59d"/><rect x="384" y="82" width="25" height="37" rx="5" fill="#f1c65e"/><rect x="323" y="133" width="27" height="35" rx="5" fill="#6c93bb"/><rect x="356" y="138" width="26" height="30" rx="5" fill="#8778c7"/><rect x="388" y="131" width="25" height="37" rx="5" fill="#ed8a70"/>
+  <rect x="228" y="200" width="190" height="82" rx="13" fill="#70a987" stroke="#4f7f64" stroke-width="5" filter="url(#shadow)"/><path d="M247 219h152l-10 14H257z" fill="#3e6e5a"/><path d="M269 202v-23q0-14 15-14h76q15 0 15 14v23" fill="none" stroke="#53846a" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="126" cy="136" r="29" fill="#f0c49a"/><path d="M98 135q0-37 39-34l17 22-22-3-10-11-14 22z" fill="#5e4d61"/><path d="M88 182q39-27 77 0v88H88z" fill="#e7866d"/>
+  <path d="M152 193l72-33" stroke="#d99b76" stroke-width="13" stroke-linecap="round"/><rect x="187" y="142" width="35" height="49" rx="4" transform="rotate(-20 187 142)" fill="#f3c758" stroke="#a77942" stroke-width="3"/><path d="m198 153 15 0" stroke="#fff5db" stroke-width="3"/>
+  <path d="M224 168q25 18 42 23" fill="none" stroke="#60a980" stroke-width="5" stroke-dasharray="4 9" stroke-linecap="round"/><path d="m258 183 12 10-16 2" fill="#60a980"/>
+  <circle cx="370" cy="259" r="17" fill="#d99b76"/><path d="M353 259q0-23 23-21l12 15-17-2-8 11z" fill="#594b60"/><path d="M344 287q26-18 51 0v21h-51z" fill="#6c93bb"/>
+  <path d="M48 287h389" stroke="#c9dfd3" stroke-width="4" stroke-linecap="round"/>
+</svg>

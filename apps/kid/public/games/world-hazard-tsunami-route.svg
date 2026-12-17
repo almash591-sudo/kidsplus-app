@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Путь от берега к возвышенности</title>
+  <desc id="desc">От побережья зелёная дорожка ведёт жителей к высокому холму после сильной тряски или официального предупреждения.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e3f5ff"/><stop offset="1" stop-color="#fff4e8"/></linearGradient></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><rect x="45" y="52" width="870" height="432" rx="28" fill="#fff"/>
+  <path d="M78 306c46-29 82-29 126 0s80 29 124 0 80-29 124 0v145H78z" fill="#70c4e6"/><path d="M78 337c46-29 82-29 126 0s80 29 124 0 80-29 124 0" fill="none" stroke="#d7f6ff" stroke-width="9"/>
+  <path d="M76 436c125-44 236-28 346-72 105-42 187-138 465-160v232H76z" fill="#a9d894"/>
+  <path d="M307 394c60 0 92-20 142-65 61-55 114-87 208-105" fill="none" stroke="#fff" stroke-width="29" stroke-linecap="round"/><path d="M307 394c60 0 92-20 142-65 61-55 114-87 208-105" fill="none" stroke="#529c68" stroke-width="11" stroke-dasharray="18 12" stroke-linecap="round"/><path d="m643 210 22 12-20 16" fill="none" stroke="#529c68" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e7a46d" stroke="#fff" stroke-width="5"><path d="M252 317h50v60h-50z"/><path d="M309 335h44v49h-44z"/><path d="m239 318 39-34 39 34z" fill="#d96f62"/><path d="m298 336 33-29 33 29z" fill="#d96f62"/></g>
+  <g transform="translate(722 194)"><path d="M0 51 84-36l84 87z" fill="#7ebd79" stroke="#fff" stroke-width="6"/><path d="M47 48 84 8l37 40" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="84" cy="-4" r="11" fill="#f2bd52"/></g>
+  <g transform="translate(155 195)"><path d="M0 0q28-37 56 0M-8 22q36-48 72 0" fill="none" stroke="#467fa3" stroke-width="7" stroke-linecap="round"/><path d="M16 40h32v34H16z" rx="7" fill="#4f99b2"/><path d="M23 51h18M23 60h18" stroke="#fff" stroke-width="4"/></g>
+  <g font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#45667c"><text x="480" y="111">ЗНАЙ МАРШРУТ ВМЕСТЕ СО ВЗРОСЛЫМ</text><text x="279" y="418">БЕРЕГ</text><text x="804" y="306">ВЫШЕ И ДАЛЬШЕ ОТ ВОДЫ</text></g>
+</svg>

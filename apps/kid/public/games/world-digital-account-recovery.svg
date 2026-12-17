@@ -1,0 +1,109 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Взрослый помогает проверить сообщение</title>
+  <desc id="desc">
+    Ребёнок не нажимает на тревожную ссылку, а показывает сообщение взрослому. Вместе они открывают
+    знакомое приложение и защищают аккаунт.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff4ef" />
+  <circle cx="410" cy="56" r="25" fill="#ffe08a" />
+  <path d="M0 241c80-30 166-24 243 3 80 28 162 25 237-4v80H0z" fill="#e1f1df" />
+  <rect
+    x="36"
+    y="80"
+    width="111"
+    height="123"
+    rx="17"
+    fill="#fff"
+    stroke="#e8b4a1"
+    stroke-width="5"
+  />
+  <path
+    d="M56 110h69m-69 19h48m-48 18h59"
+    stroke="#d5dce7"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="61" cy="174" r="8" fill="#e88870" />
+  <path
+    d="M60 171v-10a13 13 0 0 1 26 0v10"
+    fill="none"
+    stroke="#e88870"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M148 137h45"
+    stroke="#a8b7c8"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-dasharray="4 10"
+  />
+  <circle cx="212" cy="159" r="29" fill="#ffdf91" />
+  <path d="M212 140v21m0 12v2" stroke="#7d6332" stroke-width="7" stroke-linecap="round" />
+  <g transform="translate(257 91)">
+    <path
+      d="m22 38 4-23 23 17M100 38 96 15 73 32"
+      fill="#c7b5ee"
+      stroke="#7664a8"
+      stroke-width="5"
+      stroke-linejoin="round"
+    />
+    <ellipse cx="61" cy="68" rx="49" ry="52" fill="#a995d8" />
+    <ellipse cx="45" cy="64" rx="16" ry="19" fill="#fff" />
+    <ellipse cx="77" cy="64" rx="16" ry="19" fill="#fff" />
+    <circle cx="48" cy="66" r="6" fill="#263650" />
+    <circle cx="74" cy="66" r="6" fill="#263650" />
+    <path d="m61 76-9 10h18z" fill="#ffbc67" />
+    <path
+      d="M28 108c15 13 50 13 66 0"
+      fill="none"
+      stroke="#ffcf76"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <path
+      d="M20 75C6 79 3 95 5 110c12 0 23-8 26-20M102 75c14 4 17 20 15 35-12 0-23-8-26-20"
+      fill="#9380c7"
+    />
+  </g>
+  <rect
+    x="340"
+    y="219"
+    width="62"
+    height="48"
+    rx="12"
+    fill="#9ad7c2"
+    stroke="#5d9b8c"
+    stroke-width="4"
+  />
+  <path
+    d="M352 219v-10a19 19 0 0 1 38 0v10"
+    fill="none"
+    stroke="#5d9b8c"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="371" cy="238" r="5" fill="#356d65" />
+  <path d="M371 242v9" stroke="#356d65" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M107 239h91m0 0 18 18m-18-18 18-18"
+    fill="none"
+    stroke="#71ad8d"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="m438 111 7 8 15-18"
+    fill="none"
+    stroke="#4ea77f"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Осадки образуют слои горной породы</title>
+  <desc id="desc">Ветер и вода переносят мелкие частицы к месту отложения; под поверхностью видны слои, которые постепенно уплотняются в породу.</desc>
+  <rect width="640" height="420" rx="34" fill="#eaf7ff"/>
+  <circle cx="548" cy="75" r="35" fill="#ffe5a1"/>
+  <path d="M0 202 Q83 184 164 203 T328 201 V420 H0Z" fill="#83c9dc"/>
+  <path d="M0 194 Q80 178 165 195 Q236 203 310 190 L332 229 Q249 246 167 231 Q81 216 0 237Z" fill="#d9bf83"/>
+  <path d="M0 232 Q76 213 164 231 Q248 246 334 223 L350 271 Q261 293 164 274 Q75 256 0 279Z" fill="#c99c68"/>
+  <path d="M0 274 Q82 255 165 274 Q251 292 350 266 L365 316 Q269 345 164 319 Q74 296 0 323Z" fill="#a96f58"/>
+  <path d="M0 319 Q78 294 164 320 Q262 344 367 312 V420 H0Z" fill="#815d5b"/>
+  <path d="M117 195 C145 154 173 134 206 127 C239 120 262 142 288 153" fill="none" stroke="#66b5cb" stroke-width="18" stroke-linecap="round"/>
+  <path d="M273 143 L297 157 L274 169" fill="#66b5cb"/>
+  <path d="M42 146 C77 126 102 128 126 141 M68 112 C98 98 116 102 139 114" fill="none" stroke="#80a9b5" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#d7a56c" stroke="#916843" stroke-width="3">
+    <circle cx="300" cy="174" r="8"/><circle cx="324" cy="183" r="6"/><circle cx="342" cy="166" r="9"/><circle cx="363" cy="184" r="7"/>
+    <circle cx="384" cy="171" r="6"/><circle cx="407" cy="184" r="8"/><circle cx="431" cy="170" r="7"/>
+  </g>
+  <path d="M380 192 V250" stroke="#76563d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M367 238 L380 256 L393 238" fill="none" stroke="#76563d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M456 164 C477 132 504 128 528 145 C552 161 556 184 577 196" fill="none" stroke="#5ca8bb" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#f9e4b7"><circle cx="474" cy="204" r="7"/><circle cx="502" cy="211" r="5"/><circle cx="526" cy="201" r="8"/><circle cx="551" cy="216" r="5"/></g>
+</svg>

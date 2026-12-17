@@ -1,0 +1,45 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Клетки — маленькие части живого</title>
+  <desc id="desc">Лист и птица рядом с большим увеличенным изображением клеток растения.</desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="23" fill="#ffd166" />
+  <path d="M0 266q118-35 240 0t240 0v54H0" fill="#cfe8c6" />
+  <path
+    d="M80 240q44-74 100-110M112 202q-53-16-67-61 54-3 72 43M137 177q2-52 47-77 21 45-34 83"
+    fill="#72b85a"
+    stroke="#43884b"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path d="M315 196q25-38 62-27 21 8 25 31-23 27-58 20-20-4-29-24" fill="#6c9ed6" />
+  <circle cx="373" cy="180" r="4" fill="#24334d" />
+  <path d="m399 192 22 5-20 8" fill="#f2a64a" />
+  <path
+    d="M331 215q-10 21-1 35m42-25q8 17 2 28"
+    fill="none"
+    stroke="#e98d68"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="221" cy="154" r="88" fill="#fff" stroke="#5775a8" stroke-width="8" />
+  <path d="M282 216 342 276" stroke="#5775a8" stroke-width="17" stroke-linecap="round" />
+  <path d="M173 103q48-17 93 9v82q-45 25-93 3z" fill="#d5efc7" stroke="#75ad6b" stroke-width="4" />
+  <path d="M173 145q50-15 93 8M218 103v94" fill="none" stroke="#a0cc8d" stroke-width="3" />
+  <g fill="#f3c469" stroke="#d49b3f" stroke-width="3">
+    <circle cx="192" cy="125" r="10" />
+    <circle cx="242" cy="123" r="10" />
+    <circle cx="194" cy="168" r="10" />
+    <circle cx="242" cy="170" r="10" />
+  </g>
+  <g fill="#7f70b5">
+    <circle cx="190" cy="125" r="4" />
+    <circle cx="240" cy="123" r="4" />
+    <circle cx="192" cy="168" r="4" />
+    <circle cx="240" cy="170" r="4" />
+  </g>
+</svg>

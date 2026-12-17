@@ -1,0 +1,43 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Археология изучает жизнь людей в прошлом</title>
+  <desc id="desc">
+    Исследователь изучает на столе старую глиняную чашу, бусину и фрагмент стены.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f5f1e9" />
+  <circle cx="420" cy="52" r="23" fill="#ffdf84" />
+  <path d="M0 241c77-26 152-20 226 8s168 33 254-5v76H0z" fill="#dcebd8" />
+  <rect
+    x="77"
+    y="173"
+    width="333"
+    height="86"
+    rx="15"
+    fill="#c79e75"
+    stroke="#85684e"
+    stroke-width="5"
+  />
+  <path d="M93 193h303" stroke="#e1c29e" stroke-width="5" stroke-linecap="round" />
+  <path d="M132 190q5-56 49-56t48 56z" fill="#d88861" stroke="#8f5845" stroke-width="5" />
+  <path d="M145 168h73" stroke="#f2bd85" stroke-width="6" />
+  <path
+    d="M257 162l39-24 34 31-37 34z"
+    fill="#d5b68f"
+    stroke="#927657"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M270 166l33-13 12 13-34 16z" fill="#e9d2ac" />
+  <circle cx="356" cy="169" r="15" fill="#74a7aa" stroke="#4c777c" stroke-width="5" />
+  <circle cx="356" cy="169" r="5" fill="#fff" />
+  <circle cx="135" cy="87" r="25" fill="#d8a17e" />
+  <path d="M99 153q6-47 36-47t37 47z" fill="#7696c9" />
+  <path d="M111 78q2-35 42-25 16 11 8 33-18-15-50-8" fill="#574b50" />
+  <path d="M160 139l47 15" stroke="#d8a17e" stroke-width="12" stroke-linecap="round" />
+  <path d="M404 282h-329" stroke="#b6c8b3" stroke-width="8" stroke-linecap="round" />
+  <path d="M70 222h-19m19 16h-19" stroke="#f0d7b6" stroke-width="5" stroke-linecap="round" />
+</svg>

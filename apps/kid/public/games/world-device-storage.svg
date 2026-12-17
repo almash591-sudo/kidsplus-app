@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Хранилище сохраняет файлы</title>
+  <desc id="desc">Рисунок совёнка помещён в папку с фотографиями на устройстве.</desc>
+  <rect width="640" height="420" rx="34" fill="#eff3ff"/>
+  <circle cx="320" cy="207" r="167" fill="#dfe8ff"/>
+  <path d="M105 134h165l30 28h239a19 19 0 0 1 19 19v123a20 20 0 0 1-20 20H103a20 20 0 0 1-20-20V154a20 20 0 0 1 22-20z" fill="#ffd878" stroke="#665a80" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M92 186h454v117a18 18 0 0 1-18 18H107a18 18 0 0 1-18-18z" fill="#ffe7a7"/>
+  <rect x="205" y="175" width="230" height="143" rx="18" fill="#fff" stroke="#675f88" stroke-width="5"/>
+  <rect x="222" y="192" width="196" height="108" rx="11" fill="#dff5ee"/>
+  <circle cx="320" cy="239" r="34" fill="#f1c59f" stroke="#69516b" stroke-width="4"/>
+  <path d="M285 234c3-32 31-47 60-33 10 5 17 16 18 29-19-2-29-11-37-23-8 14-22 23-41 27" fill="#655e82" stroke="#4a4569" stroke-width="4"/>
+  <circle cx="307" cy="243" r="3.5" fill="#3c3a55"/><circle cx="333" cy="243" r="3.5" fill="#3c3a55"/>
+  <path d="M315 255l5 4 5-4" fill="none" stroke="#a86e70" stroke-width="3" stroke-linecap="round"/>
+  <path d="M244 284c12-25 34-30 52-14M348 270c19-16 41-10 49 14" fill="none" stroke="#91b9ea" stroke-width="5" stroke-linecap="round"/>
+  <path d="M456 116l16-25 16 25-16 25z" fill="#bca9eb" stroke="#665a80" stroke-width="4"/>
+  <circle cx="472" cy="116" r="5" fill="#fff"/>
+  <path d="M472 142v22" stroke="#9a87cb" stroke-width="4" stroke-dasharray="3 6"/>
+</svg>

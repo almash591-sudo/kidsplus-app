@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Звуки китов под водой</title>
+  <desc id="desc">Крупный горбатый кит издаёт длинные звуковые волны, которые проходят через синий океан к другому киту.</desc>
+  <defs><linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#73c7df"/><stop offset=".45" stop-color="#318eb6"/><stop offset="1" stop-color="#174d79"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#ocean)"/>
+  <path d="M0 74c44-13 86 13 132 0s88 13 132 0 88 13 132 0 56 5 84 0" fill="none" stroke="#d4f4f3" stroke-width="8" opacity=".8"/>
+  <path d="M0 92c44-12 86 12 132 0s88 12 132 0 88 12 132 0 56 5 84 0" fill="none" stroke="#a4e3e7" stroke-width="3" opacity=".8"/>
+  <circle cx="80" cy="45" r="4" fill="#efffff" opacity=".8"/><circle cx="130" cy="38" r="3" fill="#efffff" opacity=".7"/><circle cx="176" cy="50" r="5" fill="#efffff" opacity=".7"/>
+  <path d="M60 213c41-35 104-47 164-37 47 8 81 30 125 23 25-4 42-16 62-29-4 21-18 37-41 47 18 5 34 3 52-5-21 27-51 37-82 31-24-5-47-21-77-19-64 4-106 48-164 44-32-2-49-20-39-55Z" fill="#456f8b" stroke="#24536f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M95 202c54-21 111-20 166-3 26 8 44 14 67 11-27 21-56 22-91 10-45-15-90-12-136 1Z" fill="#6e9eb3" opacity=".8"/>
+  <path d="M103 192c-3-9 1-15 8-16 6-1 11 5 10 12" fill="none" stroke="#b2d8de" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="107" cy="194" r="4" fill="#132f45"/>
+  <path d="M133 176c-4-13 5-22 17-17 7-12 24-7 24 5 11 8 5 21-7 21h-25c-5 0-8-4-9-9Z" fill="#416981" stroke="#244e67" stroke-width="3"/>
+  <path d="M145 162c3 7 5 13 4 20m13-21c-3 6-3 14-1 21" stroke="#9fcbd1" stroke-width="2"/>
+  <path d="M177 215c32-22 67-19 93-4 27 16 52 16 80 5m-167 17c41-13 69-12 97 5 22 13 44 11 65 0m-153 14c30-6 49-2 72 8 21 9 39 5 58-2" fill="none" stroke="#b6f0ed" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+  <path d="M347 208c-20-18-39-20-58-11-9 5-14 13-11 22 4 10 17 11 26 5 10-7 24-5 43 3 15 6 32 4 49-8-17 0-33-4-49-11Z" fill="#89b3be" stroke="#477d90" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M302 210c7 5 14 6 22 4" stroke="#d5f3ed" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#c4f1ed" opacity=".75"><circle cx="411" cy="145" r="5"/><circle cx="426" cy="126" r="3"/><circle cx="402" cy="119" r="4"/><circle cx="80" cy="145" r="4"/></g>
+  <path d="M54 285h370" stroke="#a6e2e4" stroke-width="2" opacity=".55"/>
+</svg>

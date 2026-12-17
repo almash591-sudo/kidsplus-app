@@ -1,0 +1,65 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Магнит притягивает железные предметы</title>
+  <desc id="desc">
+    Подкова-магнит притягивает стальной болт, но не притягивает бумагу, деревянную ложку и
+    алюминиевую банку.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff8ed" />
+  <circle cx="418" cy="48" r="23" fill="#ffe08c" />
+  <path
+    d="M67 83v91a55 55 0 0 0 110 0V83"
+    fill="none"
+    stroke="#597bd1"
+    stroke-width="30"
+    stroke-linecap="round"
+  />
+  <path d="M67 83v29m110-29v29" stroke="#f16d85" stroke-width="30" stroke-linecap="round" />
+  <path
+    d="M207 126h52m-52 0 12-11m-12 11 12 11"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g transform="translate(275 102) rotate(-32)">
+    <path
+      d="M15 0v34m-11-34h22M8 34h14l4 55H4z"
+      fill="#b9c5d3"
+      stroke="#64748b"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+    <path d="M9 49h12m-13 12h14m-15 12h16" stroke="#718096" stroke-width="3" />
+  </g>
+  <path d="M55 220h370" stroke="#e9dfd0" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M74 174h56v47H74z"
+    fill="#fff"
+    stroke="#cbd5e1"
+    stroke-width="3"
+    transform="rotate(-8 102 197)"
+  />
+  <path d="M185 165q25-4 49 0l-4 56h-41z" fill="#d5a976" stroke="#a8794e" stroke-width="4" />
+  <path d="M184 177q25 12 49 0" fill="none" stroke="#a8794e" stroke-width="3" />
+  <path d="M336 165h54l-5 51q-22 12-44 0z" fill="#91c9ef" stroke="#4f8eb8" stroke-width="4" />
+  <path d="M341 174h44m-41 8h38" stroke="#d7f0ff" stroke-width="4" />
+  <circle cx="207" cy="266" r="18" fill="#b5e8cb" />
+  <path
+    d="M198 266l6 6 12-14"
+    fill="none"
+    stroke="#3d9b69"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="102" cy="266" r="18" fill="#ffe0ad" />
+  <path d="M96 260l12 12m0-12-12 12" stroke="#d98b48" stroke-width="4" stroke-linecap="round" />
+  <circle cx="359" cy="266" r="18" fill="#ffe0ad" />
+  <path d="M353 260l12 12m0-12-12 12" stroke="#d98b48" stroke-width="4" stroke-linecap="round" />
+</svg>

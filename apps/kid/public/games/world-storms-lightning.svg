@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Молния, гром и безопасное укрытие</title>
+  <desc>Молния нагревает воздух и создаёт гром; ребёнок находится внутри надёжного здания со взрослым.</desc>
+  <defs><linearGradient id="sky" x1="75" y1="23" x2="874" y2="579" gradientUnits="userSpaceOnUse"><stop stop-color="#C4D8EC"/><stop offset="1" stop-color="#F0E7D6"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <path d="M0 475c165-33 307-35 463 9 168 47 313-8 497-14v130H0V475Z" fill="#7FC79B"/>
+  <path d="M139 245c-42-66 16-125 78-110 25-77 141-85 177-17 73-45 153 13 126 86 55 48 10 116-54 116H193c-53 0-81-37-54-75Z" fill="#677D99" stroke="#546C89" stroke-width="10"/>
+  <path d="m352 283-44 66h40l-27 70 82-92h-45l30-44Z" fill="#FFE178" stroke="#FFF9D8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M466 267c36-24 51-11 73 0m-67 19c31-17 48-6 68 7" stroke="#D9F3FF" stroke-width="9" stroke-linecap="round"/>
+  <path d="M559 291c27 11 37 26 44 42" stroke="#6999C6" stroke-width="8" stroke-linecap="round" stroke-dasharray="3 16"/>
+  <path d="M628 404V303h152v101" fill="#FFF6E5" stroke="#547E8D" stroke-width="10" stroke-linejoin="round"/>
+  <path d="m610 311 94-76 94 76" fill="#D8896B" stroke="#547E8D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="688" y="339" width="34" height="65" rx="15" fill="#9BD4DE" stroke="#547E8D" stroke-width="7"/>
+  <path d="M742 381c0-20 12-36 29-36s29 16 29 36v22h-58v-22Z" fill="#F0C48F"/>
+  <circle cx="772" cy="328" r="22" fill="#F6D0A1"/><path d="M748 329c2-29 44-39 57-10-19-4-35 5-57 10Z" fill="#715D65"/>
+  <path d="M747 382h48m-24-54v10" stroke="#5C8790" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="833" cy="129" r="38" fill="#FFDA7C" opacity=".8"/>
+  <path d="M91 367c15-23 49-24 64-1m-56 15c13-15 35-16 48-5" stroke="#81B3C9" stroke-width="8" stroke-linecap="round"/>
+</svg>

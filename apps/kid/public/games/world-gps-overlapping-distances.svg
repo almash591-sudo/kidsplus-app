@@ -1,0 +1,79 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Пересечение нескольких измерений указывает на положение</title>
+  <desc id="desc">
+    На учебной карте круги, проведённые от трёх известных спутниковых точек, пересекаются рядом с
+    приёмником.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#edf7ff" />
+      <stop offset="1" stop-color="#f5f8ee" />
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#42566b" flood-opacity=".14" />
+    </filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)" />
+  <rect
+    x="39"
+    y="48"
+    width="402"
+    height="224"
+    rx="22"
+    fill="#fff"
+    stroke="#d6e4ec"
+    stroke-width="3"
+    filter="url(#shadow)"
+  />
+  <path
+    d="M62 112c65 20 100-23 157 6s110 20 199-6M58 226c83-25 101 15 176-1s126-21 192 4M127 65c-15 57 16 93-4 144s-9 43 2 58M335 62c-25 60 17 95 3 143s-10 39-2 57"
+    fill="none"
+    stroke="#e4edf0"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <g fill="none" stroke-width="4" opacity=".65">
+    <circle cx="135" cy="96" r="116" stroke="#72b4df" />
+    <circle cx="356" cy="94" r="119" stroke="#e6ae55" />
+    <circle cx="247" cy="250" r="125" stroke="#88bd83" />
+  </g>
+  <g transform="translate(135 96)" filter="url(#shadow)">
+    <path
+      d="M0-24l8 17 17 7-17 7L0 24l-8-17-17-7 17-7z"
+      fill="#5b9dd3"
+      stroke="#fff"
+      stroke-width="3"
+    />
+    <circle r="5" fill="#fff" />
+  </g>
+  <g transform="translate(356 94)" filter="url(#shadow)">
+    <path
+      d="M0-24l8 17 17 7-17 7L0 24l-8-17-17-7 17-7z"
+      fill="#e6a544"
+      stroke="#fff"
+      stroke-width="3"
+    />
+    <circle r="5" fill="#fff" />
+  </g>
+  <g transform="translate(247 250)" filter="url(#shadow)">
+    <path
+      d="M0-24l8 17 17 7-17 7L0 24l-8-17-17-7 17-7z"
+      fill="#65a36a"
+      stroke="#fff"
+      stroke-width="3"
+    />
+    <circle r="5" fill="#fff" />
+  </g>
+  <circle cx="244" cy="146" r="25" fill="#ffda74" opacity=".44" />
+  <circle cx="244" cy="146" r="11" fill="#fff" stroke="#e4a734" stroke-width="5" />
+  <path d="M244 135l7 11-7 9-7-9z" fill="#e98d38" />
+  <g fill="#40536d" font-family="sans-serif" font-size="14" font-weight="700">
+    <text x="52" y="67">УЧЕБНАЯ СХЕМА</text>
+    <text x="259" y="140">область поиска</text>
+  </g>
+</svg>

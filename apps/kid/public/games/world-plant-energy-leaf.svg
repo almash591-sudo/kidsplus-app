@@ -1,0 +1,50 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Лист улавливает энергию света</title>
+  <desc id="desc">Лупа показывает зелёные клетки с хлорофиллом внутри листа.</desc>
+  <rect width="480" height="320" rx="28" fill="#f2f8e9" />
+  <circle cx="95" cy="66" r="28" fill="#ffdc68" />
+  <path
+    d="M96 16v-8m0 116v-8M46 66h-9m116 0h-9M60 31l-7-7m86 86-7-7m0-74 7-7m-86 88 7-7"
+    stroke="#edc552"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M96 106l62 54" stroke="#edc552" stroke-width="6" stroke-dasharray="8 9" />
+  <path
+    d="M91 239c5-107 69-145 188-121-2 104-68 153-188 121z"
+    fill="#75c979"
+    stroke="#3f9854"
+    stroke-width="5"
+  />
+  <path
+    d="M99 235l157-97m-94 58-3-50m34 25 36-4m-70 44 2 38"
+    fill="none"
+    stroke="#3f9854"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="249" cy="144" r="12" fill="#2a9257" />
+  <circle cx="218" cy="163" r="10" fill="#2a9257" />
+  <circle cx="191" cy="184" r="11" fill="#2a9257" />
+  <circle cx="161" cy="202" r="9" fill="#2a9257" />
+  <circle
+    cx="323"
+    cy="114"
+    r="51"
+    fill="#fff"
+    fill-opacity=".87"
+    stroke="#578cc0"
+    stroke-width="7"
+  />
+  <path d="M360 151l43 47" stroke="#578cc0" stroke-width="13" stroke-linecap="round" />
+  <circle cx="307" cy="103" r="12" fill="#73ca83" stroke="#3f9854" stroke-width="3" />
+  <circle cx="337" cy="111" r="12" fill="#73ca83" stroke="#3f9854" stroke-width="3" />
+  <circle cx="320" cy="133" r="12" fill="#73ca83" stroke="#3f9854" stroke-width="3" />
+  <circle cx="346" cy="83" r="11" fill="#73ca83" stroke="#3f9854" stroke-width="3" />
+  <rect x="34" y="276" width="412" height="14" rx="7" fill="#dcebd4" />
+</svg>

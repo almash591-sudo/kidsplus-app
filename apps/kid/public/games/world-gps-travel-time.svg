@@ -1,0 +1,95 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Время полёта сигнала помогает оценить расстояние</title>
+  <desc id="desc">
+    Сигнал идёт от спутника к приёмнику. Часы показывают время, а линейка — что по нему можно
+    оценить путь.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#edf5ff" />
+      <stop offset="1" stop-color="#fff5e8" />
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344866" flood-opacity=".16" />
+    </filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)" />
+  <circle cx="75" cy="73" r="31" fill="#ffe18a" />
+  <g transform="translate(113 111)" filter="url(#shadow)">
+    <rect
+      x="-22"
+      y="-20"
+      width="44"
+      height="40"
+      rx="10"
+      fill="#f4ab50"
+      stroke="#a36d3d"
+      stroke-width="3"
+    />
+    <rect
+      x="-61"
+      y="-15"
+      width="31"
+      height="30"
+      rx="3"
+      fill="#568ed3"
+      stroke="#355f9a"
+      stroke-width="3"
+    />
+    <path
+      d="M-54-8h17m-17 8h17m-17 8h17M30-15h31v30H30zM37-8h18m-18 8h18m-18 8h18"
+      stroke="#d5eaff"
+      stroke-width="3"
+    />
+    <circle r="7" fill="#fff0b5" stroke="#a36d3d" stroke-width="2" />
+  </g>
+  <path
+    d="M162 115c26-20 52 20 78 0s52 20 78 0"
+    fill="none"
+    stroke="#876ce1"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="M170 156h130" fill="none" stroke="#7f91ac" stroke-width="3" stroke-dasharray="5 8" />
+  <path d="M170 148v16m130-16v16" stroke="#637694" stroke-width="3" />
+  <g transform="translate(375 126)" filter="url(#shadow)">
+    <rect x="-33" y="-54" width="66" height="108" rx="15" fill="#243b58" />
+    <rect x="-27" y="-45" width="54" height="88" rx="9" fill="#fff" />
+    <circle cy="-1" r="19" fill="#e7f4ff" />
+    <path d="M0-17l8 20-8-5-8 5z" fill="#2582d4" />
+    <circle cy="53" r="3" fill="#d5e2ef" />
+  </g>
+  <g transform="translate(236 218)" filter="url(#shadow)">
+    <circle r="43" fill="#fff" stroke="#c3d3e4" stroke-width="5" />
+    <circle r="33" fill="#fff8e8" stroke="#e9b955" stroke-width="3" />
+    <path d="M0-24v25l18 13" fill="none" stroke="#bb7850" stroke-width="5" stroke-linecap="round" />
+    <circle r="5" fill="#bb7850" />
+    <path d="M-9-47v8m18-8v8" stroke="#798ba2" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <g transform="translate(365 242)">
+    <rect
+      x="-67"
+      y="-12"
+      width="134"
+      height="26"
+      rx="8"
+      fill="#fff"
+      stroke="#87a1bc"
+      stroke-width="3"
+    />
+    <path d="M-49-12v11m20-11v8m20-8v11m20-11v8m20-8v11" stroke="#7690ab" stroke-width="3" />
+    <path d="M-59 1h118" stroke="#fcaa48" stroke-width="4" />
+  </g>
+  <path
+    d="M280 218c20-11 38-12 54 0"
+    fill="none"
+    stroke="#58a7a0"
+    stroke-width="4"
+    stroke-dasharray="6 6"
+  />
+</svg>

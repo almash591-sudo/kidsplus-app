@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Алгоритм сортирует материалы</title>
+  <desc>Несколько разноцветных карточек проходят через условный сортировщик и выходят в выбранном порядке.</desc>
+  <defs><linearGradient id="bg" x1="60" y1="20" x2="900" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF3FF"/><stop offset="1" stop-color="#FCE9D6"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 494c163-41 305-17 448 18 174 44 322-18 512-20v108H0V494Z" fill="#A9D7AA"/>
+  <rect x="77" y="170" width="206" height="234" rx="28" fill="#FFFDF7" stroke="#7697A5" stroke-width="9"/>
+  <rect x="119" y="210" width="121" height="58" rx="17" fill="#F4C36D"/>
+  <circle cx="150" cy="239" r="11" fill="#FFF4CE"/><path d="M177 229h45m-45 19h35" stroke="#B17F3E" stroke-width="8" stroke-linecap="round"/>
+  <rect x="119" y="288" width="121" height="58" rx="17" fill="#8ECFC0"/>
+  <circle cx="150" cy="317" r="11" fill="#E5FBF3"/><path d="M177 307h45m-45 19h35" stroke="#478B80" stroke-width="8" stroke-linecap="round"/>
+  <rect x="355" y="145" width="256" height="282" rx="50" fill="#E8F0F6" stroke="#668CA1" stroke-width="11"/>
+  <path d="M390 205h186m-186 75h186m-186 75h186" stroke="#A2B8C2" stroke-width="10" stroke-linecap="round"/>
+  <path d="m414 191 36 28-36 28m72-56 36 28-36 28m-72 47 36 28-36 28m72-56 36 28-36 28m-72 47 36 28-36 28" stroke="#5A9F9C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M282 287h57m286 0h69" stroke="#7197A3" stroke-width="12" stroke-linecap="round"/>
+  <path d="m325 262 26 25-26 25m348-25 26-25m0 0 26 25-26 25" stroke="#7197A3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="709" y="178" width="169" height="70" rx="21" fill="#F4C36D"/><rect x="709" y="270" width="169" height="70" rx="21" fill="#8ECFC0"/><rect x="709" y="362" width="169" height="70" rx="21" fill="#A4B5E5"/>
+  <circle cx="751" cy="213" r="14" fill="#FFF4CE"/><circle cx="751" cy="305" r="14" fill="#E5FBF3"/><circle cx="751" cy="397" r="14" fill="#F4F1FF"/>
+  <path d="M783 203h67m-67 19h51m-51 73h67m-67 19h51m-51 73h67m-67 19h51" stroke="#557C89" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="489" cy="102" r="27" fill="#FFE07A"/><path d="M489 86v32m-16-16h32" stroke="#C59138" stroke-width="8" stroke-linecap="round"/>
+</svg>

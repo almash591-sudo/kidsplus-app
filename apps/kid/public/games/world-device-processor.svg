@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Процессор выполняет вычисления</title>
+  <desc id="desc">Небольшой процессорный чип соединён дорожками с карточками чисел и знаком сложения.</desc>
+  <rect width="640" height="420" rx="34" fill="#edf8f4"/>
+  <circle cx="320" cy="209" r="164" fill="#d8f0e7"/>
+  <path d="M157 111h120v55H157zM367 111h116v55H367zM157 254h120v55H157zM367 254h116v55H367z" fill="#fff" stroke="#628b84" stroke-width="4" rx="12"/>
+  <text x="217" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#314365">2 + 3</text>
+  <text x="425" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#314365">5</text>
+  <text x="217" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#314365">ЗАДАЧА</text>
+  <text x="425" y="291" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#314365">ОТВЕТ</text>
+  <rect x="268" y="160" width="104" height="104" rx="18" fill="#b6a3e6" stroke="#554d83" stroke-width="5"/>
+  <path d="M286 184h68M286 210h68M286 236h68M249 183h19M249 210h19M249 237h19M372 183h19M372 210h19M372 237h19" stroke="#554d83" stroke-width="5" stroke-linecap="round"/>
+  <path d="M277 136h-35v-12M363 136h35v-12M277 286h-35v12M363 286h35v12" fill="none" stroke="#6b9f91" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="320" cy="212" r="20" fill="#fff2b8" stroke="#554d83" stroke-width="4"/>
+  <path d="M320 199v26M307 212h26" stroke="#554d83" stroke-width="4" stroke-linecap="round"/>
+  <path d="M128 209h31M481 209h31" stroke="#f3bc61" stroke-width="5" stroke-linecap="round"/>
+  <path d="M153 209l-11-8v16zM512 209l-11-8v16z" fill="#f3bc61"/>
+</svg>

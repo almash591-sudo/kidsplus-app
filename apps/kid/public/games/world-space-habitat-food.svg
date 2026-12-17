@@ -1,0 +1,112 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Космическую еду упаковывают так, чтобы крошки не летали</title>
+  <desc id="desc">
+    Космонавт держит закрытый пакет с едой. Рядом показана крошка, которая может уплыть к прибору,
+    поэтому пищу и упаковку выбирают внимательно.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f3ff" />
+  <circle cx="92" cy="111" r="48" fill="#d6f1ff" stroke="#738da0" stroke-width="7" />
+  <circle cx="92" cy="113" r="29" fill="#f2c5a1" />
+  <path
+    d="M63 105q6-42 33-42 31 0 35 42l-12 10H73z"
+    fill="#fff"
+    stroke="#738da0"
+    stroke-width="5"
+  />
+  <path
+    d="M91 160v76m-29-35 29 14 29-14m-29 35-22 29m22-29 21 29"
+    fill="none"
+    stroke="#5570a3"
+    stroke-width="13"
+    stroke-linecap="round"
+  />
+  <path
+    d="M122 189q23 10 39 3"
+    fill="none"
+    stroke="#5570a3"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+  <rect
+    x="164"
+    y="133"
+    width="86"
+    height="101"
+    rx="13"
+    fill="#ffdf89"
+    stroke="#ca9a42"
+    stroke-width="5"
+    transform="rotate(-8 207 183)"
+  />
+  <path d="m177 151 59-8m-54 21 59-8" stroke="#fff3c9" stroke-width="7" stroke-linecap="round" />
+  <path d="M184 190q24-18 48 0v26h-48z" fill="#ef9d59" stroke="#bc7139" stroke-width="4" />
+  <rect
+    x="318"
+    y="89"
+    width="90"
+    height="93"
+    rx="15"
+    fill="#d9e8ef"
+    stroke="#718b9b"
+    stroke-width="6"
+  />
+  <circle cx="346" cy="118" r="8" fill="#72bed8" />
+  <path d="M335 149h54" stroke="#718b9b" stroke-width="7" stroke-linecap="round" />
+  <circle cx="276" cy="116" r="5" fill="#d9a64a" />
+  <circle cx="295" cy="141" r="4" fill="#d9a64a" />
+  <circle cx="282" cy="169" r="6" fill="#d9a64a" />
+  <path d="M262 94l44 86m0-86-44 86" stroke="#e66d65" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M304 206q39-28 74 0"
+    fill="none"
+    stroke="#58a985"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="m370 196 10 10-13 2"
+    fill="none"
+    stroke="#58a985"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="210"
+    y="262"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#6e5e47"
+  >
+    ЗАКРЫТЫЙ ПАКЕТ
+  </text>
+  <text
+    x="365"
+    y="227"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#3f8061"
+  >
+    ЧИСТАЯ КАБИНА
+  </text>
+  <text
+    x="240"
+    y="298"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#5e537b"
+  >
+    МЕНЬШЕ КРОШЕК — МЕНЬШЕ ПРОБЛЕМ
+  </text>
+</svg>

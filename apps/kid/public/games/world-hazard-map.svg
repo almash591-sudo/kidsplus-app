@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Карта показывает места возможного риска</title>
+  <desc id="desc">Низкая часть города у реки отмечена как зона возможного затопления. Дома на холме находятся выше.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e3f5ff"/><stop offset="1" stop-color="#f5f5ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <path d="M91 361c113-78 170-45 278-9 101 34 170 8 271-58 81-53 149-39 229 4v139H91z" fill="#b7dca3"/>
+  <path d="M90 321c117-27 188 3 260 48 78 49 136 31 204-9 103-61 184-47 315 13" fill="none" stroke="#63b6df" stroke-width="55" stroke-linecap="round"/>
+  <path d="M90 321c117-27 188 3 260 48 78 49 136 31 204-9 103-61 184-47 315 13" fill="none" stroke="#bcecff" stroke-width="7" stroke-dasharray="18 17" stroke-linecap="round"/>
+  <path d="M112 295c91-35 177-10 249 32 91 53 150 38 214 4 95-51 170-41 281 6v91c-94-31-160-37-246 13-88 51-171 52-268 1-77-41-143-57-230-23z" fill="#ffb5a5" fill-opacity=".7" stroke="#e8786d" stroke-width="4" stroke-dasharray="12 9"/>
+  <g fill="#f4ad66" stroke="#fff" stroke-width="5"><path d="M188 265h63v58h-63z"/><path d="M257 280h53v48h-53z"/><path d="M340 315h58v53h-58z"/></g>
+  <g fill="#fff" stroke="#6e9a72" stroke-width="5"><path d="M620 210h68v62h-68z"/><path d="M700 185h68v62h-68z"/><path d="M782 220h63v57h-63z"/></g>
+  <path d="M648 308c71-23 119-37 177-69" fill="none" stroke="#549a66" stroke-width="8" stroke-dasharray="13 10" stroke-linecap="round"/><path d="m816 226 19 8-7 19" fill="none" stroke="#549a66" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#42647a"><text x="480" y="111">КАРТА ВОЗМОЖНОГО РИСКА</text><text x="245" y="424" fill="#9f4f4b">НИЗКИЙ БЕРЕГ</text><text x="737" y="337" fill="#477850">ВЫШЕ НАД РЕКОЙ</text></g>
+  <g transform="translate(150 145)"><path d="M0 34 30 0l30 34z" fill="#f8c857" stroke="#fff" stroke-width="5"/><text x="30" y="28" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#65502b">!</text></g>
+</svg>

@@ -1,0 +1,77 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Иммунная защита имеет границы</title>
+  <desc id="desc">
+    Щит рядом с подходящей мишенью показывает защиту от конкретной инфекции, а не от всех микробов.
+    Внизу ребёнок обращается за помощью к взрослому и медицинскому специалисту.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8fc" />
+  <rect x="18" y="22" width="444" height="155" rx="22" fill="#edf6ff" />
+  <path
+    d="M106 56l55 19v41c0 31-23 50-55 64-32-14-55-33-55-64V75z"
+    fill="#8ac9a7"
+    stroke="#43855e"
+    stroke-width="6"
+  />
+  <path
+    d="M83 112l16 16 31-35"
+    fill="none"
+    stroke="#fff"
+    stroke-width="9"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="236" cy="111" r="35" fill="#9edb9f" stroke="#4b8f5a" stroke-width="4" />
+  <path d="M230 76l8 10-8 10-8-10z" fill="#ffd35b" stroke="#b58625" stroke-width="3" />
+  <circle cx="370" cy="111" r="28" fill="#e5b3ad" stroke="#b87168" stroke-width="4" />
+  <path d="M364 80l12 12-12 12-12-12z" fill="#f09d87" stroke="#b87168" stroke-width="3" />
+  <path
+    d="M183 111h17M277 111h42"
+    stroke="#7f91a7"
+    stroke-width="5"
+    stroke-dasharray="5 8"
+    stroke-linecap="round"
+  />
+  <path
+    d="m311 100 12 11-12 11"
+    fill="none"
+    stroke="#7f91a7"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M327 90l88 43M415 90l-88 43" stroke="#d5685d" stroke-width="7" stroke-linecap="round" />
+  <text
+    x="240"
+    y="205"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#3c596f"
+  >
+    ЕСЛИ НЕЗДОРОВИТСЯ — СКАЖИ ВЗРОСЛОМУ
+  </text>
+  <circle cx="140" cy="257" r="24" fill="#f2c5a7" />
+  <path d="M112 300q2-36 28-36t28 36" fill="#79b5d3" />
+  <circle cx="236" cy="251" r="24" fill="#edc29e" />
+  <path d="M207 300q2-38 29-38t29 38" fill="#9a88c8" />
+  <circle cx="331" cy="250" r="24" fill="#f0c4a4" />
+  <path d="M302 300q2-38 29-38t29 38" fill="#69aa86" />
+  <path d="M162 249h49M259 249h49" stroke="#6c7f95" stroke-width="4" stroke-dasharray="5 6" />
+  <text
+    x="236"
+    y="175"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#3c596f"
+  >
+    ЗАЩИТА НЕ ОТ ВСЕГО
+  </text>
+</svg>

@@ -1,0 +1,107 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Антитело подходит к определённой мишени</title>
+  <desc id="desc">
+    Синее антитело Y-образной формы соединяется с подходящей жёлтой меткой на зелёном микробе.
+    Другая красная метка имеет другую форму.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8fc" />
+  <rect x="18" y="22" width="276" height="276" rx="24" fill="#eaf7ed" />
+  <rect x="312" y="22" width="150" height="276" rx="24" fill="#fff1ed" />
+  <text
+    x="156"
+    y="57"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="17"
+    font-weight="700"
+    fill="#3e7550"
+  >
+    ПОДХОДИТ К МИШЕНИ
+  </text>
+  <text
+    x="387"
+    y="57"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#a1564e"
+  >
+    ДРУГАЯ ФОРМА
+  </text>
+  <circle cx="164" cy="184" r="75" fill="#a6dda5" stroke="#4b8f5a" stroke-width="5" />
+  <path d="M129 180q15-13 30 0t30 0t30 0" fill="none" stroke="#579562" stroke-width="5" />
+  <path d="M135 111l15 19-15 19-15-19z" fill="#ffd35b" stroke="#b58625" stroke-width="4" />
+  <path
+    d="M126 88v22M135 82v20M144 89v20"
+    stroke="#b58625"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <path
+    d="M72 91v35M72 91l-19-24M72 91l20-24"
+    fill="none"
+    stroke="#528fca"
+    stroke-width="12"
+    stroke-linecap="round"
+  />
+  <path d="M72 126v23" stroke="#528fca" stroke-width="12" stroke-linecap="round" />
+  <path d="M74 139l13-10" stroke="#528fca" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M88 128l16 7-16 7"
+    fill="none"
+    stroke="#528fca"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M365 111v35M365 111l-18-23M365 111l19-23"
+    fill="none"
+    stroke="#528fca"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <circle cx="387" cy="186" r="51" fill="#f4b0a5" stroke="#c76c62" stroke-width="5" />
+  <path d="M375 108l12 15-12 15-12-15z" fill="#ffd35b" stroke="#b58625" stroke-width="4" />
+  <path d="M340 151l13 13M390 151l13 13" stroke="#bd6a63" stroke-width="5" stroke-linecap="round" />
+  <path d="M349 193l11 11M399 193l11 11" stroke="#bd6a63" stroke-width="5" stroke-linecap="round" />
+  <text
+    x="156"
+    y="278"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#3e7550"
+  >
+    АНТИТЕЛО + ПОДХОДЯЩИЙ ПРИЗНАК
+  </text>
+  <text
+    x="387"
+    y="270"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#a1564e"
+  >
+    ФОРМЫ
+  </text>
+  <text
+    x="387"
+    y="288"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#a1564e"
+  >
+    РАЗНЫЕ
+  </text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>План сравнения результатов</title>
+  <desc>Две группы обозначены разными цветами, а столбчатый график сравнивает записи по одним и тем же меркам.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#E0F5F1"/><stop offset="1" stop-color="#FCE9D6"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 486c175-48 314-20 460 18 161 42 313-14 500-22v118H0V486Z" fill="#AED9AA"/>
+  <rect x="83" y="126" width="327" height="330" rx="35" fill="#F8FBF6" stroke="#81B9B2" stroke-width="9"/>
+  <rect x="550" y="126" width="327" height="330" rx="35" fill="#F8FBF6" stroke="#879BD1" stroke-width="9"/>
+  <circle cx="169" cy="222" r="35" fill="#F4BC70"/><circle cx="258" cy="222" r="35" fill="#F4BC70"/><circle cx="347" cy="222" r="35" fill="#F4BC70"/>
+  <path d="M137 309c6-28 19-42 32-42s27 14 33 42m24 0c6-28 19-42 32-42s27 14 33 42m23 0c6-28 19-42 33-42 13 0 26 14 32 42" stroke="#E39D59" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="637" cy="222" r="35" fill="#9BB2E5"/><circle cx="726" cy="222" r="35" fill="#9BB2E5"/><circle cx="815" cy="222" r="35" fill="#9BB2E5"/>
+  <path d="M605 309c6-28 19-42 32-42s27 14 33 42m24 0c6-28 19-42 32-42s27 14 33 42m23 0c6-28 19-42 33-42 13 0 26 14 32 42" stroke="#738CC6" stroke-width="13" stroke-linecap="round"/>
+  <path d="M440 286h77" stroke="#6C9FA2" stroke-width="14" stroke-linecap="round"/>
+  <path d="m491 261 26 25-26 25" stroke="#6C9FA2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M335 425h300" stroke="#657F91" stroke-width="11" stroke-linecap="round"/>
+  <path d="M370 423V374h54v49m37 0v-82h54v82m37 0V355h54v68" fill="#7CC8B5" stroke="#579B91" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M685 414h126" stroke="#E4AD58" stroke-width="10" stroke-linecap="round" stroke-dasharray="5 18"/>
+  <path d="M727 392v44m42-60v76m42-94v112" stroke="#E4AD58" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="480" cy="95" r="29" fill="#FFF0B7"/><path d="M480 77v36m-18-18h36" stroke="#D7A343" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Вентиляция и вентилятор выполняют разные задачи</title>
+  <desc id="desc">Слева вентилятор перемещает воздух по кругу внутри комнаты. Справа отдельные стрелки показывают поступление наружного воздуха в дом и выход части комнатного воздуха наружу.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#f9f0ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <g filter="url(#shadow)"><rect x="25" y="74" width="205" height="184" rx="22" fill="#fff"/><rect x="250" y="74" width="205" height="184" rx="22" fill="#fff"/></g>
+  <circle cx="62" cy="52" r="18" fill="#ffe08a"/><circle cx="424" cy="51" r="17" fill="#cfe6ff"/>
+  <!-- room with circulating air -->
+  <path d="M48 210v-92h156v92" fill="#fff7ed" stroke="#a78c72" stroke-width="4"/>
+  <path d="M62 179q16-49 57-43t58 34" fill="none" stroke="#8b72d4" stroke-width="6" stroke-linecap="round"/>
+  <path d="m173 160 4 14-15-1" fill="#8b72d4"/>
+  <path d="M177 184q-27 39-66 26t-45-32" fill="none" stroke="#68b7db" stroke-width="6" stroke-linecap="round"/>
+  <path d="m65 178-12-8 13-7" fill="#68b7db"/>
+  <circle cx="125" cy="166" r="15" fill="#f3d477" stroke="#8f773d" stroke-width="3"/>
+  <path d="M125 151q-16-18-20 1 4 9 20 14m0 0q18-16 5-23-9 1-13 23m0 0q-2 23 14 14 5-8-9-14" fill="#fff7dc" stroke="#8f773d" stroke-width="2"/>
+  <path d="M56 220h139" stroke="#c3a585" stroke-width="4"/>
+  <!-- outside exchange through window/vent -->
+  <path d="M274 211v-92h154v92" fill="#f5fbff" stroke="#8b9eae" stroke-width="4"/>
+  <rect x="329" y="139" width="50" height="54" rx="5" fill="#cfeaff" stroke="#7197af" stroke-width="4"/>
+  <path d="M354 140v52m-24-26h48" stroke="#fff" stroke-width="4"/>
+  <path d="M269 157h47m-11-10 12 10-12 10" fill="none" stroke="#53a77a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M392 183h44m-11-10 12 10-12 10" fill="none" stroke="#e88a72" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="278" cy="136" r="7" fill="#8dc993"/><circle cx="294" cy="129" r="5" fill="#8dc993"/><circle cx="302" cy="178" r="6" fill="#8dc993"/>
+  <path d="M276 220h143" stroke="#c3d6e0" stroke-width="4"/>
+  <path d="M39 279h402" stroke="#d7e3ed" stroke-width="3" stroke-dasharray="5 8"/>
+</svg>

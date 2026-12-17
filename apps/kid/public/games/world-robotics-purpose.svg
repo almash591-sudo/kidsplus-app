@@ -1,0 +1,60 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Роботы помогают выполнять задачи</title>
+  <desc id="desc">Небольшой робот-ровeр едет по каменистой планете, чтобы исследовать место.</desc>
+  <rect width="480" height="320" rx="28" fill="#eaf4ff" />
+  <circle cx="405" cy="55" r="24" fill="#ffdc83" />
+  <path d="M0 224c74-25 129-26 193-2 65 24 118 19 177-8 39-18 77-18 110-2v108H0z" fill="#c5d8f0" />
+  <path d="M0 261c78-24 154-13 218 10 69 25 156 14 262-22v71H0z" fill="#b4c8df" />
+  <circle cx="94" cy="201" r="17" fill="#98adc4" />
+  <circle cx="390" cy="235" r="24" fill="#9fb4ca" />
+  <path
+    d="M70 264l13-16 12 16m205-6 10-13 11 13"
+    fill="none"
+    stroke="#879bb2"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M190 179h102l23 52H166z"
+    fill="#f2bd6d"
+    stroke="#82654b"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="207"
+    y="140"
+    width="72"
+    height="43"
+    rx="12"
+    fill="#fff"
+    stroke="#82654b"
+    stroke-width="5"
+  />
+  <circle cx="243" cy="153" r="10" fill="#6aa8d8" stroke="#4b7198" stroke-width="4" />
+  <path
+    d="M242 140v-24m0 0 11-11m-11 11-11-11"
+    fill="none"
+    stroke="#82654b"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M177 180h-31v-29h31m128 29h29v-29h-29"
+    fill="#9ed5e4"
+    stroke="#638c9e"
+    stroke-width="5"
+  />
+  <path d="M146 164h31m128 0h30" stroke="#fff" stroke-width="3" />
+  <rect x="179" y="224" width="126" height="38" rx="19" fill="#485978" />
+  <circle cx="206" cy="245" r="15" fill="#8195b7" stroke="#35445f" stroke-width="4" />
+  <circle cx="278" cy="245" r="15" fill="#8195b7" stroke="#35445f" stroke-width="4" />
+  <circle cx="206" cy="245" r="5" fill="#f5f7fb" />
+  <circle cx="278" cy="245" r="5" fill="#f5f7fb" />
+  <path d="M354 88l17-19 18 19-18 18z" fill="#fff" opacity=".8" />
+</svg>

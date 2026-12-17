@@ -1,0 +1,144 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Реагенты превращаются в продукты</title>
+  <desc id="desc">
+    Условные синие и красные атомы сначала соединены парами одного цвета, а после реакции образуют
+    две сине-красные пары.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8ff" />
+  <rect x="16" y="20" width="177" height="280" rx="22" fill="#e8f4ff" />
+  <rect x="205" y="20" width="70" height="280" rx="22" fill="#f0edff" />
+  <rect x="287" y="20" width="177" height="280" rx="22" fill="#fff0ed" />
+  <text
+    x="104"
+    y="55"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#285f89"
+  >
+    РЕАГЕНТЫ
+  </text>
+  <text
+    x="240"
+    y="55"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#66569a"
+  >
+    РЕАКЦИЯ
+  </text>
+  <text
+    x="375"
+    y="55"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#9a4f45"
+  >
+    ПРОДУКТЫ
+  </text>
+  <line
+    x1="66"
+    y1="132"
+    x2="108"
+    y2="132"
+    stroke="#516273"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="62" cy="132" r="23" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <circle cx="112" cy="132" r="23" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <text
+    x="88"
+    y="187"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="24"
+    font-weight="700"
+    fill="#42556b"
+  >
+    +
+  </text>
+  <line
+    x1="66"
+    y1="230"
+    x2="108"
+    y2="230"
+    stroke="#516273"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="62" cy="230" r="23" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <circle cx="112" cy="230" r="23" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <path d="M220 160h39" stroke="#7767b0" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="m247 145 16 15-16 15"
+    fill="none"
+    stroke="#7767b0"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <line
+    x1="339"
+    y1="132"
+    x2="381"
+    y2="132"
+    stroke="#516273"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="335" cy="132" r="23" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <circle cx="385" cy="132" r="23" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <text
+    x="360"
+    y="187"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="24"
+    font-weight="700"
+    fill="#42556b"
+  >
+    +
+  </text>
+  <line
+    x1="339"
+    y1="230"
+    x2="381"
+    y2="230"
+    stroke="#516273"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="335" cy="230" r="23" fill="#438bc3" stroke="#28658f" stroke-width="4" />
+  <circle cx="385" cy="230" r="23" fill="#e36a66" stroke="#ad4349" stroke-width="4" />
+  <text
+    x="104"
+    y="278"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    fill="#42556b"
+  >
+    БЫЛИ ВНАЧАЛЕ
+  </text>
+  <text
+    x="375"
+    y="278"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    fill="#42556b"
+  >
+    СТАЛИ ПОСЛЕ
+  </text>
+</svg>

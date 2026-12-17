@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Тропический циклон над тёплым океаном</title>
+  <desc>Влажный воздух поднимается над тёплой водой и образует вращающийся шторм с облаками и дождём.</desc>
+  <defs><linearGradient id="sky" x1="58" y1="31" x2="900" y2="572" gradientUnits="userSpaceOnUse"><stop stop-color="#BDE8F3"/><stop offset="1" stop-color="#F6E8D2"/></linearGradient><linearGradient id="sea" x1="116" y1="358" x2="770" y2="515" gradientUnits="userSpaceOnUse"><stop stop-color="#63C4D0"/><stop offset="1" stop-color="#318BAE"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <circle cx="756" cy="111" r="43" fill="#FFD773"/>
+  <path d="M0 365c117-27 235-17 355 6 113 22 237 19 357-7 99-21 168-13 248 5v231H0V365Z" fill="url(#sea)"/>
+  <path d="M0 417c125-24 231-9 353 14 141 26 256 16 382-12 87-19 161-10 225 1" stroke="#B7E9E4" stroke-width="11" stroke-linecap="round"/>
+  <path d="M71 486c114-21 216-5 318 17 141 30 277 7 392-19" stroke="#A2DFE1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M194 333c-4-43 33-72 73-53 10-53 82-69 111-26 49-25 102 12 87 55 37 30 8 75-38 75H241c-34 0-51-26-47-51Z" fill="#F9FCFF" stroke="#7699B1" stroke-width="8"/>
+  <path d="M375 309c33-33 92-26 114 12 18 31 5 69-22 82 40 20 87-3 91-45 5-51-51-86-96-63m-89 49c-45 0-69 40-53 75 13 29 49 40 75 24" stroke="#5E95B5" stroke-width="13" stroke-linecap="round"/>
+  <path d="M303 396v-39m52 40v-35m50 36v-28" stroke="#73BBD1" stroke-width="9" stroke-linecap="round"/>
+  <path d="M236 302v-67m0 67-20-25m20 25 20-25m82 17v-71m0 71-20-26m20 26 20-26" stroke="#E3A75F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M752 384v-77h112v77" fill="#FFF3DC" stroke="#598591" stroke-width="8"/>
+  <path d="m735 312 73-59 74 59" fill="#D48669" stroke="#598591" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M809 385v-36m30 36v-36" stroke="#76C6D2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M689 433c74 32 148 28 221-3" stroke="#EAF8F2" stroke-width="8" stroke-linecap="round" stroke-dasharray="6 17"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Compose a musical pattern that returns</title>
+  <desc id="desc">Three connected panels show a first clap pattern, a contrasting drum pattern, and the original clap pattern returning.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F4FF"/><stop offset="1" stop-color="#FFF0E2"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4B6175" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="126" cy="91" r="48" fill="#F5D478" opacity=".76"/><path d="M0 447q234-58 457 3t503-6v96H0z" fill="#D8EBDD"/>
+  <g filter="url(#shade)"><rect x="61" y="126" width="244" height="250" rx="30" fill="#fff"/><rect x="358" y="126" width="244" height="250" rx="30" fill="#fff"/><rect x="655" y="126" width="244" height="250" rx="30" fill="#fff"/></g>
+  <g><circle cx="183" cy="168" r="27" fill="#F1C65B"/><circle cx="480" cy="168" r="27" fill="#E98C7B"/><circle cx="777" cy="168" r="27" fill="#F1C65B"/><g fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle"><text x="183" y="176">A</text><text x="480" y="176">B</text><text x="777" y="176">A</text></g></g>
+  <g fill="#6B8798"><path d="M113 244v58h-8v-58zm-8 0h35v8h-35z"/><circle cx="92" cy="307" r="15"/><path d="M161 244v58h-8v-58zm-8 0h35v8h-35z"/><circle cx="140" cy="307" r="15"/><path d="M408 262h142v26H408z" fill="#E98D7C"/><ellipse cx="479" cy="259" rx="71" ry="21" fill="#F3C65D"/><path d="M433 210 414 242m116-32 22 32" stroke="#8A6C58" stroke-width="9" stroke-linecap="round"/><circle cx="431" cy="207" r="13" fill="#C88D68"/><circle cx="532" cy="207" r="13" fill="#C88D68"/><path d="M706 244v58h-8v-58zm-8 0h35v8h-35z"/><circle cx="685" cy="307" r="15"/><path d="M754 244v58h-8v-58zm-8 0h35v8h-35z"/><circle cx="733" cy="307" r="15"/></g>
+  <path d="M305 250h52m245 0h52" stroke="#88A994" stroke-width="8" stroke-linecap="round"/><path d="m342 237 15 13-15 13m245-26 15 13-15 13" fill="none" stroke="#88A994" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M105 339h154m144-21h154m143 21h154" stroke="#D7E6E0" stroke-width="7" stroke-linecap="round"/><text x="480" y="430" text-anchor="middle" fill="#58746F" font-family="Arial,sans-serif" font-size="25" font-weight="700">ПРИДУМАЙ · ИЗМЕНИ · ВЕРНИСЬ</text>
+  <g transform="translate(399 456)"><circle cx="23" cy="19" r="17" fill="#927CB1"/><circle cx="18" cy="17" r="3" fill="#fff"/><circle cx="29" cy="17" r="3" fill="#fff"/><path d="M18 25q7 6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,68 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Жители делятся разным опытом</title>
+  <desc id="desc">
+    Ребёнок, взрослый на коляске и пожилой посетитель отмечают на общей карте удобные и трудные
+    места парка.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff1dc" />
+  <circle cx="412" cy="49" r="24" fill="#ffc965" />
+  <path d="M0 250q118-27 240 0t240 0v70H0" fill="#c8e5c4" />
+  <rect
+    x="77"
+    y="82"
+    width="326"
+    height="164"
+    rx="22"
+    fill="#fff"
+    stroke="#93b5a8"
+    stroke-width="5"
+  />
+  <path
+    d="M107 203q66-86 130-37t119-46"
+    fill="none"
+    stroke="#e8c886"
+    stroke-width="21"
+    stroke-linecap="round"
+  />
+  <path
+    d="M160 112l19 15m-38 19 18 13m97 26 18 15m55-49 15 15"
+    stroke="#74b1a1"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="144" cy="182" r="7" fill="#f27c67" />
+  <circle cx="316" cy="151" r="7" fill="#f27c67" />
+  <path d="M116 230l-11 0m242-81 17 0" stroke="#547d72" stroke-width="4" stroke-linecap="round" />
+  <circle cx="85" cy="275" r="18" fill="#f3bd91" />
+  <path d="M67 298q18-17 36 0v22H67" fill="#ef8e68" />
+  <circle cx="240" cy="273" r="20" fill="#9c664d" />
+  <path d="M220 297q20-16 40 0v23h-40" fill="#7489ca" />
+  <circle cx="389" cy="274" r="19" fill="#e6bd91" />
+  <path d="M370 296q19-15 38 0v24h-38" fill="#6da985" />
+  <path
+    d="M216 279a25 25 0 1 1 31 22m-5-7 6 8 8-5"
+    fill="none"
+    stroke="#475c72"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="215" cy="279" r="3" fill="#475c72" />
+  <circle cx="203" cy="278" r="3" fill="#475c72" />
+  <path d="M117 84q0-30 30-30h42q22 0 22 22v13h-94" fill="#fff" stroke="#80a4c0" stroke-width="4" />
+  <circle cx="145" cy="68" r="4" fill="#e99869" />
+  <circle cx="163" cy="68" r="4" fill="#e99869" />
+  <circle cx="181" cy="68" r="4" fill="#e99869" />
+  <path d="M310 85q0-30 30-30h40q22 0 22 22v13h-92" fill="#fff" stroke="#80a4c0" stroke-width="4" />
+  <path d="M338 72h33" stroke="#6da985" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="M330 236l-6 15m25-15 6 15m-25 0h25"
+    stroke="#536c84"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+</svg>

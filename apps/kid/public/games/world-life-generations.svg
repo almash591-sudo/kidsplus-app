@@ -1,0 +1,101 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Признаки в группе меняются поколениями</title>
+  <desc id="desc">
+    Три последовательные группы птиц сохраняют различия, а доля птиц с одним признаком постепенно
+    меняется.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2f4ff" />
+  <circle cx="416" cy="49" r="24" fill="#ffd166" />
+  <path d="M0 266q128-29 240 0t240 0v54H0" fill="#d6e8c9" />
+  <g fill="#ffffff" stroke="#c2cce7" stroke-width="3">
+    <rect x="22" y="76" width="130" height="162" rx="22" />
+    <rect x="175" y="76" width="130" height="162" rx="22" />
+    <rect x="328" y="76" width="130" height="162" rx="22" />
+  </g>
+  <g fill="#526b9a" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="87" y="101">СЕЙЧАС</text>
+    <text x="240" y="101">ПОТОМ</text>
+    <text x="393" y="101">ПОЗЖЕ</text>
+  </g>
+  <g>
+    <ellipse cx="59" cy="144" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="73" cy="137" r="11" fill="#88b9e4" />
+    <path d="m83 140 17 3-17 6z" fill="#e9a14a" />
+    <circle cx="75" cy="135" r="2" fill="#26334a" />
+    <ellipse cx="112" cy="144" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="126" cy="137" r="11" fill="#88b9e4" />
+    <path d="m136 140 9 2-9 5z" fill="#e9a14a" />
+    <circle cx="128" cy="135" r="2" fill="#26334a" />
+    <ellipse cx="59" cy="190" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="73" cy="183" r="11" fill="#88b9e4" />
+    <path d="m83 186 9 2-9 5z" fill="#e9a14a" />
+    <circle cx="75" cy="181" r="2" fill="#26334a" />
+    <ellipse cx="112" cy="190" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="126" cy="183" r="11" fill="#88b9e4" />
+    <path d="m136 186 9 2-9 5z" fill="#e9a14a" />
+    <circle cx="128" cy="181" r="2" fill="#26334a" />
+  </g>
+  <g>
+    <ellipse cx="214" cy="144" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="228" cy="137" r="11" fill="#88b9e4" />
+    <path d="m238 140 16 3-16 6z" fill="#e9a14a" />
+    <circle cx="230" cy="135" r="2" fill="#26334a" />
+    <ellipse cx="267" cy="144" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="281" cy="137" r="11" fill="#88b9e4" />
+    <path d="m291 140 16 3-16 6z" fill="#e9a14a" />
+    <circle cx="283" cy="135" r="2" fill="#26334a" />
+    <ellipse cx="214" cy="190" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="228" cy="183" r="11" fill="#88b9e4" />
+    <path d="m238 186 10 2-10 5z" fill="#e9a14a" />
+    <circle cx="230" cy="181" r="2" fill="#26334a" />
+    <ellipse cx="267" cy="190" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="281" cy="183" r="11" fill="#88b9e4" />
+    <path d="m291 186 10 2-10 5z" fill="#e9a14a" />
+    <circle cx="283" cy="181" r="2" fill="#26334a" />
+  </g>
+  <g>
+    <ellipse cx="367" cy="144" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="381" cy="137" r="11" fill="#88b9e4" />
+    <path d="m391 140 15 3-15 6z" fill="#e9a14a" />
+    <circle cx="383" cy="135" r="2" fill="#26334a" />
+    <ellipse cx="420" cy="144" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="434" cy="137" r="11" fill="#88b9e4" />
+    <path d="m444 140 15 3-15 6z" fill="#e9a14a" />
+    <circle cx="436" cy="135" r="2" fill="#26334a" />
+    <ellipse cx="367" cy="190" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="381" cy="183" r="11" fill="#88b9e4" />
+    <path d="m391 186 15 3-15 6z" fill="#e9a14a" />
+    <circle cx="383" cy="181" r="2" fill="#26334a" />
+    <ellipse cx="420" cy="190" rx="23" ry="16" fill="#74a9d7" />
+    <circle cx="434" cy="183" r="11" fill="#88b9e4" />
+    <path d="m444 186 10 2-10 5z" fill="#e9a14a" />
+    <circle cx="436" cy="181" r="2" fill="#26334a" />
+  </g>
+  <path
+    d="M155 156h18m-6-7 8 7-8 7m135-7h18m-6-7 8 7-8 7"
+    fill="none"
+    stroke="#7c8bb3"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g fill="#8c6db1">
+    <circle cx="62" cy="220" r="5" />
+    <circle cx="82" cy="220" r="5" />
+    <circle cx="102" cy="220" r="5" />
+    <circle cx="123" cy="220" r="5" />
+    <circle cx="215" cy="220" r="5" />
+    <circle cx="235" cy="220" r="5" />
+    <circle cx="255" cy="220" r="5" />
+    <circle cx="276" cy="220" r="5" />
+    <circle cx="368" cy="220" r="5" />
+    <circle cx="388" cy="220" r="5" />
+    <circle cx="409" cy="220" r="5" />
+    <circle cx="430" cy="220" r="5" />
+  </g>
+</svg>

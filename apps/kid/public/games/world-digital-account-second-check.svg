@@ -1,0 +1,84 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Проверка второго шага входа</title>
+  <desc id="desc">
+    На телефоне появилось неожиданное окно входа. Ребёнок делает паузу и показывает телефон
+    взрослому.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2f0ff" />
+  <circle cx="410" cy="54" r="23" fill="#ffe08a" />
+  <path d="M0 245c72-25 148-24 230 1 90 27 156 27 250-4v78H0z" fill="#e0f0df" />
+  <rect x="82" y="54" width="139" height="222" rx="25" fill="#293b57" />
+  <rect x="92" y="70" width="119" height="186" rx="17" fill="#fff" />
+  <rect x="136" y="61" width="32" height="5" rx="3" fill="#8593ac" />
+  <circle cx="151" cy="105" r="20" fill="#f6cf84" />
+  <path d="M120 144h62m-54 15h46" stroke="#ccd5e5" stroke-width="8" stroke-linecap="round" />
+  <rect
+    x="108"
+    y="180"
+    width="86"
+    height="52"
+    rx="13"
+    fill="#fff0ee"
+    stroke="#db7773"
+    stroke-width="4"
+  />
+  <path d="M123 198h55" stroke="#db7773" stroke-width="6" stroke-linecap="round" />
+  <path d="M136 215h29" stroke="#c7b8b8" stroke-width="5" stroke-linecap="round" />
+  <circle cx="240" cy="171" r="33" fill="#ffdf91" />
+  <path d="M240 150v24m0 12v2" stroke="#7d6332" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M224 136 240 107l16 29"
+    fill="#ffdf91"
+    stroke="#d6a64f"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path d="m240 107 7 14h-14z" fill="#fff" />
+  <g transform="translate(310 99)">
+    <path
+      d="m20 37 4-23 23 17M98 37 94 14 71 31"
+      fill="#c7b5ee"
+      stroke="#7664a8"
+      stroke-width="5"
+      stroke-linejoin="round"
+    />
+    <ellipse cx="59" cy="67" rx="48" ry="51" fill="#a995d8" />
+    <ellipse cx="44" cy="63" rx="16" ry="19" fill="#fff" />
+    <ellipse cx="75" cy="63" rx="16" ry="19" fill="#fff" />
+    <circle cx="47" cy="65" r="6" fill="#263650" />
+    <circle cx="72" cy="65" r="6" fill="#263650" />
+    <path d="m59 75-9 10h18z" fill="#ffbc67" />
+    <path
+      d="M27 107c15 13 49 13 64 0"
+      fill="none"
+      stroke="#ffcf76"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <path
+      d="M18 74C5 78 2 94 4 109c12 0 23-8 26-20M100 74c13 4 16 20 14 35-12 0-23-8-26-20"
+      fill="#9380c7"
+    />
+  </g>
+  <path
+    d="M242 219c15 8 29 8 42 0"
+    fill="none"
+    stroke="#78aa92"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="m247 214 8 7-9 6m33-13-8 7 9 6"
+    fill="none"
+    stroke="#78aa92"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M113 293h250" stroke="#d2ddce" stroke-width="4" stroke-linecap="round" />
+</svg>

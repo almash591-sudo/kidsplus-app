@@ -1,0 +1,104 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Жители проверяют результат и сообщают, что ещё нужно</title>
+  <desc id="desc">
+    После обновления парка ребёнок, взрослый и работник службы вместе осматривают дорожку и отмечают
+    результат на плане.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef6ff" />
+  <circle cx="415" cy="47" r="24" fill="#ffd166" />
+  <path d="M0 226q103-25 206 0t274 0v94H0" fill="#c4e7c7" />
+  <path
+    d="M0 290q120-44 228-14t252-30"
+    fill="none"
+    stroke="#ead19b"
+    stroke-width="39"
+    stroke-linecap="round"
+  />
+  <path
+    d="M15 290q119-42 208-17t246-30"
+    fill="none"
+    stroke="#fff4da"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <rect
+    x="310"
+    y="81"
+    width="108"
+    height="88"
+    rx="14"
+    fill="#fff"
+    stroke="#9bb3c4"
+    stroke-width="4"
+  />
+  <path
+    d="M329 105h68m-68 17h54m-54 17h45"
+    stroke="#9bb3c4"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="149" cy="197" r="20" fill="#f3bd91" />
+  <path d="M129 195q1-26 20-26 21 0 21 25v7h-42" fill="#503d4c" />
+  <path d="M130 221q19-12 38 0l8 57h-54z" fill="#eb8b68" />
+  <path d="M140 277l-8 27m29-27 8 27" stroke="#415978" stroke-width="8" stroke-linecap="round" />
+  <circle cx="237" cy="187" r="24" fill="#9c664d" />
+  <path d="M213 185q2-31 24-31 24 0 25 30v8h-49" fill="#44394b" />
+  <path d="M213 214q24-14 48 0l9 65h-66z" fill="#7488c7" />
+  <path d="M227 278l-7 26m34-26 8 26" stroke="#415978" stroke-width="9" stroke-linecap="round" />
+  <circle cx="361" cy="200" r="21" fill="#e6bd91" />
+  <path d="M340 198q1-28 21-28 21 0 22 28v8h-43" fill="#61526a" />
+  <path d="M340 225q21-12 42 0l8 56h-58z" fill="#64a984" />
+  <path d="M352 280l-7 24m29-24 7 24" stroke="#415978" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M172 222q16-10 30 1m61-17q17-13 34-4"
+    fill="none"
+    stroke="#d5a74f"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="284" cy="204" r="20" fill="#fff" stroke="#84b6a4" stroke-width="4" />
+  <path
+    d="M274 204l7 7 14-16"
+    fill="none"
+    stroke="#63a77d"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M79 87q21-29 44 0"
+    fill="none"
+    stroke="#7bb5a1"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M116 82l8 5-9 7"
+    fill="none"
+    stroke="#7bb5a1"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M87 129q24 27 48 0"
+    fill="none"
+    stroke="#e39b69"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M94 125l-8 4 9 8"
+    fill="none"
+    stroke="#e39b69"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M132 111h19" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+</svg>

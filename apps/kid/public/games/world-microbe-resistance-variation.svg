@@ -1,0 +1,53 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Разные бактерии в одной группе</title>
+  <desc id="desc">
+    Среди голубых бактерий видна одна розовая бактерия с небольшим защитным щитом.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eff5ff" />
+  <circle cx="420" cy="52" r="24" fill="#ffd166" />
+  <g fill="#d5e6f4" stroke="#a8bfd3" stroke-width="4">
+    <rect x="55" y="71" width="72" height="34" rx="17" transform="rotate(-20 91 88)" />
+    <rect x="182" y="71" width="70" height="34" rx="17" transform="rotate(12 217 88)" />
+    <rect x="317" y="95" width="72" height="34" rx="17" transform="rotate(-10 353 112)" />
+    <rect x="107" y="178" width="75" height="36" rx="18" transform="rotate(14 144 196)" />
+    <rect x="284" y="203" width="75" height="36" rx="18" transform="rotate(-16 321 221)" />
+  </g>
+  <g stroke="#8aa9c3" stroke-width="5" stroke-linecap="round">
+    <path
+      d="m63 73-12-10m23 8-7-15m41 39 15 8m-14-20 15-3m50-12-13-11m30 7-5-14m123 37 15-12m-5 24 17 2m-246 88-16-8m19 21-12 13m195-5-15-8m22 22-4 14"
+    />
+  </g>
+  <g fill="#79b5df" stroke="#4e91bd" stroke-width="4">
+    <rect x="61" y="126" width="78" height="38" rx="19" transform="rotate(12 100 145)" />
+    <rect x="218" y="140" width="78" height="38" rx="19" transform="rotate(-15 257 159)" />
+    <rect x="365" y="174" width="73" height="37" rx="18" transform="rotate(17 401 192)" />
+  </g>
+  <g fill="#f49a93" stroke="#d86a73" stroke-width="4">
+    <rect x="203" y="226" width="84" height="40" rx="20" transform="rotate(-8 245 246)" />
+  </g>
+  <g fill="#28445c">
+    <circle cx="91" cy="144" r="4" />
+    <circle cx="247" cy="157" r="4" />
+    <circle cx="393" cy="190" r="4" />
+    <circle cx="242" cy="245" r="4" />
+  </g>
+  <path
+    d="m243 205 18 7 15-9 13 14-7 17 8 15-15 13-16-8-17 7-11-15 8-15-7-15z"
+    fill="#fff0c1"
+    stroke="#e9ae43"
+    stroke-width="4"
+  />
+  <path
+    d="m244 232 11 11 18-21"
+    fill="none"
+    stroke="#bc8530"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

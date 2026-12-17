@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Pause and rest after active play</title>
+  <desc id="desc">A child takes a comfortable seat after a dance and breathes calmly while a trusted adult listens nearby.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E8F4FF"/><stop offset="1" stop-color="#FFF3E3"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4E6275" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="130" cy="94" r="50" fill="#F2D375" opacity=".7"/><path d="M0 437q212-50 458 4t502-8v107H0z" fill="#D9E9DE"/>
+  <g filter="url(#shade)"><rect x="76" y="108" width="808" height="327" rx="34" fill="#fff"/></g>
+  <path d="M140 380h430" stroke="#D6E6DF" stroke-width="8" stroke-linecap="round"/>
+  <g transform="translate(187 165)"><path d="M65 172h204v28H65z" fill="#C98F6F"/><path d="M80 199v105m174-105v105" stroke="#A97558" stroke-width="15" stroke-linecap="round"/><path d="M67 305h204" stroke="#A97558" stroke-width="13" stroke-linecap="round"/><circle cx="144" cy="48" r="31" fill="#D89A78"/><path d="M113 43q-1-39 34-38 28 0 29 38-34-13-63 0" fill="#4F4440"/><path d="M107 93q37-28 77 0l29 95H80z" fill="#7FA7BD"/><path d="M135 183 122 236m38-53 50 24" stroke="#607D8A" stroke-width="15" stroke-linecap="round"/><path d="M192 209h70" stroke="#D89A78" stroke-width="13" stroke-linecap="round"/><path d="M154 302v22m55-22v22" stroke="#526A76" stroke-width="9" stroke-linecap="round"/><path d="M86 46q-31-14-40 8m107-83q17-28 39-12" fill="none" stroke="#E78378" stroke-width="7" stroke-linecap="round"/><circle cx="32" cy="57" r="6" fill="#E78378"/><circle cx="321" cy="58" r="6" fill="#E78378"/><path d="M302 113q31-16 45 4" fill="none" stroke="#90BD9A" stroke-width="6" stroke-linecap="round"/></g>
+  <g transform="translate(618 173)"><circle cx="92" cy="53" r="30" fill="#B97E5F"/><path d="M63 48q0-36 32-37 24 0 28 35-30-13-60 2" fill="#493E3A"/><path d="M50 97q42-31 84 0l22 136H28z" fill="#8B7CAF"/><path d="M61 225v73m58-73 12 73" stroke="#5F7784" stroke-width="15" stroke-linecap="round"/><path d="M34 300h44m47 0h35" stroke="#526A76" stroke-width="10" stroke-linecap="round"/><path d="M25 92 0 122m150-32 29 26" stroke="#B97E5F" stroke-width="14" stroke-linecap="round"/><path d="M182 127q35 16 53 0m-53 24q35 16 53 0" fill="none" stroke="#8DC4AC" stroke-width="6" stroke-linecap="round"/></g>
+  <path d="M467 213c-17-26 10-42 26-21 19-20 43-2 28 21l-27 26z" fill="#E98C7B"/><path d="M478 305c-12-20 8-32 20-16 15-15 32-1 22 16l-21 20z" fill="#8C7DB5"/>
+  <g transform="translate(798 341)"><path d="M0 30h44V96H0z" fill="#A9D0DA"/><path d="M3 42h38v48H3z" fill="#6EAFC0"/><path d="M13 25h18v8H13z" fill="#94BBC2"/><circle cx="48" cy="94" r="12" fill="#8EC19A"/></g>
+</svg>

@@ -1,0 +1,91 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Планета вызывает лёгкое покачивание звезды</title>
+  <desc id="desc">
+    Планета вращается вокруг общего центра с большой звездой, которая слегка движется; рядом показан
+    небольшой сдвиг спектральных линий.
+  </desc>
+  <defs>
+    <radialGradient id="night">
+      <stop stop-color="#344d88" />
+      <stop offset="1" stop-color="#18264f" />
+    </radialGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fff7c5" />
+      <stop offset=".75" stop-color="#ffc75d" />
+      <stop offset="1" stop-color="#ff9861" />
+    </radialGradient>
+    <radialGradient id="world">
+      <stop stop-color="#c4f4dc" />
+      <stop offset="1" stop-color="#4192cb" />
+    </radialGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#night)" />
+  <g fill="#fff" opacity=".65">
+    <circle cx="39" cy="47" r="2" />
+    <circle cx="144" cy="53" r="1.5" />
+    <circle cx="415" cy="67" r="2" />
+    <circle cx="435" cy="256" r="1.5" />
+    <circle cx="57" cy="276" r="1.5" />
+  </g>
+  <ellipse
+    cx="202"
+    cy="139"
+    rx="132"
+    ry="80"
+    fill="none"
+    stroke="#a9c2ff"
+    stroke-width="2"
+    stroke-dasharray="6 7"
+    opacity=".7"
+  />
+  <circle cx="202" cy="139" r="46" fill="url(#sun)" />
+  <path
+    d="M188 78h28m-28 122h28"
+    stroke="#fff0ab"
+    stroke-width="3"
+    stroke-linecap="round"
+    opacity=".8"
+  />
+  <circle cx="332" cy="139" r="16" fill="url(#world)" />
+  <circle
+    cx="202"
+    cy="139"
+    r="73"
+    fill="none"
+    stroke="#f0c767"
+    stroke-width="2"
+    stroke-dasharray="4 5"
+  />
+  <path d="M174 139h56" stroke="#ffe796" stroke-width="3" />
+  <path d="m175 139-9-6v12zM229 139l9-6v12z" fill="#ffe796" />
+  <rect x="64" y="239" width="352" height="51" rx="15" fill="#eef4ff" />
+  <text
+    x="90"
+    y="260"
+    fill="#43577e"
+    font-family="Arial,sans-serif"
+    font-size="12"
+    font-weight="700"
+  >
+    узор света
+  </text>
+  <path d="M205 249v30m70-30v30" stroke="#7289b7" stroke-width="3" stroke-linecap="round" />
+  <path d="M215 264h45" stroke="#2ea8a1" stroke-width="3" stroke-dasharray="3 5" />
+  <path d="M209 264h6m70 0h6" stroke="#e98d58" stroke-width="4" stroke-linecap="round" />
+  <text
+    x="240"
+    y="309"
+    fill="#f1f5ff"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Притяжение оставляет маленькую подсказку
+  </text>
+</svg>

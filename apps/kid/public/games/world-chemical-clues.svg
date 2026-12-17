@@ -1,0 +1,114 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Подсказки возможной химической реакции</title>
+  <desc id="desc">
+    Показаны ржавчина, пузырьки и твёрдый осадок как возможные подсказки. Внизу кипящая вода
+    напоминает, что одних пузырьков мало.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8fc" />
+  <text
+    x="240"
+    y="38"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="19"
+    font-weight="700"
+    fill="#334b66"
+  >
+    ИЩИ НЕСКОЛЬКО ПОДСКАЗОК
+  </text>
+  <rect x="18" y="56" width="136" height="142" rx="20" fill="#fff0e2" />
+  <rect x="172" y="56" width="136" height="142" rx="20" fill="#e8f7ff" />
+  <rect x="326" y="56" width="136" height="142" rx="20" fill="#f0ecff" />
+  <path d="M46 111h86" stroke="#687887" stroke-width="13" stroke-linecap="round" />
+  <circle cx="68" cy="103" r="9" fill="#c6652e" />
+  <circle cx="99" cy="118" r="8" fill="#e07a36" />
+  <circle cx="120" cy="100" r="6" fill="#a84e2a" />
+  <text
+    x="86"
+    y="166"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#8f522b"
+  >
+    ЦВЕТ ИЗМЕНИЛСЯ
+  </text>
+  <path
+    d="M214 145h52v-43q0-26 26-26"
+    fill="none"
+    stroke="#3886a9"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <circle cx="230" cy="93" r="8" fill="#7bc8ec" />
+  <circle cx="248" cy="78" r="6" fill="#7bc8ec" />
+  <circle cx="267" cy="61" r="5" fill="#7bc8ec" />
+  <text
+    x="240"
+    y="176"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#28647d"
+  >
+    ПОЯВИЛСЯ ГАЗ
+  </text>
+  <path d="M363 91h62l-8 54q-23 13-46 0z" fill="#d9d4f5" stroke="#7466ae" stroke-width="4" />
+  <path d="M375 130q20 8 40 0v15q-20 10-40 0z" fill="#8977ca" />
+  <circle cx="390" cy="111" r="5" fill="#b5a9ee" />
+  <circle cx="408" cy="103" r="4" fill="#b5a9ee" />
+  <text
+    x="394"
+    y="176"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#5c5091"
+  >
+    НОВАЯ ТВЁРДАЯ ЧАСТЬ
+  </text>
+  <rect
+    x="50"
+    y="215"
+    width="380"
+    height="82"
+    rx="20"
+    fill="#fff"
+    stroke="#dce4ef"
+    stroke-width="2"
+  />
+  <path d="M90 251h44l11 18H79z" fill="#9ed6ec" stroke="#4388a8" stroke-width="4" />
+  <path d="M85 250v-9q0-15 27-15t27 15v9" fill="none" stroke="#4388a8" stroke-width="4" />
+  <circle cx="100" cy="236" r="5" fill="#73bedf" />
+  <circle cx="117" cy="229" r="4" fill="#73bedf" />
+  <text
+    x="267"
+    y="249"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#334b66"
+  >
+    ПУЗЫРЬКИ БЫВАЮТ
+  </text>
+  <text
+    x="267"
+    y="273"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#334b66"
+  >
+    И У КИПЯЩЕЙ ВОДЫ
+  </text>
+</svg>

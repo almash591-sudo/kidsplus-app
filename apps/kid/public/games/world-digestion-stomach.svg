@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Желудок перемешивает пищу с соками</title>
+  <desc id="desc">В желудке мягкая пища и капли пищеварительных соков перемешиваются волнообразными движениями мышц.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff3f0"/>
+  <circle cx="320" cy="210" r="165" fill="#ffe3dc"/>
+  <path d="M71 314h500" stroke="#d7a99a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M291 104v42q-3 24 30 24q43-1 67 31q31 40-6 79q-31 31-87 25q-65-7-77-56q-10-42 28-68q19-13 18-40v-37z" fill="#e98984" stroke="#594d71" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M267 198q31-23 61 0q28 21 55 0M254 224q34-22 66 0q32 22 63-1M264 250q27-17 53 0q26 18 51 0" fill="none" stroke="#ffc2ab" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="301" cy="211" r="9" fill="#f4c65f"/><circle cx="346" cy="234" r="8" fill="#f4c65f"/><path d="M319 177q-13-15 0-27q13 2 14 15q12-12 25-3q2 15-13 19q-14 4-26-4z" fill="#ee9c3e"/>
+  <path d="M235 190q-25 16-11 38M392 190q25 16 11 38" fill="none" stroke="#b45e69" stroke-width="6" stroke-linecap="round"/>
+  <path d="M211 204l13 22 14-21M417 204l-13 22-14-21" fill="none" stroke="#b45e69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 99q0-24 19-36" fill="none" stroke="#e1ab42" stroke-width="5" stroke-linecap="round"/>
+  <path d="M332 67l7-10 10 7" fill="none" stroke="#e1ab42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M420 280h91" stroke="#72b394" stroke-width="7" stroke-linecap="round"/><path d="M495 264l18 16-18 16" fill="none" stroke="#72b394" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

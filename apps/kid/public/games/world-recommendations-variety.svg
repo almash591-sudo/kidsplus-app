@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Разнообразие помогает увидеть больше тем</title>
+  <desc>Повторяющиеся карточки видео расходятся по разным дорожкам к книгам, музыке, природе и новым вопросам.</desc>
+  <defs><linearGradient id="bg" x1="40" y1="10" x2="916" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF4F4"/><stop offset="1" stop-color="#FCEBD5"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 487c180-36 317-22 462 20 165 47 314-18 498-22v115H0V487Z" fill="#AED8AA"/>
+  <rect x="86" y="177" width="180" height="86" rx="22" fill="#BCE8EF"/><rect x="86" y="287" width="180" height="86" rx="22" fill="#BCE8EF"/><rect x="86" y="397" width="180" height="64" rx="22" fill="#BCE8EF"/>
+  <path d="m119 193 48 28-48 28v-56Zm0 110 48 28-48 28v-56Zm0 81 48 28-48 28v-56Z" fill="#FFFDF7"/>
+  <path d="M268 318h98m30 0c62 0 62-145 127-145h39m-166 145c61 0 63 0 127 0h38m-165 0c62 0 63 145 127 145h38" stroke="#7198A1" stroke-width="11" stroke-linecap="round"/>
+  <path d="m382 293 26 25-26 25m169-170 27 0m-27 145h27m-27 145h27" stroke="#7198A1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="632" cy="173" r="53" fill="#F7D48E"/><path d="M611 189c11-32 35-41 55-20" stroke="#AE7E3B" stroke-width="9" stroke-linecap="round"/><circle cx="619" cy="159" r="6" fill="#685D4E"/><circle cx="646" cy="159" r="6" fill="#685D4E"/>
+  <rect x="581" y="266" width="104" height="115" rx="14" fill="#8CCDB8"/><path d="M633 266v115m-52-77h104" stroke="#F7FBF6" stroke-width="8"/>
+  <path d="M598 445c10-23 23-38 39-38s30 15 39 38" stroke="#7792C4" stroke-width="11" stroke-linecap="round"/><circle cx="637" cy="400" r="19" fill="#F3BA8E"/>
+  <circle cx="813" cy="205" r="46" fill="#FFF1B7"/><path d="M813 179v52m-26-26h52m-44-18 36 36m0-36-36 36" stroke="#E3B04D" stroke-width="7" stroke-linecap="round"/>
+  <path d="M759 318c19-20 49-20 68 0m-68 25c19-20 49-20 68 0m-68 25c19-20 49-20 68 0" stroke="#798DBD" stroke-width="8" stroke-linecap="round"/>
+  <path d="M774 429h75" stroke="#5CA78F" stroke-width="9" stroke-linecap="round"/><path d="m834 411 20 18-20 18" stroke="#5CA78F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

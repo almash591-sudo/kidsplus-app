@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Большая задача становится маршрутом из шагов</title>
+  <desc id="desc">Разбросанные книги превращаются в аккуратную полку, когда ребёнок начинает с одной маленькой части.</desc>
+  <rect width="640" height="420" rx="34" fill="#f4f2ff" />
+  <circle cx="321" cy="210" r="165" fill="#e9e5ff" />
+  <path d="M91 320h458" stroke="#c5bee9" stroke-width="8" stroke-linecap="round" />
+  <rect x="65" y="94" width="180" height="192" rx="24" fill="#fff" stroke="#c9c4e7" stroke-width="5" />
+  <path d="M97 133l83-8M96 165l95 7M111 206l75-10M91 250l102 8" stroke="#ec9f75" stroke-width="18" stroke-linecap="round" />
+  <path d="M128 123v25M172 156v24M145 198v26M186 242v25" stroke="#fff5e8" stroke-width="4" />
+  <path d="M268 190h69" stroke="#8f88c7" stroke-width="8" stroke-linecap="round" stroke-dasharray="3 15" />
+  <path d="M326 177l17 13-17 13" fill="none" stroke="#8f88c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="372" y="112" width="178" height="170" rx="24" fill="#fff" stroke="#b8d5c4" stroke-width="5" />
+  <path d="M397 163h127M397 218h127" stroke="#b58c69" stroke-width="9" stroke-linecap="round" />
+  <path d="M410 131h24v30h-24zM445 124h27v37h-27zM485 134h23v27h-23z" fill="#ffca74" stroke="#8a684f" stroke-width="3" />
+  <path d="M407 184h24v31h-24zM443 179h23v36h-23zM480 187h27v28h-27z" fill="#83c9b0" stroke="#517f79" stroke-width="3" />
+  <circle cx="302" cy="316" r="27" fill="#ffe49b" stroke="#e5b54d" stroke-width="4" />
+  <path d="M302 301v16l11 8" fill="none" stroke="#9b7141" stroke-width="4" stroke-linecap="round" />
+  <ellipse cx="302" cy="365" rx="83" ry="12" fill="#d9d4f0" />
+  <path d="M276 286c2-28 15-43 34-43 22 0 35 18 35 45l-6 34h-57z" fill="#73b9a8" stroke="#314365" stroke-width="5" />
+  <circle cx="310" cy="218" r="42" fill="#f6c59e" stroke="#314365" stroke-width="5" />
+  <path d="M269 216c0-29 17-48 43-48 25 0 40 15 41 39-12-4-26-12-34-21-11 14-27 21-50 21" fill="#49577c" stroke="#314365" stroke-width="5" />
+  <circle cx="297" cy="219" r="4" fill="#314365" /><circle cx="323" cy="219" r="4" fill="#314365" />
+  <path d="M299 234c7 5 14 5 21 0" fill="none" stroke="#a95055" stroke-width="4" stroke-linecap="round" />
+  <path d="M276 309l-23 29M342 310l22 29" stroke="#314365" stroke-width="7" stroke-linecap="round" />
+  <circle cx="571" cy="115" r="23" fill="#fff" stroke="#d3ceec" stroke-width="4" />
+  <path d="M561 115l7 7 14-16" fill="none" stroke="#69ad88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

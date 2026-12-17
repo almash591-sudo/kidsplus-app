@@ -1,0 +1,69 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Мытьё рук помогает остановить микробы</title>
+  <desc id="desc">
+    Ребёнок моет руки с мылом под струёй воды; стрелка микробов останавливается у чистых рук.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eff7ff" />
+  <circle cx="414" cy="50" r="24" fill="#ffd166" />
+  <path d="M0 267q112-34 240 0t240 0v53H0" fill="#d5ebd6" />
+  <g fill="#78b6df" stroke="#4e90ba" stroke-width="4">
+    <rect x="51" y="97" width="50" height="25" rx="13" transform="rotate(-15 76 109)" />
+    <rect x="125" y="143" width="45" height="24" rx="12" transform="rotate(12 147 155)" />
+    <rect x="65" y="205" width="44" height="23" rx="12" transform="rotate(17 87 216)" />
+  </g>
+  <g fill="#263b53">
+    <circle cx="75" cy="109" r="3" />
+    <circle cx="146" cy="155" r="3" />
+    <circle cx="87" cy="216" r="3" />
+  </g>
+  <path
+    d="M44 162h106m-22-18 22 18-22 18"
+    fill="none"
+    stroke="#7f91ae"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M178 135v53m-8-14h28v14h-28z"
+    fill="#f3bd83"
+    stroke="#9c744b"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path d="M196 159h25v42q0 11-10 11h-15z" fill="#b9def2" stroke="#6c9eb7" stroke-width="4" />
+  <path
+    d="M205 212c-8 13-7 19 0 22 8-3 9-9 0-22m26-16c-8 11-6 17 0 20 7-3 9-9 0-20m-17 15c-8 11-6 17 0 20 7-3 9-9 0-20"
+    fill="#6db9e8"
+  />
+  <path d="M279 162h40" stroke="#7f91ae" stroke-width="5" stroke-dasharray="7 8" />
+  <path
+    d="m306 149 14 13-14 13"
+    fill="none"
+    stroke="#7f91ae"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="m340 139 17 7 15-9 13 15-7 17 8 15-15 12-16-8-17 7-11-15 8-15-7-15z"
+    fill="#fff0c1"
+    stroke="#e9ae43"
+    stroke-width="4"
+  />
+  <path d="M336 199h54" stroke="#d86a73" stroke-width="7" stroke-linecap="round" />
+  <path d="M342 216h43" stroke="#70a76d" stroke-width="7" stroke-linecap="round" />
+  <path
+    d="M360 205v-20m-11 9 11 11 12-11"
+    fill="none"
+    stroke="#70a76d"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

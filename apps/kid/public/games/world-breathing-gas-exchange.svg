@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Обмен кислорода и углекислого газа в лёгких</title>
+  <desc id="desc">Вокруг воздушного мешочка проходит капилляр: синие точки кислорода входят в кровь, красные точки углекислого газа переходят в мешочек.</desc>
+  <rect width="640" height="420" rx="34" fill="#eff8ff"/>
+  <circle cx="302" cy="210" r="118" fill="#fff" stroke="#82bed7" stroke-width="9"/>
+  <circle cx="302" cy="210" r="75" fill="#dff7ff" stroke="#57a8c9" stroke-width="8"/>
+  <path d="M108 132 C152 94 204 100 238 122 M105 286 C146 327 203 324 238 299 M367 119 C411 96 465 99 516 138 M368 300 C415 328 470 315 518 276" fill="none" stroke="#e98a88" stroke-width="27" stroke-linecap="round"/>
+  <path d="M107 132 C152 94 204 100 238 122 M105 286 C146 327 203 324 238 299 M367 119 C411 96 465 99 516 138 M368 300 C415 328 470 315 518 276" fill="none" stroke="#ffd6d3" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 19"/>
+  <g fill="#548fd5" stroke="#fff" stroke-width="3"><circle cx="248" cy="162" r="12"/><circle cx="238" cy="208" r="12"/><circle cx="251" cy="254" r="12"/><circle cx="220" cy="185" r="9"/><circle cx="217" cy="234" r="9"/></g>
+  <g fill="#ed665f" stroke="#fff" stroke-width="3"><circle cx="364" cy="164" r="12"/><circle cx="376" cy="209" r="12"/><circle cx="361" cy="254" r="12"/><circle cx="390" cy="185" r="9"/><circle cx="391" cy="234" r="9"/></g>
+  <path d="M258 175 L282 182 M258 225 L282 218" stroke="#548fd5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M277 168 L289 184 L269 186 M277 232 L289 216 L269 214" fill="none" stroke="#548fd5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M358 184 L332 176 M358 229 L332 238" stroke="#ed665f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M338 168 L327 175 L344 184 M338 245 L327 238 L344 229" fill="none" stroke="#ed665f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="101" cy="78" r="11" fill="#7bcab1"/><circle cx="536" cy="326" r="10" fill="#ffd06f"/><circle cx="548" cy="87" r="7" fill="#b29ae1"/>
+</svg>

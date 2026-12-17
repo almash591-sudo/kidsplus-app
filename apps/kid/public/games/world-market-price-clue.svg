@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Цена — одна из подсказок</title>
+  <desc id="desc">Ценник лежит рядом с яблоками, весами и корзиной, а взрослый поддерживает ребёнка, выбирающего покупку.</desc>
+  <rect width="640" height="420" rx="34" fill="#f5f2ff"/>
+  <circle cx="320" cy="210" r="165" fill="#e9e3fa"/>
+  <path d="M73 311h492" stroke="#b0a5ca" stroke-width="9" stroke-linecap="round"/>
+  <path d="M106 185h151l-16 112h-119z" fill="#dfc49e" stroke="#594d71" stroke-width="5"/>
+  <path d="M124 185q52-70 115 0" fill="none" stroke="#a9764e" stroke-width="7"/>
+  <circle cx="150" cy="207" r="19" fill="#e55245"/><circle cx="200" cy="218" r="19" fill="#f2bd46"/>
+  <path d="M150 189q2-11 13-10M200 200q2-11 13-10" fill="none" stroke="#4c8b56" stroke-width="5"/>
+  <path d="M236 201l55-11 18 57-55 11z" fill="#fff" stroke="#594d71" stroke-width="4"/><circle cx="249" cy="209" r="4" fill="#594d71"/><path d="M265 215l24-5M270 231l24-5" stroke="#8a78ad" stroke-width="4" stroke-linecap="round"/>
+  <path d="M356 243h122M417 147v112M375 164h84" stroke="#594d71" stroke-width="6" stroke-linecap="round"/>
+  <path d="M370 164l-20 41h40zM464 164l-20 41h40z" fill="#f2bd46" stroke="#594d71" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M382 263h70" stroke="#594d71" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="506" cy="164" r="29" fill="#c98d68" stroke="#594d71" stroke-width="4"/>
+  <path d="M476 158c8-32 48-38 63-9-21-3-38 2-52 15" fill="#514766"/>
+  <path d="M469 212c14-27 58-28 74 0v97h-74z" fill="#8fb9e5" stroke="#594d71" stroke-width="4"/>
+  <circle cx="555" cy="156" r="26" fill="#e7ae85" stroke="#594d71" stroke-width="4"/>
+  <path d="M528 150c6-29 41-34 56-8-17-4-34 1-47 13" fill="#514766"/>
+  <path d="M519 202c11-22 49-23 64 0v107h-64z" fill="#ee9daf" stroke="#594d71" stroke-width="4"/>
+  <path d="M503 246l19 4" stroke="#c98d68" stroke-width="9" stroke-linecap="round"/>
+  <path d="M317 128l8-17 8 17 18 8-18 8-8 17-8-17-18-8z" fill="#f1c457"/>
+</svg>

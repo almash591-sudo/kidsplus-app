@@ -1,0 +1,74 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Житель со взрослым ищет ответственную службу</title>
+  <desc id="desc">
+    Ребёнок и взрослый смотрят на карту района и находят организацию, которая отвечает за парк.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef1ff" />
+  <circle cx="420" cy="47" r="24" fill="#ffd166" />
+  <path d="M0 245q119-28 241 0t239 0v75H0" fill="#c8e6ce" />
+  <rect
+    x="253"
+    y="73"
+    width="179"
+    height="168"
+    rx="12"
+    fill="#fff"
+    stroke="#788eb7"
+    stroke-width="5"
+  />
+  <path
+    d="M244 83l98-53 99 53"
+    fill="#7488b1"
+    stroke="#657ba2"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <rect x="283" y="112" width="119" height="87" rx="10" fill="#e9f4ff" />
+  <path
+    d="M298 178q21-46 43-23t39-27"
+    fill="none"
+    stroke="#dfbd7d"
+    stroke-width="12"
+    stroke-linecap="round"
+  />
+  <circle cx="314" cy="158" r="6" fill="#f27c67" />
+  <circle cx="380" cy="143" r="6" fill="#f27c67" />
+  <rect x="319" y="201" width="48" height="40" rx="8" fill="#d2e8dd" />
+  <path d="M343 201v40" stroke="#fff" stroke-width="4" />
+  <path d="M265 99h18m121 0h18" stroke="#f0c767" stroke-width="7" stroke-linecap="round" />
+  <circle cx="137" cy="194" r="22" fill="#f3bd91" />
+  <path d="M115 192q1-29 22-29 23 0 23 29v8h-45z" fill="#4c3b4b" />
+  <path d="M116 220q21-12 43 0l9 54h-61z" fill="#e98768" />
+  <path d="M127 274l-7 29m28-29 7 29" stroke="#415978" stroke-width="8" stroke-linecap="round" />
+  <circle cx="204" cy="186" r="26" fill="#aa7456" />
+  <path d="M177 185q2-34 27-34 27 0 27 33v9h-54z" fill="#65536a" />
+  <path d="M177 215q27-15 54 0l9 61h-72z" fill="#7487c6" />
+  <path d="M194 276l-7 27m34-27 7 27" stroke="#415978" stroke-width="9" stroke-linecap="round" />
+  <rect
+    x="98"
+    y="80"
+    width="106"
+    height="69"
+    rx="14"
+    fill="#fff"
+    stroke="#99aac4"
+    stroke-width="4"
+  />
+  <path d="M118 103h65m-65 17h44" stroke="#9ab4c3" stroke-width="5" stroke-linecap="round" />
+  <path d="M184 138l14 11" stroke="#99aac4" stroke-width="4" />
+  <circle cx="390" cy="263" r="19" fill="#f3bd91" />
+  <path d="M371 285q19-16 38 0v35h-38" fill="#67a987" />
+  <path
+    d="M390 244v-28m-11 12 11-12 11 12"
+    fill="none"
+    stroke="#507c6d"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

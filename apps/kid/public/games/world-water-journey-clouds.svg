@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Испарение и образование облака</title>
+  <desc id="desc">Солнечные лучи греют поверхность воды, невидимый пар поднимается, а в прохладном воздухе собираются крошечные капли облака.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a9ddff"/><stop offset="1" stop-color="#f7fcff"/></linearGradient>
+    <marker id="up" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#47a4ce"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="91" cy="75" r="39" fill="#ffd45c"/>
+  <g stroke="#f2b83d" stroke-width="6" stroke-linecap="round">
+    <path d="m91 20 0-13m-53 34-12-7m118 0 12-7M38 104l-12 7m118-7 12 7"/>
+  </g>
+  <path d="M0 221c73-19 136-9 204 0 64 9 147-10 276-2v101H0Z" fill="#54b8e3"/>
+  <path d="M0 233c76-15 138-6 208 3 62 8 146-8 272-3" fill="none" stroke="#2d8ec1" stroke-width="5" opacity=".7"/>
+  <path d="M156 212c-17-23-14-49 3-70m63 71c-16-29-10-60 8-84m53 82c-9-24-6-43 8-60" fill="none" stroke="#47a4ce" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 12" marker-end="url(#up)"/>
+  <g fill="#fff" stroke="#70afd0" stroke-width="3">
+    <path d="M219 91c0-17 13-30 30-30 7-20 37-22 48-5 20-7 40 8 39 28 19 10 14 35-8 39h-87c-23-2-33-22-22-32Z"/>
+  </g>
+  <g fill="#69c9e8" stroke="#3697bf" stroke-width="2">
+    <circle cx="247" cy="94" r="7"/><circle cx="273" cy="79" r="6"/><circle cx="296" cy="101" r="8"/><circle cx="319" cy="88" r="5"/><circle cx="281" cy="111" r="5"/>
+  </g>
+  <g fill="#fff" opacity=".75"><circle cx="363" cy="69" r="4"/><circle cx="388" cy="97" r="3"/><circle cx="174" cy="102" r="4"/><circle cx="126" cy="157" r="3"/></g>
+  <g transform="translate(363 218)">
+    <path d="M0-24c-4 10-21 25-21 39a21 21 0 0 0 42 0C21 1 4-14 0-24Z" fill="#73d3ef" stroke="#278fc0" stroke-width="3"/>
+    <circle cx="-7" cy="13" r="2.5" fill="#24516d"/><circle cx="7" cy="13" r="2.5" fill="#24516d"/>
+    <path d="M-5 21q5 5 10 0" fill="none" stroke="#24516d" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

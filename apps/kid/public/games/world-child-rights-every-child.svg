@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Права есть у каждого ребёнка</title>
+  <desc id="desc">Дети с разными особенностями и из разных семей вместе стоят вокруг большого знака защиты.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f6ff"/><stop offset="1" stop-color="#fff5e3"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <circle cx="480" cy="270" r="132" fill="#e6f4ff"/><path d="M480 160 552 190v62c0 52-31 93-72 116-41-23-72-64-72-116v-62z" fill="#68b9a2" stroke="#398b7a" stroke-width="8"/><path d="m445 255 24 24 49-58" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#fff" stroke-width="8"><circle cx="230" cy="232" r="40" fill="#f2bb8a"/><path d="M172 371c5-58 27-85 58-85s53 27 58 85z" fill="#f28e79"/><circle cx="727" cy="232" r="40" fill="#d68f66"/><path d="M669 371c5-58 27-85 58-85s53 27 58 85z" fill="#9d93e7"/><circle cx="352" cy="336" r="35" fill="#c78262"/><path d="M302 433c4-48 21-70 50-70s46 22 50 70z" fill="#f2c64f"/><circle cx="608" cy="336" r="35" fill="#efc18f"/><path d="M558 433c4-48 21-70 50-70s46 22 50 70z" fill="#6eabd7"/></g>
+  <path d="M213 188q17-28 35 0M710 188q17-28 35 0" fill="none" stroke="#604b3d" stroke-width="8" stroke-linecap="round"/><g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="113">УВАЖЕНИЕ И ЗАЩИТА — ДЛЯ ВСЕХ</text><text x="480" y="466" font-size="18">РАЗНЫЕ ДЕТИ • РАВНЫЕ ПРАВА</text></g>
+</svg>

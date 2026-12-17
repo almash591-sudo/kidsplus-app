@@ -4,10 +4,12 @@ import { playSequence, stopAudio } from '../audio';
 import { fx } from '../fx';
 import { Icon } from '../ui/icons';
 import {
-  LANGUAGE_PHRASES,
+  LANGUAGE_TRACKS,
   LANGUAGE_TOPICS,
-  LANGUAGE_WORDS,
+  loadLanguagePack,
+  type LanguagePack,
   type LanguagePhrase,
+  type LanguageTrackId,
   type LanguageTopic,
   type LanguageWord,
 } from './languageExpeditionData';
@@ -29,6 +31,7 @@ interface CardStat {
 
 interface AdventureProgress {
   migrationVersion: number;
+  track: LanguageTrackId;
   levels: Record<AdventureLanguage, number>;
   cards: Record<string, CardStat>;
   recent: string[];
@@ -36,9 +39,11 @@ interface AdventureProgress {
 }
 
 const STORAGE_KEY = 'kidsplus-language-expedition-v1';
-const PROGRESS_MIGRATION_VERSION = 1;
+const PROGRESS_MIGRATION_VERSION = 31;
+const MAX_LANGUAGE_LEVEL = LANGUAGE_TRACKS[2].maxLevel;
 const DEFAULT_PROGRESS: AdventureProgress = {
   migrationVersion: PROGRESS_MIGRATION_VERSION,
+  track: 'preschool',
   levels: { en: 1, zh: 1 },
   cards: {},
   recent: [],
@@ -62,13 +67,64 @@ const shuffle = <T,>(items: readonly T[]): T[] => {
 const cardKey = (language: AdventureLanguage, kind: 'word' | 'phrase', id: string) =>
   `${language}:${kind}:${id}`;
 
-function migrateLevel(level: number | undefined, migratePreviousCeiling: boolean) {
-  if (migratePreviousCeiling && level === 11) return 12;
-  if (migratePreviousCeiling && level === 9) return 10;
-  if (migratePreviousCeiling && level === 7) return 8;
-  if (migratePreviousCeiling && (level === 5 || level === 6)) return 7;
-  if (migratePreviousCeiling && level === 3) return 4;
-  return Math.max(1, Math.min(13, level ?? 1));
+function migrateLevel(level: number | undefined, migrationVersion: number) {
+  if (
+    level !== undefined &&
+    level >= 18 &&
+    level <= 74 &&
+    level % 2 === 0 &&
+    migrationVersion < (level - 14) / 2
+  )
+    return MAX_LANGUAGE_LEVEL;
+  if (migrationVersion < 29 && level === 72) return 74;
+  if (migrationVersion < 28 && level === 70) return 72;
+  if (migrationVersion < 27 && level === 68) return 70;
+  if (migrationVersion < 26 && level === 66) return 67;
+  if (migrationVersion < 25 && level === 64) return 65;
+  if (migrationVersion < 24 && level === 62) return 63;
+  if (migrationVersion < 23 && level === 60) return 61;
+  if (migrationVersion < 22 && level === 58) return 59;
+  if (migrationVersion < 21 && level === 56) return 57;
+  if (migrationVersion < 20 && level === 54) return 55;
+  if (migrationVersion < 19 && level === 52) return 53;
+  if (migrationVersion < 18 && level === 50) return 51;
+  if (migrationVersion < 17 && level === 48) return 49;
+  if (migrationVersion < 16 && level === 46) return 47;
+  if (migrationVersion < 15 && level === 44) return 45;
+  if (migrationVersion < 14 && level === 42) return 43;
+  if (migrationVersion < 13 && level === 40) return 41;
+  if (migrationVersion < 12 && level === 38) return 39;
+  if (migrationVersion < 11 && level === 36) return 37;
+  if (migrationVersion < 10 && level === 34) return 35;
+  if (migrationVersion < 9 && level === 32) return 33;
+  if (migrationVersion < 8 && level === 30) return 31;
+  if (migrationVersion < 7 && level === 28) return 29;
+  if (migrationVersion < 6 && level === 26) return 27;
+  if (migrationVersion < 5 && level === 24) return 25;
+  if (migrationVersion < 4 && level === 22) return 23;
+  if (migrationVersion < 3 && level === 20) return 21;
+  if (migrationVersion < 2 && level === 18) return 19;
+  if (migrationVersion < 2 && level === 11) return 12;
+  if (migrationVersion < 2 && level === 9) return 10;
+  if (migrationVersion < 2 && level === 7) return 8;
+  if (migrationVersion < 2 && (level === 5 || level === 6)) return 7;
+  if (migrationVersion < 2 && level === 3) return 4;
+  return Math.max(1, Math.min(MAX_LANGUAGE_LEVEL, level ?? 1));
+}
+
+function trackForLevel(level: number): LanguageTrackId {
+  if (level >= 39) return 'older';
+  if (level >= 13) return 'junior';
+  return 'preschool';
+}
+
+function trackRange(track: LanguageTrackId) {
+  return LANGUAGE_TRACKS.find((item) => item.id === track)!;
+}
+
+function clampLevel(level: number, track: LanguageTrackId) {
+  const { minLevel, maxLevel } = trackRange(track);
+  return Math.max(minLevel, Math.min(maxLevel, level));
 }
 
 function readProgress(): AdventureProgress {
@@ -77,13 +133,28 @@ function readProgress(): AdventureProgress {
       localStorage.getItem(STORAGE_KEY) ?? 'null',
     ) as Partial<AdventureProgress> | null;
     if (!stored) return DEFAULT_PROGRESS;
-    const migratePreviousCeiling = (stored.migrationVersion ?? 0) < PROGRESS_MIGRATION_VERSION;
+    const storedMigrationVersion = stored.migrationVersion ?? 0;
+    const levels = {
+      // Children who mastered the previous final step meet new phrases immediately.
+      en: migrateLevel(stored.levels?.en, storedMigrationVersion),
+      zh: migrateLevel(stored.levels?.zh, storedMigrationVersion),
+    };
+    const inferredTrack = trackForLevel(Math.max(levels.en, levels.zh));
+    const savedTrack = LANGUAGE_TRACKS.some((item) => item.id === stored.track)
+      ? (stored.track as LanguageTrackId)
+      : 'preschool';
+    const trackOrder: Record<LanguageTrackId, number> = {
+      preschool: 0,
+      junior: 1,
+      older: 2,
+    };
+    const track = trackOrder[inferredTrack] > trackOrder[savedTrack] ? inferredTrack : savedTrack;
     return {
       migrationVersion: PROGRESS_MIGRATION_VERSION,
+      track,
       levels: {
-        // Children who mastered the previous final step meet new phrases immediately.
-        en: migrateLevel(stored.levels?.en, migratePreviousCeiling),
-        zh: migrateLevel(stored.levels?.zh, migratePreviousCeiling),
+        en: clampLevel(levels.en, track),
+        zh: clampLevel(levels.zh, track),
       },
       cards: stored.cards ?? {},
       recent: stored.recent ?? [],
@@ -152,28 +223,53 @@ function makeChoices(
 }
 
 function makeSession(
+  pack: LanguagePack,
   topic: LanguageTopic,
   language: AdventureLanguage,
   level: number,
   progress: AdventureProgress,
 ): Round[] {
+  const choiceCount = level === 1 ? 3 : level === 2 ? 4 : 5;
+  const availableWords = pack.words.filter((word) => (word.minLevel ?? 1) <= level);
   const wordPool =
-    topic === 'mix' ? LANGUAGE_WORDS : LANGUAGE_WORDS.filter((word) => word.topic === topic);
+    topic === 'mix' ? availableWords : availableWords.filter((word) => word.topic === topic);
+  const fallbackWordPool = pack.fallbackWords.filter(
+    (word) => topic === 'mix' || word.topic === topic,
+  );
+  const wordChoicePool =
+    new Set(wordPool.map((word) => word.emoji)).size < choiceCount
+      ? [...wordPool, ...fallbackWordPool]
+      : wordPool;
+  const availablePhrases = pack.phrases.filter((phrase) => (phrase.minLevel ?? 2) <= level);
+  const phraseChoicePool =
+    new Set(availablePhrases.map((phrase) => phrase.scene)).size < choiceCount
+      ? [...availablePhrases, ...pack.fallbackPhrases]
+      : availablePhrases;
   const phrasePool =
     topic === 'mix'
-      ? LANGUAGE_PHRASES.filter((phrase) => (phrase.minLevel ?? 2) <= level)
-      : LANGUAGE_PHRASES.filter(
-          (phrase) => phrase.topic === topic && (phrase.minLevel ?? 2) <= level,
-        );
+      ? availablePhrases
+      : availablePhrases.filter((phrase) => phrase.topic === topic);
   const desiredPhraseCount = level === 1 ? 0 : level === 2 ? 2 : level >= 5 ? 5 : 3;
   const phraseCount = Math.min(desiredPhraseCount, phrasePool.length);
   const wordCount = SESSION_SIZE - phraseCount;
-  const words = weightedSample(
-    wordPool,
-    wordCount,
-    (word) => cardKey(language, 'word', word.id),
-    progress,
+  const freshAdvancedWords = wordPool
+    .filter((word) => word.minLevel && !progress.cards[cardKey(language, 'word', word.id)]?.last)
+    .sort((a, b) => (b.minLevel ?? 0) - (a.minLevel ?? 0));
+  const featuredWords = freshAdvancedWords.slice(0, wordCount);
+  const featuredWordIds = new Set(featuredWords.map((word) => word.id));
+  const pendingAdvancedWordIds = new Set(freshAdvancedWords.map((word) => word.id));
+  const familiarWords = wordPool.filter(
+    (word) => !featuredWordIds.has(word.id) && !pendingAdvancedWordIds.has(word.id),
   );
+  const words = [
+    ...featuredWords,
+    ...weightedSample(
+      familiarWords,
+      wordCount - featuredWords.length,
+      (word) => cardKey(language, 'word', word.id),
+      progress,
+    ),
+  ];
   // Newly introduced stories go first. If there are more fresh stories than this session can hold,
   // leave the rest for the next expedition instead of mixing them behind familiar cards.
   const freshAdvanced = phrasePool
@@ -196,31 +292,40 @@ function makeSession(
       progress,
     ),
   ];
-  const availablePhrases = LANGUAGE_PHRASES.filter((phrase) => (phrase.minLevel ?? 2) <= level);
-  const choiceCount = level === 1 ? 3 : level === 2 ? 4 : 5;
-  const rounds: Round[] = featuredPhrases.map((target) => ({
-    kind: 'phrase',
-    key: cardKey(language, 'phrase', target.id),
-    target,
-    choices: makeChoices(target, availablePhrases, choiceCount),
-  }));
-  const remainingPhrases = phrases.slice(featuredPhrases.length);
-  words.forEach((target, i) => {
-    rounds.push({
-      kind: 'word',
+  const rounds: Round[] = [
+    ...featuredPhrases.map((target) => ({
+      kind: 'phrase' as const,
+      key: cardKey(language, 'phrase', target.id),
+      target,
+      choices: makeChoices(target, phraseChoicePool, choiceCount),
+    })),
+    ...featuredWords.map((target) => ({
+      kind: 'word' as const,
       key: cardKey(language, 'word', target.id),
       target,
-      choices: makeChoices(target, wordPool, choiceCount),
-    });
+      choices: makeChoices(target, wordChoicePool, choiceCount),
+    })),
+  ];
+  const remainingPhrases = phrases.slice(featuredPhrases.length);
+  const remainingWords = words.slice(featuredWords.length);
+  for (let i = 0; i < Math.max(remainingWords.length, remainingPhrases.length); i++) {
+    const word = remainingWords[i];
+    if (word)
+      rounds.push({
+        kind: 'word',
+        key: cardKey(language, 'word', word.id),
+        target: word,
+        choices: makeChoices(word, wordChoicePool, choiceCount),
+      });
     const phrase = remainingPhrases[i];
     if (phrase)
       rounds.push({
         kind: 'phrase',
         key: cardKey(language, 'phrase', phrase.id),
         target: phrase,
-        choices: makeChoices(phrase, availablePhrases, choiceCount),
+        choices: makeChoices(phrase, phraseChoicePool, choiceCount),
       });
-  });
+  }
   return rounds.slice(0, SESSION_SIZE);
 }
 
@@ -245,6 +350,9 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
   const [language, setLanguage] = useState<AdventureLanguage>('en');
   const [topic, setTopic] = useState<LanguageTopic>('mix');
   const [progress, setProgress] = useState(readProgress);
+  const [languagePack, setLanguagePack] = useState<LanguagePack | null>(null);
+  const [packError, setPackError] = useState<string | null>(null);
+  const [packRequest, setPackRequest] = useState(0);
   const [showWords, setShowWords] = useState(false);
   const [rounds, setRounds] = useState<Round[]>([]);
   const [index, setIndex] = useState(0);
@@ -260,6 +368,23 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
   const round = rounds[index];
   const activeTopic = LANGUAGE_TOPICS.find((item) => item.id === topic)!;
   const progressLevel = progress.levels[language];
+  const selectedTrack = trackRange(progress.track);
+  const packReady = languagePack?.track === progress.track;
+
+  useEffect(() => {
+    if (phase !== 'topic') return;
+    let active = true;
+    void loadLanguagePack(progress.track)
+      .then((pack) => {
+        if (active) setLanguagePack(pack);
+      })
+      .catch(() => {
+        if (active) setPackError('Не удалось загрузить слова. Проверьте соединение и повторите.');
+      });
+    return () => {
+      active = false;
+    };
+  }, [packRequest, phase, progress.track]);
 
   useEffect(
     () => () => {
@@ -280,9 +405,22 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
     });
   };
 
+  const selectTrack = (track: LanguageTrackId) => {
+    setPackError(null);
+    commitProgress((previous) => ({
+      ...previous,
+      track,
+      levels: {
+        en: clampLevel(previous.levels.en, track),
+        zh: clampLevel(previous.levels.zh, track),
+      },
+    }));
+  };
+
   const begin = (selectedTopic: LanguageTopic) => {
-    const level = progress.levels[language];
-    const session = makeSession(selectedTopic, language, level, progress);
+    if (!languagePack || languagePack.track !== progress.track) return;
+    const level = clampLevel(progress.levels[language], progress.track);
+    const session = makeSession(languagePack, selectedTopic, language, level, progress);
     const firstRound = session[0];
     if (firstRound) void playSequence(promptSpeech(firstRound, language));
     const recent = [...session.map((item) => item.key), ...progress.recent].slice(0, 40);
@@ -361,12 +499,10 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
       setSolved(false);
       return;
     }
-    const nextLevel =
-      firstTryCount >= 7
-        ? Math.min(13, levelAtStart + 1)
-        : firstTryCount <= 3
-          ? Math.max(1, levelAtStart - 1)
-          : levelAtStart;
+    const nextLevel = clampLevel(
+      firstTryCount >= 7 ? levelAtStart + 1 : firstTryCount <= 3 ? levelAtStart - 1 : levelAtStart,
+      progress.track,
+    );
     commitProgress((previous) => ({
       ...previous,
       levels: { ...previous.levels, [language]: nextLevel },
@@ -457,13 +593,46 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
               <p>{language === 'en' ? 'Английский' : 'Китайский'}</p>
               <h1 id="language-topic-title">Выбери мир</h1>
               <span>
-                Ступень {progressLevel} из 13 ·{' '}
+                Ступень {progressLevel} из {selectedTrack.maxLevel} ·{' '}
                 {progressLevel >= 4
                   ? 'новые истории идут первыми'
                   : 'задания станут сложнее по твоим ответам'}
               </span>
             </div>
           </div>
+          <div className="language-track-picker" role="group" aria-label="Возрастная группа">
+            {LANGUAGE_TRACKS.map((track) => (
+              <button
+                type="button"
+                key={track.id}
+                className="language-track-option"
+                aria-pressed={progress.track === track.id}
+                onClick={() => selectTrack(track.id)}
+              >
+                <span aria-hidden="true">{track.emoji}</span>
+                <strong>{track.title}</strong>
+                <small>
+                  Уровни {track.minLevel}–{track.maxLevel}
+                </small>
+              </button>
+            ))}
+          </div>
+          {!packReady && (
+            <div className="language-pack-status" role={packError ? 'alert' : 'status'}>
+              {packError ?? 'Загружаем слова…'}
+              {packError && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPackError(null);
+                    setPackRequest((value) => value + 1);
+                  }}
+                >
+                  Повторить
+                </button>
+              )}
+            </div>
+          )}
           <button
             type="button"
             className="language-word-toggle"
@@ -478,6 +647,7 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
                 type="button"
                 key={item.id}
                 className="language-topic"
+                disabled={!packReady}
                 onClick={() => {
                   fx.tap();
                   begin(item.id);
@@ -572,7 +742,10 @@ export function LanguageExpeditionScreen({ onExit }: { onExit: () => void }) {
             </b>
           </p>
           <p>
-            Твоя ступень: <b>{result.nextLevel} из 13</b>
+            Твоя ступень:{' '}
+            <b>
+              {result.nextLevel} из {selectedTrack.maxLevel}
+            </b>
           </p>
           <div className="language-finish-actions">
             <button type="button" className="language-next" onClick={() => setPhase('topic')}>

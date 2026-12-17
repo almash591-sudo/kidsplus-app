@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Долгота показывает восток и запад</title>
+  <desc id="desc">На глобусе выделен нулевой меридиан через Гринвич; другие меридианы изгибаются к полюсам.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="95" y="65" width="770" height="410" rx="30" fill="#fff"/></g>
+  <circle cx="480" cy="275" r="164" fill="#77c6dc"/><path d="M375 207c35-45 67-35 92-8 22 24 48 36 83 21l50 39-41 56-85 72-93-17-58-64z" fill="#65b88e"/><path d="M358 163c90 67 90 157 0 224M411 120c47 91 47 220 0 310M480 111v328M549 120c-47 91-47 220 0 310M602 163c-90 67-90 157 0 224" fill="none" stroke="#fff" stroke-width="5" opacity=".95"/><path d="M480 111v328" stroke="#f09d4b" stroke-width="9" stroke-linecap="round"/><circle cx="480" cy="275" r="7" fill="#fff"/>
+  <g font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#466c82"><text x="642" y="202">ЗАПАД</text><text x="672" y="280">0° • ГРИНВИЧ</text><text x="642" y="357">ВОСТОК</text></g>
+  <g fill="none" stroke="#efa44c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M266 224h-70m0 0 20-17m-20 17 20 17M694 326h70m0 0-20-17m20 17-20 17"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#55758a"><text x="480" y="93">СЕВЕРНЫЙ ПОЛЮС</text><text x="480" y="461">ЮЖНЫЙ ПОЛЮС</text></g>
+</svg>

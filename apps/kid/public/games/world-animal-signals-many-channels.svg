@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Разные способы передавать сигналы</title>
+  <desc id="desc">Птица подаёт звуковой сигнал, пчела двигается рядом с цветами, а муравьи идут по запаховой дорожке.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7f6ff"/><stop offset="1" stop-color="#fff5db"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="405" cy="52" r="24" fill="#ffd36c"/>
+  <path d="M0 224c95-18 159 3 244-1 75-4 148-22 236-4v101H0Z" fill="#d5e8b3"/>
+  <path d="M53 210V91m-1 88c-17-13-22-29-21-46m22 43c22-13 30-28 29-48" fill="none" stroke="#748f5a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M32 89c13-19 31-20 45-9 12 9 10 24-4 30l-20 9-20-9c-10-5-10-14-1-21Z" fill="#75a9c1"/>
+  <circle cx="66" cy="94" r="3" fill="#263a44"/>
+  <path d="M85 105 99 111 84 116" fill="#e6a94f"/>
+  <path d="M105 88c14 8 14 17 0 24m14-34c24 13 24 31 0 44" fill="none" stroke="#42a7cc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M237 171c-8-10-8-24 2-31 10-7 22-1 22 8 0 7-6 10-12 8 5-10 18-11 24-4 9 10 1 24-12 25-8 1-15-2-24-6Z" fill="#f2bd42" stroke="#b8872c" stroke-width="3"/>
+  <path d="M249 149c-1-13-7-17-12-19m12 18c7-13 13-15 19-16" fill="none" stroke="#53646a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M232 168c-13 6-16 13-6 19m19-17c-8 12-6 20 8 21m1-24c8 11 15 11 22 4" fill="none" stroke="#8d7a47" stroke-width="3" stroke-linecap="round"/>
+  <path d="M208 210v-24m0 14c-11-7-14-15-14-23m14 22c11-7 15-15 15-23" fill="none" stroke="#508f52" stroke-width="5" stroke-linecap="round"/>
+  <path d="M190 188c-10-7-9-18 1-20 8-2 12 7 6 12 10-1 13 9 6 14" fill="#f191a7"/>
+  <path d="M289 184c27-18 54-3 62 18 7 17-10 28-28 17-16-9-29-17-34-35Z" fill="none" stroke="#bb8a55" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g fill="#a17a4f" stroke="#654d38" stroke-width="2">
+    <ellipse cx="309" cy="193" rx="9" ry="6"/><ellipse cx="321" cy="195" rx="8" ry="6"/><ellipse cx="333" cy="199" rx="8" ry="6"/>
+    <ellipse cx="343" cy="208" rx="9" ry="6"/><ellipse cx="357" cy="219" rx="8" ry="6"/>
+  </g>
+  <path d="M377 207c-13-13 2-25 16-20 10-15 31-7 30 7 15 9 8 24-7 24h-27c-7 0-11-4-12-11Z" fill="#e45c58"/>
+  <path d="M395 192c5 7 7 12 7 20m11-25c-2 7-2 14 0 22" stroke="#9b3939" stroke-width="3"/>
+  <path d="M35 258h411" stroke="#adc58d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="259" r="4" fill="#6c8c65"/><circle cx="237" cy="259" r="4" fill="#6c8c65"/><circle cx="421" cy="259" r="4" fill="#6c8c65"/>
+</svg>

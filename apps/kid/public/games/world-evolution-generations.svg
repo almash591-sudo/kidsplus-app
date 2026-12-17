@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Inherited traits can become more common over generations</title>
+  <desc id="desc">Two groups of finches are separated by a long arrow to show gradual population change, not one bird changing its beak.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EBF3FF"/><stop offset="1" stop-color="#FFF0E1"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4C5F70" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="827" cy="89" r="47" fill="#F2D477" opacity=".78"/><path d="M0 431q215-46 454 2t506-4v111H0z" fill="#DDEBDD"/>
+  <g filter="url(#shade)"><rect x="72" y="103" width="816" height="325" rx="34" fill="#fff"/></g>
+  <rect x="109" y="148" width="298" height="221" rx="25" fill="#F4F0E7"/><rect x="553" y="148" width="298" height="221" rx="25" fill="#EFF5EA"/>
+  <path d="M153 311h207m-173 9v20m141-20v20" stroke="#A67D58" stroke-width="13" stroke-linecap="round"/>
+  <g transform="translate(139 197) scale(.58)"><ellipse cx="74" cy="73" rx="64" ry="48" fill="#A17D62"/><circle cx="122" cy="37" r="29" fill="#AF8C6D"/><path d="M99 35q2-32 29-29 21 3 23 32-27-12-52-3" fill="#51433D"/><circle cx="130" cy="38" r="4" fill="#292929"/><path d="M148 43 171 48l-23 10z" fill="#DAAA4A"/></g>
+  <g transform="translate(244 197) scale(.58)"><ellipse cx="74" cy="73" rx="64" ry="48" fill="#668692"/><circle cx="122" cy="37" r="29" fill="#819EA3"/><path d="M99 35q2-32 29-29 21 3 23 32-27-12-52-3" fill="#41484A"/><circle cx="130" cy="38" r="4" fill="#292929"/><path d="M148 43 171 48l-23 10z" fill="#DAAA4A"/></g>
+  <g fill="#DAAA4A"><ellipse cx="151" cy="346" rx="9" ry="5"/><ellipse cx="178" cy="346" rx="9" ry="5"/><ellipse cx="204" cy="346" rx="9" ry="5"/><ellipse cx="236" cy="346" rx="9" ry="5"/><ellipse cx="263" cy="346" rx="9" ry="5"/><ellipse cx="291" cy="346" rx="9" ry="5"/></g>
+  <path d="M431 251h91m-25-24 25 24-25 24" fill="none" stroke="#83A391" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="477" cy="205" r="7" fill="#A6BBA9"/><circle cx="477" cy="297" r="7" fill="#A6BBA9"/>
+  <path d="M594 311h216m-175 9v20m139-20v20" stroke="#A67D58" stroke-width="13" stroke-linecap="round"/>
+  <g transform="translate(579 190) scale(.58)"><ellipse cx="74" cy="73" rx="64" ry="48" fill="#668692"/><circle cx="122" cy="37" r="29" fill="#819EA3"/><path d="M99 35q2-32 29-29 21 3 23 32-27-12-52-3" fill="#41484A"/><circle cx="130" cy="38" r="4" fill="#292929"/><path d="M148 43 171 48l-23 10z" fill="#DAAA4A"/></g>
+  <g transform="translate(690 190) scale(.58)"><ellipse cx="74" cy="73" rx="64" ry="48" fill="#668692"/><circle cx="122" cy="37" r="29" fill="#819EA3"/><path d="M99 35q2-32 29-29 21 3 23 32-27-12-52-3" fill="#41484A"/><circle cx="130" cy="38" r="4" fill="#292929"/><path d="M148 43 171 48l-23 10z" fill="#DAAA4A"/></g>
+  <g fill="#DAAA4A"><ellipse cx="628" cy="346" rx="9" ry="5"/><ellipse cx="656" cy="346" rx="9" ry="5"/><ellipse cx="684" cy="346" rx="9" ry="5"/><ellipse cx="712" cy="346" rx="9" ry="5"/><ellipse cx="740" cy="346" rx="9" ry="5"/><ellipse cx="768" cy="346" rx="9" ry="5"/></g>
+</svg>

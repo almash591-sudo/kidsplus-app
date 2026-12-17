@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Покупатель выбирает похожий фрукт</title>
+  <desc id="desc">Ребёнок сравнивает корзину с яблоками и пустое место для клубники, решая, подойдёт ли замена.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff5ef"/>
+  <circle cx="320" cy="210" r="165" fill="#ffe7df"/>
+  <path d="M96 310h448" stroke="#d7a99a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M77 186h142l-13 110H91z" fill="#ead2b6" stroke="#594d71" stroke-width="5"/>
+  <path d="M94 186q50-65 108 0" fill="none" stroke="#a9764e" stroke-width="7"/>
+  <circle cx="111" cy="205" r="19" fill="#e55245"/><circle cx="155" cy="218" r="19" fill="#f2bd46"/><circle cx="190" cy="201" r="18" fill="#e55245"/>
+  <path d="M111 187q2-11 13-10M155 200q2-11 13-10M190 183q2-11 13-10" fill="none" stroke="#4c8b56" stroke-width="5"/>
+  <path d="M420 186h142l-13 110h-115z" fill="#ead2b6" stroke="#594d71" stroke-width="5"/>
+  <path d="M437 186q50-65 108 0" fill="none" stroke="#a9764e" stroke-width="7"/>
+  <path d="M464 222q-16-19 0-33q14 2 17 13q6-15 20-14q15 18-3 34q-16 13-34 0z" fill="#d94c63" stroke="#8f3545" stroke-width="3"/>
+  <path d="M477 192q-6-8-12-5M492 192q7-8 12-4" stroke="#4c8b56" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="317" cy="159" r="31" fill="#e7ae85" stroke="#594d71" stroke-width="4"/>
+  <path d="M284 153c8-37 52-41 68-11-21-4-40 1-55 16" fill="#514766"/>
+  <path d="M278 209c15-29 63-30 78 0v101h-78z" fill="#83b7e5" stroke="#594d71" stroke-width="4"/>
+  <path d="M278 243l-49-25M356 243l49-25" stroke="#e7ae85" stroke-width="10" stroke-linecap="round"/>
+  <path d="M274 116q43-43 87 0" fill="none" stroke="#e1a83f" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="320" cy="105" r="5" fill="#e1a83f"/><path d="M305 92l-8-9M335 92l8-9" stroke="#e1a83f" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Семена разносят ветер, вода и животные</title>
+  <desc id="desc">Три сцены показывают пушистое семя, улетающее по ветру, колючее семя на шерсти животного и семя, плывущее по воде.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf6ff"/><stop offset="1" stop-color="#fff5de"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#344963" flood-opacity=".13"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="416" cy="46" r="23" fill="#ffdc7e"/>
+  <g filter="url(#shadow)"><rect x="25" y="78" width="135" height="177" rx="20" fill="#fff"/><rect x="172" y="78" width="135" height="177" rx="20" fill="#fff"/><rect x="319" y="78" width="135" height="177" rx="20" fill="#fff"/></g>
+  <!-- wind-carried dandelion seed -->
+  <path d="M82 220v-52m0 29q-17-18-28-2 14 15 28 2" stroke="#659e67" stroke-width="7" stroke-linecap="round" fill="#82bf78"/><g stroke="#7795a2" stroke-width="3"><path d="M82 160v-32m0 10-19-19m19 19 18-19m-18 29-25-3m25 3 25-3m-25 3-14 19m14-19 15 19"/></g><circle cx="82" cy="129" r="5" fill="#d3ae55"/><path d="M115 124q17-19 28-3" fill="none" stroke="#77aec4" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/><path d="m136 114 9 7-10 5" fill="#77aec4"/>
+  <!-- seed attached to fur -->
+  <path d="M194 204q10-47 50-47 40 0 44 43l-18 24h-57z" fill="#8e7158"/><circle cx="275" cy="178" r="18" fill="#b58b69"/><path d="M281 164q13-19 22-6l-12 11" fill="#775b49"/><circle cx="281" cy="175" r="3" fill="#31323c"/><path d="M208 198q17-25 29 0m3-2q18-28 30-1" fill="none" stroke="#d6b38d" stroke-width="5"/><path d="M229 174l8-10 7 11 11-5-3 13-13 5-11-7z" fill="#e6b849" stroke="#9b763d" stroke-width="3"/>
+  <!-- seed on water -->
+  <path d="M333 199q43-16 87 0v27h-87z" fill="#8bd1e7"/><path d="M338 204q17-9 33 0t33 0 16 0" fill="none" stroke="#fff" stroke-width="4"/><path d="M367 186q-4-25 16-33 17 10 14 31-15 15-30 2z" fill="#d8a85b" stroke="#9a7541" stroke-width="3"/><path d="M382 187v-28" stroke="#77a65f" stroke-width="4"/>
+  <path d="M46 239h93m51 0h93m51 0h93" stroke="#d7e3e8" stroke-width="3" stroke-linecap="round"/>
+</svg>

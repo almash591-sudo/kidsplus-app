@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Путь отходов от дома до сортировки</title>
+  <desc id="desc">Машина забирает контейнеры и везёт их к зданию, где материалы разделяют по видам.</desc>
+  <rect width="640" height="420" rx="34" fill="#eef8ff"/>
+  <circle cx="320" cy="210" r="165" fill="#e2f0fb"/>
+  <path d="M52 316h540" stroke="#9ab4c2" stroke-width="9" stroke-linecap="round"/>
+  <path d="M371 152h190v158H371z" fill="#f2d5a5" stroke="#594d71" stroke-width="5"/>
+  <path d="M355 154l111-74 112 74" fill="#84b6a2" stroke="#594d71" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="405" y="186" width="47" height="54" rx="4" fill="#b7d7e8" stroke="#594d71" stroke-width="4"/>
+  <rect x="477" y="186" width="47" height="54" rx="4" fill="#b7d7e8" stroke="#594d71" stroke-width="4"/>
+  <path d="M403 269h126" stroke="#594d71" stroke-width="6" stroke-linecap="round"/>
+  <path d="M74 237h219v73H74z" fill="#77aeca" stroke="#594d71" stroke-width="5"/>
+  <path d="M293 254h73l40 56H293z" fill="#77aeca" stroke="#594d71" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M312 260h45l25 33h-70z" fill="#d5ecf7" stroke="#594d71" stroke-width="4"/>
+  <circle cx="135" cy="311" r="23" fill="#514766"/><circle cx="135" cy="311" r="10" fill="#fff"/>
+  <circle cx="329" cy="311" r="23" fill="#514766"/><circle cx="329" cy="311" r="10" fill="#fff"/>
+  <path d="M90 211h37v26H90z" fill="#4c9a70" stroke="#594d71" stroke-width="4"/>
+  <path d="M88 206h41l-7-22H96z" fill="#74ba8d" stroke="#594d71" stroke-width="4"/>
+  <path d="M179 210h39v27h-39z" fill="#ecb94f" stroke="#594d71" stroke-width="4"/>
+  <path d="M177 204h43l-8-22h-27z" fill="#f6d575" stroke="#594d71" stroke-width="4"/>
+  <path d="M234 268h45" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M266 253l17 15-17 15" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,71 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Поток частиц движется от Солнца к Земле</title>
+  <desc id="desc">
+    Золотое Солнце посылает через космос тонкие потоки заряженных частиц к голубой Земле.
+  </desc>
+  <defs>
+    <linearGradient id="space" x2="0" y2="1">
+      <stop stop-color="#182653" />
+      <stop offset="1" stop-color="#3b5586" />
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fff9c9" />
+      <stop offset=".58" stop-color="#ffd563" />
+      <stop offset="1" stop-color="#ff955f" />
+    </radialGradient>
+    <linearGradient id="earth" x2="0" y2="1">
+      <stop stop-color="#82e0eb" />
+      <stop offset="1" stop-color="#3064b6" />
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" /></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#space)" />
+  <g fill="#fff" opacity=".7">
+    <circle cx="55" cy="47" r="2" />
+    <circle cx="162" cy="43" r="1.5" />
+    <circle cx="315" cy="53" r="2" />
+    <circle cx="427" cy="78" r="1.5" />
+    <circle cx="143" cy="274" r="1.5" />
+    <circle cx="378" cy="261" r="2" />
+  </g>
+  <circle cx="104" cy="151" r="75" fill="#ffbb58" opacity=".3" filter="url(#glow)" />
+  <circle cx="104" cy="151" r="54" fill="url(#sun)" />
+  <path
+    d="M104 79v-14m0 186v-14m72-86h14m-186 0h14m123-51 10-10m-131 131 10-10m101 0 10 10M53 100 43 90"
+    stroke="#ffe89a"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M178 108q62-23 125 0t90 0M174 139q66-18 126 0t91 0M176 170q70-12 129 0t86 0M177 202q63-7 125 0t87 0"
+    fill="none"
+    stroke="#f8c46d"
+    stroke-width="3"
+    stroke-dasharray="3 9"
+    stroke-linecap="round"
+    opacity=".9"
+  />
+  <circle cx="384" cy="151" r="53" fill="url(#earth)" />
+  <path
+    d="M355 129q17-22 33-11l-2 17 13 6-7 14-15 2-9 19-12-10 5-15-11-8zM405 126l16 8-2 14-13-4z"
+    fill="#8bd28c"
+  />
+  <path d="M60 252h360" stroke="#8ca6d4" stroke-width="1" stroke-dasharray="4 6" opacity=".6" />
+  <rect x="49" y="267" width="382" height="35" rx="17" fill="#f2f5ff" />
+  <text
+    x="240"
+    y="291"
+    fill="#293b63"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Солнце постоянно посылает частицы в космос
+  </text>
+</svg>

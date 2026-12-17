@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Different communities use different sign languages</title>
+  <desc id="desc">A globe is surrounded by two separate conversation cards with distinct hand gestures.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EEF7FF"/><stop offset="1" stop-color="#F8F3FF"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#536A7A" flood-opacity=".13"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <circle cx="480" cy="275" r="143" fill="#fff" filter="url(#shadow)"/>
+  <circle cx="480" cy="275" r="110" fill="#74BED0"/>
+  <path d="M388 267q45-65 93-20 29 26 54-3 28-31 50-7v78q-54-25-86 10-35 39-77 8-24-18-34-12z" fill="#82C48E"/>
+  <path d="M447 168q-29 48-13 90m70-88q31 39 15 83m-63 116q-28-39-16-74m67 72q25-35 16-70" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <path d="M369 275h222M480 165q-48 109 0 220m0-220q48 109 0 220" fill="none" stroke="#fff" stroke-width="5" opacity=".48"/>
+  <g filter="url(#shadow)">
+    <rect x="61" y="143" width="251" height="247" rx="30" fill="#fff"/>
+    <rect x="648" y="143" width="251" height="247" rx="30" fill="#fff"/>
+  </g>
+  <circle cx="185" cy="208" r="32" fill="#E5B08A"/>
+  <path d="M154 207c1-29 22-47 49-39 19 6 27 21 21 41-15-1-26-8-38-20-6 10-16 16-32 18Z" fill="#4C4240"/>
+  <path d="M127 336c-1-59 21-89 59-89s61 30 60 89" fill="#D88667"/>
+  <path d="M153 286v-25m17 25v-35m19 35v-25" stroke="#E5B08A" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="777" cy="208" r="32" fill="#C9835F"/>
+  <path d="M745 207c0-31 25-48 53-37 17 7 24 23 17 43-16-2-28-10-39-22-7 10-16 15-31 16Z" fill="#362F36"/>
+  <path d="M718 336c0-59 22-89 59-89 39 0 61 30 60 89" fill="#779BC4"/>
+  <path d="M744 284v-31m18 31v-22m19 22v-34" stroke="#C9835F" stroke-width="11" stroke-linecap="round"/>
+  <path d="M325 261h59m-17-18 19 18-19 18m269-18h-59m17-18-19 18 19 18" fill="none" stroke="#E4A64C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="117" cy="366" r="8" fill="#F1C86D"/><circle cx="843" cy="366" r="8" fill="#F1C86D"/>
+</svg>

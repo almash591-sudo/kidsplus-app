@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Толстая кишка поглощает воду из остатков</title>
+  <desc id="desc">Вода из пищеварительных остатков проходит через стенку толстой кишки, а остальные материалы продолжают путь.</desc>
+  <rect width="640" height="420" rx="34" fill="#eff8f5"/>
+  <circle cx="320" cy="210" r="165" fill="#dff0e9"/>
+  <path d="M70 315h500" stroke="#9abdb0" stroke-width="9" stroke-linecap="round"/>
+  <path d="M215 133h206q29 0 29 30v110q0 28-30 28H220q-27 0-27-29V161q0-28 22-28z" fill="none" stroke="#e8b15c" stroke-width="23" stroke-linejoin="round"/>
+  <path d="M237 166q28-20 56 0t56 0t56 0M237 197q28-20 56 0t56 0t56 0M237 228q28-20 56 0t56 0t56 0" fill="none" stroke="#f4d28c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M263 166v-42M321 197v-44M376 228v-40" stroke="#6aaac2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M252 113q-16 18 0 32q16-14 0-32zM321 128q-16 18 0 32q16-14 0-32zM377 105q-16 18 0 32q16-14 0-32z" fill="#8bd2e5" stroke="#4c91a3" stroke-width="3"/>
+  <path d="M466 197h68" stroke="#72b394" stroke-width="7" stroke-linecap="round"/><path d="M519 180l18 17-18 17" fill="none" stroke="#72b394" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M528 245q24-29 48 0q-24 29-48 0z" fill="#e7b46b" stroke="#9a7448" stroke-width="4"/>
+  <circle cx="183" cy="257" r="10" fill="#77b48e"/><circle cx="169" cy="278" r="7" fill="#77b48e"/><circle cx="190" cy="284" r="6" fill="#77b48e"/><circle cx="166" cy="245" r="5" fill="#77b48e"/>
+  <path d="M149 127q22-20 44 0M154 116q16-14 32 0" fill="none" stroke="#8c83bb" stroke-width="5" stroke-linecap="round"/>
+</svg>

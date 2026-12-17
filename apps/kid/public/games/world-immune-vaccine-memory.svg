@@ -1,0 +1,103 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Вакцина помогает иммунной системе подготовить память</title>
+  <desc id="desc">
+    Карточка-подсказка показывает особую форму. Защитная клетка учится узнавать её и образует
+    условный символ иммунной памяти. Игла не изображена.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f6f8fc" />
+  <rect
+    x="28"
+    y="52"
+    width="108"
+    height="142"
+    rx="18"
+    fill="#fff"
+    stroke="#8aa4c7"
+    stroke-width="5"
+  />
+  <rect x="43" y="68" width="78" height="88" rx="12" fill="#eaf3ff" />
+  <path d="M82 87l20 24-20 24-20-24z" fill="#f6c94e" stroke="#ad8427" stroke-width="4" />
+  <text
+    x="82"
+    y="179"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#476a98"
+  >
+    ПОДСКАЗКА
+  </text>
+  <path d="M145 122h54" stroke="#6e8fbb" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="m188 111 13 11-13 11"
+    fill="none"
+    stroke="#6e8fbb"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="250" cy="121" r="51" fill="#d4caf5" stroke="#7c68b6" stroke-width="5" />
+  <circle cx="235" cy="118" r="6" fill="#544484" />
+  <circle cx="264" cy="118" r="6" fill="#544484" />
+  <path
+    d="M238 139q12 11 24 0"
+    fill="none"
+    stroke="#66549c"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M244 77l12 17-12 17-12-17z" fill="#f6c94e" stroke="#ad8427" stroke-width="3" />
+  <path d="M305 122h50" stroke="#6e8fbb" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="m344 111 13 11-13 11"
+    fill="none"
+    stroke="#6e8fbb"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="397" cy="121" r="38" fill="#d8d1f6" stroke="#7c68b6" stroke-width="4" />
+  <path
+    d="M397 99v44M375 121h44M381 105l32 32M413 105l-32 32"
+    stroke="#7c68b6"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <text
+    x="250"
+    y="215"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#544484"
+  >
+    ИММУННАЯ СИСТЕМА УЧИТСЯ
+  </text>
+  <text
+    x="240"
+    y="262"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    fill="#44566c"
+  >
+    ЗАПОМНИТЬ КОНКРЕТНУЮ МИШЕНЬ
+  </text>
+  <text
+    x="240"
+    y="286"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    fill="#6b7b91"
+  >
+    ВАКЦИНЫ УСТРОЕНЫ ПО-РАЗНОМУ
+  </text>
+</svg>

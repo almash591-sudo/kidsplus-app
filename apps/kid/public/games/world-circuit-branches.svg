@@ -1,0 +1,110 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Один путь или две ветви</title>
+  <desc id="desc">
+    Слева лампы соединены последовательно в одном контуре, справа показаны две параллельные ветви.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f3f7ff" />
+  <rect
+    x="24"
+    y="41"
+    width="207"
+    height="236"
+    rx="22"
+    fill="#fff"
+    stroke="#d9e5f1"
+    stroke-width="3"
+  />
+  <rect
+    x="249"
+    y="41"
+    width="207"
+    height="236"
+    rx="22"
+    fill="#fff"
+    stroke="#d9e5f1"
+    stroke-width="3"
+  />
+  <text
+    x="127"
+    y="73"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#5e728a"
+  >
+    ОДИН ПУТЬ
+  </text>
+  <text
+    x="352"
+    y="73"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#5e728a"
+  >
+    ДВЕ ВЕТВИ
+  </text>
+  <rect
+    x="45"
+    y="132"
+    width="42"
+    height="59"
+    rx="10"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="3"
+  />
+  <path
+    d="M66 122v10m0 59v37h144v-37m0-59V99H66v23"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="138" cy="99" r="18" fill="#fff1b7" stroke="#e3ae2d" stroke-width="3" />
+  <circle cx="183" cy="99" r="18" fill="#fff1b7" stroke="#e3ae2d" stroke-width="3" />
+  <path
+    d="M132 94l6 8 6-8m-6 8v7m39-15 6 8 6-8m-6 8v7"
+    fill="none"
+    stroke="#ba8d30"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <rect
+    x="270"
+    y="132"
+    width="42"
+    height="59"
+    rx="10"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="3"
+  />
+  <path
+    d="M291 122v10m0 59v37h132v-37m0-59V99H291v23"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M333 99v74m45-74v74" stroke="#4a9d8c" stroke-width="5" stroke-linecap="round" />
+  <circle cx="333" cy="135" r="17" fill="#fff1b7" stroke="#e3ae2d" stroke-width="3" />
+  <circle cx="378" cy="135" r="17" fill="#fff1b7" stroke="#e3ae2d" stroke-width="3" />
+  <path
+    d="M327 130l6 8 6-8m-6 8v7m39-15 6 8 6-8m-6 8v7"
+    fill="none"
+    stroke="#ba8d30"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <path d="M48 255h156m78 0h131" stroke="#dce7f1" stroke-width="8" stroke-linecap="round" />
+</svg>

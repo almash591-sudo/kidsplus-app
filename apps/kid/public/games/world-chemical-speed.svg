@@ -1,0 +1,92 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Температура может изменить скорость реакции</title>
+  <desc id="desc">
+    Слева синие частицы движутся медленнее в прохладной модели. Справа оранжевые частицы движутся
+    быстрее в тёплой модели.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f6f8fc" />
+  <rect x="20" y="24" width="205" height="270" rx="24" fill="#e8f5ff" />
+  <rect x="255" y="24" width="205" height="270" rx="24" fill="#fff0df" />
+  <text
+    x="122"
+    y="60"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="19"
+    font-weight="700"
+    fill="#306887"
+  >
+    ПРОХЛАДНЕЕ
+  </text>
+  <text
+    x="357"
+    y="60"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="19"
+    font-weight="700"
+    fill="#9b5b28"
+  >
+    ТЕПЛЕЕ
+  </text>
+  <circle cx="72" cy="122" r="15" fill="#4d9acb" />
+  <circle cx="151" cy="122" r="15" fill="#4d9acb" />
+  <circle cx="72" cy="198" r="15" fill="#4d9acb" />
+  <circle cx="151" cy="198" r="15" fill="#4d9acb" />
+  <path d="M90 121h24M90 197h24" stroke="#306887" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="m107 113 9 8-9 8M107 189l9 8-9 8"
+    fill="none"
+    stroke="#306887"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M48 240h145" stroke="#bdd8e9" stroke-width="4" stroke-dasharray="5 10" />
+  <circle cx="306" cy="116" r="15" fill="#e78236" />
+  <circle cx="401" cy="142" r="15" fill="#e78236" />
+  <circle cx="315" cy="205" r="15" fill="#e78236" />
+  <circle cx="404" cy="214" r="15" fill="#e78236" />
+  <path
+    d="M329 110l43 18M327 196l51 13M381 155l-45 38"
+    stroke="#b45b23"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="m362 116 11 12-15 2M367 200l11 9-14 3M345 177l-9 16 17-4"
+    fill="none"
+    stroke="#b45b23"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M287 246h141" stroke="#f0c99f" stroke-width="4" stroke-dasharray="5 10" />
+  <text
+    x="122"
+    y="277"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#306887"
+  >
+    ДВИЖЕНИЕ МЕДЛЕННЕЕ
+  </text>
+  <text
+    x="357"
+    y="277"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#9b5b28"
+  >
+    ЧАСТИЦЫ БЫСТРЕЕ
+  </text>
+</svg>

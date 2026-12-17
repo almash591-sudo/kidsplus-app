@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Three of four equal parts</title>
+  <desc id="desc">A strip is divided into four equal squares; three are green and one is empty to show three quarters.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q231-39 475 0t485-4v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <rect x="200" y="202" width="560" height="130" rx="18" fill="#F2F7FA" stroke="#587FAE" stroke-width="8"/>
+  <path d="M340 202v130m140-130v130m140-130v130" stroke="#fff" stroke-width="9"/>
+  <path d="M205 207h420v120H205z" fill="#69B89B"/>
+  <path d="M210 197h552" stroke="#E3AA4F" stroke-width="7" stroke-linecap="round"/><circle cx="210" cy="197" r="10" fill="#E3AA4F"/><circle cx="762" cy="197" r="10" fill="#E3AA4F"/>
+  <path d="M286 363h388" stroke="#A2B6C5" stroke-width="6" stroke-linecap="round"/><circle cx="286" cy="363" r="10" fill="#F0C759"/><circle cx="674" cy="363" r="10" fill="#F0C759"/><path d="M286 351v24m388-24v24" stroke="#A2B6C5" stroke-width="5"/>
+  <g fill="#fff" opacity=".72"><circle cx="270" cy="256" r="8"/><circle cx="410" cy="256" r="8"/><circle cx="550" cy="256" r="8"/></g>
+</svg>

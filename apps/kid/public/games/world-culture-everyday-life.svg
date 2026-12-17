@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Культура в обычной жизни</title>
+  <desc id="desc">Дети слушают историю, играют музыку и помогают взрослому готовить семейное блюдо.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff5e8"/>
+  <circle cx="320" cy="210" r="165" fill="#ffe8cb"/>
+  <path d="M88 310h464" stroke="#d4a976" stroke-width="9" stroke-linecap="round"/>
+  <rect x="101" y="215" width="147" height="92" rx="12" fill="#fff" stroke="#594d71" stroke-width="5"/>
+  <path d="M174 216v90M116 237h44M187 237h44M116 258h43M187 258h43" stroke="#9c8ac0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="148" cy="157" r="33" fill="#eab891" stroke="#594d71" stroke-width="4"/>
+  <path d="M115 154c5-40 54-45 67-9-24 0-40-8-50-21-2 12-8 22-17 30" fill="#534d6d" stroke="#443f5c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M112 203c12-25 57-26 72 0v12h-72z" fill="#8fb9e5" stroke="#594d71" stroke-width="4"/>
+  <path d="M285 303v-88c0-23 42-23 42 0v88" fill="none" stroke="#a580cc" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="306" cy="210" r="16" fill="#fff" stroke="#594d71" stroke-width="4"/>
+  <path d="M299 189c-3-14 3-24 13-27M316 184c1-13 9-21 20-21" fill="none" stroke="#d7a951" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="372" cy="170" r="29" fill="#c88f69" stroke="#594d71" stroke-width="4"/>
+  <path d="M342 166c6-32 44-44 66-15-23-4-38 0-53 15" fill="#554768" stroke="#443f5c" stroke-width="4"/>
+  <path d="M333 219c15-30 65-32 82 0v89h-82z" fill="#f3b4c3" stroke="#594d71" stroke-width="4"/>
+  <path d="M422 255h105M445 242l17 26M478 242l17 26" stroke="#8c6b4c" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="476" cy="224" r="34" fill="#ffe091" stroke="#594d71" stroke-width="4"/>
+  <path d="M454 224c14-13 30-13 44 0M465 239c7 5 15 5 22 0" fill="none" stroke="#a87542" stroke-width="4" stroke-linecap="round"/>
+  <path d="M262 112c14-15 28-15 42 0M275 101c9-10 18-10 27 0" fill="none" stroke="#90bca9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M418 112l9-10 9 10-9 10zM452 117l6-7 6 7-6 7z" fill="#f0c45f"/>
+</svg>

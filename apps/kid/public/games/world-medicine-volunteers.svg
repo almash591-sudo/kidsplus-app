@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Добровольные участники и понятный план</title>
+  <desc>Врач объясняет план исследования взрослому участнику; рядом лежит лист с отметками, а щит напоминает о защите и наблюдении.</desc>
+  <defs><linearGradient id="bg" x1="70" y1="20" x2="890" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#D8F1FF"/><stop offset="1" stop-color="#FCE7D8"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <circle cx="793" cy="103" r="42" fill="#FFE07A"/>
+  <path d="M0 493c161-33 291-22 427 17 175 51 324 5 533-17v107H0V493Z" fill="#A9D6A9"/>
+  <rect x="121" y="319" width="712" height="22" rx="11" fill="#7492A0"/>
+  <path d="M151 341h650l-26 157H177l-26-157Z" fill="#FBFCF8" stroke="#668999" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M445 166c16-34 61-49 98-30 34 18 43 57 29 89l-16 41H451l-12-49c-6-20-4-36 6-51Z" fill="#F1BC96"/>
+  <path d="M440 176c6-53 53-80 95-59 31 15 44 47 36 74-27-3-47-19-60-44-13 24-39 37-71 39Z" fill="#465D78"/>
+  <path d="M407 300c5-48 24-75 61-75 26 0 46 19 60 51l17 48H393l14-24Z" fill="#5BAEAE"/>
+  <circle cx="472" cy="192" r="5" fill="#31485A"/><circle cx="516" cy="192" r="5" fill="#31485A"/>
+  <path d="M478 211c8 7 17 7 25 0" stroke="#B66352" stroke-width="5" stroke-linecap="round"/>
+  <path d="M590 203c14-35 52-52 87-37 34 14 49 51 35 84l-19 48H600l-17-47c-6-18-4-33 7-48Z" fill="#EAB18C"/>
+  <path d="M585 204c1-49 36-79 78-72 41 6 62 44 51 80-30-4-52-21-64-47-14 22-35 35-65 39Z" fill="#795A78"/>
+  <path d="M563 300c12-46 31-69 64-69 30 0 52 23 62 69H563Z" fill="#E89B69"/>
+  <circle cx="620" cy="211" r="5" fill="#31485A"/><circle cx="660" cy="211" r="5" fill="#31485A"/>
+  <path d="M625 230c8 7 16 7 24 0" stroke="#B66352" stroke-width="5" stroke-linecap="round"/>
+  <path d="M280 376h91v102h-91z" fill="#FFF0BB" stroke="#D4A64A" stroke-width="7"/>
+  <path d="m303 407 12 12 28-30m-40 55 12 12 28-30" stroke="#61B499" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M683 410c28 17 54 18 81 0v34c0 37-24 58-41 66-19-8-40-29-40-66v-34Z" fill="#79CDB8" stroke="#458E82" stroke-width="8"/>
+  <path d="m706 448 13 13 25-31" stroke="#FFFDF6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M386 181h44m-18-18v36" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Repeated marks can suggest surface texture</title>
+  <desc id="desc">Short curved strokes suggest soft fur, while tiny dots and irregular lines suggest tree bark and sand.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F8F1E8"/><stop offset="1" stop-color="#E8F3E9"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C6656" flood-opacity=".14"/></filter>
+    <pattern id="fur" width="28" height="26" patternUnits="userSpaceOnUse"><path d="M5 22q3-13 9-16m2 17q1-12 8-18" fill="none" stroke="#A97156" stroke-width="4" stroke-linecap="round"/></pattern>
+    <pattern id="bark" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M8 3 6 15m20-8-4 17M13 29l2-8" stroke="#805B43" stroke-width="4" stroke-linecap="round"/><circle cx="28" cy="28" r="2.5" fill="#B5895D"/></pattern>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="822" cy="92" r="49" fill="#F1D37B" opacity=".72"/><path d="M0 445q214-50 455 3t505-8v100H0z" fill="#D5E6CF"/>
+  <g filter="url(#shade)"><rect x="62" y="115" width="400" height="318" rx="30" fill="#fff"/><rect x="498" y="115" width="400" height="318" rx="30" fill="#fff"/></g>
+  <text x="262" y="157" text-anchor="middle" fill="#718A78" font-family="Arial,sans-serif" font-size="22" font-weight="700">МЯГКАЯ ШЕРСТЬ</text>
+  <ellipse cx="262" cy="287" rx="104" ry="89" fill="#D6A274"/><ellipse cx="262" cy="287" rx="87" ry="72" fill="url(#fur)"/><circle cx="224" cy="264" r="24" fill="#F9EBD8"/><circle cx="299" cy="264" r="24" fill="#F9EBD8"/><circle cx="228" cy="266" r="7" fill="#38434B"/><circle cx="296" cy="266" r="7" fill="#38434B"/><path d="m251 286 20 0-10 12z" fill="#E3A34C"/><path d="M204 350q58 45 116 0" fill="none" stroke="#D1906E" stroke-width="8" stroke-linecap="round"/>
+  <text x="698" y="157" text-anchor="middle" fill="#718A78" font-family="Arial,sans-serif" font-size="22" font-weight="700">КОРА И ПЕСОК</text>
+  <path d="M620 346V238q4-73 77-75 72 3 79 75v108z" fill="#B98C60"/><path d="M632 338V238q4-56 65-61 58 3 66 61v100z" fill="url(#bark)"/><path d="M576 359q72-39 144-6t139-9v46H576z" fill="#E6CA91"/><g fill="#BD955F"><circle cx="618" cy="368" r="4"/><circle cx="647" cy="377" r="3"/><circle cx="672" cy="363" r="5"/><circle cx="711" cy="377" r="4"/><circle cx="751" cy="362" r="3"/><circle cx="794" cy="377" r="5"/><circle cx="829" cy="360" r="4"/></g>
+  <g transform="translate(184 385)"><path d="M0 0h155m-155 19h155m-155 38h155m-155 19h155" stroke="#E7E1D8" stroke-width="4"/><path d="M12 5q2-9 8-12m12 10 6-10m16 13q1-11 8-14m12 11 5-12m18 13q1-9 8-13m14 11 5-9m17 11q2-10 9-13" fill="none" stroke="#9F7058" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

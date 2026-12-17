@@ -1,0 +1,118 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Звёзды возвращают материал для новых миров</title>
+  <desc id="desc">
+    Звезда рассеивает цветные частички в облако газа и пыли. Из облака формируются новые звёзды и
+    планеты.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#111a38" />
+  <circle cx="79" cy="148" r="42" fill="#ffd76c" />
+  <circle cx="79" cy="148" r="28" fill="#fff2bd" />
+  <path
+    d="M79 88v-18M79 226v-18M19 148H3M155 148h-18M36 105l-13-13M135 204l-13-13M122 105l13-13M36 191l-13 13"
+    stroke="#ffcf5a"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="146" cy="110" r="6" fill="#7bcdea" />
+  <circle cx="162" cy="148" r="5" fill="#d896df" />
+  <circle cx="146" cy="189" r="6" fill="#a9d99e" />
+  <circle cx="188" cy="123" r="5" fill="#f0aa73" />
+  <circle cx="190" cy="174" r="6" fill="#87c5ee" />
+  <path d="M199 148h50" stroke="#aebde0" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m238 137 12 11-12 11"
+    fill="none"
+    stroke="#aebde0"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <ellipse cx="316" cy="148" rx="62" ry="44" fill="#4d508e" opacity=".78" />
+  <ellipse cx="306" cy="143" rx="41" ry="29" fill="#875eaa" opacity=".84" />
+  <circle cx="290" cy="128" r="5" fill="#7bcdea" />
+  <circle cx="325" cy="161" r="6" fill="#d896df" />
+  <circle cx="343" cy="132" r="5" fill="#a9d99e" />
+  <circle cx="293" cy="170" r="4" fill="#f0aa73" />
+  <path d="M379 148h36" stroke="#aebde0" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m404 137 12 11-12 11"
+    fill="none"
+    stroke="#aebde0"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="439" cy="127" r="18" fill="#ffcb58" />
+  <circle cx="439" cy="127" r="9" fill="#ffe8a6" />
+  <circle cx="435" cy="179" r="13" fill="#6db9df" />
+  <ellipse
+    cx="435"
+    cy="179"
+    rx="23"
+    ry="8"
+    fill="none"
+    stroke="#9ce1ef"
+    stroke-width="3"
+    transform="rotate(-20 435 179)"
+  />
+  <text
+    x="79"
+    y="246"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    СТАРАЯ ЗВЕЗДА
+  </text>
+  <text
+    x="316"
+    y="221"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    ГАЗ И ПЫЛЬ
+  </text>
+  <text
+    x="432"
+    y="226"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    НОВЫЕ
+  </text>
+  <text
+    x="432"
+    y="243"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#e9edff"
+  >
+    МИРЫ
+  </text>
+  <text
+    x="240"
+    y="292"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#c9d4e8"
+  >
+    МНОГИЕ ЭЛЕМЕНТЫ РОЖДАЮТСЯ В ЗВЁЗДАХ
+  </text>
+</svg>

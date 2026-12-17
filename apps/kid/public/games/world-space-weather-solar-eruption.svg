@@ -1,0 +1,76 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Солнечный выброс летит через пространство</title>
+  <desc id="desc">
+    От края большого яркого Солнца отходит широкое облако заряженного газа, летящее к Земле через
+    космос.
+  </desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#1a2854" />
+      <stop offset="1" stop-color="#4b5582" />
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fffbd2" />
+      <stop offset=".55" stop-color="#ffdc71" />
+      <stop offset=".85" stop-color="#ff9a54" />
+      <stop offset="1" stop-color="#ed5d62" />
+    </radialGradient>
+    <linearGradient id="plasma" x2="1" y2="0">
+      <stop stop-color="#ffe27c" />
+      <stop offset=".48" stop-color="#ff9b72" />
+      <stop offset="1" stop-color="#ce77d7" stop-opacity=".2" />
+    </linearGradient>
+    <filter id="halo"><feGaussianBlur stdDeviation="14" /></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)" />
+  <g fill="#fff" opacity=".7">
+    <circle cx="41" cy="48" r="2" />
+    <circle cx="276" cy="45" r="1.5" />
+    <circle cx="418" cy="58" r="2" />
+    <circle cx="431" cy="234" r="1.5" />
+    <circle cx="294" cy="272" r="2" />
+  </g>
+  <circle cx="78" cy="171" r="116" fill="#ff8e64" opacity=".22" filter="url(#halo)" />
+  <circle cx="66" cy="171" r="91" fill="url(#sun)" />
+  <path
+    d="M100 78q34 40 56 93-15 39-55 88 34-48 21-88 16-43-22-93"
+    fill="url(#plasma)"
+    stroke="#ffd77a"
+    stroke-width="3"
+    opacity=".96"
+  />
+  <path
+    d="M150 170q72-44 152-21t96-4q-50 47-104 44t-142-19"
+    fill="none"
+    stroke="#ffbb7a"
+    stroke-width="4"
+    opacity=".8"
+  />
+  <path
+    d="M179 136q86-42 170-9M184 198q92 32 177 1"
+    fill="none"
+    stroke="#ff8ca3"
+    stroke-width="2"
+    stroke-dasharray="5 8"
+    opacity=".8"
+  />
+  <circle cx="408" cy="168" r="22" fill="#61cde1" stroke="#c6f7f2" stroke-width="2" />
+  <path d="M396 162q11-12 19-5l-1 8 8 4-5 9-11 1-7 9-8-7 4-8-7-5z" fill="#8bd78e" />
+  <rect x="72" y="270" width="358" height="32" rx="16" fill="#f3f5ff" />
+  <text
+    x="251"
+    y="292"
+    fill="#293b63"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Не каждое облако Солнца направлено к Земле
+  </text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Дом с системами для тепла и воздуха</title>
+  <desc id="desc">Разрез уютного дома показывает утеплённую стену, отопление, термостат и отдельный путь обмена воздуха с улицей.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eaf6ff"/><stop offset="1" stop-color="#fff5e7"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="48" cy="50" r="22" fill="#ffdb7d"/><circle cx="435" cy="87" r="17" fill="#d5e8ff"/>
+  <path d="M0 267q95-24 184 0t194 0 102 0v53H0z" fill="#d5eddf"/>
+  <path d="m94 126 146-81 147 81v132H94z" fill="#f7d99d" stroke="#8f7050" stroke-width="5" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="m82 128 158-91 158 91-14 17-144-82-144 82z" fill="#d97f68" stroke="#95584e" stroke-width="5" stroke-linejoin="round"/>
+  <!-- cutaway rooms -->
+  <rect x="119" y="148" width="245" height="110" fill="#fffaf1" stroke="#8f7050" stroke-width="4"/>
+  <path d="M239 149v109" stroke="#b49a72" stroke-width="4"/>
+  <!-- insulated wall slice -->
+  <rect x="355" y="153" width="16" height="102" fill="#e8b465" stroke="#946e40" stroke-width="3"/>
+  <path d="M358 157l10 10-10 10 10 10-10 10 10 10-10 10 10 10-10 10" fill="none" stroke="#fff0c8" stroke-width="5"/>
+  <!-- radiator / warmth -->
+  <rect x="142" y="215" width="68" height="28" rx="7" fill="#ef8a72" stroke="#a65e50" stroke-width="3"/>
+  <path d="M153 218v20m15-20v20m15-20v20m15-20v20" stroke="#ffd5ba" stroke-width="3"/>
+  <path d="M157 206q-8-10 0-19m20 19q-8-10 0-19m20 19q-8-10 0-19" fill="none" stroke="#ed9874" stroke-width="4" stroke-linecap="round"/>
+  <!-- window and fresh-air exchange -->
+  <rect x="267" y="166" width="62" height="55" rx="6" fill="#cceeff" stroke="#628ba5" stroke-width="4"/>
+  <path d="M298 167v53m-29-27h59" stroke="#fff" stroke-width="4"/>
+  <path d="M264 183h-37m8-9-9 9 9 9m96 18h28m-8-9 9 9-9 9" fill="none" stroke="#5d9bb8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- thermostat -->
+  <rect x="216" y="174" width="21" height="37" rx="7" fill="#fff" stroke="#687e91" stroke-width="3"/>
+  <circle cx="226.5" cy="194" r="6" fill="#ef956d"/><path d="M226 182v14" stroke="#ef956d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M127 258h228" stroke="#8f7050" stroke-width="4"/>
+  <path d="M105 278h287" stroke="#87bf9d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="399" cy="220" r="19" fill="#e4f2ff" stroke="#83a8c0" stroke-width="3"/>
+  <path d="M389 220h20m-10-10v20m-7-17 14 14m0-14-14 14" stroke="#6e9cbc" stroke-width="3" stroke-linecap="round"/>
+</svg>

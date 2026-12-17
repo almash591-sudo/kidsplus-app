@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Карты показывают разное количество подробностей</title>
+  <desc id="desc">Карта большого региона показывает дальние места, а карта района показывает отдельные улицы и здания.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="45" y="77" width="415" height="386" rx="28" fill="#fff"/><rect x="500" y="77" width="415" height="386" rx="28" fill="#fff"/></g>
+  <g font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#466c82"><text x="252" y="124">БОЛЬШАЯ ОБЛАСТЬ</text><text x="707" y="124">ОДИН РАЙОН</text></g>
+  <rect x="84" y="153" width="337" height="246" rx="14" fill="#b7e3ed"/><path d="M84 213c63-29 112-19 171 8 44 20 92 19 166-17v195H84z" fill="#83c991"/><path d="M93 340c74-48 109-49 166-5 52 41 86 41 155-8" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="173" cy="205" r="15" fill="#f2a04b"/><circle cx="337" cy="297" r="15" fill="#e77f61"/>
+  <rect x="538" y="153" width="337" height="246" rx="14" fill="#b7e3ed"/><path d="M538 220h337M538 315h337M615 153v246M726 153v246M811 153v246" stroke="#fff" stroke-width="11"/><path d="M538 269h337M671 153v246M770 153v246" stroke="#efa44c" stroke-width="7"/><g fill="#e7c889"><rect x="559" y="171" width="45" height="28" rx="4"/><rect x="735" y="174" width="57" height="31" rx="4"/><rect x="631" y="328" width="29" height="54" rx="4"/><rect x="825" y="332" width="31" height="47" rx="4"/></g><circle cx="726" cy="269" r="18" fill="#e77f61" stroke="#fff" stroke-width="5"/>
+  <g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#618196"><text x="252" y="430">ГОРОДА И ДАЛЬНИЕ ПУТИ</text><text x="707" y="430">УЛИЦЫ И ЗДАНИЯ</text></g>
+</svg>

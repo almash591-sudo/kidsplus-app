@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Торнадо может возникнуть только при некоторых штормах</title>
+  <desc>Вращающийся столб воздуха спускается из грозового облака; ребёнок со взрослым остаётся в защищённом здании.</desc>
+  <defs><linearGradient id="sky" x1="69" y1="21" x2="891" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#C3D7E9"/><stop offset="1" stop-color="#F3E8D7"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <path d="M0 470c158-37 287-23 427 15 163 45 345-29 533-9v124H0V470Z" fill="#81C599"/>
+  <path d="M214 193c-41-60 16-114 74-102 21-67 126-80 160-19 64-40 142 10 122 73 49 45 9 104-50 104H264c-48 0-74-26-50-56Z" fill="#697F98" stroke="#526A83" stroke-width="10"/>
+  <path d="M404 249c-4 49 29 75 35 105 7 39-16 63-41 99 40-7 78-19 99-52 22-34 7-68-10-95-16-26-18-43-13-57" fill="#A9B6C5" stroke="#78899A" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M422 294c13 11 28 11 42 0m-38 42c17 12 34 11 50-1m-64 49c22 9 43 6 63-8" stroke="#8596A9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M629 415V311h174v104" fill="#FFF6E5" stroke="#4E7F89" stroke-width="9" stroke-linejoin="round"/>
+  <path d="m610 318 101-83 102 83" fill="#D48669" stroke="#4E7F89" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="698" y="347" width="40" height="66" rx="17" fill="#A8D9E4" stroke="#4E7F89" stroke-width="7"/>
+  <path d="M758 387c0-21 13-38 31-38s31 17 31 38v25h-62v-25Z" fill="#E9BD86"/>
+  <circle cx="789" cy="330" r="22" fill="#F3D0A3"/><path d="M766 332c2-31 45-39 58-10-19-6-38 4-58 10Z" fill="#655968"/>
+  <path d="M881 125c-19 18-20 42-2 59m-37-47c-6 26 3 44 23 56" stroke="#F5C967" stroke-width="9" stroke-linecap="round"/>
+  <path d="M119 398c22-26 58-28 80-3m-69 18c20-14 39-15 58-4" stroke="#A0C8D6" stroke-width="9" stroke-linecap="round"/>
+</svg>

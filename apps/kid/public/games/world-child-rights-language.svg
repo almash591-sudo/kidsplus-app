@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Язык и традиции семьи важны</title>
+  <desc id="desc">Ребёнок слушает семейную историю и знакомится с двумя языками, на которых говорят близкие.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f6ff"/><stop offset="1" stop-color="#fff3e4"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <circle cx="480" cy="282" r="145" fill="#f2f7ff" stroke="#c5def1" stroke-width="6"/><path d="M480 137a145 145 0 0 0 0 290z" fill="#fff0c5"/><path d="M480 137a145 145 0 0 1 0 290z" fill="#e2f5ee"/><path d="M480 150v273" stroke="#fff" stroke-width="8"/>
+  <circle cx="391" cy="231" r="38" fill="#e9b990" stroke="#fff" stroke-width="7"/><path d="M354 223q2-44 37-45 34 1 37 45" fill="#55443d"/><path d="M349 319c4-53 18-75 42-75s38 22 42 75z" fill="#ed8d7b"/>
+  <circle cx="565" cy="231" r="38" fill="#d69a72" stroke="#fff" stroke-width="7"/><path d="M528 223q2-44 37-45 34 1 37 45" fill="#4d3e3a"/><path d="M523 319c4-53 18-75 42-75s38 22 42 75z" fill="#6aaad1"/>
+  <circle cx="480" cy="344" r="33" fill="#efc18f" stroke="#fff" stroke-width="7"/><path d="M448 338q2-39 32-40 29 1 32 40" fill="#6a493c"/><path d="M444 414c3-44 15-61 36-61s33 17 36 61z" fill="#f2c64f"/>
+  <path d="M307 172q-36-41-71 0v42h71z" fill="#fff" stroke="#73a9c8" stroke-width="4"/><text x="268" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#526b80">A</text><path d="M653 172q36-41 71 0v42h-71z" fill="#fff" stroke="#68b9a2" stroke-width="4"/><text x="692" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#526b80">Б</text>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ЯЗЫК • ИСТОРИИ • ТРАДИЦИИ</text><text x="480" y="464" font-size="18">СЛУШАЙ ДОБРОЖЕЛАТЕЛЬНО • НЕ ПЕРЕДРАЗНИВАЙ</text></g>
+</svg>

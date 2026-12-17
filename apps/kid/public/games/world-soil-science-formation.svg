@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Как медленно формируется почва</title>
+  <desc id="desc">Три последовательные сцены: голая скала под дождём, скала с лишайником и тонким слоем частиц, затем почва с растениями и корнями.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e5f5ff"/><stop offset="1" stop-color="#fff4d7"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="238" cy="38" r="20" fill="#ffd36d"/>
+  <path d="M0 210h480v110H0Z" fill="#d9bc91"/>
+  <g transform="translate(27 96)">
+    <path d="m0 112 31-73 37-26 42 21 19 78Z" fill="#8e9292" stroke="#646c70" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m46 42 18 18-11 20m34-37-8 22 17 13" fill="none" stroke="#cfd0c8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M28 148h113" stroke="#a88b62" stroke-width="8" stroke-linecap="round"/>
+    <path d="M24 13v13m-8-6h16M125 0v12m-7-6h14" stroke="#7aa9c3" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M171 153h35m-10-10 11 10-11 10" fill="none" stroke="#71916b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(204 97)">
+    <path d="m0 111 29-63 39-20 38 22 19 61Z" fill="#8e9292" stroke="#646c70" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m39 60 17 15-9 17m37-41-7 20 19 12" fill="none" stroke="#cfd0c8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M12 108c25-8 43-2 66-7 17-3 30 3 47-1v18H12Z" fill="#91704e"/>
+    <path d="M42 47c-6-10 4-17 13-12 8-8 21-1 18 8 8 8 1 17-9 15-9 9-21 4-22-4-10 2-15-3-12-9Z" fill="#93bf72"/>
+    <path d="M5 145h123" stroke="#a88b62" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="19" cy="101" r="4" fill="#d5b882"/><circle cx="99" cy="102" r="4" fill="#d5b882"/>
+  </g>
+  <path d="M350 153h35m-10-10 11 10-11 10" fill="none" stroke="#71916b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(386 81)">
+    <path d="M0 126h75v23H0Z" fill="#81563b"/>
+    <path d="M0 149h75v25H0Z" fill="#a7784e"/>
+    <path d="M0 174h75v22H0Z" fill="#c7a46e"/>
+    <path d="M37 126V54m0 42c-19-7-24-19-26-31m26 32c19-10 25-23 25-37" fill="none" stroke="#498e4e" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="12" cy="63" rx="14" ry="8" transform="rotate(25 12 63)" fill="#7ec76a"/>
+    <ellipse cx="64" cy="57" rx="14" ry="8" transform="rotate(-32 64 57)" fill="#70b960"/>
+    <path d="M37 127c-12 13-7 23-19 32m19-23c12 7 8 16 21 24" fill="none" stroke="#efc788" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M132 274h86m38 0h86" stroke="#81927b" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 9"/>
+  <g fill="#5d594f"><circle cx="109" cy="264" r="3"/><circle cx="118" cy="264" r="3"/><circle cx="127" cy="264" r="3"/></g>
+  <g fill="#5d594f"><circle cx="315" cy="264" r="3"/><circle cx="324" cy="264" r="3"/><circle cx="333" cy="264" r="3"/></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Растительный покров помогает беречь почву</title>
+  <desc id="desc">На зелёном склоне корни удерживают землю, а на открытом склоне дождь уносит частицы вниз.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#fff2d6"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="392" cy="49" r="24" fill="#ffd568"/>
+  <path d="M0 106c54-21 108-23 161-2 43 17 73 43 103 80v136H0Z" fill="#7eab67"/>
+  <path d="M264 184c38-50 86-72 137-74 29-1 54 7 79 18v192H264Z" fill="#b17b51"/>
+  <path d="M0 106c54-21 108-23 161-2 43 17 73 43 103 80" fill="none" stroke="#5a9553" stroke-width="15" stroke-linecap="round"/>
+  <path d="M265 184c38-50 86-72 137-74 29-1 54 7 79 18" fill="none" stroke="#74503b" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#41864b" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M75 132v-34m0 25c-12-8-15-17-15-26m15 25c12-8 17-17 17-27"/>
+    <path d="M143 142v-39m0 28c-13-8-17-18-17-29m17 27c13-9 19-18 19-30"/>
+    <path d="M208 171v-39m0 27c-13-8-17-18-17-29m17 27c13-9 19-18 19-30"/>
+  </g>
+  <g fill="#79c365"><ellipse cx="59" cy="99" rx="14" ry="7" transform="rotate(25 59 99)"/><ellipse cx="91" cy="96" rx="15" ry="7" transform="rotate(-30 91 96)"/><ellipse cx="126" cy="104" rx="14" ry="7" transform="rotate(20 126 104)"/><ellipse cx="160" cy="101" rx="15" ry="7" transform="rotate(-25 160 101)"/><ellipse cx="192" cy="132" rx="15" ry="7" transform="rotate(20 192 132)"/><ellipse cx="225" cy="130" rx="15" ry="7" transform="rotate(-26 225 130)"/></g>
+  <g stroke="#f2d29e" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M75 136c-8 17-2 26-15 39m15-31c12 11 4 18 16 29m52-28c-13 13-6 23-19 35m20-29c11 9 6 17 19 27m45-10c-9 11-2 18-13 29m13-21c11 6 5 14 16 21"/>
+  </g>
+  <path d="M321 132c8 17 16 23 24 35m25-41c5 15 12 21 20 29m-36 11c7 12 13 16 20 23" stroke="#52acd0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M337 181c13 17 25 24 36 31m-49-15 14 10m55 2 15 11" stroke="#80573c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M347 230c25 15 45 21 66 23m-55-39 17 7m-2 45 21 8m20-28 17 4" fill="none" stroke="#9a6b45" stroke-width="7" stroke-linecap="round"/>
+  <path d="M286 259c38 17 89 17 141 6" fill="none" stroke="#6bb8d1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M35 221c23 13 46 15 68 10m45 7c17 10 34 11 52 6" fill="none" stroke="#8fca76" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <g fill="#ddc08e"><circle cx="304" cy="209" r="5"/><circle cx="326" cy="226" r="4"/><circle cx="369" cy="204" r="5"/><circle cx="398" cy="240" r="4"/></g>
+  <path d="M240 75v176" stroke="#fff" stroke-width="3" stroke-dasharray="5 8" opacity=".8"/>
+</svg>

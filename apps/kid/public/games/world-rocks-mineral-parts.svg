@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Минералы в гранитной породе</title>
+  <desc id="desc">В большом кусочке гранита видны разноцветные зёрна разных минералов; рядом лупа показывает их крупнее.</desc>
+  <rect width="640" height="420" rx="34" fill="#eff9f3"/>
+  <circle cx="510" cy="90" r="37" fill="#ffe7a9"/>
+  <path d="M0 300 Q110 245 217 287 T430 282 T640 276 V420 H0Z" fill="#d5eddb"/>
+  <path d="M49 288 L89 206 L137 187 L176 147 L222 169 L263 222 L255 303 L202 335 L91 326Z" fill="#788692" stroke="#465867" stroke-width="8" stroke-linejoin="round"/>
+  <g stroke="#52616c" stroke-width="4">
+    <path d="M91 245 L131 215 L151 235 L123 270Z" fill="#f2d5a4"/>
+    <path d="M161 185 L197 176 L210 207 L181 223Z" fill="#f8f2df"/>
+    <path d="M199 257 L232 230 L249 260 L224 286Z" fill="#b7a9d8"/>
+    <path d="M112 292 L143 272 L163 300 L147 319Z" fill="#d9d3c4"/>
+    <path d="M166 233 L185 219 L202 240 L188 259Z" fill="#e6b987"/>
+    <path d="M74 268 L94 249 L105 269 L91 288Z" fill="#d5e8e8"/>
+  </g>
+  <path d="M252 244 C308 207 347 186 390 163" fill="none" stroke="#62a9a0" stroke-width="7" stroke-dasharray="12 12" stroke-linecap="round"/>
+  <circle cx="452" cy="168" r="104" fill="#fff" stroke="#526d7d" stroke-width="13"/>
+  <circle cx="452" cy="168" r="82" fill="#72818d" stroke="#d8edf0" stroke-width="5"/>
+  <g stroke="#4a5967" stroke-width="5">
+    <path d="M391 119 L425 102 L443 132 L417 152Z" fill="#f2d5a4"/>
+    <path d="M449 99 L490 108 L500 137 L468 150Z" fill="#faf2dd"/>
+    <path d="M510 154 L522 182 L500 209 L477 186Z" fill="#b7a9d8"/>
+    <path d="M452 169 L476 151 L492 174 L475 193Z" fill="#d8b48d"/>
+    <path d="M398 173 L426 154 L444 178 L421 203Z" fill="#e9eee7"/>
+    <path d="M434 211 L457 193 L477 219 L452 235Z" fill="#cfc8ba"/>
+    <path d="M389 215 L410 197 L429 216 L415 239Z" fill="#d3a7aa"/>
+  </g>
+  <path d="M526 244 L596 316" stroke="#526d7d" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="110" cy="104" r="8" fill="#f2b45f"/><circle cx="318" cy="100" r="10" fill="#91cbd0"/>
+</svg>

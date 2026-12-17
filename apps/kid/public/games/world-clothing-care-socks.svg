@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+<title id="title">Подбираем носки парами</title><desc id="desc">На коврике разложены четыре чистых носка двух узоров, ребёнок сравнивает их и складывает совпадающие пары.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f0edff"/><stop offset="1" stop-color="#fff3d6"/></linearGradient></defs>
+<rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="414" cy="52" r="24" fill="#ffd166"/><path d="M0 245q100-42 200 0t200 0 80 0v75H0" fill="#ccebd0"/>
+<rect x="45" y="72" width="390" height="177" rx="24" fill="#fff" stroke="#c7b9eb" stroke-width="4"/>
+<path d="M96 105h38v58q0 17 20 17h15v32h-34q-39 0-39-36z" fill="#68afd4" stroke="#477f9c" stroke-width="4" stroke-linejoin="round"/><path d="M96 130h38m-38 18h38" stroke="#fff" stroke-width="7"/>
+<path d="M186 105h38v58q0 17 20 17h15v32h-34q-39 0-39-36z" fill="#68afd4" stroke="#477f9c" stroke-width="4" stroke-linejoin="round"/><path d="M186 130h38m-38 18h38" stroke="#fff" stroke-width="7"/>
+<path d="M277 105h38v58q0 17 20 17h15v32h-34q-39 0-39-36z" fill="#f28a7f" stroke="#b9625a" stroke-width="4" stroke-linejoin="round"/><circle cx="292" cy="132" r="5" fill="#fff"/><circle cx="302" cy="149" r="5" fill="#fff"/><circle cx="292" cy="166" r="5" fill="#fff"/>
+<path d="M357 105h38v58q0 17 20 17h15v32h-34q-39 0-39-36z" fill="#f28a7f" stroke="#b9625a" stroke-width="4" stroke-linejoin="round"/><circle cx="372" cy="132" r="5" fill="#fff"/><circle cx="382" cy="149" r="5" fill="#fff"/><circle cx="372" cy="166" r="5" fill="#fff"/>
+<circle cx="74" cy="271" r="18" fill="#ffc9a9"/><path d="M54 271q3-26 22-25 18 1 20 25v25H54z" fill="#6ba6d8"/><circle cx="68" cy="270" r="3" fill="#342f38"/><circle cx="81" cy="270" r="3" fill="#342f38"/><path d="M68 279q6 5 12 0" fill="none" stroke="#a34f53" stroke-width="2.5"/>
+<path d="M391 66l-8-12-4 18m30-5 2-15 9 15" fill="#b68156" stroke="#8f5e45" stroke-width="3"/><ellipse cx="407" cy="83" rx="21" ry="19" fill="#c99568"/><circle cx="400" cy="81" r="6.5" fill="#fff"/><circle cx="414" cy="81" r="6.5" fill="#fff"/><circle cx="400" cy="82" r="2.7" fill="#352c37"/><circle cx="415" cy="82" r="2.7" fill="#352c37"/><path d="m405 88 5 3-5 3z" fill="#f0aa3c"/>
+<path d="M140 224h81m-81 9h81m90-9h72m-72 9h72" stroke="#d4c9ef" stroke-width="3" stroke-linecap="round"/>
+</svg>

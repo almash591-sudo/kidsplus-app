@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">После готовки вымой руки и посуду</title>
+  <desc id="desc">На чистом столе стоят вымытая разделочная доска, овощи и вода с мылом для рук.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f6ff"/><stop offset="1" stop-color="#edfff5"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <path d="M178 356h604v54H178z" fill="#d9a875"/><path d="M218 410v30M744 410v30" stroke="#b47d52" stroke-width="18" stroke-linecap="round"/>
+  <path d="M244 219q0-26 25-26h108q25 0 25 26v113H244z" fill="#e6f4ff" stroke="#70a7ca" stroke-width="7"/><path d="M278 196v-42h89v42" fill="#d4efff" stroke="#70a7ca" stroke-width="7"/><path d="M291 245q28-22 56 0-28 26-56 0z" fill="#8bcbe6"/><path d="M280 276h91" stroke="#70a7ca" stroke-width="6" stroke-linecap="round"/>
+  <rect x="491" y="263" width="203" height="77" rx="19" fill="#edd2a6" stroke="#c6945a" stroke-width="7"/><path d="M520 299h145" stroke="#fff3d4" stroke-width="9" stroke-dasharray="10 11" stroke-linecap="round"/><path d="M751 239q33-37 63 0v71h-63z" fill="#f2c64f"/><path d="M751 275h63" stroke="#fff" stroke-width="6"/><path d="M783 224v-30" stroke="#65a86a" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ЧИСТОТА НУЖНА И ПОСЛЕ ГОТОВКИ</text><text x="480" y="464" font-size="18">РУКИ • ДОСКА • ПОВЕРХНОСТЬ</text></g>
+</svg>

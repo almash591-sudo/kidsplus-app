@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Учиться можно разными способами</title>
+  <desc id="desc">Ребёнок использует книгу, понятную картинку и практическую модель, а взрослый помогает ему.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f6ff"/><stop offset="1" stop-color="#f5f0ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <path d="M170 353q77-35 155 0v75q-78-35-155 0z" fill="#fff0c5" stroke="#d7a747" stroke-width="6"/><path d="M325 353q77-35 155 0v75q-78-35-155 0z" fill="#ffe3a2" stroke="#d7a747" stroke-width="6"/><path d="M325 353v75" stroke="#d7a747" stroke-width="6"/>
+  <rect x="579" y="285" width="188" height="139" rx="18" fill="#e8f4ff" stroke="#70a7ca" stroke-width="6"/><path d="M617 377 657 330l34 30 28-35 24 52" fill="none" stroke="#68b9a2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="701" cy="307" r="9" fill="#f2bf57"/>
+  <circle cx="480" cy="224" r="51" fill="#e9b990" stroke="#fff" stroke-width="8"/><path d="M431 215q5-58 50-60 50 2 50 60" fill="#53433d"/><path d="M416 346c5-64 22-89 64-89s59 25 64 89z" fill="#eb927e"/><path d="M450 334 396 361M510 334l42 19" stroke="#e9b990" stroke-width="15" stroke-linecap="round"/><circle cx="390" cy="362" r="22" fill="#f4c85a"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ПОДДЕРЖКА ПОМОГАЕТ УЧИТЬСЯ</text><text x="480" y="464" font-size="18">ОБЪЯСНЕНИЕ • КАРТИНКА • ПРАКТИКА</text></g>
+</svg>

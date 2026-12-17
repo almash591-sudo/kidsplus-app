@@ -1,0 +1,72 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Восстановление луга учитывает почву, воду и местные растения</title>
+  <desc id="desc">
+    Эколог изучает почву и влажность луга, где возвращаются местные травы и небольшие животные.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eaf7ff" />
+  <circle cx="382" cy="65" r="26" fill="#ffd978" />
+  <path d="M0 184q83-29 160 0t160 0 160 0v136H0z" fill="#b4d994" />
+  <path d="M0 243q90-30 184 4t296-1v74H0z" fill="#74b77b" />
+  <path d="M0 277q80-18 167 2t313-3v44H0z" fill="#9a7452" />
+  <path d="M0 287q83-16 167 2t313-3" fill="none" stroke="#d6ae77" stroke-width="9" />
+  <path
+    d="M63 226v-44m-18 44v-33m126 34v-43m-20 43v-30"
+    stroke="#468e5c"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="63" cy="178" r="9" fill="#f1c451" />
+  <circle cx="45" cy="188" r="8" fill="#e99eb5" />
+  <circle cx="171" cy="180" r="9" fill="#91bee7" />
+  <path d="M277 214v-55" stroke="#805d46" stroke-width="13" stroke-linecap="round" />
+  <circle cx="277" cy="151" r="22" fill="#f2c5a1" />
+  <path
+    d="M255 146q3-28 24-28 21 0 23 28l-9 10h-31z"
+    fill="#fff"
+    stroke="#718b9b"
+    stroke-width="4"
+  />
+  <path
+    d="M277 175v52m-30-28 30 9 23-19m-23 38-21 30m21-30 26 29"
+    fill="none"
+    stroke="#526f9d"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <rect
+    x="304"
+    y="189"
+    width="42"
+    height="42"
+    rx="8"
+    fill="#fff"
+    stroke="#718b9b"
+    stroke-width="4"
+  />
+  <path
+    d="M310 222v-16m11 16v-24m11 24v-12"
+    stroke="#65a66c"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path d="M364 220v-36m-12 15h24" stroke="#4d945f" stroke-width="7" stroke-linecap="round" />
+  <circle cx="364" cy="178" r="10" fill="#f1c451" />
+  <path d="M395 203q14-18 28 0v15h-28z" fill="#e4a77b" />
+  <circle cx="409" cy="195" r="10" fill="#c99870" />
+  <text
+    x="240"
+    y="301"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#416756"
+  >
+    СНАЧАЛА ИЗУЧИ МЕСТО
+  </text>
+</svg>

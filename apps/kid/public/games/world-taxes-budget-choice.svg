@@ -1,0 +1,70 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Жители выбирают проекты в пределах бюджета</title>
+  <desc id="desc">
+    Небольшая кучка жетонов стоит рядом с тремя карточками: переходом, книгами и деревом.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f4f2ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#dcebd4" />
+  <circle cx="82" cy="218" r="19" fill="#ffd166" stroke="#d49a3a" stroke-width="4" />
+  <circle cx="125" cy="218" r="19" fill="#ffd166" stroke="#d49a3a" stroke-width="4" />
+  <circle cx="168" cy="218" r="19" fill="#ffd166" stroke="#d49a3a" stroke-width="4" />
+  <path d="M73 218h18m34 0h18m34 0h18" stroke="#cc9740" stroke-width="4" stroke-linecap="round" />
+  <path d="M62 145h85v93H62z" fill="#fff" stroke="#668399" stroke-width="5" />
+  <path d="M70 187h68v31H70z" fill="#668399" />
+  <path d="M79 188v29m13-29v29m13-29v29m13-29v29m13-29v29" stroke="#fff" stroke-width="5" />
+  <rect
+    x="205"
+    y="92"
+    width="75"
+    height="110"
+    rx="12"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="5"
+  />
+  <path
+    d="M220 121h44m-44 17h44m-44 17h35"
+    stroke="#8eb0bb"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <rect
+    x="302"
+    y="92"
+    width="75"
+    height="110"
+    rx="12"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="5"
+  />
+  <path
+    d="M339 148v39m0-47q-28-25-30 5 17 10 30-5zm0 0q28-25 30 5-17 10-30-5z"
+    fill="#85bd7f"
+    stroke="#628e6b"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="243" cy="229" r="8" fill="#ef9a73" />
+  <circle cx="340" cy="229" r="8" fill="#ef9a73" />
+  <path
+    d="M221 250h40m-20-9v18m78-9h42m-21-9v18"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M166 168h28m-10-10 10 10-10 10"
+    fill="none"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

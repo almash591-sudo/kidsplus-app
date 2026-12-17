@@ -1,0 +1,128 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Иммунная память помогает быстрее узнать знакомую мишень</title>
+  <desc id="desc">
+    На первой встрече организм медленно готовит защиту. Клетка памяти остаётся, и при повторной
+    встрече с той же жёлтой мишенью ответ начинается быстрее.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8fc" />
+  <rect x="16" y="24" width="180" height="274" rx="22" fill="#edf4ff" />
+  <rect x="212" y="24" width="92" height="274" rx="22" fill="#f2efff" />
+  <rect x="320" y="24" width="144" height="274" rx="22" fill="#eaf8f1" />
+  <text
+    x="106"
+    y="58"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#346b8d"
+  >
+    ПЕРВАЯ ВСТРЕЧА
+  </text>
+  <text
+    x="258"
+    y="58"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#66569a"
+  >
+    ПАМЯТЬ
+  </text>
+  <text
+    x="392"
+    y="58"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#3d7858"
+  >
+    СНОВА
+  </text>
+  <circle cx="106" cy="134" r="35" fill="#9edb9f" stroke="#4b8f5a" stroke-width="4" />
+  <path d="M100 97l8 10-8 10-8-10z" fill="#ffd35b" stroke="#b58625" stroke-width="3" />
+  <circle cx="75" cy="198" r="12" fill="#6b58a8" />
+  <circle cx="105" cy="198" r="12" fill="#6b58a8" />
+  <circle cx="135" cy="198" r="12" fill="#6b58a8" />
+  <path d="M72 236h68" stroke="#7791aa" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m75 229-8 7 8 7M137 229l8 7-8 7"
+    fill="none"
+    stroke="#7791aa"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M199 159h20M300 159h20" stroke="#8777b3" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m212 150 10 9-10 9M313 150l10 9-10 9"
+    fill="none"
+    stroke="#8777b3"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="257" cy="140" r="34" fill="#d5ccf7" stroke="#7868b1" stroke-width="4" />
+  <path d="M246 141h22M257 130v22" stroke="#7868b1" stroke-width="5" stroke-linecap="round" />
+  <circle cx="391" cy="134" r="33" fill="#9edb9f" stroke="#4b8f5a" stroke-width="4" />
+  <path d="M385 100l8 10-8 10-8-10z" fill="#ffd35b" stroke="#b58625" stroke-width="3" />
+  <path
+    d="M347 197l13-17 13 17M379 197l13-17 13 17M411 197l13-17 13 17"
+    fill="none"
+    stroke="#4d9d71"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="106"
+    y="278"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#346b8d"
+  >
+    ОТВЕТ ГОТОВИТСЯ
+  </text>
+  <text
+    x="258"
+    y="215"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#66569a"
+  >
+    КЛЕТКИ
+  </text>
+  <text
+    x="258"
+    y="232"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#66569a"
+  >
+    ПАМЯТИ
+  </text>
+  <text
+    x="392"
+    y="246"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#3d7858"
+  >
+    БЫСТРЕЕ
+  </text>
+</svg>

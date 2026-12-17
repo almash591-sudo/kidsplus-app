@@ -1,0 +1,92 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Здания могут закрывать или отражать спутниковый сигнал</title>
+  <desc id="desc">
+    Сигнал одного спутника отражается от высокого здания, а дерево и крыша частично закрывают путь
+    другому. Телефон отмечает положение приблизительно.
+  </desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e8f4ff" />
+      <stop offset="1" stop-color="#fff7e9" />
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#31496a" flood-opacity=".16" />
+    </filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)" />
+  <circle cx="87" cy="66" r="25" fill="#ffe18a" />
+  <path d="M0 257h480v63H0z" fill="#d8ecd5" />
+  <path d="M0 277h480" stroke="#a5c9a1" stroke-width="4" />
+  <g transform="translate(82 115)" filter="url(#shadow)">
+    <path
+      d="M0-20l7 14 14 6-14 6L0 20l-7-14-14-6 14-6z"
+      fill="#5a96d0"
+      stroke="#fff"
+      stroke-width="3"
+    />
+  </g>
+  <g transform="translate(387 87)" filter="url(#shadow)">
+    <path
+      d="M0-20l7 14 14 6-14 6L0 20l-7-14-14-6 14-6z"
+      fill="#86ad65"
+      stroke="#fff"
+      stroke-width="3"
+    />
+  </g>
+  <path
+    d="M101 120L184 153L231 124"
+    fill="none"
+    stroke="#e88955"
+    stroke-width="5"
+    stroke-dasharray="8 7"
+  />
+  <path d="M367 97L302 128" fill="none" stroke="#72a7d6" stroke-width="5" stroke-dasharray="8 7" />
+  <path d="M302 128L359 155" fill="none" stroke="#db8051" stroke-width="5" stroke-dasharray="8 7" />
+  <g filter="url(#shadow)">
+    <path d="M172 150h82v110h-82z" fill="#e9b773" stroke="#b88049" stroke-width="3" />
+    <path
+      d="M164 151l49-33 49 33"
+      fill="#cd8065"
+      stroke="#a45d4d"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M184 171h17v18h-17zm40 0h17v18h-17zm-40 34h17v18h-17zm40 0h17v18h-17z"
+      fill="#f7e7b9"
+      stroke="#fff"
+      stroke-width="2"
+    />
+  </g>
+  <g transform="translate(314 166)" filter="url(#shadow)">
+    <rect x="-14" y="10" width="28" height="83" rx="8" fill="#a16e51" />
+    <circle cy="-7" r="35" fill="#76b981" />
+    <circle cx="-23" cy="7" r="19" fill="#8ac88d" />
+    <circle cx="22" cy="10" r="21" fill="#66a96d" />
+  </g>
+  <g transform="translate(401 241)" filter="url(#shadow)">
+    <rect x="-27" y="-43" width="54" height="83" rx="13" fill="#2e4664" />
+    <rect x="-21" y="-36" width="42" height="66" rx="8" fill="#fff" />
+    <circle cy="-2" r="15" fill="#eaf4ff" />
+    <circle cx="7" cy="-3" r="4" fill="#3989d4" />
+    <circle
+      cx="4"
+      cy="2"
+      r="12"
+      fill="none"
+      stroke="#8cb7dc"
+      stroke-width="2"
+      stroke-dasharray="3 3"
+    />
+    <circle cy="36" r="2.5" fill="#d4deeb" />
+  </g>
+  <path d="M249 126l8-5m-6 12 11 2" stroke="#d65d4b" stroke-width="4" stroke-linecap="round" />
+  <text x="353" y="296" fill="#435872" font-family="sans-serif" font-size="14" font-weight="700">
+    ТОЧКА — ЭТО ОЦЕНКА
+  </text>
+</svg>

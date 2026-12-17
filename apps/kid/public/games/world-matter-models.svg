@@ -1,0 +1,59 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Увеличенная модель помогает разглядеть молекулу</title>
+  <desc id="desc">
+    Капля воды рассматривается через увеличительное стекло и превращается в условную модель из
+    цветных сфер.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f3ff" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <path
+    d="M102 91c0-23 31-58 31-58s31 35 31 58a31 31 0 0 1-62 0z"
+    fill="#78c9e8"
+    stroke="#4c9fca"
+    stroke-width="4"
+  />
+  <circle cx="133" cy="88" r="54" fill="none" stroke="#687ea7" stroke-width="8" />
+  <path d="M173 127l43 43" stroke="#687ea7" stroke-width="13" stroke-linecap="round" />
+  <path
+    d="M215 128h43m-43 0 10-9m-10 9 10 9"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M262 86l77-21 77 63-77 65-77-20z" fill="#fff" stroke="#c8c0df" stroke-width="3" />
+  <path
+    d="M286 102l53-14 52 42-52 45-53-14z"
+    fill="none"
+    stroke="#d9d3e8"
+    stroke-width="2"
+    stroke-dasharray="6 6"
+  />
+  <path
+    d="M314 125 340 107l26 22"
+    fill="none"
+    stroke="#6f8198"
+    stroke-width="9"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="314" cy="125" r="21" fill="#f6f7fb" stroke="#aab4c3" stroke-width="4" />
+  <circle cx="340" cy="107" r="27" fill="#ef777d" stroke="#cb5663" stroke-width="4" />
+  <circle cx="366" cy="129" r="21" fill="#f6f7fb" stroke="#aab4c3" stroke-width="4" />
+  <circle cx="332" cy="97" r="7" fill="#ffb5b9" />
+  <path d="M68 248h344" stroke="#d8d2e7" stroke-width="8" stroke-linecap="round" />
+  <circle cx="68" cy="248" r="13" fill="#78c9e8" />
+  <circle cx="412" cy="248" r="13" fill="#ef777d" />
+  <path d="M282 226h116" stroke="#a7a0ba" stroke-width="3" stroke-dasharray="5 7" />
+  <path
+    d="M291 217v18m18-18v18m18-18v18m18-18v18m18-18v18m18-18v18"
+    stroke="#a7a0ba"
+    stroke-width="2"
+  />
+</svg>

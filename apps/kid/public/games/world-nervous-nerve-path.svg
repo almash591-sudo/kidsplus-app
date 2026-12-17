@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Нервные клетки передают сообщения</title>
+  <desc id="desc">Цветные нервные клетки соединены длинными ветвями, а светлые точки показывают путь сигнала.</desc>
+  <rect width="640" height="420" rx="34" fill="#edf8ff"/>
+  <path d="M103 215 C163 175 191 252 245 210 S332 167 383 210 S476 253 540 196" fill="none" stroke="#438dc2" stroke-width="22" stroke-linecap="round"/>
+  <path d="M103 215 C163 175 191 252 245 210 S332 167 383 210 S476 253 540 196" fill="none" stroke="#bce9f2" stroke-width="8" stroke-linecap="round" stroke-dasharray="3 24"/>
+  <g stroke="#3672a6" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M156 208 L126 150 M150 211 L99 181 M156 221 L121 274 M177 221 L195 284"/>
+    <path d="M294 195 L279 135 M301 194 L330 143 M289 225 L268 282 M309 224 L344 274"/>
+    <path d="M430 203 L410 149 M439 204 L479 155 M431 218 L402 269 M446 218 L484 266"/>
+  </g>
+  <circle cx="164" cy="214" r="40" fill="#ffd66f" stroke="#c88a25" stroke-width="7"/>
+  <circle cx="297" cy="210" r="39" fill="#9fe0c6" stroke="#3d9d7a" stroke-width="7"/>
+  <circle cx="435" cy="210" r="39" fill="#f4a8cd" stroke="#b4568b" stroke-width="7"/>
+  <circle cx="164" cy="214" r="13" fill="#fff4ce"/><circle cx="297" cy="210" r="13" fill="#e2fff3"/><circle cx="435" cy="210" r="13" fill="#ffe8f3"/>
+  <circle cx="209" cy="207" r="8" fill="#ff9b55"/><circle cx="231" cy="206" r="8" fill="#ff9b55"/><circle cx="353" cy="205" r="8" fill="#ff9b55"/><circle cx="375" cy="206" r="8" fill="#ff9b55"/>
+  <path d="M523 177 L553 196 L523 215" fill="none" stroke="#f18d54" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="91" cy="94" r="11" fill="#ffc974"/><circle cx="540" cy="312" r="14" fill="#82cbb5"/><circle cx="78" cy="322" r="7" fill="#ef96c1"/>
+</svg>

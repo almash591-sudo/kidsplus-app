@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Градины растут внутри облака</title>
+  <desc>Восходящий поток поднимает льдинку, на которой намерзают новые слои, пока она не становится тяжёлой.</desc>
+  <defs><linearGradient id="sky" x1="80" y1="30" x2="877" y2="571" gradientUnits="userSpaceOnUse"><stop stop-color="#C7E9F7"/><stop offset="1" stop-color="#F4E9D4"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#sky)"/>
+  <circle cx="802" cy="110" r="42" fill="#FFD875"/>
+  <path d="M0 468c141-38 297-18 423 16 168 45 345-38 537-15v131H0V468Z" fill="#8BC99A"/>
+  <path d="M252 259c-34-57 13-109 65-96 19-64 108-76 140-22 60-33 120 12 102 66 42 39 8 96-45 96H291c-43 0-61-20-39-44Z" fill="#E7F5FC" stroke="#6F99B6" stroke-width="9"/>
+  <path d="M451 303v77m0-77-22 26m22-26 22 26" stroke="#59AFC0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="449" cy="226" r="19" fill="#9BD8EC" stroke="#5D91AE" stroke-width="6"/>
+  <circle cx="449" cy="226" r="32" stroke="#7EC5DC" stroke-width="7" stroke-dasharray="7 12"/>
+  <circle cx="449" cy="226" r="46" stroke="#B6E0EE" stroke-width="7" stroke-dasharray="8 14"/>
+  <path d="M256 185c-32 21-37 49-17 74m297-80c31 14 42 40 28 68" stroke="#769DB6" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 14"/>
+  <path d="m608 306 23 41m64-41 23 41m64-41 23 41" stroke="#74B7D1" stroke-width="9" stroke-linecap="round"/>
+  <path d="M638 417v-71h154v71" fill="#FFF8E9" stroke="#578A89" stroke-width="9"/>
+  <path d="m618 352 96-72 97 72" fill="#D7866D" stroke="#578A89" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="694" y="372" width="42" height="45" rx="8" fill="#A5DCE5" stroke="#578A89" stroke-width="6"/>
+  <path d="M843 435c20-31 70-32 87 5 31 1 43 39 14 56h-98c-30-12-28-47-3-61Z" fill="#FFFDF6" stroke="#7893A5" stroke-width="7"/>
+  <path d="M865 469h53" stroke="#75BBD0" stroke-width="8" stroke-linecap="round"/>
+</svg>

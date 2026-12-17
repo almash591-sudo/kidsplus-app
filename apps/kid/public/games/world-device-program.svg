@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Программа задаёт устройству шаги</title>
+  <desc id="desc">Карточки с числами и знаком сложения проходят через устройство-калькулятор и превращаются в ответ пять.</desc>
+  <rect width="640" height="420" rx="34" fill="#f3efff"/>
+  <circle cx="317" cy="208" r="162" fill="#e4dcfb"/>
+  <rect x="78" y="129" width="145" height="169" rx="20" fill="#fff" stroke="#71649a" stroke-width="5"/>
+  <rect x="97" y="150" width="107" height="32" rx="9" fill="#dff4e9"/>
+  <path d="M101 204h99M101 230h99M101 256h68" stroke="#9b91bd" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <circle cx="126" cy="204" r="10" fill="#ffd978"/><circle cx="171" cy="204" r="10" fill="#95bceb"/>
+  <rect x="271" y="95" width="125" height="202" rx="19" fill="#34445f" stroke="#24354d" stroke-width="6"/>
+  <rect x="285" y="111" width="97" height="49" rx="10" fill="#e6f4ee"/>
+  <text x="333" y="145" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#314365">2 + 3</text>
+  <rect x="288" y="178" width="39" height="39" rx="8" fill="#ffd978"/><rect x="339" y="178" width="39" height="39" rx="8" fill="#b9a2e8"/>
+  <rect x="288" y="229" width="39" height="39" rx="8" fill="#a9d8c6"/><rect x="339" y="229" width="39" height="39" rx="8" fill="#f2b6c4"/>
+  <path d="M224 213h38M398 213h48" stroke="#7ab69f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M254 213l-13-10v20zM438 213l-13-10v20z" fill="#7ab69f"/>
+  <rect x="457" y="145" width="112" height="134" rx="20" fill="#fff" stroke="#71649a" stroke-width="5"/>
+  <circle cx="513" cy="211" r="44" fill="#ffe5a0"/>
+  <text x="513" y="223" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" font-weight="700" fill="#314365">5</text>
+  <path d="M463 310c17 18 42 27 68 23" fill="none" stroke="#f1bb5c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M527 333l-5-14 16 4z" fill="#f1bb5c"/>
+</svg>

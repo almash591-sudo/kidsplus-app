@@ -1,0 +1,84 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Научные аппараты наблюдают за Солнцем и космической погодой</title>
+  <desc id="desc">
+    Телескоп наблюдает вспышку на Солнце, спутник измеряет поток частиц, а учёные используют график
+    для осторожного прогноза.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#1a2852" />
+      <stop offset="1" stop-color="#52638a" />
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fff8c4" />
+      <stop offset=".68" stop-color="#ffd165" />
+      <stop offset="1" stop-color="#ff9460" />
+    </radialGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)" />
+  <g fill="#fff" opacity=".65">
+    <circle cx="47" cy="45" r="2" />
+    <circle cx="208" cy="40" r="1.5" />
+    <circle cx="434" cy="57" r="2" />
+  </g>
+  <circle cx="87" cy="94" r="43" fill="url(#sun)" />
+  <path
+    d="M87 36V23m0 142v-13m57-58h13M17 94h13m98-41 9-9M37 145l9-9"
+    stroke="#ffe99e"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <path
+    d="M129 93q52-28 103-2"
+    fill="none"
+    stroke="#f1c970"
+    stroke-width="2"
+    stroke-dasharray="5 6"
+  />
+  <g transform="translate(218 55)">
+    <path
+      d="m38 44-22-18 21-7 32 21m0 0 23-19 20 10-43 21"
+      fill="#72a7df"
+      stroke="#daeaff"
+      stroke-width="2"
+    />
+    <path d="M58 54v24m-12-1h24" stroke="#edf4ff" stroke-width="3" />
+    <circle cx="61" cy="42" r="8" fill="#ffe088" />
+    <path d="M61 35V27m-8 8-6-5m22 5 6-5" stroke="#fff0ad" stroke-width="2" />
+  </g>
+  <path d="M162 92h50" stroke="#90dcd9" stroke-width="2" stroke-dasharray="4 5" />
+  <rect x="47" y="184" width="386" height="97" rx="18" fill="#f1f5ff" />
+  <path d="M70 254v-48m0 48h335" fill="none" stroke="#91a5ca" stroke-width="2" />
+  <path
+    d="M77 237q51 3 86-25t75 15q42 27 70-12t79-9"
+    fill="none"
+    stroke="#49bbb8"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M80 222q49-19 92-8t75 8q51-27 77-11t65 0"
+    fill="none"
+    stroke="#f3ad60"
+    stroke-width="2.5"
+    stroke-dasharray="6 6"
+  />
+  <circle cx="163" cy="212" r="5" fill="#f0a75c" />
+  <circle cx="303" cy="208" r="5" fill="#f0a75c" />
+  <text
+    x="240"
+    y="302"
+    fill="#f4f6ff"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Данные помогают оценить риск, но прогноз не обещание
+  </text>
+</svg>

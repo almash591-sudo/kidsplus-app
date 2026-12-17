@@ -1,0 +1,53 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Сохрани находку на месте</title>
+  <desc id="desc">
+    Взрослый показывает ребёнку ограждённый археологический участок, а специалист фотографирует
+    находку.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="418" cy="51" r="22" fill="#ffdf85" />
+  <path d="M0 246c78-30 157-23 233 6s166 34 247-6v74H0z" fill="#dcebd9" />
+  <path d="M191 131h220v105H191z" fill="#d9c29f" stroke="#9b7a56" stroke-width="5" />
+  <path d="M215 149h170v69H215z" fill="#b98965" />
+  <path d="M224 197q3-33 25-33t25 33z" fill="#d89a6f" stroke="#875f48" stroke-width="4" />
+  <path
+    d="M174 120h250v126H174z"
+    fill="none"
+    stroke="#e2a56c"
+    stroke-width="5"
+    stroke-dasharray="8 8"
+  />
+  <circle cx="78" cy="113" r="22" fill="#e2ae89" />
+  <path d="M47 172q6-42 31-42t32 42z" fill="#7997d0" />
+  <path d="M65 107q-3-31 30-28 18 10 12 30-14-12-42-2" fill="#5b5055" />
+  <circle cx="132" cy="132" r="18" fill="#d09b7d" />
+  <path d="M107 176q5-34 25-34t26 34z" fill="#dc91a0" />
+  <path d="M105 128q1-27 31-22 15 10 11 28-13-10-37-4" fill="#59546b" />
+  <path d="M154 163l28 12" stroke="#d09b7d" stroke-width="10" stroke-linecap="round" />
+  <circle cx="446" cy="118" r="19" fill="#d8a07f" />
+  <path d="M421 163q4-32 25-32t26 32z" fill="#6b9b83" />
+  <rect
+    x="438"
+    y="94"
+    width="29"
+    height="23"
+    rx="5"
+    fill="#fff"
+    stroke="#617895"
+    stroke-width="4"
+  />
+  <circle cx="452" cy="105" r="6" fill="#7ca6d4" />
+  <path
+    d="M46 205h107"
+    stroke="#fff"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="7 7"
+  />
+  <path d="M52 277h369" stroke="#b5c8b6" stroke-width="8" stroke-linecap="round" />
+</svg>

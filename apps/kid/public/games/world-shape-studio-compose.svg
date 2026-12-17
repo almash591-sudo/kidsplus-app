@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Two triangles make a square</title>
+  <desc id="desc">Two matching triangular puzzle pieces are shown apart and then joined along their long sides to form a square.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="830" cy="87" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q230-42 470 2t490-4v98H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <rect x="119" y="133" width="267" height="258" rx="24" fill="#F8FBFF" stroke="#D9E5EE" stroke-width="3"/><rect x="574" y="133" width="267" height="258" rx="24" fill="#F8FBFF" stroke="#D9E5EE" stroke-width="3"/>
+  <path d="M149 304l72-124v124z" fill="#89C8B2" stroke="#4D9A7F" stroke-width="8" stroke-linejoin="round"/><path d="M235 180l72 124h-72z" fill="#A8BDF1" stroke="#6689CF" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="468" cy="260" r="48" fill="#F6D36D"/><path d="M447 260h39m-15-16 16 16-16 16" fill="none" stroke="#7D6841" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="646" y="190" width="122" height="122" fill="#FFCE73" stroke="#DE9F3F" stroke-width="8"/><path d="M707 190v122" stroke="#fff" stroke-width="6" stroke-dasharray="8 9"/><path d="M647 250l60-60v122z" fill="#89C8B2" stroke="#4D9A7F" stroke-width="8" stroke-linejoin="round"/><path d="M768 250l-61-60v122z" fill="#A8BDF1" stroke="#6689CF" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M664 341h88" stroke="#88B79F" stroke-width="7" stroke-linecap="round"/><circle cx="650" cy="341" r="8" fill="#F1C957"/><circle cx="766" cy="341" r="8" fill="#F1C957"/>
+</svg>

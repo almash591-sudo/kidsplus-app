@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Быстрый защитный рефлекс</title>
+  <desc id="desc">Схема показывает сигнал от кожи к спинному мозгу и быстрый ответ мышц; горячий предмет остаётся только на картинке.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff0ec"/>
+  <rect x="63" y="209" width="86" height="100" rx="22" fill="#ff9c6f" stroke="#c55e4d" stroke-width="6"/>
+  <path d="M84 209 V190 C84 171 105 171 105 190 V209 M112 209 V187 C112 170 132 173 132 190 V209" fill="none" stroke="#c55e4d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M91 246 Q105 232 121 246 Q105 259 91 246Z" fill="#ffe8ad"/>
+  <path d="M95 158 C85 145 99 136 90 124 M120 158 C110 145 124 136 115 124" fill="none" stroke="#f08b5b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170 254 C221 254 229 191 282 191" fill="none" stroke="#e2745d" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 254 C221 254 229 191 282 191" fill="none" stroke="#ffe0a2" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 18"/>
+  <rect x="284" y="101" width="72" height="181" rx="35" fill="#f3d48f" stroke="#ad8341" stroke-width="7"/>
+  <path d="M297 127 C314 137 328 137 344 127 M296 159 C314 169 329 169 345 159 M296 192 C314 202 328 202 345 192 M297 225 C314 235 328 235 344 225 M299 257 C315 265 327 265 342 257" fill="none" stroke="#ad8341" stroke-width="5" stroke-linecap="round"/>
+  <path d="M358 187 C406 183 422 145 470 145" fill="none" stroke="#4d9d83" stroke-width="10" stroke-linecap="round"/>
+  <path d="M468 146 C484 139 496 154 490 169 C482 189 463 196 452 213 C438 235 444 254 462 266" fill="none" stroke="#edb482" stroke-width="26" stroke-linecap="round"/>
+  <path d="M466 267 C455 281 450 294 440 295 C432 294 440 276 443 268 C430 280 419 272 427 260 C437 243 451 234 462 221" fill="#ffd8b4" stroke="#b87e58" stroke-width="5" stroke-linecap="round"/>
+  <path d="M464 251 L450 235 M475 246 L465 229 M485 240 L479 224" stroke="#e2745d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="525" cy="79" r="38" fill="#ffe4a8" stroke="#ce9440" stroke-width="5"/><path d="M505 79 C505 68 512 62 521 64 C526 53 543 59 542 70 C553 72 550 88 541 90 C536 101 520 100 516 91 C506 94 501 87 505 79Z" fill="#f3a5c5"/>
+  <circle cx="220" cy="92" r="11" fill="#80cdb1"/><circle cx="105" cy="354" r="8" fill="#b994dc"/><circle cx="556" cy="338" r="13" fill="#81c7de"/>
+</svg>

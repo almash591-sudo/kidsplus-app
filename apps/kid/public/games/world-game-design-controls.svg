@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Крупные понятные кнопки</title>
+  <desc id="desc">Две большие кнопки со стрелками и подписями показывают, как управлять героем.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F1EDFF"/><stop offset="1" stop-color="#EAF5FF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="80" r="38" fill="#F2D477" opacity=".8"/><path d="M0 451q230-35 475 0t485-6v95H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="70" y="58" width="820" height="404" rx="34" fill="#fff"/></g>
+  <text x="480" y="107" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">ЗНАЧОК И СЛОВО ПОМОГАЮТ ПОНЯТЬ</text>
+  <rect x="166" y="152" width="260" height="180" rx="31" fill="#E5F4E9" stroke="#76B48C" stroke-width="6"/><path d="M296 188l-48 53h31v43h34v-43h31z" fill="#4F9B6F"/><text x="296" y="308" text-anchor="middle" fill="#315C46" font-family="Arial,sans-serif" font-size="22" font-weight="700">ШАГ ВПЕРЁД</text>
+  <rect x="534" y="152" width="260" height="180" rx="31" fill="#EAF2FF" stroke="#79A6DB" stroke-width="6"/><path d="M664 188l-48 53h31v43h34v-43h31z" fill="#5A91D2" transform="rotate(90 664 236)"/><text x="664" y="308" text-anchor="middle" fill="#315C46" font-family="Arial,sans-serif" font-size="22" font-weight="700">ПОВЕРНУТЬ</text>
+  <path d="M204 374h552" stroke="#D7E2EA" stroke-width="4" stroke-linecap="round"/><circle cx="273" cy="405" r="18" fill="#F2C94C"/><path d="M264 405h18m-9-9v18" stroke="#8A6423" stroke-width="4" stroke-linecap="round"/><text x="512" y="414" text-anchor="middle" fill="#526B7D" font-family="Arial,sans-serif" font-size="21" font-weight="700">КРУПНО  ·  ПОДПИСАНО  ·  НЕ ТОЛЬКО ЦВЕТОМ</text>
+</svg>

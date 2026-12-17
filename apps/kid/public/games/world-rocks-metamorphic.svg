@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Твёрдая порода меняется от тепла и давления</title>
+  <desc id="desc">Глубоко под землёй стрелки показывают давление и тепло вокруг твёрдого слоистого куска породы; справа он стал полосчатым, но не расплавился.</desc>
+  <rect width="640" height="420" rx="34" fill="#302f4f"/>
+  <path d="M0 75 Q158 45 314 78 T640 66 V420 H0Z" fill="#514a68"/>
+  <path d="M0 119 Q159 91 318 123 T640 111 V420 H0Z" fill="#6b5266"/>
+  <path d="M0 165 Q167 134 323 166 T640 152 V420 H0Z" fill="#895c62"/>
+  <path d="M0 212 Q159 183 320 214 T640 201 V420 H0Z" fill="#a66a60"/>
+  <path d="M0 260 Q161 229 322 260 T640 249 V420 H0Z" fill="#c27c61"/>
+  <path d="M98 260 L146 192 L211 187 L254 222 L249 287 L196 315 L123 303Z" fill="#778096" stroke="#43485e" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M112 247 L242 220 M116 264 L248 240 M124 282 L243 261 M137 297 L232 280" stroke="#d9d0cf" stroke-width="7" stroke-linecap="round"/>
+  <path d="M298 251 C334 236 361 226 392 225" fill="none" stroke="#f5c27b" stroke-width="8" stroke-dasharray="10 11" stroke-linecap="round"/>
+  <path d="M383 214 L402 223 L384 236" fill="#f5c27b"/>
+  <path d="M426 278 L457 208 L519 188 L570 224 L576 288 L524 319 L459 311Z" fill="#69798c" stroke="#39495d" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M438 264 C481 248 528 244 563 259 M444 282 C477 268 528 265 566 279 M454 298 C493 289 533 287 553 297 M447 235 C482 225 522 215 550 234" fill="none" stroke="#e9e1d4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M103 145 V190 M91 160 L103 145 L115 160 M244 147 V190 M232 176 L244 191 L256 176" fill="none" stroke="#a9d9e7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M329 336 C317 321 335 313 330 299 C350 312 354 329 342 341 C356 335 367 341 362 355 H326 C319 350 322 342 329 336Z" fill="#ffb36b"/>
+  <path d="M383 336 C371 321 389 313 384 299 C404 312 408 329 396 341 C410 335 421 341 416 355 H380 C373 350 376 342 383 336Z" fill="#ffb36b"/>
+  <circle cx="575" cy="91" r="8" fill="#ffda87"/><circle cx="86" cy="87" r="7" fill="#bbddeb"/>
+</svg>

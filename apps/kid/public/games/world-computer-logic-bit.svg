@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">A bit has two possible states</title>
+  <desc id="desc">A simple digital signal can be off, shown as 0 and a dark lamp, or on, shown as 1 and a glowing lamp.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="844" cy="82" r="43" fill="#F2D477" opacity=".8"/><path d="M0 449q231-39 475 0t485-5v96H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="70" width="816" height="382" rx="34" fill="#fff"/></g>
+  <rect x="128" y="126" width="300" height="264" rx="24" fill="#EEF2F6"/><rect x="532" y="126" width="300" height="264" rx="24" fill="#FFF7D8"/>
+  <circle cx="278" cy="231" r="56" fill="#9BA9B5"/><path d="M255 285h46v25h-46z" fill="#718292"/><path d="M263 315h30v12h-30z" fill="#526272"/><path d="M247 338h62" stroke="#526272" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="682" cy="231" r="58" fill="#F4C84C"/><path d="M659 285h46v25h-46z" fill="#E5AD32"/><path d="M667 315h30v12h-30z" fill="#C88F25"/><path d="M651 338h62" stroke="#9D7122" stroke-width="8" stroke-linecap="round"/><g stroke="#E3B548" stroke-width="7" stroke-linecap="round"><path d="M682 147v-18"/><path d="M610 169l-13-13"/><path d="M754 169l13-13"/></g>
+  <text x="278" y="373" text-anchor="middle" fill="#526272" font-family="Arial,sans-serif" font-size="29" font-weight="700">0 · ВЫКЛЮЧЕНО</text><text x="682" y="373" text-anchor="middle" fill="#70521B" font-family="Arial,sans-serif" font-size="29" font-weight="700">1 · ВКЛЮЧЕНО</text>
+  <text x="480" y="431" text-anchor="middle" fill="#324A60" font-family="Arial,sans-serif" font-size="25" font-weight="700">ОДИН БИТ — ДВА СОСТОЯНИЯ</text>
+</svg>

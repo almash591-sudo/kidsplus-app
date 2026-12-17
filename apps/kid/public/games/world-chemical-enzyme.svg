@@ -1,0 +1,129 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Фермент помогает подходящим молекулам</title>
+  <desc id="desc">
+    Фермент показан как синяя форма с подходящим углублением. Он соединяется с оранжево-жёлтой
+    молекулой, помогает ей измениться и затем остаётся целым.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8fc" />
+  <rect x="18" y="28" width="132" height="240" rx="22" fill="#e8f4ff" />
+  <rect x="174" y="28" width="132" height="240" rx="22" fill="#f2efff" />
+  <rect x="330" y="28" width="132" height="240" rx="22" fill="#eaf8f1" />
+  <text
+    x="84"
+    y="62"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#306887"
+  >
+    ПОДХОДИТ
+  </text>
+  <text
+    x="240"
+    y="62"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#66569a"
+  >
+    ПОМОГАЕТ
+  </text>
+  <text
+    x="396"
+    y="62"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#3b7757"
+  >
+    МОЖЕТ СНОВА
+  </text>
+  <path
+    d="M52 119c0-23 17-40 39-40 15 0 23 10 23 24 0 11-8 17-17 17H81c-11 0-17 8-17 19v27c0 18 13 31 30 31h20c17 0 28-11 28-27 0-12-9-21-21-21h-9"
+    fill="#4f98cb"
+    stroke="#28658f"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <circle cx="112" cy="122" r="11" fill="#f0a44c" stroke="#b97027" stroke-width="3" />
+  <circle cx="127" cy="142" r="11" fill="#e77b52" stroke="#b65139" stroke-width="3" />
+  <path d="M157 150h23M290 150h23" stroke="#8170b4" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="m174 140 11 10-11 10M307 140l11 10-11 10"
+    fill="none"
+    stroke="#8170b4"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M206 119c0-23 17-40 39-40 15 0 23 10 23 24 0 11-8 17-17 17h-16c-11 0-17 8-17 19v27c0 18 13 31 30 31h20"
+    fill="#4f98cb"
+    stroke="#28658f"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <circle cx="244" cy="119" r="11" fill="#f0a44c" stroke="#b97027" stroke-width="3" />
+  <circle cx="260" cy="136" r="11" fill="#e77b52" stroke="#b65139" stroke-width="3" />
+  <path
+    d="M346 119c0-23 17-40 39-40 15 0 23 10 23 24 0 11-8 17-17 17h-16c-11 0-17 8-17 19v27c0 18 13 31 30 31h20c17 0 28-11 28-27 0-12-9-21-21-21h-9"
+    fill="#4f98cb"
+    stroke="#28658f"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <circle cx="405" cy="122" r="11" fill="#f0a44c" stroke="#b97027" stroke-width="3" />
+  <circle cx="419" cy="142" r="11" fill="#e77b52" stroke="#b65139" stroke-width="3" />
+  <text
+    x="84"
+    y="236"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#306887"
+  >
+    ФЕРМЕНТ
+  </text>
+  <text
+    x="240"
+    y="236"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#66569a"
+  >
+    МОЛЕКУЛА
+  </text>
+  <text
+    x="396"
+    y="236"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#3b7757"
+  >
+    ФЕРМЕНТ ЦЕЛ
+  </text>
+  <text
+    x="240"
+    y="296"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#45546a"
+  >
+    ФЕРМЕНТЫ ПОМОГАЮТ РЕАКЦИЯМ В ОРГАНИЗМЕ
+  </text>
+</svg>

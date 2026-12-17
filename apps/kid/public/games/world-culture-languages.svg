@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Языки хранят слова и истории</title>
+  <desc id="desc">Два ребёнка слушают одну историю, показанную в двух речевых облаках с разными узорами.</desc>
+  <rect width="640" height="420" rx="34" fill="#f6efff"/>
+  <circle cx="320" cy="210" r="165" fill="#e9ddf7"/>
+  <path d="M134 94h150a19 19 0 0 1 19 19v70a19 19 0 0 1-19 19h-60l-26 26v-26h-64a19 19 0 0 1-19-19v-70a19 19 0 0 1 19-19z" fill="#fff" stroke="#655781" stroke-width="5"/>
+  <path d="M356 94h150a19 19 0 0 1 19 19v70a19 19 0 0 1-19 19h-60l-26 26v-26h-64a19 19 0 0 1-19-19v-70a19 19 0 0 1 19-19z" fill="#fff" stroke="#655781" stroke-width="5"/>
+  <path d="M162 132h95M162 155h76M383 132h97M383 155h73" stroke="#9d8bbd" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="202" cy="274" r="39" fill="#dba47e" stroke="#655781" stroke-width="5"/>
+  <path d="M164 270c6-43 58-54 78-14-26 1-46-7-60-20-2 14-8 25-18 34" fill="#5c5774" stroke="#655781" stroke-width="5"/>
+  <path d="M145 337c17-41 93-42 112 0v31H145z" fill="#8eb8e1" stroke="#655781" stroke-width="5"/>
+  <circle cx="436" cy="274" r="39" fill="#edc19a" stroke="#655781" stroke-width="5"/>
+  <path d="M398 270c7-41 52-53 76-16-26 0-45-8-60-19-2 14-7 25-16 35" fill="#a87169" stroke="#655781" stroke-width="5"/>
+  <path d="M379 337c17-41 93-42 112 0v31H379z" fill="#eeb2c0" stroke="#655781" stroke-width="5"/>
+  <path d="M279 279h81M343 267l17 12-17 12" fill="none" stroke="#82b5a2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="320" cy="248" r="21" fill="#ffe398" stroke="#655781" stroke-width="4"/>
+  <path d="M311 248h18M320 239v18" stroke="#9e7a3d" stroke-width="4" stroke-linecap="round"/>
+</svg>

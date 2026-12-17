@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ребёнок просит взрослого проверить решение</title>
+  <desc id="desc">
+    Ребёнок и доверенный взрослый вместе читают лист и рассматривают знак повторной проверки.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f4f2ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 250q110-28 230 0t250 0v70H0" fill="#dcebd4" />
+  <path
+    d="M183 82h119v157l-14-8-14 8-14-8-14 8-14-8-14 8-14-8-14 8z"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M207 118h69m-69 25h53m-53 25h68"
+    stroke="#9db9c4"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M229 208q23-29 47 0"
+    fill="none"
+    stroke="#80b88b"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="93" cy="205" r="21" fill="#efb995" />
+  <path d="M60 286q2-53 33-53t33 53" fill="#6c89c4" />
+  <path d="M72 184q0-24 21-24t21 24" fill="#53485a" />
+  <circle cx="385" cy="205" r="22" fill="#d99a76" />
+  <path d="M350 286q2-54 35-54t35 54" fill="#79a976" />
+  <path d="M364 184q0-25 21-25t21 25" fill="#514551" />
+  <circle cx="326" cy="149" r="31" fill="none" stroke="#ef9a73" stroke-width="7" />
+  <path d="m348 172 25 25" stroke="#ef9a73" stroke-width="9" stroke-linecap="round" />
+  <path
+    d="M111 130q20-25 43 0"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M111 130h15m-4-7 8 7-8 7"
+    fill="none"
+    stroke="#668399"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

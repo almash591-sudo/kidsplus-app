@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Печень и поджелудочная железа помогают пищеварению</title>
+  <desc id="desc">Печень и поджелудочная железа подают пищеварительные жидкости в тонкую кишку.</desc>
+  <rect width="640" height="420" rx="34" fill="#f4f8ef"/>
+  <circle cx="320" cy="210" r="165" fill="#e5f0d7"/>
+  <path d="M80 315h480" stroke="#a6b981" stroke-width="9" stroke-linecap="round"/>
+  <path d="M129 167q-3-48 42-49q44-2 60 40q8 20-12 37q-27 22-64 8q-27-10-26-36z" fill="#966c52" stroke="#594d71" stroke-width="5"/>
+  <path d="M248 205q29-28 61-11q17 10 34 1q26-14 47 7q-17 28-48 22q-23-4-43 9q-32 19-51-28z" fill="#e1ac55" stroke="#594d71" stroke-width="5"/>
+  <path d="M302 122q32 18 28 53" fill="none" stroke="#72b394" stroke-width="7" stroke-linecap="round"/><path d="M315 166l15 14 13-16" fill="none" stroke="#72b394" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M374 241q25 24 41 35" fill="none" stroke="#72b394" stroke-width="7" stroke-linecap="round"/><path d="M402 265l17 12-19 6" fill="none" stroke="#72b394" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M436 182h121q28 0 28 27v69q0 27-30 27H442q-29 0-29-28v-70q0-25 23-25z" fill="#ed9e9c" stroke="#594d71" stroke-width="5"/>
+  <path d="M444 216q32-20 64 0t64 0M445 247q32-20 64 0t64 0" fill="none" stroke="#ffc8ae" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="213" cy="139" r="22" fill="#f0c65c"/><path d="M206 139l5 6 11-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107 247q-13-20 2-31q20 3 19 21q15-15 30-4q3 19-16 23q-20 4-35-9z" fill="#ee9c3e"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Three quarters of twelve counters is nine</title>
+  <desc id="desc">Twelve counters are arranged as four equal groups of three; three groups are colored and one is left pale.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q231-39 475 0t485-4v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <g><rect x="137" y="166" width="150" height="216" rx="28" fill="#E7F5EF" stroke="#76B99D" stroke-width="5"/><rect x="324" y="166" width="150" height="216" rx="28" fill="#E7F5EF" stroke="#76B99D" stroke-width="5"/><rect x="511" y="166" width="150" height="216" rx="28" fill="#E7F5EF" stroke="#76B99D" stroke-width="5"/><rect x="698" y="166" width="126" height="216" rx="28" fill="#F0F3F5" stroke="#B9C6CE" stroke-width="5"/></g>
+  <g fill="#69B89B" stroke="#4D9A7F" stroke-width="4"><circle cx="212" cy="225" r="24"/><circle cx="212" cy="274" r="24"/><circle cx="212" cy="323" r="24"/><circle cx="399" cy="225" r="24"/><circle cx="399" cy="274" r="24"/><circle cx="399" cy="323" r="24"/><circle cx="586" cy="225" r="24"/><circle cx="586" cy="274" r="24"/><circle cx="586" cy="323" r="24"/></g>
+  <g fill="#CFD9DF" stroke="#AEBCC5" stroke-width="4"><circle cx="761" cy="225" r="24"/><circle cx="761" cy="274" r="24"/><circle cx="761" cy="323" r="24"/></g>
+  <g fill="#fff" opacity=".72"><circle cx="205" cy="218" r="7"/><circle cx="392" cy="218" r="7"/><circle cx="579" cy="218" r="7"/></g>
+</svg>

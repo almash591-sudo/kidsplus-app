@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Two thirds is longer than two fifths</title>
+  <desc id="desc">Two same-length bars are each divided into equal parts. Two green thirds extend farther than two blue fifths.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q231-39 475 0t485-4v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <g font-family="Nunito,Arial,sans-serif" font-size="40" font-weight="800" fill="#40576B"><text x="142" y="216">2/3</text><text x="142" y="333">2/5</text></g>
+  <rect x="250" y="168" width="510" height="64" rx="10" fill="#EFF3F6" stroke="#587FAE" stroke-width="5"/><rect x="255" y="173" width="334" height="54" rx="6" fill="#69B89B"/>
+  <path d="M425 168v64m170-64v64" stroke="#fff" stroke-width="6"/>
+  <rect x="250" y="285" width="510" height="64" rx="10" fill="#EFF3F6" stroke="#587FAE" stroke-width="5"/><rect x="255" y="290" width="200" height="54" rx="6" fill="#8FB8E8"/>
+  <path d="M355 285v64m102-64v64m102-64v64m102-64v64" stroke="#fff" stroke-width="6"/>
+  <path d="M603 200h123" stroke="#E2B34F" stroke-width="8" stroke-linecap="round"/><path d="M710 186l16 14-16 14" fill="none" stroke="#E2B34F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="789" cy="200" r="13" fill="#F2D477"/><circle cx="789" cy="317" r="13" fill="#F2D477"/>
+</svg>

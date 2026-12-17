@@ -1,0 +1,57 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Вода поднимается от корней к листьям</title>
+  <desc id="desc">Синие капли идут от корней через стебель и поднимаются к листьям.</desc>
+  <rect width="480" height="320" rx="28" fill="#edf8ff" />
+  <circle cx="392" cy="53" r="22" fill="#ffdf78" />
+  <path d="M34 227c81-8 134 8 202 0s123 4 210-1v68H34z" fill="#b58a62" />
+  <path d="M34 228c81-8 134 8 202 0s123 4 210-1" fill="none" stroke="#866347" stroke-width="6" />
+  <path d="M235 226V101" stroke="#509b59" stroke-width="15" stroke-linecap="round" />
+  <path
+    d="M231 157c-55-4-83-32-82-74 47-3 78 20 82 74z"
+    fill="#7acb79"
+    stroke="#468f50"
+    stroke-width="4"
+  />
+  <path
+    d="M238 173c52-6 81-30 82-72-45-4-79 18-82 72z"
+    fill="#8cda7f"
+    stroke="#468f50"
+    stroke-width="4"
+  />
+  <path
+    d="M233 226c-32 4-42 23-58 38m59-34c28 4 43 20 60 34m-60-26v31m-4-30-29 17m37-15 33 15"
+    fill="none"
+    stroke="#b87954"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M235 219V116"
+    stroke="#66bce1"
+    stroke-width="6"
+    stroke-dasharray="8 9"
+    stroke-linecap="round"
+  />
+  <path d="M235 110l-9 13h18z" fill="#4ba8d5" />
+  <path
+    d="M76 197c0-17 16-31 16-31s16 14 16 31a16 16 0 1 1-32 0z"
+    fill="#76cbed"
+    stroke="#3c9cc3"
+    stroke-width="3"
+  />
+  <path
+    d="M92 210c31 4 49 14 70 28"
+    fill="none"
+    stroke="#4ba8d5"
+    stroke-width="5"
+    stroke-dasharray="7 8"
+  />
+  <circle cx="221" cy="180" r="7" fill="#76cbed" />
+  <circle cx="246" cy="146" r="7" fill="#76cbed" />
+  <circle cx="226" cy="119" r="7" fill="#76cbed" />
+</svg>

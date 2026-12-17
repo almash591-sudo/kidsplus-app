@@ -1,0 +1,89 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Защищённое хранилище паролей</title>
+  <desc id="desc">
+    Взрослый совёнок закрывает большое хранилище с разными ключами, а маленькая сова наблюдает
+    рядом.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef7f7" />
+  <path d="M0 244c79-30 170-27 248 0s151 28 232-5v81H0z" fill="#d8eee4" />
+  <circle cx="408" cy="53" r="24" fill="#ffe08a" />
+  <rect
+    x="167"
+    y="99"
+    width="177"
+    height="147"
+    rx="24"
+    fill="#82b8b2"
+    stroke="#437f7d"
+    stroke-width="6"
+  />
+  <path d="M185 116h141v106H185z" fill="#b8dfd8" stroke="#437f7d" stroke-width="4" />
+  <path
+    d="M213 144v-18a25 25 0 0 1 50 0v18"
+    fill="none"
+    stroke="#437f7d"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+  <rect
+    x="202"
+    y="140"
+    width="72"
+    height="62"
+    rx="15"
+    fill="#fff"
+    stroke="#437f7d"
+    stroke-width="5"
+  />
+  <circle cx="238" cy="165" r="8" fill="#437f7d" />
+  <path d="M238 173v13" stroke="#437f7d" stroke-width="6" stroke-linecap="round" />
+  <rect x="303" y="143" width="13" height="13" rx="3" fill="#fff" />
+  <rect x="303" y="167" width="13" height="13" rx="3" fill="#fff" />
+  <rect x="303" y="191" width="13" height="13" rx="3" fill="#fff" />
+  <path d="M199 245v16m112-16v16" stroke="#437f7d" stroke-width="9" stroke-linecap="round" />
+  <g transform="translate(68 112)">
+    <path
+      d="m20 37 4-23 23 17M98 37 94 14 71 31"
+      fill="#c7b5ee"
+      stroke="#7664a8"
+      stroke-width="5"
+      stroke-linejoin="round"
+    />
+    <ellipse cx="59" cy="67" rx="48" ry="51" fill="#a995d8" />
+    <ellipse cx="44" cy="63" rx="16" ry="19" fill="#fff" />
+    <ellipse cx="75" cy="63" rx="16" ry="19" fill="#fff" />
+    <circle cx="47" cy="65" r="6" fill="#263650" />
+    <circle cx="72" cy="65" r="6" fill="#263650" />
+    <path d="m59 75-9 10h18z" fill="#ffbc67" />
+    <path
+      d="M27 107c15 13 49 13 64 0"
+      fill="none"
+      stroke="#ffcf76"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <path
+      d="M18 74C5 78 2 94 4 109c12 0 23-8 26-20M100 74c13 4 16 20 14 35-12 0-23-8-26-20"
+      fill="#9380c7"
+    />
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M45 75h45v-9h13v9h9" stroke="#e49a58" />
+    <circle cx="39" cy="75" r="10" stroke="#e49a58" />
+    <path d="M386 258h38v-9h13v9h5" stroke="#e49a58" />
+    <circle cx="380" cy="258" r="10" stroke="#e49a58" />
+  </g>
+  <path
+    d="m365 112 7 8 15-18"
+    fill="none"
+    stroke="#4ea77f"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

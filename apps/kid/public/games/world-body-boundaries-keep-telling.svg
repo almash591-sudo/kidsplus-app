@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ребёнок обращается за помощью ещё к одному взрослому</title>
+  <desc id="desc">
+    Ребёнок показывает карточку с просьбой о помощи учительнице, которая внимательно слушает.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 257q120-34 240 0t240 0v63H0" fill="#d3e8d2" />
+  <path d="M93 100h95v65H93z" fill="#fff" stroke="#668399" stroke-width="5" />
+  <path
+    d="m106 122 13 13 24-27"
+    fill="none"
+    stroke="#76ad78"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M159 124h17m-17 17h17" stroke="#9db9c4" stroke-width="5" stroke-linecap="round" />
+  <circle cx="169" cy="205" r="26" fill="#efb995" />
+  <path d="M131 289q3-75 38-75t38 75" fill="#e9c46a" />
+  <path d="M149 185q3-32 20-32t21 32" fill="#704f3c" />
+  <path
+    d="M155 209h7m22 0h7m-23 11q7 5 14 0"
+    fill="none"
+    stroke="#4b4352"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <rect
+    x="205"
+    y="215"
+    width="58"
+    height="47"
+    rx="6"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="4"
+    transform="rotate(-8 205 215)"
+  />
+  <path d="M220 231h27m-27 12h19" stroke="#9db9c4" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="M230 194h61m-10-10 10 10-10 10"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="340" cy="170" r="29" fill="#d99a76" />
+  <path d="M296 289q3-86 44-86t44 86" fill="#6c89c4" />
+  <path d="M319 148q3-33 21-33t24 33" fill="#53485a" />
+  <path
+    d="M328 173h7m22 0h7m-24 12q7 6 14 0"
+    fill="none"
+    stroke="#4b4352"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M316 222v22q0 18 24 18t24-18v-22"
+    fill="none"
+    stroke="#fff"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="413" cy="213" r="22" fill="#fff" stroke="#76ad78" stroke-width="5" />
+  <path d="M413 201v24m-12-12h24" stroke="#76ad78" stroke-width="5" stroke-linecap="round" />
+</svg>

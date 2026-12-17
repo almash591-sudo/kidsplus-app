@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Сигнал от мозга помогает мышцам двигать рукой</title>
+  <desc id="desc">Мозг отправляет светящийся сигнал по нервам к мышце, а рука тянется к мягкому мячу.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff6e8"/>
+  <circle cx="133" cy="144" r="72" fill="#ffe4a8" stroke="#cf9a43" stroke-width="7"/>
+  <path d="M91 145 C91 122 106 108 126 111 C137 92 166 105 165 123 C186 128 185 157 167 163 C161 186 130 187 120 171 C100 177 87 164 91 145Z" fill="#f5a1c5" stroke="#b55789" stroke-width="5"/>
+  <path d="M208 147 H311" stroke="#518cbd" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="231" cy="147" r="9" fill="#ffd86f"/><circle cx="263" cy="147" r="9" fill="#ffd86f"/><circle cx="295" cy="147" r="9" fill="#ffd86f"/>
+  <path d="M302 131 L321 147 L302 163" fill="none" stroke="#518cbd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M343 157 C373 159 386 186 411 202 C434 218 456 221 484 214" fill="none" stroke="#f0ad72" stroke-width="32" stroke-linecap="round"/>
+  <path d="M484 214 C494 197 498 183 512 181 C522 180 519 198 514 207 C527 191 536 194 535 204 C533 216 526 226 518 235 C505 249 485 242 476 228" fill="#ffd5ad" stroke="#bd7c54" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="565" cy="233" r="47" fill="#82d4c2" stroke="#428f80" stroke-width="6"/>
+  <path d="M543 233 Q565 205 587 233 Q565 261 543 233Z" fill="#d9fbef" stroke="#428f80" stroke-width="4"/>
+  <path d="M364 248 C390 272 400 294 423 304" fill="none" stroke="#df8b55" stroke-width="15" stroke-linecap="round"/>
+  <path d="M369 253 C390 276 402 296 419 302" fill="none" stroke="#fff0d6" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 14"/>
+  <path d="M422 294 L433 311 L412 310" fill="#df8b55"/>
+  <circle cx="94" cy="312" r="10" fill="#8dcab1"/><circle cx="536" cy="89" r="10" fill="#f5b765"/><circle cx="303" cy="337" r="8" fill="#d394c4"/>
+</svg>

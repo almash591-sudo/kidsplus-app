@@ -1,0 +1,71 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Взносы многих людей помогают покрывать оговорённые расходы</title>
+  <desc id="desc">
+    Несколько взрослых вносят жетоны в общий резерв, который по условиям договора может помочь семье
+    восстановить дом.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff1dc" />
+  <circle cx="411" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 243q110-31 228 0t252 0v77H0" fill="#cbe6c5" />
+  <circle cx="72" cy="148" r="21" fill="#f1bd91" />
+  <path d="M51 177q21-15 42 0l7 59H44z" fill="#e58b68" />
+  <path d="M61 235l-6 28m26-28 7 28" stroke="#4a6179" stroke-width="8" stroke-linecap="round" />
+  <circle cx="144" cy="141" r="21" fill="#9c664d" />
+  <path d="M123 170q21-15 42 0l7 66h-56z" fill="#7387c5" />
+  <path d="M134 235l-6 28m26-28 7 28" stroke="#4a6179" stroke-width="8" stroke-linecap="round" />
+  <circle cx="336" cy="141" r="21" fill="#dfa77d" />
+  <path d="M315 170q21-15 42 0l7 66h-56z" fill="#70a983" />
+  <path d="M326 235l-6 28m26-28 7 28" stroke="#4a6179" stroke-width="8" stroke-linecap="round" />
+  <circle cx="410" cy="148" r="21" fill="#9b634c" />
+  <path d="M389 177q21-15 42 0l7 59h-56z" fill="#d49b4d" />
+  <path d="M400 235l-6 28m26-28 7 28" stroke="#4a6179" stroke-width="8" stroke-linecap="round" />
+  <ellipse cx="240" cy="232" rx="58" ry="20" fill="#6797ae" />
+  <path d="M184 164h112v67q-55 40-112 0z" fill="#84bfd0" stroke="#547f95" stroke-width="5" />
+  <ellipse cx="240" cy="164" rx="56" ry="19" fill="#b4e1e2" stroke="#547f95" stroke-width="5" />
+  <path
+    d="M204 165q-3-16 13-16 12-21 25-2 17-11 24 7 17 2 12 13"
+    fill="#e9c85d"
+    stroke="#c59c40"
+    stroke-width="4"
+  />
+  <circle cx="111" cy="130" r="11" fill="#f5cb59" stroke="#c49536" stroke-width="3" />
+  <circle cx="166" cy="126" r="11" fill="#f5cb59" stroke="#c49536" stroke-width="3" />
+  <circle cx="313" cy="126" r="11" fill="#f5cb59" stroke="#c49536" stroke-width="3" />
+  <circle cx="370" cy="130" r="11" fill="#f5cb59" stroke="#c49536" stroke-width="3" />
+  <path
+    d="M115 113q49-49 90 23m158-23q-48-49-91 23"
+    fill="none"
+    stroke="#d7a64e"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M198 134l8 3-2-9m78 6-8 3 2-9"
+    fill="none"
+    stroke="#d7a64e"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M215 91l25-19 25 19v27h-50z"
+    fill="#fff1d2"
+    stroke="#b98363"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M207 93l33-25 33 25"
+    fill="#df8a6c"
+    stroke="#b96856"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect x="234" y="99" width="13" height="19" rx="3" fill="#84afc3" />
+</svg>

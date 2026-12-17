@@ -1,0 +1,64 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Молекула воды состоит из двух атомов водорода и одного кислорода</title>
+  <desc id="desc">
+    Увеличенная модель молекулы воды с красным атомом кислорода в центре и двумя светлыми атомами
+    водорода по сторонам.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#effaff" />
+  <circle cx="420" cy="47" r="23" fill="#ffe08c" />
+  <path
+    d="M170 181 240 127 310 181"
+    fill="none"
+    stroke="#75849b"
+    stroke-width="16"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="170" cy="181" r="49" fill="#f6f7fb" stroke="#aab4c3" stroke-width="5" />
+  <circle cx="240" cy="127" r="68" fill="#ef777d" stroke="#cb5663" stroke-width="5" />
+  <circle cx="310" cy="181" r="49" fill="#f6f7fb" stroke="#aab4c3" stroke-width="5" />
+  <circle cx="220" cy="102" r="18" fill="#ffb5b9" opacity=".8" />
+  <circle cx="155" cy="166" r="12" fill="#fff" />
+  <circle cx="295" cy="166" r="12" fill="#fff" />
+  <text
+    x="240"
+    y="140"
+    text-anchor="middle"
+    font-size="25"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#fff"
+  >
+    O
+  </text>
+  <text
+    x="170"
+    y="190"
+    text-anchor="middle"
+    font-size="22"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#526174"
+  >
+    H
+  </text>
+  <text
+    x="310"
+    y="190"
+    text-anchor="middle"
+    font-size="22"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#526174"
+  >
+    H
+  </text>
+  <path d="M72 266h336" stroke="#c8dce8" stroke-width="8" stroke-linecap="round" />
+  <circle cx="72" cy="266" r="13" fill="#aab4c3" />
+  <circle cx="408" cy="266" r="13" fill="#ef777d" />
+</svg>

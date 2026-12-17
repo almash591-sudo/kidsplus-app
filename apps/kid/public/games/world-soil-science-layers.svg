@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Слои земли под поверхностью</title>
+  <desc id="desc">Вертикальный разрез земли показывает листья, верхнюю почву с корнями, более светлый нижний слой и породу.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7f6ff"/><stop offset="1" stop-color="#fff6dd"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="86" cy="62" r="24" fill="#ffd36d"/>
+  <path d="M0 152c73-7 137 6 205 0 88-8 171 8 275 0v168H0Z" fill="#8a6446"/>
+  <path d="M0 152c73-7 137 6 205 0 88-8 171 8 275 0v52c-96 7-181-7-272 1-69 6-135-7-208 0Z" fill="#624431"/>
+  <path d="M0 205c86-6 140 7 211 0 92-8 166 7 269 0v57c-96 8-184-7-270 1-68 5-135-8-210 0Z" fill="#a57850"/>
+  <path d="M0 263c86-7 144 7 211 0 93-8 170 6 269 0v57H0Z" fill="#c7a974"/>
+  <path d="M0 152c73-7 137 6 205 0 88-8 171 8 275 0" fill="none" stroke="#659e54" stroke-width="13" stroke-linecap="round"/>
+  <path d="M162 151V78m-2 48c-23-8-30-21-32-37m35 36c21-9 31-22 31-40" fill="none" stroke="#468b4c" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="128" cy="86" rx="18" ry="9" transform="rotate(20 128 86)" fill="#84c66d"/>
+  <ellipse cx="194" cy="79" rx="19" ry="9" transform="rotate(-28 194 79)" fill="#70b75f"/>
+  <path d="M161 151c-13 20-6 31-23 41m25-35c15 12 8 24 22 36m-23-26c-2 20-2 32-1 46m10-26c16 2 20 12 30 19m-42-9c-14 3-19 9-27 17" fill="none" stroke="#edc98e" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#e5c27e"><ellipse cx="93" cy="177" rx="12" ry="7"/><ellipse cx="250" cy="186" rx="15" ry="8"/><ellipse cx="389" cy="172" rx="12" ry="7"/></g>
+  <g fill="#ead4aa"><ellipse cx="110" cy="232" rx="15" ry="9"/><ellipse cx="315" cy="238" rx="21" ry="10"/><ellipse cx="421" cy="222" rx="14" ry="7"/></g>
+  <g fill="#8e9692"><path d="m71 287 17-19 24 5 7 18-24 13Z"/><path d="m260 297 22-25 28 8 10 19-27 15Z"/><path d="m369 292 15-21 24 3 12 18-19 14Z"/></g>
+  <g fill="#507f55"><path d="M280 122c-10-14 2-24 13-19 10-11 24-1 20 10 10 9 2 19-9 17-9 10-23 4-24-4-9 2-14 0-13-4Z"/><path d="M360 132c-8-10 1-18 10-14 7-8 18 0 15 8 7 7 1 14-7 12-7 7-17 3-18-3-7 2-11-1-10-3Z"/></g>
+  <path d="M44 145v110m-8-8 8 10 8-10" fill="none" stroke="#435b68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M450 145v110m-8-8 8 10 8-10" fill="none" stroke="#435b68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

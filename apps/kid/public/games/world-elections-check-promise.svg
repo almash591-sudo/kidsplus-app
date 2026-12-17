@@ -1,0 +1,60 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Представитель возвращается с ответом</title>
+  <desc id="desc">
+    Представитель показывает группе календарь и план, а дети слушают и задают вопросы.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="420" cy="48" r="22" fill="#ffd166" />
+  <path d="M0 257q120-32 240 0t240 0v63H0" fill="#d3e8d2" />
+  <rect
+    x="174"
+    y="56"
+    width="134"
+    height="152"
+    rx="14"
+    fill="#fff"
+    stroke="#668399"
+    stroke-width="6"
+  />
+  <path d="M174 99h134" stroke="#668399" stroke-width="6" />
+  <path d="M205 50v20m72-20v20" stroke="#668399" stroke-width="8" stroke-linecap="round" />
+  <rect x="195" y="119" width="29" height="25" rx="4" fill="#d3e8d2" />
+  <rect x="237" y="119" width="29" height="25" rx="4" fill="#d3e8d2" />
+  <rect x="195" y="158" width="29" height="25" rx="4" fill="#e9c46a" />
+  <path
+    d="m243 171 8 8 17-19"
+    fill="none"
+    stroke="#76ad78"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="240" cy="232" r="19" fill="#efb995" />
+  <path d="M210 301q2-47 30-47t30 47" fill="#e9c46a" />
+  <path d="M224 216q0-22 16-22t16 22" fill="#704f3c" />
+  <circle cx="82" cy="230" r="19" fill="#efb995" />
+  <path d="M52 290q2-42 30-42t30 42" fill="#6c89c4" />
+  <path d="M67 214q0-22 15-22t15 22" fill="#53485a" />
+  <circle cx="398" cy="230" r="19" fill="#d99a76" />
+  <path d="M368 290q2-42 30-42t30 42" fill="#e98d68" />
+  <path d="M383 214q0-22 15-22t15 22" fill="#4b4352" />
+  <path
+    d="M114 227h30m-10-9 10 9-10 9m192-9h30m-10-9 10 9-10 9"
+    fill="none"
+    stroke="#668399"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M155 132q-15-16-30 0t15 24q30-8 15-24m185 0q15-16 30 0t-15 24q-30-8-15-24"
+    fill="#fff"
+    stroke="#9db9c4"
+    stroke-width="4"
+  />
+</svg>

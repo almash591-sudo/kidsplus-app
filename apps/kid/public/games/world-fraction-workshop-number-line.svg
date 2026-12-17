@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Three quarters on the number line</title>
+  <desc id="desc">A line from zero to one is split into four equal spaces, with three quarters highlighted at the third tick.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E9F5FF"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="834" cy="88" r="44" fill="#F2D477" opacity=".8"/><path d="M0 444q231-39 475 0t485-4v100H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="82" width="816" height="360" rx="34" fill="#fff"/></g>
+  <path d="M192 272h576" stroke="#587FAE" stroke-width="12" stroke-linecap="round"/><path d="M194 272l24-18v36zm572 0-24-18v36z" fill="#587FAE"/>
+  <g stroke="#587FAE" stroke-width="7"><path d="M208 243v58m137-58v58m137-58v58m137-58v58m137-58v58"/></g>
+  <path d="M208 272h411" stroke="#69B89B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="619" cy="272" r="22" fill="#F2C85D" stroke="#fff" stroke-width="7"/><path d="M619 237v-71" stroke="#E2B34F" stroke-width="5" stroke-dasharray="5 10" stroke-linecap="round"/>
+  <g font-family="Nunito,Arial,sans-serif" font-size="31" font-weight="800" fill="#40576B" text-anchor="middle"><text x="208" y="349">0</text><text x="345" y="349">1/4</text><text x="482" y="349">1/2</text><text x="619" y="349">3/4</text><text x="756" y="349">1</text></g>
+  <path d="M208 174h548" stroke="#B4C7D5" stroke-width="4" stroke-linecap="round"/><circle cx="208" cy="174" r="8" fill="#F2D477"/><circle cx="756" cy="174" r="8" fill="#F2D477"/><path d="M345 161v26m274-26v26" stroke="#B4C7D5" stroke-width="4"/>
+</svg>

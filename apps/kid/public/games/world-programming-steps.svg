@@ -1,0 +1,65 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Компьютеру нужны точные шаги</title>
+  <desc id="desc">Лили выбирает точные команды и проводит линию по клеткам к звезде.</desc>
+  <rect width="480" height="320" rx="28" fill="#eef6ff" />
+  <circle cx="70" cy="61" r="24" fill="#ffd978" />
+  <rect
+    x="26"
+    y="114"
+    width="428"
+    height="169"
+    rx="22"
+    fill="#ffffff"
+    stroke="#d7e5f5"
+    stroke-width="3"
+  />
+  <path
+    d="M77 172h300M77 224h300M127 144v105M177 144v105M227 144v105M277 144v105M327 144v105"
+    stroke="#dce7f3"
+    stroke-width="3"
+  />
+  <path
+    d="M83 226V174h50v-26h100v26h50v52h101"
+    fill="none"
+    stroke="#48a999"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="83" cy="226" r="12" fill="#356cc5" />
+  <path
+    d="M381 130l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z"
+    fill="#ffc747"
+    stroke="#eaa925"
+    stroke-width="3"
+  />
+  <rect x="48" y="77" width="92" height="26" rx="13" fill="#ffdce0" />
+  <rect x="155" y="77" width="92" height="26" rx="13" fill="#d5e9ff" />
+  <rect x="262" y="77" width="92" height="26" rx="13" fill="#dff4e7" />
+  <path
+    d="M74 87h39M181 87h39M288 87h39"
+    stroke="#72839a"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <g transform="translate(33 27)">
+    <path d="M22 18Q25 2 41 2t19 16v26H22z" fill="#a77be8" />
+    <circle cx="40" cy="30" r="16" fill="#fff7e8" />
+    <path d="M25 25l9-13 6 13m0 0 7-13 9 13" fill="#f5a623" />
+    <circle cx="34" cy="30" r="2.5" fill="#27364b" />
+    <circle cx="46" cy="30" r="2.5" fill="#27364b" />
+    <path
+      d="M35 37q5 5 10 0"
+      fill="none"
+      stroke="#cb6f72"
+      stroke-width="2.5"
+      stroke-linecap="round"
+    />
+  </g>
+  <rect x="24" y="292" width="432" height="7" rx="3.5" fill="#cadcf1" />
+</svg>

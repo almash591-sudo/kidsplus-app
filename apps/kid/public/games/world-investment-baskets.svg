@@ -1,0 +1,78 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Распределённые вложения меньше зависят от одного дела</title>
+  <desc id="desc">
+    Три разные корзины с товарами стоят отдельно; туча с дождём накрывает только одну, а риск всё
+    равно остаётся.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="418" cy="49" r="22" fill="#ffd166" />
+  <path d="M0 252q126-24 240 0t240 0v68H0" fill="#d1e8d1" />
+  <path
+    d="M42 197h104l-10 66H52z"
+    fill="#e6b770"
+    stroke="#b98363"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M45 211h98m-93 15h88" stroke="#b98363" stroke-width="5" />
+  <path d="M80 194q0-31 15-31 16 0 16 31" fill="#e98d68" />
+  <path
+    d="M195 197h104l-10 66h-84z"
+    fill="#9fcbd4"
+    stroke="#6e9aaf"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M198 211h98m-93 15h88" stroke="#6e9aaf" stroke-width="5" />
+  <path
+    d="M222 193q0-30 16-30 15 0 15 30m-21-19h12"
+    fill="none"
+    stroke="#6e9a80"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M348 197h104l-10 66h-84z"
+    fill="#d2b7df"
+    stroke="#917fa6"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M351 211h98m-93 15h88" stroke="#917fa6" stroke-width="5" />
+  <path d="M381 191q0-26 17-26t17 26" fill="#ffd166" stroke="#d49a4f" stroke-width="4" />
+  <path
+    d="M61 86q2-24 28-24 13-27 41-13 20 2 21 25 21 12 4 29H74q-17-4-13-17z"
+    fill="#fff"
+    stroke="#91aabd"
+    stroke-width="5"
+  />
+  <path
+    d="M82 112l-7 17m37-17-7 17m36-17-7 17"
+    stroke="#78a3b2"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M64 54l8-15m43 2 8-15m-4 33 8-15"
+    stroke="#e98d68"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="181" cy="83" r="23" fill="#fff" stroke="#8ab2c2" stroke-width="5" />
+  <path d="M181 68v30m-15-15h30" stroke="#6e9a80" stroke-width="5" stroke-linecap="round" />
+  <path d="M190 101l20 17" stroke="#5f7485" stroke-width="8" stroke-linecap="round" />
+  <path d="M248 89h119" stroke="#8199a7" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M355 79l12 10-12 10"
+    fill="none"
+    stroke="#8199a7"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

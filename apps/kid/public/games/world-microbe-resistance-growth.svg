@@ -1,0 +1,50 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Устойчивые бактерии размножаются</title>
+  <desc id="desc">
+    Одна розовая бактерия с защитным значком превращается в несколько таких же бактерий в следующем
+    кадре.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f1f5ff" />
+  <circle cx="415" cy="54" r="24" fill="#ffd166" />
+  <g fill="#ffffff" stroke="#c5d0e4" stroke-width="4">
+    <rect x="34" y="91" width="139" height="166" rx="23" />
+    <rect x="307" y="91" width="139" height="166" rx="23" />
+  </g>
+  <g fill="#566d9a" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="104" y="121">СНАЧАЛА</text>
+    <text x="376" y="121">ПОТОМ</text>
+  </g>
+  <g fill="#f49a93" stroke="#d86a73" stroke-width="4">
+    <rect x="70" y="166" width="70" height="36" rx="18" transform="rotate(-8 105 184)" />
+    <rect x="326" y="154" width="61" height="32" rx="16" transform="rotate(-10 356 170)" />
+    <rect x="385" y="154" width="44" height="28" rx="14" transform="rotate(15 407 168)" />
+    <rect x="328" y="205" width="48" height="28" rx="14" transform="rotate(12 352 219)" />
+    <rect x="386" y="205" width="56" height="30" rx="15" transform="rotate(-14 414 220)" />
+  </g>
+  <g fill="#fff0c1" stroke="#e9ae43" stroke-width="3">
+    <path d="m92 139 13 5 11-7 10 11-5 13 6 11-11 9-12-6-12 5-9-11 6-11-5-11z" />
+    <path d="m352 132 10 4 9-5 8 9-4 10 5 8-9 7-9-5-9 4-7-8 4-9-4-9z" />
+    <path d="m402 181 9 3 8-5 8 9-4 9 5 8-9 7-8-5-9 4-6-8 4-9-4-8z" />
+    <path d="m343 185 9 3 8-5 8 9-4 9 5 8-9 7-8-5-9 4-6-8 4-9-4-8z" />
+  </g>
+  <path
+    d="M193 174h83m-20-17 20 17-20 17"
+    fill="none"
+    stroke="#7c8bb3"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g fill="#d7e5f4">
+    <circle cx="62" cy="225" r="9" />
+    <circle cx="147" cy="224" r="8" />
+  </g>
+  <g stroke="#8fa7c0" stroke-width="4" stroke-linecap="round">
+    <path d="m55 219-6-7m88-1 7-8m-69 27 1 10m84-4 8 6" />
+  </g>
+</svg>

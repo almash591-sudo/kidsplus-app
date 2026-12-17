@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Вода выталкивает погружённый предмет</title>
+  <desc id="desc">Вода давит на погружённый куб со всех сторон, длинные стрелки снизу показывают более сильный толчок вверх.</desc>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#8de0e9"/><stop offset="1" stop-color="#2580b4"/></linearGradient>
+    <marker id="up" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto"><path d="M0 6 5 0 10 6Z" fill="#ffda62"/></marker>
+    <marker id="small" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#f5fdff"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#water)"/>
+  <path d="M0 60c40-14 80 14 120 0s80 14 120 0 80 14 120 0 80 14 120 0" fill="none" stroke="#eaffff" stroke-width="8"/>
+  <g fill="#eaffff" opacity=".65"><circle cx="88" cy="121" r="6"/><circle cx="106" cy="101" r="4"/><circle cx="380" cy="105" r="5"/><circle cx="398" cy="130" r="3"/></g>
+  <path d="M178 125 240 88l62 37v100l-62 38-62-38Z" fill="#f5bb60" stroke="#895b39" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M178 125l62 38 62-38M240 163v100" fill="none" stroke="#ca8b48" stroke-width="4"/>
+  <path d="M165 177h-47m194 0h48" stroke="#f5fdff" stroke-width="5" stroke-linecap="round" marker-end="url(#small)"/>
+  <path d="M240 274v-77" stroke="#ffda62" stroke-width="10" stroke-linecap="round" marker-end="url(#up)"/>
+  <path d="M240 111V83" stroke="#f5fdff" stroke-width="5" stroke-linecap="round" marker-end="url(#small)"/>
+  <path d="M88 287c24-14 42-14 65 0m174 0c22-13 42-13 65 0" fill="none" stroke="#b9eff7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M0 301c55-14 112 8 168 0s111-8 166 0 95 8 146-2" fill="none" stroke="#155b8e" stroke-width="13" opacity=".55"/>
+</svg>

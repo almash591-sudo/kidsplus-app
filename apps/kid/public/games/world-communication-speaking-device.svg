@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">A communication device speaks a message selected by its user</title>
+  <desc id="desc">A child selects a picture on a tablet and sound waves carry the chosen message to a listener.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F5F0FF"/><stop offset="1" stop-color="#EAF7F1"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#536A7A" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <circle cx="807" cy="102" r="56" fill="#FCE6AB" opacity=".6"/>
+  <path d="M0 431q203-34 397 0t563-8v117H0z" fill="#D8ECDD"/>
+  <g filter="url(#shadow)">
+    <rect x="346" y="123" width="307" height="285" rx="35" fill="#3F5D72"/>
+    <rect x="366" y="145" width="267" height="239" rx="23" fill="#F9FCFA"/>
+  </g>
+  <rect x="389" y="169" width="103" height="79" rx="15" fill="#FCE8C2"/>
+  <rect x="507" y="169" width="103" height="79" rx="15" fill="#E5F3E9"/>
+  <rect x="389" y="263" width="103" height="79" rx="15" fill="#EAF0FF" stroke="#66A890" stroke-width="6"/>
+  <rect x="507" y="263" width="103" height="79" rx="15" fill="#F6EAF7"/>
+  <path d="M414 218q26-38 52 0v14h-52z" fill="#6BB987"/><circle cx="440" cy="191" r="15" fill="#F0B37C"/>
+  <circle cx="557" cy="201" r="19" fill="#E78967"/><circle cx="588" cy="201" r="19" fill="#E78967"/>
+  <path d="M552 224q17-18 37 0" fill="none" stroke="#4D7D5B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M414 309q27-29 54 0v14h-54z" fill="#82B5D5"/><circle cx="441" cy="287" r="14" fill="#F1C965"/>
+  <path d="M541 307q16-18 32 0m-16-19v37" stroke="#A887C1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M289 268c-27-15-49-4-56 22l-14 46c-4 12 12 21 22 11l30-31" fill="none" stroke="#E6B18D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(86 207)">
+    <path d="M35 162c-4-43 4-72 24-91 19-16 47-19 68-6 21 13 27 39 19 68l-10 36H47z" fill="#D98062"/>
+    <circle cx="101" cy="69" r="40" fill="#E8B18A"/>
+    <path d="M63 68c-1-34 22-54 50-48 21 5 31 21 27 43-17 0-29-7-40-19-8 13-19 21-37 24Z" fill="#493E37"/>
+    <path d="M87 79h4m20 0h4" stroke="#493E37" stroke-width="5" stroke-linecap="round"/>
+    <path d="M90 98q11 9 23 0" fill="none" stroke="#B75B56" stroke-width="4" stroke-linecap="round"/>
+    <path d="M54 180v90m93-90v90" stroke="#5D7890" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <path d="M674 217q39 46 0 92m31-115q62 69 0 138m31-163q86 94 0 188" fill="none" stroke="#6AAE98" stroke-width="9" stroke-linecap="round"/>
+  <g transform="translate(770 218)">
+    <circle cx="55" cy="55" r="45" fill="#C98662"/><path d="M12 55c0-34 26-56 56-46 21 7 29 25 22 49-19-1-33-10-46-24-8 11-18 18-32 21Z" fill="#352F36"/>
+    <path d="M8 187c0-58 17-85 47-85s49 27 47 85" fill="#739DC2"/>
+    <path d="M38 66h4m24 0h4" stroke="#352F36" stroke-width="5" stroke-linecap="round"/><path d="M40 82q12 11 24 0" fill="none" stroke="#A95754" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <circle cx="308" cy="116" r="8" fill="#E7B058"/><circle cx="670" cy="420" r="7" fill="#E7B058"/>
+</svg>

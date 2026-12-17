@@ -1,0 +1,91 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Защитная клетка замечает признак микроба</title>
+  <desc id="desc">
+    Дружелюбная фиолетовая клетка с глазами видит маленький зелёный микроб с заметной жёлтой меткой.
+    Между ними нарисован сигнал.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f7f8ff" />
+  <path
+    d="M75 160c0-59 39-98 97-98 52 0 91 35 91 89 0 59-42 105-99 105-52 0-89-39-89-96z"
+    fill="#cfc5f5"
+    stroke="#7868b1"
+    stroke-width="6"
+  />
+  <path
+    d="M94 110q-22-20-5-38M121 77q-3-26 20-30M219 91q25-22 40-2M237 211q24 14 29 34"
+    fill="none"
+    stroke="#7868b1"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="133" cy="145" r="8" fill="#3e3768" />
+  <circle cx="185" cy="145" r="8" fill="#3e3768" />
+  <path
+    d="M139 178q19 18 39 0"
+    fill="none"
+    stroke="#615294"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="353" cy="156" r="47" fill="#9cda9d" stroke="#488a58" stroke-width="5" />
+  <path
+    d="M353 100v-19M353 231v-19M297 156h-18M427 156h-18M313 116l-14-14M407 210l-14-14M393 116l14-14M313 196l-14 14"
+    stroke="#488a58"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="340" cy="151" r="5" fill="#315d3b" />
+  <circle cx="365" cy="151" r="5" fill="#315d3b" />
+  <path
+    d="M342 171q11 9 22 0"
+    fill="none"
+    stroke="#315d3b"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path d="M350 121l9 11-9 11-9-11z" fill="#ffd35b" stroke="#b58625" stroke-width="3" />
+  <path
+    d="M264 139h47"
+    stroke="#7664b0"
+    stroke-width="5"
+    stroke-dasharray="4 8"
+    stroke-linecap="round"
+  />
+  <path
+    d="m300 128 12 11-12 11"
+    fill="none"
+    stroke="#7664b0"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="286" cy="108" r="5" fill="#7664b0" />
+  <circle cx="302" cy="92" r="4" fill="#7664b0" />
+  <text
+    x="160"
+    y="292"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#615294"
+  >
+    ЗАЩИТНАЯ КЛЕТКА
+  </text>
+  <text
+    x="353"
+    y="292"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    fill="#488a58"
+  >
+    МИКРОБ
+  </text>
+</svg>

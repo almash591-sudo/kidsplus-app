@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Сначала использовать вещь снова</title>
+  <desc id="desc">Ребёнок моет многоразовую бутылку, ремонтирует игрушку и кладёт батарейку в отдельный сбор со взрослым.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff6e8"/>
+  <circle cx="320" cy="210" r="165" fill="#f7e8c9"/>
+  <path d="M54 315h531" stroke="#c7b18b" stroke-width="9" stroke-linecap="round"/>
+  <rect x="106" y="182" width="75" height="118" rx="15" fill="#8ed8dc" stroke="#594d71" stroke-width="5"/>
+  <path d="M124 162h39v20h-39zM134 145h19v17h-19z" fill="#8ed8dc" stroke="#594d71" stroke-width="5"/>
+  <path d="M117 212h52" stroke="#d7f5f2" stroke-width="6" stroke-linecap="round"/>
+  <path d="M210 220h52" stroke="#79ad8c" stroke-width="8" stroke-linecap="round"/><path d="M249 203l18 17-18 17" fill="none" stroke="#79ad8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="326" cy="225" r="41" fill="#f1cc65" stroke="#594d71" stroke-width="5"/>
+  <circle cx="313" cy="214" r="5" fill="#594d71"/><circle cx="339" cy="214" r="5" fill="#594d71"/><path d="M311 239q15 14 30 0" fill="none" stroke="#594d71" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 176l52 96M352 176l-52 96" stroke="#d69b50" stroke-width="4"/>
+  <path d="M395 220h48" stroke="#79ad8c" stroke-width="8" stroke-linecap="round"/><path d="M429 203l18 17-18 17" fill="none" stroke="#79ad8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="471" y="184" width="78" height="116" rx="12" fill="#78b48a" stroke="#594d71" stroke-width="5"/>
+  <path d="M486 200h48M486 214h48" stroke="#d9f0d9" stroke-width="5" stroke-linecap="round"/>
+  <rect x="493" y="237" width="33" height="37" rx="4" fill="#f0c85e" stroke="#594d71" stroke-width="4"/><path d="M504 233v-5h11v5" stroke="#594d71" stroke-width="4"/>
+  <circle cx="160" cy="113" r="25" fill="#e7ae85" stroke="#594d71" stroke-width="4"/>
+  <path d="M132 108c6-31 45-36 59-10-19-3-36 2-49 14" fill="#514766"/>
+  <path d="M128 157c12-24 52-25 65 0v34h-65z" fill="#ee9daf" stroke="#594d71" stroke-width="4"/>
+  <path d="M452 136h112" stroke="#e3ad4c" stroke-width="5" stroke-linecap="round"/><path d="M464 120l-13 16 13 16M552 120l13 16-13 16" fill="none" stroke="#e3ad4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

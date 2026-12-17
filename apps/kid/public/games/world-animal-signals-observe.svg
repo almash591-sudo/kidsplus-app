@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Наблюдать за животными спокойно и издали</title>
+  <desc id="desc">Ребёнок смотрит на птицу в дереве через бинокль с безопасной тропинки и записывает несколько наблюдений в блокнот.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f5ff"/><stop offset="1" stop-color="#fff2d6"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="410" cy="50" r="23" fill="#ffd36b"/>
+  <path d="M0 204c86-28 173-18 254 3 83 21 152 6 226-9v122H0Z" fill="#bad69a"/>
+  <path d="M335 231V71m-1 109c-35-15-46-39-43-67m44 57c35-17 49-43 45-75" fill="none" stroke="#75543b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M296 108c-9-17 3-32 19-27 13-17 38-7 38 12 19 9 12 32-6 34h-37c-8 0-13-7-14-19Zm56 41c-9-15 2-27 16-23 11-15 33-5 32 12 16 8 11 26-5 28h-32c-7 0-10-6-11-17Z" fill="#64a359"/>
+  <path d="M309 94c11-13 24-13 35-3 8 7 5 18-6 22l-16 5-16-8c-8-4-5-12 3-16Z" fill="#6e9eb3"/>
+  <circle cx="331" cy="95" r="3" fill="#283b46"/><path d="m339 102 13 5-13 5" fill="#df9d51"/>
+  <path d="M351 104c10-7 17-7 25 0m-25 12c10-7 17-7 25 0" fill="none" stroke="#3d9db9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0 264c115-24 226-12 342 10 52 10 100 8 138 2v44H0Z" fill="#c49e70"/>
+  <path d="M0 268c110-23 223-11 342 11 55 10 96 10 138 2" fill="none" stroke="#f2d5a4" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(117 193)">
+    <path d="M-27 28c0-20 10-32 28-32s28 12 28 32v40h-56Z" fill="#e78967"/>
+    <circle cx="0" cy="-18" r="20" fill="#efc596"/>
+    <path d="M-18-22c2-20 37-25 41-1-8-7-17-9-25-6-5 3-10 6-16 7Z" fill="#5b473a"/>
+    <path d="M-22 18c-18 3-25 13-29 24m72-24c15 6 21 16 24 25" fill="none" stroke="#efc596" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-26 31h52" stroke="#485860" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="-13" cy="31" r="14" fill="#546e78" stroke="#334c56" stroke-width="4"/><circle cx="13" cy="31" r="14" fill="#546e78" stroke="#334c56" stroke-width="4"/>
+    <circle cx="-13" cy="31" r="7" fill="#a6d9e8"/><circle cx="13" cy="31" r="7" fill="#a6d9e8"/>
+  </g>
+  <g transform="rotate(-7 232 243)">
+    <rect x="207" y="215" width="52" height="65" rx="5" fill="#fffdf5" stroke="#b99763" stroke-width="4"/>
+    <path d="M218 231h27m-27 11h30m-30 11h22" stroke="#90abc1" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="224" cy="267" r="5" fill="#efaf56"/><circle cx="240" cy="267" r="5" fill="#84bd70"/>
+  </g>
+  <path d="M278 195h35" stroke="#6caa7b" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <path d="M279 184v22m-8-8 8 9 8-9" fill="none" stroke="#6caa7b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 284h327" stroke="#a88763" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>

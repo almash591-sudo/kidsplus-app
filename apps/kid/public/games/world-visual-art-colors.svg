@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">One drawing can use two different color palettes</title>
+  <desc id="desc">The same hills, house, tree and sun are shown twice, once in a soft cool palette and once in a warm palette.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F3F0FF"/><stop offset="1" stop-color="#FFF2DF"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#625577" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="125" cy="95" r="48" fill="#F3D276" opacity=".7"/>
+  <g filter="url(#shade)"><rect x="65" y="114" width="390" height="328" rx="30" fill="#fff"/><rect x="505" y="114" width="390" height="328" rx="30" fill="#fff"/></g>
+  <g fill="#718A9A" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle"><text x="260" y="153">ИДЕЯ 1</text><text x="700" y="153">ИДЕЯ 2</text></g>
+  <g transform="translate(88 175)"><rect width="344" height="224" rx="20" fill="#DDEBFA"/><circle cx="277" cy="50" r="25" fill="#EFAF89"/><path d="M0 166q90-95 181 0t163-2v60H0z" fill="#7DB6B0"/><path d="M0 193q96-60 196-5t148-6v42H0z" fill="#75A786"/><path d="M128 118h88v72h-88z" fill="#F7E5D2"/><path d="m117 120 54-45 57 45z" fill="#857AAE"/><rect x="160" y="146" width="25" height="44" rx="5" fill="#7C97B5"/><rect x="137" y="132" width="17" height="19" rx="3" fill="#B6DDE8"/><rect x="193" y="132" width="17" height="19" rx="3" fill="#B6DDE8"/><path d="M78 145v-48" stroke="#7B5949" stroke-width="12"/><circle cx="78" cy="83" r="34" fill="#80B78F"/><circle cx="52" cy="97" r="22" fill="#80B78F"/><circle cx="102" cy="102" r="22" fill="#80B78F"/></g>
+  <g transform="translate(528 175)"><rect width="344" height="224" rx="20" fill="#F5DCCB"/><circle cx="277" cy="50" r="25" fill="#F2B84F"/><path d="M0 166q90-95 181 0t163-2v60H0z" fill="#E7A47D"/><path d="M0 193q96-60 196-5t148-6v42H0z" fill="#A97458"/><path d="M128 118h88v72h-88z" fill="#F8E1A1"/><path d="m117 120 54-45 57 45z" fill="#C26761"/><rect x="160" y="146" width="25" height="44" rx="5" fill="#9D604A"/><rect x="137" y="132" width="17" height="19" rx="3" fill="#F8CB72"/><rect x="193" y="132" width="17" height="19" rx="3" fill="#F8CB72"/><path d="M78 145v-48" stroke="#7B5949" stroke-width="12"/><circle cx="78" cy="83" r="34" fill="#B47B4B"/><circle cx="52" cy="97" r="22" fill="#B47B4B"/><circle cx="102" cy="102" r="22" fill="#B47B4B"/></g>
+  <path d="M476 264h7m-6-12 11 12-11 12" stroke="#8A82A3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="480" y="476" text-anchor="middle" fill="#667E82" font-family="Arial,sans-serif" font-size="21" font-weight="700">ТЕ ЖЕ ФОРМЫ · РАЗНЫЕ ЦВЕТА</text>
+</svg>

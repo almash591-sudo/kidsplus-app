@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Дождь попадает в почву или стекает</title>
+  <desc id="desc">Слева вода проникает в рыхлую почву вокруг растения, справа дождь стекает с твёрдой поверхности к канаве.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f4ff"/><stop offset="1" stop-color="#fff5dc"/></linearGradient></defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="393" cy="57" r="22" fill="#ffd568"/>
+  <path d="M62 88c-18 0-29-12-29-27 0-16 14-27 31-24 8-21 41-18 47 4 18-3 31 8 31 23 0 14-12 24-28 24Z" fill="#fff" stroke="#c5dbe4" stroke-width="4"/>
+  <path d="M91 96v28m-11-8 11 9 10-9m73-20v28m-11-8 11 9 10-9" fill="none" stroke="#4eadd0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 174c73-11 159 0 244 9v137H0Z" fill="#876044"/>
+  <path d="M244 183c67 10 155 18 236 4v133H244Z" fill="#bdc3c0"/>
+  <path d="M0 174c73-11 159 0 244 9" fill="none" stroke="#5d9a55" stroke-width="14" stroke-linecap="round"/>
+  <path d="M244 183c67 10 155 18 236 4" fill="none" stroke="#737f83" stroke-width="8" stroke-linecap="round"/>
+  <path d="M124 170v-54m0 34c-19-7-25-18-27-32m27 30c18-8 24-18 25-34" fill="none" stroke="#418b48" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="98" cy="117" rx="16" ry="8" transform="rotate(25 98 117)" fill="#81c56c"/>
+  <ellipse cx="149" cy="111" rx="17" ry="8" transform="rotate(-27 149 111)" fill="#70b85e"/>
+  <path d="M124 175c-12 14-8 28-23 41m24-33c14 12 6 23 20 34m-25-22c-2 19-1 28-3 42" fill="none" stroke="#efc786" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 148v24m-8-8 8 9 8-9m30-13v25m-8-8 8 9 8-9m24-12v24m-8-8 8 9 8-9" fill="none" stroke="#72c1dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M284 194c31 8 55 12 85 11 22 0 44-5 73-12" fill="none" stroke="#4aaed0" stroke-width="8" stroke-linecap="round"/>
+  <path d="m402 184 20 8-17 13" fill="none" stroke="#267f9e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M321 245c28 3 49 2 72-4" fill="none" stroke="#5cb6d5" stroke-width="6" stroke-linecap="round"/>
+  <path d="m380 232 14 9-15 8" fill="none" stroke="#267f9e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#d2ad79"><ellipse cx="37" cy="233" rx="14" ry="8"/><ellipse cx="185" cy="268" rx="16" ry="9"/><ellipse cx="213" cy="220" rx="11" ry="7"/></g>
+  <path d="M234 91v174" stroke="#fff" stroke-width="3" stroke-dasharray="5 8" opacity=".8"/>
+</svg>

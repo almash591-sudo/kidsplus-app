@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Внутри одного сообщества люди разные</title>
+  <desc id="desc">Несколько разных семей живут по соседству: одни читают вместе, другие играют или поливают сад.</desc>
+  <rect width="640" height="420" rx="34" fill="#eef8f3"/>
+  <circle cx="320" cy="208" r="167" fill="#dff1e8"/>
+  <path d="M74 205l86-76 86 76v121H74z" fill="#fff2d6" stroke="#5d5576" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M292 205l86-76 86 76v121H292z" fill="#f4e3fb" stroke="#5d5576" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M510 207l52-48 52 48v119H510z" fill="#e1edff" stroke="#5d5576" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="96" y="228" width="51" height="44" rx="7" fill="#c5e0ee" stroke="#5d5576" stroke-width="4"/>
+  <rect x="314" y="228" width="51" height="44" rx="7" fill="#c5e0ee" stroke="#5d5576" stroke-width="4"/>
+  <rect x="524" y="225" width="34" height="43" rx="6" fill="#c5e0ee" stroke="#5d5576" stroke-width="4"/>
+  <circle cx="159" cy="210" r="23" fill="#d5a07b" stroke="#5d5576" stroke-width="4"/>
+  <circle cx="211" cy="215" r="20" fill="#f0c9a6" stroke="#5d5576" stroke-width="4"/>
+  <path d="M133 262c11-30 49-31 60 0M190 265c8-26 40-28 50 0" fill="#93b9e2" stroke="#5d5576" stroke-width="4"/>
+  <circle cx="341" cy="211" r="22" fill="#edbd93" stroke="#5d5576" stroke-width="4"/>
+  <circle cx="395" cy="210" r="22" fill="#bd856b" stroke="#5d5576" stroke-width="4"/>
+  <path d="M315 263c11-29 48-30 60 0M369 263c11-29 49-30 61 0" fill="#eaaec0" stroke="#5d5576" stroke-width="4"/>
+  <circle cx="544" cy="206" r="19" fill="#e3b08a" stroke="#5d5576" stroke-width="4"/>
+  <path d="M523 256c9-26 34-27 44 0" fill="#a9c49b" stroke="#5d5576" stroke-width="4"/>
+  <path d="M249 287c12-12 24-12 36 0M466 287c12-12 24-12 36 0" fill="none" stroke="#77a98f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M89 333h454" stroke="#83af8e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="274" cy="350" r="12" fill="#ffda79"/><circle cx="470" cy="345" r="11" fill="#f1b3c2"/>
+</svg>

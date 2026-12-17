@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ребёнок рассказывает взрослому о трудностях со сном</title>
+  <desc id="desc">Ребёнок беседует со взрослым днём; рядом изображены луна, кровать и часы как подсказки для разговора.</desc>
+  <rect width="640" height="420" rx="34" fill="#fff8ef" />
+  <circle cx="321" cy="203" r="161" fill="#ffefdc" />
+  <circle cx="120" cy="101" r="42" fill="#d8e2ff" />
+  <path d="M135 63c-11 20-9 43 8 61-28-3-47-21-48-47-1-21 15-42 38-47-6 11-5 22 2 33" fill="#717eaf" />
+  <rect x="430" y="76" width="104" height="76" rx="13" fill="#fff" stroke="#d5b79e" stroke-width="5" />
+  <circle cx="482" cy="114" r="25" fill="#fff2d6" stroke="#c39b73" stroke-width="4" />
+  <path d="M482 99v17l12 8" fill="none" stroke="#8c6b53" stroke-width="4" stroke-linecap="round" />
+  <path d="M442 152v14M522 152v14M429 166h106" stroke="#986f52" stroke-width="6" stroke-linecap="round" />
+  <ellipse cx="235" cy="348" rx="66" ry="10" fill="#e7d6c6" />
+  <ellipse cx="411" cy="348" rx="74" ry="10" fill="#e7d6c6" />
+  <path d="M180 248c3-43 25-65 57-65 32 0 53 24 54 68l-7 63H186z" fill="#f0a667" stroke="#314365" stroke-width="6" />
+  <circle cx="239" cy="132" r="54" fill="#f6c59e" stroke="#314365" stroke-width="6" />
+  <path d="M188 126c1-35 21-58 52-58 30 0 49 19 50 48-15-4-29-14-37-26-14 16-35 24-65 24" fill="#505577" stroke="#314365" stroke-width="6" />
+  <circle cx="222" cy="134" r="5" fill="#314365" /><circle cx="255" cy="134" r="5" fill="#314365" />
+  <path d="M224 154c8 5 15 5 23 0" fill="none" stroke="#a95055" stroke-width="4" stroke-linecap="round" />
+  <path d="M194 218l-38 28M279 217l39 26M201 309l-8 29M265 309l10 29" stroke="#314365" stroke-width="8" stroke-linecap="round" />
+  <path d="M349 248c3-43 24-65 58-65 36 0 60 28 59 70l-7 61h-102z" fill="#70a7c7" stroke="#314365" stroke-width="6" />
+  <circle cx="407" cy="132" r="55" fill="#d99469" stroke="#314365" stroke-width="6" />
+  <path d="M354 124c3-34 23-56 54-56 29 0 49 18 51 46-16-4-30-13-38-25-14 16-34 23-67 23" fill="#584b48" stroke="#314365" stroke-width="6" />
+  <circle cx="389" cy="134" r="5" fill="#314365" /><circle cx="424" cy="134" r="5" fill="#314365" />
+  <path d="M391 154c8 6 17 6 25 0" fill="none" stroke="#7f4546" stroke-width="4" stroke-linecap="round" />
+  <path d="M363 217l-33 25M458 218l31 27M376 309l-8 29M440 309l10 29" stroke="#314365" stroke-width="9" stroke-linecap="round" />
+  <path d="M285 177c15-20 41-20 55-2 9 12 5 25-7 34-9 7-16 10-19 20-3-11-12-15-22-24-11-10-16-19-7-28z" fill="#fff" stroke="#e1cbb4" stroke-width="4" />
+  <circle cx="303" cy="183" r="4" fill="#8e9aaf" /><circle cx="315" cy="178" r="4" fill="#8e9aaf" /><circle cx="327" cy="183" r="4" fill="#8e9aaf" />
+  <path d="M315 191v17" stroke="#8e9aaf" stroke-width="4" stroke-linecap="round" />
+</svg>

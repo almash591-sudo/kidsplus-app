@@ -1,0 +1,41 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">ДНК и участок-гена</title>
+  <desc id="desc">Большая клетка с ядром, спиралью ДНК и выделенным небольшим участком.</desc>
+  <rect width="480" height="320" rx="28" fill="#fff4df" />
+  <circle cx="92" cy="70" r="23" fill="#ffd166" />
+  <path d="M0 260q125-33 240 0t240 0v60H0" fill="#f3dfb9" />
+  <ellipse cx="170" cy="163" rx="119" ry="91" fill="#d7f0e2" stroke="#63a88d" stroke-width="7" />
+  <ellipse cx="175" cy="163" rx="53" ry="49" fill="#b9d1f2" stroke="#708eb8" stroke-width="5" />
+  <path
+    d="M143 131c70 16-25 46 39 64m-39-64c-61 14 29 44-39 64"
+    fill="none"
+    stroke="#df716b"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <g stroke="#6e79b8" stroke-width="5" stroke-linecap="round">
+    <path d="m134 136 25 5m-35 8 45 4m-48 10 49 1m-47 10 41-4m-42 12 30-7" />
+  </g>
+  <path d="M233 164h49" stroke="#7c8eaa" stroke-width="5" stroke-dasharray="8 8" />
+  <circle cx="350" cy="160" r="89" fill="#fff" stroke="#5775a8" stroke-width="7" />
+  <path
+    d="M302 102c91 18-51 88 47 116m-47-116c-79 16 53 89-47 116"
+    fill="none"
+    stroke="#df716b"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <g stroke="#6e79b8" stroke-width="6" stroke-linecap="round">
+    <path
+      d="m290 109 26 5m-40 12 59 4m-64 14 66 2m-62 16 55-4m-45 17 39-5m-26 16 29-5m-45 15 32-6"
+    />
+  </g>
+  <path d="M330 123v45" stroke="#f2ac4b" stroke-width="13" stroke-linecap="round" />
+  <circle cx="330" cy="145" r="33" fill="none" stroke="#f2ac4b" stroke-width="4" />
+  <path d="m422 236 29 31" stroke="#5775a8" stroke-width="12" stroke-linecap="round" />
+</svg>

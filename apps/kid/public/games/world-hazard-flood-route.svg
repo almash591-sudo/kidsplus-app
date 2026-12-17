@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Не иди по затопленной дороге</title>
+  <desc id="desc">Быстрая вода закрыла низкую улицу. Безопасный сухой маршрут обходит её выше по склону.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e6f4ff"/><stop offset="1" stop-color="#f2f5ff"/></linearGradient></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><rect x="45" y="52" width="870" height="432" rx="28" fill="#fff"/>
+  <path d="M75 374c155-55 254-56 370-9 105 42 200 27 440-61v139H75z" fill="#a4d48f"/>
+  <path d="M82 372h790" stroke="#8d9aa1" stroke-width="53" stroke-linecap="round"/><path d="M82 372h790" stroke="#fff" stroke-width="5" stroke-dasharray="22 18"/>
+  <path d="M285 341c52-25 91-25 141 0 52 26 91 24 144 0 61-27 114-34 170-16v80H285z" fill="#54b9dd" opacity=".95"/><path d="M300 358q23-19 46 0t46 0 46 0 46 0 46 0 46 0 46 0 46 0 46 0 46 0" fill="none" stroke="#c9f3ff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M181 341c57-68 112-109 184-133 121-41 213-26 350 10" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round"/><path d="M181 341c57-68 112-109 184-133 121-41 213-26 350 10" fill="none" stroke="#55996a" stroke-width="10" stroke-dasharray="17 12" stroke-linecap="round"/><path d="m699 207 21 14-21 14" fill="none" stroke="#55996a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(473 267)"><circle r="37" fill="#fff" stroke="#df7168" stroke-width="8"/><path d="M-22-22 22 22" stroke="#df7168" stroke-width="9" stroke-linecap="round"/><path d="M-8 4h16v20H-8z" fill="#63869b"/><circle cx="0" cy="-10" r="8" fill="#f1bd72"/></g>
+  <g transform="translate(736 304)"><path d="M0-33 34 27h-68z" fill="#f3c45c" stroke="#fff" stroke-width="5"/><text x="0" y="18" font-family="Arial,sans-serif" font-size="31" font-weight="700" text-anchor="middle" fill="#6a5429">!</text></g>
+  <g font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#45667c"><text x="480" y="111">ВОДА СКРЫВАЕТ ГЛУБИНУ И СОСТОЯНИЕ ДОРОГИ</text><text x="475" y="448" fill="#477850">ОБХОДИ ЗАТОПЛЕННЫЙ УЧАСТОК СО ВЗРОСЛЫМ</text></g>
+</svg>

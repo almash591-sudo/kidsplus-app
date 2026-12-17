@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Вопрос перед интернет-поиском</title>
+  <desc id="desc">Совёнок смотрит на радугу и превращает любопытство в ясный вопрос для поиска.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#465E73" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="820" cy="92" r="47" fill="#F2CF68"/><path d="M0 438q210-48 455 0t505-3v105H0z" fill="#DDEBDD"/>
+  <rect x="58" y="45" width="844" height="445" rx="32" fill="#fff" filter="url(#shade)"/>
+  <text x="480" y="93" text-anchor="middle" fill="#42647D" font-family="Arial,sans-serif" font-size="25" font-weight="700">СНАЧАЛА РЕШИ, ЧТО ХОЧЕШЬ УЗНАТЬ</text>
+  <g transform="translate(272 305)"><ellipse cx="0" cy="-16" rx="116" ry="130" fill="#C89052"/><ellipse cx="0" cy="24" rx="78" ry="94" fill="#F7E5BC"/><circle cx="-40" cy="-48" r="40" fill="#fff"/><circle cx="40" cy="-48" r="40" fill="#fff"/><circle cx="-36" cy="-44" r="12" fill="#344B5E"/><circle cx="44" cy="-44" r="12" fill="#344B5E"/><path d="m-10-10 10 18 10-18" fill="#E7A748"/><path d="m-80-123-22-42 51 24m93 18 26-40-55 22" fill="#B77D45"/><path d="M-36 67q36 28 72 0" fill="none" stroke="#A96052" stroke-width="6" stroke-linecap="round"/></g>
+  <path d="M390 173q0-34 34-34h302q34 0 34 34v64q0 34-34 34h-170l-44 34 10-34H424q-34 0-34-34z" fill="#F1F7FC" stroke="#99B8CF" stroke-width="4"/>
+  <text x="580" y="183" text-anchor="middle" fill="#48657A" font-family="Arial,sans-serif" font-size="24" font-weight="700">ПОЧЕМУ ПОЯВЛЯЕТСЯ</text><text x="580" y="220" text-anchor="middle" fill="#48657A" font-family="Arial,sans-serif" font-size="28" font-weight="700">РАДУГА?</text>
+  <path d="M548 334a116 116 0 0 1 232 0" fill="none" stroke="#E77664" stroke-width="19" stroke-linecap="round"/><path d="M568 334a96 96 0 0 1 192 0" fill="none" stroke="#E8B847" stroke-width="18"/><path d="M590 334a74 74 0 0 1 148 0" fill="none" stroke="#72B58D" stroke-width="18"/><path d="M613 334a51 51 0 0 1 102 0" fill="none" stroke="#76A9D4" stroke-width="17"/>
+  <rect x="432" y="409" width="400" height="42" rx="20" fill="#EAF4EF"/><text x="632" y="437" text-anchor="middle" fill="#416E51" font-family="Arial,sans-serif" font-size="19" font-weight="700">ВОПРОС ➜ ГЛАВНЫЕ СЛОВА ➜ ПОИСК</text>
+</svg>

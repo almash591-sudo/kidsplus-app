@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Масштаб переводит сантиметры карты в километры</title>
+  <desc id="desc">На карте каждый сантиметр обозначает один километр. Путь длиной четыре сантиметра равен четырём километрам.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8f7ff"/><stop offset="1" stop-color="#f7f1ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><g filter="url(#shadow)"><rect x="70" y="65" width="820" height="410" rx="30" fill="#fff"/></g>
+  <path d="M167 306c89-87 155 94 247 0s158-88 247 0 105 53 132 14" fill="none" stroke="#88c58b" stroke-width="95" stroke-linecap="round"/><path d="M167 306c89-87 155 94 247 0s158-88 247 0 105 53 132 14" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="18 18" stroke-linecap="round"/>
+  <circle cx="167" cy="306" r="23" fill="#f3a04d" stroke="#fff" stroke-width="6"/><circle cx="793" cy="320" r="23" fill="#e77f61" stroke="#fff" stroke-width="6"/><g fill="#fff" stroke="#5795ae" stroke-width="4"><path d="M420 267h44v42h-44z"/><path d="M586 274h44v42h-44z"/></g>
+  <g font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#466c82"><text x="476" y="139">1 СМ НА КАРТЕ = 1 КМ В ПУТИ</text><text x="480" y="418">4 СМ НА КАРТЕ = 4 КМ</text></g>
+  <g fill="none" stroke="#f09d4b" stroke-width="6" stroke-linecap="round"><path d="M175 196h608"/><path d="M175 183v26m152-26v26m152-26v26m152-26v26m152-26v26"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#618196"><text x="175" y="171">0</text><text x="327" y="171">1</text><text x="479" y="171">2</text><text x="631" y="171">3</text><text x="783" y="171">4</text></g>
+</svg>

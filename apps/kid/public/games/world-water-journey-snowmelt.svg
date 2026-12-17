@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Снег тает и питает ручьи</title>
+  <desc id="desc">Солнце согревает заснеженные горы, талая вода стекает с ледяных склонов к ручью и реке.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e8ff"/><stop offset="1" stop-color="#f5fbff"/></linearGradient>
+    <marker id="stream" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#248fc1"/></marker>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#sky)"/>
+  <circle cx="388" cy="61" r="34" fill="#ffd35e"/>
+  <g stroke="#f1b83d" stroke-width="5" stroke-linecap="round"><path d="M388 14v-9m-45 26-9-6m99 6 10-6"/></g>
+  <path d="M0 240 102 95l59 65 91-120 104 138 43-68 81 121v69H0Z" fill="#8ac777"/>
+  <path d="m102 95 33 47-37-22-31 31Zm150-55 43 67-47-27-36 26Z" fill="#fff" stroke="#d5effa" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M0 243c82-14 145 6 212 2 76-5 161-23 268-3v78H0Z" fill="#63bde6"/>
+  <path d="M119 133c-10 34 8 62 30 80 22 17 42 21 61 39 15 13 27 19 46 16 22-4 43-22 70-18 17 2 32 10 51 9" fill="none" stroke="#36a6dc" stroke-width="13" stroke-linecap="round" marker-end="url(#stream)"/>
+  <path d="M138 148c-5 20 1 36 11 47m117-100c-2 17 7 28 20 38" fill="none" stroke="#41a5d5" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 10"/>
+  <g fill="#fff" stroke="#75b7d2" stroke-width="2"><path d="M47 54c0-11 9-20 21-20 5-14 25-16 33-4 14-5 27 6 26 19 13 7 10 23-5 26H61c-16-1-23-14-14-21Z"/></g>
+  <g fill="#268fc1"><path d="M73 80v14a5 5 0 0 1-10 0V80a5 5 0 0 1 10 0Zm22 0v14a5 5 0 0 1-10 0V80a5 5 0 0 1 10 0Z"/></g>
+  <g fill="#e8fbff" opacity=".8"><path d="M197 177c-4 8-11 13-21 13 4-10 11-14 21-13Zm57 44c-3 7-10 11-18 10 4-8 10-11 18-10Z"/></g>
+  <circle cx="334" cy="277" r="5" fill="#fff" opacity=".8"/><circle cx="88" cy="280" r="4" fill="#fff" opacity=".8"/>
+</svg>

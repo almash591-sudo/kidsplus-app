@@ -1,0 +1,61 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Из чего состоит простая цепь</title>
+  <desc id="desc">Батарея соединена проводом с лампой и обратно, образуя полный путь.</desc>
+  <rect width="480" height="320" rx="28" fill="#eff6ff" />
+  <circle cx="407" cy="50" r="22" fill="#ffe08b" />
+  <rect
+    x="55"
+    y="114"
+    width="80"
+    height="95"
+    rx="16"
+    fill="#a8d7ff"
+    stroke="#4b82c4"
+    stroke-width="4"
+  />
+  <rect x="73" y="101" width="44" height="13" rx="4" fill="#78899d" />
+  <text
+    x="95"
+    y="173"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="25"
+    font-weight="700"
+    fill="#3e5770"
+  >
+    +
+  </text>
+  <path
+    d="M95 209v34h296V86H95v28"
+    fill="none"
+    stroke="#4a9d8c"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M218 85v46" stroke="#4a9d8c" stroke-width="8" stroke-linecap="round" />
+  <circle cx="218" cy="167" r="34" fill="#fff7d9" stroke="#e9b63b" stroke-width="5" />
+  <path
+    d="M204 159l14 16 14-16m-14 16v13"
+    fill="none"
+    stroke="#c58f28"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M205 189h26m-23 8h20" stroke="#9f9e93" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M181 143l-9-9m83 9 9-9m-71-17-4-12m57 12 4-12"
+    stroke="#edc44c"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <circle cx="95" cy="86" r="9" fill="#207d6c" />
+  <circle cx="391" cy="86" r="9" fill="#207d6c" />
+  <rect x="47" y="265" width="385" height="25" rx="12" fill="#d9e8f7" />
+</svg>

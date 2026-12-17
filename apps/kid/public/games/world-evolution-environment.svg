@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">A changing environment can favor different beaks</title>
+  <desc id="desc">A finch with a sturdy beak approaches a large hard seed after a dry season leaves fewer small seeds.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F8EEDD"/><stop offset="1" stop-color="#E8F0E8"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#665A45" flood-opacity=".13"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="803" cy="100" r="58" fill="#F1D276" opacity=".74"/><path d="M0 426q223-43 463 1t497-4v117H0z" fill="#D7E4D2"/>
+  <g filter="url(#shade)"><rect x="72" y="111" width="816" height="310" rx="34" fill="#fff"/></g>
+  <path d="M154 348q170-31 318 0" fill="none" stroke="#A77C55" stroke-width="18" stroke-linecap="round"/><path d="M181 356q134-20 259 0" stroke="#C59A6D" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(275 173)"><ellipse cx="109" cy="117" rx="88" ry="64" fill="#728D8D"/><path d="M70 110q44-47 104-1-20 61-85 54z" fill="#A8B9A8"/><circle cx="168" cy="68" r="42" fill="#859B93"/><path d="M130 62q4-47 46-40 31 5 33 44-37-17-79-4" fill="#414746"/><circle cx="180" cy="68" r="5" fill="#282C2B"/><path d="M204 75 241 82l-37 20z" fill="#DDAA48"/><path d="M81 171v49m51-49 4 49" stroke="#5A706F" stroke-width="11" stroke-linecap="round"/><path d="M66 220h32m23 0h34" stroke="#485D5D" stroke-width="9" stroke-linecap="round"/><path d="M54 133q34 34 71 20" fill="none" stroke="#D9E1D2" stroke-width="6" stroke-linecap="round"/></g>
+  <g fill="#D5AA50"><ellipse cx="572" cy="354" rx="8" ry="4" transform="rotate(20 572 354)"/><ellipse cx="597" cy="356" rx="7" ry="4" transform="rotate(-20 597 356)"/><path d="M631 344q5-18 17-11 13-9 20 4 16-2 17 13 13 9 2 19-2 15-17 13-9 11-21 4-14 3-17-9-15-3-7-16-5-10 6-17z" fill="#D5AA50" stroke="#B99065" stroke-width="4"/></g>
+  <path d="M668 337l-6-12m25 14 8-11m-38 44-5 12m32-10 8 11m14-25 12 3" fill="none" stroke="#B99065" stroke-width="5" stroke-linecap="round"/><circle cx="596" cy="326" r="4" fill="#E7C879"/><circle cx="576" cy="324" r="4" fill="#E7C879"/>
+  <path d="M511 278q33 15 50 42" fill="none" stroke="#7C9C89" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 12"/><circle cx="560" cy="323" r="8" fill="#7C9C89"/>
+</svg>

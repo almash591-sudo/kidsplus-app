@@ -1,0 +1,62 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Расписание помогает космонавтам отдыхать на орбите</title>
+  <desc id="desc">
+    За круглым окном станции видны Земля и несколько смен света. Внутри космонавт отдыхает в
+    закреплённом спальном мешке при приглушённом свете.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#172748" />
+  <circle cx="374" cy="119" r="73" fill="#080f27" stroke="#93b5cf" stroke-width="9" />
+  <path d="M309 136q62-47 129-2v28q-61 47-129 1z" fill="#3f91c1" />
+  <path
+    d="M330 134q25-23 42-16m20 37q21-20 44-16"
+    fill="none"
+    stroke="#7fe0c0"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="351" cy="76" r="12" fill="#ffdc7a" />
+  <circle cx="402" cy="75" r="8" fill="#f6a66f" />
+  <circle cx="426" cy="121" r="11" fill="#ffdc7a" />
+  <circle cx="331" cy="184" r="8" fill="#f6a66f" />
+  <rect
+    x="34"
+    y="54"
+    width="263"
+    height="220"
+    rx="35"
+    fill="#31446b"
+    stroke="#7692af"
+    stroke-width="7"
+  />
+  <rect x="61" y="79" width="124" height="42" rx="12" fill="#526e97" />
+  <circle cx="82" cy="100" r="8" fill="#ffdc7a" />
+  <circle cx="108" cy="100" r="8" fill="#f6a66f" />
+  <circle cx="134" cy="100" r="8" fill="#ffdc7a" />
+  <path d="M77 143h174" stroke="#9bb4cc" stroke-width="6" stroke-linecap="round" />
+  <path d="M96 165q57-14 112 0v68q-56 18-112 0z" fill="#72b8d7" stroke="#c6e5ef" stroke-width="5" />
+  <circle cx="151" cy="172" r="19" fill="#f1c49f" />
+  <path
+    d="M132 167q3-22 20-22 19 0 21 22l-5 8h-31z"
+    fill="#fff"
+    stroke="#7c93aa"
+    stroke-width="4"
+  />
+  <path d="M150 190v30m-20-10h39" stroke="#5575a8" stroke-width="9" stroke-linecap="round" />
+  <path d="M73 251h178" stroke="#e4bd70" stroke-width="7" stroke-linecap="round" />
+  <text
+    x="165"
+    y="298"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#dceafa"
+  >
+    РАСПИСАНИЕ • ТИХОЕ МЕСТО • ОТДЫХ
+  </text>
+</svg>

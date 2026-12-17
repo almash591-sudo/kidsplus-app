@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Диафрагма опускается на вдохе</title>
+  <desc id="desc">Воздух входит в раскрывающуюся грудную клетку, а куполообразная диафрагма сокращается и движется вниз.</desc>
+  <rect width="640" height="420" rx="34" fill="#f0f8ff"/>
+  <path d="M239 88 C208 110 188 155 185 218 C181 282 212 320 320 320 C428 320 459 282 455 218 C452 155 432 110 401 88" fill="#fff" stroke="#77aac4" stroke-width="8"/>
+  <path d="M280 121 C251 123 225 161 222 215 C219 269 247 291 290 282 C313 270 315 235 314 197 C313 156 306 124 280 121Z" fill="#f5aac6" stroke="#b75f8e" stroke-width="6"/>
+  <path d="M360 121 C389 123 415 161 418 215 C421 269 393 291 350 282 C327 270 325 235 326 197 C327 156 334 124 360 121Z" fill="#f5aac6" stroke="#b75f8e" stroke-width="6"/>
+  <path d="M320 99 L320 244" stroke="#58a9d2" stroke-width="15" stroke-linecap="round"/>
+  <path d="M320 188 C303 204 287 213 270 224 M320 188 C337 204 353 213 370 224" fill="none" stroke="#58a9d2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M272 313 Q320 293 368 313" fill="none" stroke="#e3a04e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M268 345 L268 375 M320 342 L320 379 M372 345 L372 375" fill="none" stroke="#e3a04e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M110 174 L169 174 M530 174 L471 174" stroke="#51a6cf" stroke-width="10" stroke-linecap="round"/>
+  <path d="M151 158 L171 174 L151 190 M489 158 L469 174 L489 190" fill="none" stroke="#51a6cf" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 248 L250 287 M390 248 L390 287" stroke="#8ac9e0" stroke-width="7" stroke-linecap="round"/>
+  <path d="M234 270 L250 291 L266 270 M374 270 L390 291 L406 270" fill="none" stroke="#8ac9e0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="121" cy="94" r="12" fill="#fac56f"/><circle cx="514" cy="98" r="9" fill="#d29bd1"/><circle cx="96" cy="320" r="8" fill="#8ac9ae"/>
+</svg>

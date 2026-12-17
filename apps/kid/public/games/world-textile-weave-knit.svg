@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Тканое и трикотажное полотно</title>
+  <desc id="desc">Слева вертикальные и горизонтальные нити переплетены в клетчатое тканое полотно. Справа одна пряжа образует ряд соединённых петель трикотажа.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#fff4ef"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+    <pattern id="checks" width="34" height="34" patternUnits="userSpaceOnUse">
+      <rect width="34" height="34" fill="#f7d68c"/><path d="M0 0h17v34H0zM17 0h17v17H17z" fill="#70b5d5" opacity=".85"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="62" cy="57" r="21" fill="#ffe08a" opacity=".8"/><circle cx="419" cy="261" r="29" fill="#d9f1e6"/>
+  <g filter="url(#shadow)">
+    <rect x="30" y="71" width="198" height="184" rx="20" fill="#fff"/>
+    <rect x="252" y="71" width="198" height="184" rx="20" fill="#fff"/>
+  </g>
+  <!-- woven swatch -->
+  <rect x="52" y="100" width="154" height="126" rx="8" fill="url(#checks)" stroke="#536c84" stroke-width="4"/>
+  <path d="M69 100v126m34-126v126m34-126v126m34-126v126M52 117h154m-154 34h154m-154 34h154" stroke="#fff" stroke-width="5" opacity=".72"/>
+  <path d="M52 99h154m-154 128h154" stroke="#d5e0e8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M62 243h135" stroke="#8b72d4" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="83" cy="243" r="6" fill="#8b72d4"/><circle cx="116" cy="243" r="6" fill="#8b72d4"/><circle cx="149" cy="243" r="6" fill="#8b72d4"/><circle cx="182" cy="243" r="6" fill="#8b72d4"/>
+  <!-- knit loops -->
+  <rect x="276" y="103" width="150" height="123" rx="9" fill="#e6f4fb" stroke="#536c84" stroke-width="4"/>
+  <path d="M287 202c0-34 30-34 30 0s30 34 30 0 30-34 30 0 30 34 30 0 30-34 30 0" fill="none" stroke="#e98d6a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M287 177c0-34 30-34 30 0s30 34 30 0 30-34 30 0 30 34 30 0 30-34 30 0" fill="none" stroke="#7c72cf" stroke-width="9" stroke-linecap="round"/>
+  <path d="M287 152c0-34 30-34 30 0s30 34 30 0 30-34 30 0 30 34 30 0 30-34 30 0" fill="none" stroke="#67ad8a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M286 243h130" stroke="#8b72d4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M308 235v16m30-16v16m30-16v16m30-16v16m30-16v16" stroke="#8b72d4" stroke-width="3"/>
+</svg>

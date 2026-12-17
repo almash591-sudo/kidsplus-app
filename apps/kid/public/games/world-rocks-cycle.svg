@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Разные возможные пути в круговороте горных пород</title>
+  <desc id="desc">Три большие картинки показывают магматическую, осадочную и метаморфическую породы; стрелки и развилки показывают, что породы могут меняться разными путями.</desc>
+  <rect width="640" height="420" rx="34" fill="#f1f8f1"/>
+  <circle cx="318" cy="209" r="151" fill="#fff" stroke="#d8e9dc" stroke-width="16"/>
+  <path d="M230 91 C267 62 321 48 369 66" fill="none" stroke="#7aa9c1" stroke-width="13" stroke-linecap="round"/>
+  <path d="M356 53 L380 69 L353 80" fill="#7aa9c1"/>
+  <path d="M454 113 C486 151 489 204 468 247" fill="none" stroke="#dc946a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M472 232 L469 261 L448 240" fill="#dc946a"/>
+  <path d="M398 319 C351 351 294 356 247 335" fill="none" stroke="#9e8cb7" stroke-width="13" stroke-linecap="round"/>
+  <path d="M260 348 L235 333 L264 322" fill="#9e8cb7"/>
+  <path d="M186 293 C155 258 145 210 164 166" fill="none" stroke="#83b59a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M159 180 L164 151 L185 174" fill="#83b59a"/>
+  <path d="M98 168 L126 116 L172 108 L203 137 L197 192 L156 216 L111 204Z" fill="#5c6e7c" stroke="#384d5d" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#e6ddd0" stroke="#3f5360" stroke-width="3"><circle cx="145" cy="145" r="9"/><circle cx="173" cy="162" r="11"/><circle cx="137" cy="183" r="8"/></g>
+  <path d="M337 79 L373 96 L395 131 L376 163 L342 172 L313 148 L318 111Z" fill="#a97658" stroke="#76523f" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M318 119 L386 119 M315 139 L385 139 M327 158 L377 158" stroke="#e5c28e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M365 251 L405 229 L447 250 L455 291 L422 319 L378 311 L354 281Z" fill="#637b8b" stroke="#405c6a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M366 267 C391 259 420 258 447 270 M365 286 C394 276 422 277 451 288 M376 303 C399 295 424 294 441 302" fill="none" stroke="#e8e0cd" stroke-width="7" stroke-linecap="round"/>
+  <path d="M253 196 L282 196 M269 182 L269 210 M289 203 L302 203 M295 189 L295 217" stroke="#7aa9c1" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 291 C84 275 98 271 112 280 C124 288 128 304 143 308" fill="none" stroke="#91b2c1" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#bb8b63"><circle cx="86" cy="329" r="7"/><circle cx="109" cy="342" r="5"/><circle cx="130" cy="330" r="6"/></g>
+</svg>

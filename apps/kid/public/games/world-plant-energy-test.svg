@@ -1,0 +1,75 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Сравниваем, как свет влияет на рост растений</title>
+  <desc id="desc">
+    Два похожих ростка в одинаковых горшках получают одинаковую воду, но разное количество света.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f5f8ee" />
+  <rect
+    x="33"
+    y="42"
+    width="194"
+    height="230"
+    rx="22"
+    fill="#fff"
+    stroke="#dce7d4"
+    stroke-width="3"
+  />
+  <rect
+    x="253"
+    y="42"
+    width="194"
+    height="230"
+    rx="22"
+    fill="#fff"
+    stroke="#dce7d4"
+    stroke-width="3"
+  />
+  <circle cx="84" cy="84" r="23" fill="#ffdb63" />
+  <path
+    d="M84 49v-8m0 86v-8M49 84h-8m86 0h-8M59 59l-6-6m62 62-6-6m0-50 6-6m-62 62 6-6"
+    stroke="#edbe41"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M369 67c25-25 51 3 26 28l-26 24-26-24c-25-25 1-53 26-28z"
+    fill="#d8e6f4"
+    stroke="#9db2c9"
+    stroke-width="3"
+  />
+  <path d="M123 208V136" stroke="#4f9957" stroke-width="9" stroke-linecap="round" />
+  <path
+    d="M121 167c-30-2-42-17-44-41 28-2 42 13 44 41zm5 18c30-3 41-17 42-41-27-2-40 12-42 41z"
+    fill="#77c77a"
+    stroke="#4f9957"
+    stroke-width="3"
+  />
+  <path d="M353 208v-59" stroke="#4f9957" stroke-width="9" stroke-linecap="round" />
+  <path
+    d="M351 172c-26-2-37-15-38-37 24-2 37 11 38 37zm5 17c27-3 37-15 38-37-25-2-37 11-38 37z"
+    fill="#77c77a"
+    stroke="#4f9957"
+    stroke-width="3"
+  />
+  <path
+    d="M91 207h63l-8 42h-47zM323 207h63l-8 42h-47z"
+    fill="#de9b69"
+    stroke="#b97a4e"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path d="M84 253h77m155 0h77" stroke="#a5b993" stroke-width="5" stroke-linecap="round" />
+  <path d="M57 132l15 18m342-18-14 18" stroke="#71b9dd" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M57 127c0-10 10-19 10-19s10 9 10 19a10 10 0 1 1-20 0zm332 0c0-10 10-19 10-19s10 9 10 19a10 10 0 1 1-20 0z"
+    fill="#86d5f3"
+    stroke="#56a8c9"
+    stroke-width="2"
+  />
+  <rect x="81" y="285" width="317" height="11" rx="5.5" fill="#dce8d4" />
+</svg>

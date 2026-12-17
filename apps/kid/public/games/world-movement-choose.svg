@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Choose an activity that fits different people</title>
+  <desc id="desc">Children choose different ways to join the same friendly movement game, including seated arm movements and standing steps.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F0ECFF"/><stop offset="1" stop-color="#E6F3E9"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4F5C6E" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="828" cy="92" r="49" fill="#F2D378" opacity=".7"/><path d="M0 439q226-55 464 3t496-8v106H0z" fill="#D9EADF"/>
+  <g filter="url(#shade)"><rect x="63" y="114" width="834" height="318" rx="34" fill="#fff"/></g>
+  <circle cx="480" cy="260" r="61" fill="#F3C65D"/><circle cx="480" cy="260" r="39" fill="#FFF2CE"/><path d="M480 223v74m-37-37h74" stroke="#D59C48" stroke-width="7" stroke-linecap="round"/>
+  <path d="M390 254q-94-80-186-5m363 5q94-80 186-5M390 286q-94 84-186 5m363-5q94 84 186 5" fill="none" stroke="#90B89A" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 13"/>
+  <g transform="translate(110 186)"><circle cx="85" cy="40" r="26" fill="#D89C79"/><path d="M60 36q0-31 29-32 23 0 25 32-28-12-54 0" fill="#4F4540"/><path d="M50 77q34-24 69 0l12 62H37z" fill="#E68D79"/><path d="M67 135 57 177m47-42 11 42" stroke="#687F8C" stroke-width="13" stroke-linecap="round"/><path d="M44 91 18 122m100-31 25 25" stroke="#D89C79" stroke-width="12" stroke-linecap="round"/><path d="M49 180h22m42 0h20" stroke="#596F7A" stroke-width="8" stroke-linecap="round"/><circle cx="35" cy="125" r="7" fill="#F1C65D"/><circle cx="155" cy="114" r="7" fill="#F1C65D"/></g>
+  <g transform="translate(713 181)"><circle cx="84" cy="42" r="27" fill="#BA8060"/><path d="M58 37q0-32 30-34 25 0 27 34-29-12-57 0" fill="#4B403D"/><path d="M46 80q39-27 78 0v67H46z" fill="#78A9BC"/><path d="M49 92 14 70m107 22 32-27" stroke="#BA8060" stroke-width="13" stroke-linecap="round"/><path d="M53 145v39m65-39v39" stroke="#6B8794" stroke-width="13" stroke-linecap="round"/><circle cx="54" cy="194" r="9" fill="#F1C65D"/><circle cx="117" cy="194" r="9" fill="#F1C65D"/><path d="M31 221h110" stroke="#D6E7DC" stroke-width="7" stroke-linecap="round"/></g>
+  <g fill="#8C7EB4"><circle cx="250" cy="350" r="9"/><circle cx="278" cy="365" r="7"/><circle cx="690" cy="354" r="8"/><circle cx="663" cy="369" r="6"/></g>
+  <path d="M430 354h100" stroke="#D6E7DC" stroke-width="8" stroke-linecap="round"/><text x="480" y="393" text-anchor="middle" fill="#617A86" font-family="Arial,sans-serif" font-size="21" font-weight="700">ОДНА ИГРА · РАЗНЫЕ УДОБНЫЕ ДВИЖЕНИЯ</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Begin gently and choose a comfortable pace</title>
+  <desc id="desc">A child moves through three panels, starting with slow steps, checking how it feels, and choosing whether to move a little faster.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#E8F3FF"/><stop offset="1" stop-color="#FFF1E0"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4D6073" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="126" cy="93" r="49" fill="#F4D476" opacity=".7"/><path d="M0 440q225-58 460 4t500-7v103H0z" fill="#D9EBDD"/>
+  <g filter="url(#shade)"><rect x="64" y="114" width="250" height="303" rx="30" fill="#fff"/><rect x="355" y="114" width="250" height="303" rx="30" fill="#fff"/><rect x="646" y="114" width="250" height="303" rx="30" fill="#fff"/></g>
+  <g fill="#6E8994" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle"><text x="189" y="157">НАЧНИ</text><text x="480" y="157">ЗАМЕТЬ</text><text x="771" y="157">ВЫБЕРИ</text></g>
+  <g transform="translate(109 207)"><circle cx="78" cy="44" r="27" fill="#D99A78"/><path d="M51 40q0-32 29-33 24 0 26 33-28-12-55 0" fill="#504441"/><path d="M46 81q33-25 67 0l13 73H30z" fill="#75A9BC"/><path d="M64 150 56 196m43-46 17 46m-65-84-30 20m90-20 30 17" stroke="#5E7D8B" stroke-width="13" stroke-linecap="round"/><path d="M46 204h32m31 0h31" stroke="#586C73" stroke-width="8" stroke-linecap="round"/><path d="M29 224h98" stroke="#B4D3BE" stroke-width="6" stroke-linecap="round"/></g>
+  <path d="M319 270h32m-13-13 13 13-13 13m256-13h34m-14-13 14 13-14 13" fill="none" stroke="#89AD9B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(400 213)"><circle cx="79" cy="45" r="27" fill="#D99A78"/><path d="M51 41q0-32 29-34 25 0 26 34-29-12-55 0" fill="#504441"/><path d="M46 82q33-24 67 0l14 70H31z" fill="#8E80B6"/><path d="M65 150 57 194m43-44 17 44m-66-83-30 19m91-19 31 14" stroke="#5E7D8B" stroke-width="13" stroke-linecap="round"/><circle cx="172" cy="59" r="27" fill="#F0C65B"/><path d="M172 44v18l12 7" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M147 107q25-20 50 0" fill="none" stroke="#83B38E" stroke-width="6" stroke-linecap="round"/></g>
+  <g transform="translate(687 202)"><circle cx="78" cy="47" r="27" fill="#D99A78"/><path d="M51 42q0-32 29-34 25 0 26 34-29-12-55 0" fill="#504441"/><path d="M46 84q33-24 67 0l14 70H31z" fill="#E58E78"/><path d="M64 152 51 192m48-40 24 38m-64-83-32 14m89-15 33 4" stroke="#5E7D8B" stroke-width="13" stroke-linecap="round"/><path d="M51 201h31m30 0h31" stroke="#586C73" stroke-width="8" stroke-linecap="round"/><path d="M30 224h111" stroke="#B4D3BE" stroke-width="6" stroke-linecap="round"/><path d="M40 23q-10-12 0-23m98 20q10-12 0-23" fill="none" stroke="#9CC6A3" stroke-width="6" stroke-linecap="round"/></g>
+</svg>

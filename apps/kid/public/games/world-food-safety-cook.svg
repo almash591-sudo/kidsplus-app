@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Взрослый проверяет готовность еды</title>
+  <desc id="desc">Взрослый готовит горячее блюдо и проверяет его кухонным термометром; ребёнок помогает на безопасном расстоянии.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff5e7"/><stop offset="1" stop-color="#e7f5ff"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#355674" flood-opacity=".15"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#sky)"/><g filter="url(#shadow)"><rect x="55" y="52" width="850" height="432" rx="28" fill="#fff"/></g>
+  <path d="M510 274h248l-24 120H534z" fill="#728da2" stroke="#526b80" stroke-width="8"/><path d="M526 273c4-80 46-116 108-116s104 36 108 116" fill="#d9f3ff" stroke="#70a7ca" stroke-width="8"/><path d="M573 245q60-37 120 0" fill="none" stroke="#91d2e8" stroke-width="9" stroke-linecap="round"/><path d="M655 205v80" stroke="#e57e6d" stroke-width="9"/><circle cx="655" cy="199" r="14" fill="#e57e6d"/>
+  <circle cx="376" cy="220" r="46" fill="#d79a72" stroke="#fff" stroke-width="8"/><path d="M332 212q3-52 45-53 40 2 44 53" fill="#4b3b38"/><path d="M312 343c4-68 23-99 64-99s60 31 64 99z" fill="#d88d79"/><path d="M412 279 483 298" stroke="#d79a72" stroke-width="14" stroke-linecap="round"/><path d="M464 288 544 268" stroke="#526b80" stroke-width="9" stroke-linecap="round"/><rect x="526" y="253" width="22" height="34" rx="5" fill="#f2c64f"/>
+  <circle cx="228" cy="324" r="33" fill="#efc18f" stroke="#fff" stroke-width="7"/><path d="M195 318q2-39 32-40 29 1 32 40" fill="#5b4941"/><path d="M187 412c3-51 18-73 41-73s38 22 41 73z" fill="#6aaad1"/><path d="M200 370h55" stroke="#fff" stroke-width="7" stroke-dasharray="9 11"/>
+  <g fill="#526b80" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text x="480" y="111">ГОТОВНОСТЬ ПРОВЕРЯЕТ ВЗРОСЛЫЙ</text><text x="480" y="464" font-size="18">ГОРЯЧАЯ ПЛИТА • ОСТАВАЙСЯ НА РАССТОЯНИИ</text></g>
+</svg>

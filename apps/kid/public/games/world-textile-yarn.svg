@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Как волокна превращаются в пряжу</title>
+  <desc id="desc">Мягкий пучок волокон проходит через расчёску, вытягивается в длинную скрученную пряжу и наматывается на катушку.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f1f5ff"/><stop offset="1" stop-color="#fff7ed"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#43516c" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <path d="M30 245h420" stroke="#d6e0ea" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M43 149q17-27 34 0t34 0m-74 22q17-27 34 0t34 0m-60 20q16-22 31 0t30 0" stroke="#fff" stroke-width="13"/>
+    <path d="M43 149q17-27 34 0t34 0m-74 22q17-27 34 0t34 0m-60 20q16-22 31 0t30 0" stroke="#b8c5d5" stroke-width="3"/>
+  </g>
+  <path d="M130 168h23m-9-9 10 9-10 9" fill="none" stroke="#7086a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <rect x="165" y="104" width="68" height="114" rx="16" fill="#f2c56f" stroke="#a77c3f" stroke-width="4"/>
+  </g>
+  <path d="M168 119h62m-59 13h56m-54 13h52m-50 13h48m-46 13h44m-42 13h40m-38 13h36" stroke="#fff1c8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M170 99v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13" stroke="#8c704e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M244 168h20m-9-9 10 9-10 9" fill="none" stroke="#7086a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M266 162c8-20 16 20 24 0s16 20 24 0 16 20 24 0" fill="none" stroke="#8a73d3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M338 168h20m-9-9 10 9-10 9" fill="none" stroke="#7086a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <path d="M378 100h47l12 24v89l-12 20h-47l-12-20v-89z" fill="#74b7df" stroke="#4a789c" stroke-width="4"/>
+    <path d="M366 124h71m-71 89h71" stroke="#fff" stroke-width="5"/>
+    <path d="M373 137q27-18 55 0m-55 13q27-18 55 0m-55 13q27-18 55 0m-55 13q27-18 55 0m-55 13q27-18 55 0" fill="none" stroke="#d8f1ff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <circle cx="70" cy="82" r="19" fill="#ffe08b" opacity=".8"/><circle cx="408" cy="69" r="15" fill="#e4ddff"/>
+  <path d="M48 266h80m27 0h68m24 0h80m25 0h73" stroke="#d7e3ed" stroke-width="2" stroke-dasharray="4 8"/>
+</svg>

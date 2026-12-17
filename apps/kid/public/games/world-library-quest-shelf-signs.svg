@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Картинки на указателях помогают найти нужную полку</title>
+  <desc id="desc">Указатель с ракетой ведёт ребёнка к книжной полке с книгами о космосе.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#fff2e4"/></linearGradient><filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter></defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/><circle cx="409" cy="49" r="24" fill="#ffdc82"/>
+  <rect x="309" y="77" width="129" height="177" rx="14" fill="#fff" filter="url(#shadow)"/><path d="M326 132h95m-95 54h95m-95 52h95" stroke="#ad805f" stroke-width="7" stroke-linecap="round"/>
+  <rect x="329" y="94" width="24" height="34" rx="5" fill="#4f98b8"/><rect x="357" y="89" width="25" height="39" rx="5" fill="#837aca"/><rect x="386" y="97" width="28" height="31" rx="5" fill="#e89570"/>
+  <rect x="330" y="145" width="25" height="39" rx="5" fill="#edbb58"/><rect x="359" y="151" width="25" height="33" rx="5" fill="#72b49d"/><rect x="388" y="143" width="26" height="41" rx="5" fill="#648fb1"/>
+  <rect x="330" y="198" width="24" height="39" rx="5" fill="#837aca"/><rect x="358" y="201" width="28" height="36" rx="5" fill="#e89570"/><rect x="390" y="197" width="23" height="40" rx="5" fill="#72b49d"/>
+  <path d="M60 129h181l19 31-19 31H60z" fill="#fff" stroke="#5d8fa8" stroke-width="5" filter="url(#shadow)"/><path d="M88 165q-14-19 0-35l19 14 19-14q15 17 0 35l-19 20z" fill="#e36f58" stroke="#98594e" stroke-width="4"/><path d="m92 132 15-26 15 26" fill="#efc469" stroke="#a77442" stroke-width="4"/><circle cx="107" cy="150" r="5" fill="#fff"/><path d="M93 184l-12 17 24-11m30-6 13 17-25-10" fill="#ed8a70"/>
+  <circle cx="75" cy="247" r="19" fill="#f0c49a"/><path d="M56 246q0-28 27-25l13 17-21-4-8 12z" fill="#614c61"/><path d="M48 279q27-22 54 0v31H48z" fill="#71b7a3"/>
+  <path d="M148 249q55-33 113-7t43 11" fill="none" stroke="#6ea9c2" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 12"/><path d="m288 243 17 10-18 7" fill="#6ea9c2"/>
+  <path d="M305 264h144" stroke="#d2e0e8" stroke-width="4" stroke-linecap="round"/>
+</svg>

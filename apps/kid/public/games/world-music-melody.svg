@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Follow the melody as it rises and falls</title>
+  <desc id="desc">Colorful musical notes climb and descend a winding path across a gentle landscape.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#DFF3FB"/><stop offset="1" stop-color="#FFF6DB"/></linearGradient>
+    <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#425C76" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="129" cy="100" r="53" fill="#F5D46F" opacity=".78"/><path d="M0 423q177-60 364-6t596-7v130H0z" fill="#D8EBD7"/>
+  <g stroke="#fff" stroke-width="5" opacity=".8"><path d="M110 174h665"/><path d="M110 206h665"/><path d="M110 238h665"/><path d="M110 270h665"/><path d="M110 302h665"/></g>
+  <path d="M149 345C245 317 266 291 337 274s98-73 171-82 92 62 151 44 66-86 159-117" fill="none" stroke="#9A82BD" stroke-width="11" stroke-linecap="round" stroke-dasharray="2 20"/>
+  <g filter="url(#shade)"><circle cx="164" cy="340" r="35" fill="#77B68D"/><circle cx="338" cy="271" r="35" fill="#F1B750"/><circle cx="510" cy="192" r="35" fill="#E78679"/><circle cx="664" cy="235" r="35" fill="#69A8C2"/><circle cx="814" cy="118" r="35" fill="#9C83BD"/></g>
+  <g fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle"><text x="164" y="351">♪</text><text x="338" y="282">♪</text><text x="510" y="203">♪</text><text x="664" y="246">♪</text><text x="814" y="129">♪</text></g>
+  <path d="M156 392v30m174-99v99m171-218v218m160-175v175m150-292v292" stroke="#557E78" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <g transform="translate(394 372)"><ellipse cx="64" cy="56" rx="51" ry="49" fill="#8C76AA"/><path d="M18 45c-1-35 17-57 46-57s49 24 46 58c-14-6-29-15-45-31-13 15-29 25-47 30Z" fill="#F6EAD4"/><ellipse cx="49" cy="52" rx="6" ry="9" fill="#343F49"/><ellipse cx="79" cy="52" rx="6" ry="9" fill="#343F49"/><path d="m60 65 11 0-6 9z" fill="#E6A34F"/><path d="M24 99q39-23 79 0l5 67H20z" fill="#6C8EB4"/><path d="M28 117 0 95m91 22 30-22" stroke="#C98F70" stroke-width="13" stroke-linecap="round"/><path d="M47 164v19m36-19v19" stroke="#596F85" stroke-width="7" stroke-linecap="round"/></g>
+  <path d="M397 366q-22-28-43-33m169-12q22-31 44-37" fill="none" stroke="#E58E78" stroke-width="7" stroke-linecap="round"/><circle cx="376" cy="326" r="7" fill="#E58E78"/><circle cx="611" cy="278" r="7" fill="#E58E78"/>
+</svg>

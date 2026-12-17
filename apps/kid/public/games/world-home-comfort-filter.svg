@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Фильтр задерживает часть частиц в воздушном потоке</title>
+  <desc id="desc">Воздушный поток проходит слева направо через складчатый фильтр. Большинство нарисованных пылинок остаётся на его входной стороне, а несколько маленьких частиц проходит дальше.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eff8ff"/><stop offset="1" stop-color="#fff6ec"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="58" cy="56" r="20" fill="#ffe08a" opacity=".85"/><circle cx="427" cy="257" r="30" fill="#dbf0e2"/>
+  <path d="M39 160h398" stroke="#a8d7e8" stroke-width="38" stroke-linecap="round" opacity=".48"/>
+  <path d="M41 160h391m-15-11 16 11-16 11" fill="none" stroke="#68abc4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#8d7b69">
+    <circle cx="62" cy="140" r="7"/><circle cx="88" cy="178" r="5"/><circle cx="112" cy="147" r="9"/><circle cx="137" cy="168" r="6"/><circle cx="158" cy="139" r="5"/><circle cx="184" cy="183" r="8"/><circle cx="207" cy="149" r="6"/><circle cx="233" cy="176" r="7"/><circle cx="260" cy="142" r="5"/>
+  </g>
+  <g fill="#9c8b7b" opacity=".72"><circle cx="62" cy="148" r="3"/><circle cx="97" cy="139" r="3"/><circle cx="127" cy="185" r="3"/><circle cx="172" cy="155" r="3"/><circle cx="218" cy="185" r="3"/><circle cx="245" cy="155" r="3"/></g>
+  <!-- filter frame and folded medium -->
+  <g filter="url(#shadow)">
+    <rect x="278" y="76" width="65" height="169" rx="10" fill="#fff" stroke="#667f91" stroke-width="5"/>
+    <path d="M287 87l15 22-15 22 15 22-15 22 15 22-15 22 15 17m10-147-15 22 15 22-15 22 15 22-15 22 15 22-15 17m25-147-15 22 15 22-15 22 15 22-15 22 15 22-15 17" fill="none" stroke="#74bad1" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+  <!-- caught and passing particles -->
+  <g fill="#b1794d"><circle cx="266" cy="118" r="5"/><circle cx="265" cy="158" r="6"/><circle cx="266" cy="203" r="5"/><circle cx="250" cy="181" r="4"/></g>
+  <g fill="#b1794d" opacity=".65"><circle cx="372" cy="145" r="3"/><circle cx="398" cy="178" r="2.5"/></g>
+  <path d="M369 122q18-16 33 0m-33 76q18 16 33 0" fill="none" stroke="#77bb95" stroke-width="4" stroke-linecap="round"/>
+  <path d="M43 248h207" stroke="#d2dfe8" stroke-width="3" stroke-dasharray="5 8"/><path d="M366 248h64" stroke="#d2dfe8" stroke-width="3" stroke-dasharray="5 8"/>
+</svg>

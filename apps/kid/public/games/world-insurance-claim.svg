@@ -1,0 +1,82 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ребёнок сообщает взрослому, а взрослый подаёт обращение</title>
+  <desc id="desc">
+    Ребёнок показывает повреждённый велосипед взрослому, который фотографирует его и готовит
+    документы для страховой компании.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eaf4ff" />
+  <circle cx="410" cy="47" r="22" fill="#ffd166" />
+  <path d="M0 251q116-27 237 0t243 0v69H0" fill="#c7e5c6" />
+  <circle cx="112" cy="244" r="38" fill="none" stroke="#586d81" stroke-width="7" />
+  <circle cx="229" cy="244" r="38" fill="none" stroke="#586d81" stroke-width="7" />
+  <path
+    d="M112 244l41-72 35 72h-76l-26-57m61-15h43l27 72m-83-72h26m-39 22 17-22"
+    fill="none"
+    stroke="#586d81"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M173 166h23" stroke="#586d81" stroke-width="6" stroke-linecap="round" />
+  <circle cx="156" cy="151" r="19" fill="#f1bd91" />
+  <path d="M137 149q1-26 19-26 20 0 20 26v7h-39" fill="#50404b" />
+  <path d="M137 176q19-12 38 0l8 47h-54z" fill="#e98d68" />
+  <path d="M148 222l-7 21m28-21 7 21" stroke="#465d77" stroke-width="7" stroke-linecap="round" />
+  <path d="M169 186l13 17m-3-4 17-8" stroke="#d8665a" stroke-width="6" stroke-linecap="round" />
+  <circle cx="308" cy="161" r="22" fill="#9c664d" />
+  <path d="M286 159q1-29 22-29 22 0 22 29v8h-44" fill="#49394b" />
+  <path d="M286 188q22-14 44 0l9 80h-62z" fill="#7187c4" />
+  <path d="M299 265l-7 38m29-38 8 38" stroke="#465d77" stroke-width="9" stroke-linecap="round" />
+  <rect
+    x="323"
+    y="106"
+    width="67"
+    height="45"
+    rx="9"
+    fill="#fff"
+    stroke="#718ba0"
+    stroke-width="4"
+    transform="rotate(-11 323 106)"
+  />
+  <circle cx="355" cy="128" r="11" fill="#92c0d0" />
+  <circle cx="355" cy="128" r="5" fill="#e9f7ff" />
+  <path d="M352 151l-7 10" stroke="#718ba0" stroke-width="5" stroke-linecap="round" />
+  <rect
+    x="376"
+    y="180"
+    width="67"
+    height="88"
+    rx="12"
+    fill="#fff"
+    stroke="#93a9b9"
+    stroke-width="4"
+  />
+  <path
+    d="M390 201h38m-38 14h30m-30 14h38m-38 14h24"
+    stroke="#9bb4c1"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M267 181q-27-28-50-8"
+    fill="none"
+    stroke="#d3a24e"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M222 167l-7 7 10 3"
+    fill="none"
+    stroke="#d3a24e"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="246" cy="130" r="20" fill="#fff" stroke="#8eabc0" stroke-width="4" />
+  <path d="M246 118v13m0 7v2" stroke="#557e97" stroke-width="5" stroke-linecap="round" />
+</svg>

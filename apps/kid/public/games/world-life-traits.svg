@@ -1,0 +1,46 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ростки в разных условиях</title>
+  <desc id="desc">
+    Два похожих ростка получают разное количество света и воды и растут по-разному.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef7ff" />
+  <circle cx="74" cy="61" r="24" fill="#ffd166" />
+  <path d="M0 251q110-31 240 0t240 0v69H0" fill="#d5e9c7" />
+  <path d="M125 259h91l-12 44h-67zM275 259h91l-12 44h-67z" fill="#c77c59" />
+  <path
+    d="M170 259v-83m0 41q-31-38-54-16 7 28 54 28m0-31q29-43 55-24-9 31-55 35"
+    fill="none"
+    stroke="#4c9a58"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+  <path
+    d="M320 259v-41m0 19q-22-27-39-11 5 19 39 18m0-23q22-26 38-12-5 20-38 20"
+    fill="none"
+    stroke="#4c9a58"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+  <path
+    d="M70 97q47 20 57 70"
+    fill="none"
+    stroke="#eabf82"
+    stroke-width="5"
+    stroke-dasharray="7 8"
+  />
+  <g fill="#77b9e8">
+    <path d="M113 145c-10 14-8 22 0 25 9-3 11-11 0-25" />
+    <path d="M352 171c-10 14-8 22 0 25 9-3 11-11 0-25" />
+    <path d="M379 194c-8 11-6 18 0 20 7-2 9-9 0-20" />
+  </g>
+  <path d="M252 101q25-24 50 0l-7 11h-36z" fill="#f6e1ba" />
+  <path d="M267 111v22m19-22v22" stroke="#9f8865" stroke-width="4" />
+  <path d="M112 253q58-18 113 0m47 0q57-18 114 0" fill="none" stroke="#6d9d59" stroke-width="4" />
+  <circle cx="171" cy="183" r="7" fill="#f1c95d" />
+  <circle cx="320" cy="218" r="7" fill="#f1c95d" />
+</svg>

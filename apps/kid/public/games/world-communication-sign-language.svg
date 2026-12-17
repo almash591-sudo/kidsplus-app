@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Children communicate with a sign language</title>
+  <desc id="desc">Two children look at each other while one signs with visible hands and facial expression.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#FFF8EA"/><stop offset="1" stop-color="#EAF5F0"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#466A64" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/>
+  <circle cx="815" cy="105" r="58" fill="#FCE6AB" opacity=".55"/>
+  <path d="M0 431q187-37 377 0t583-7v116H0z" fill="#D9EDE0"/>
+  <g filter="url(#shadow)">
+    <rect x="341" y="82" width="278" height="103" rx="30" fill="#fff"/>
+    <path d="m481 185 19 24 18-24" fill="#fff"/>
+  </g>
+  <circle cx="408" cy="132" r="11" fill="#F0B44F"/>
+  <circle cx="480" cy="132" r="11" fill="#65B994"/>
+  <circle cx="552" cy="132" r="11" fill="#79A9CB"/>
+  <g transform="translate(111 175)">
+    <path d="M117 195c-6-52 2-93 29-119 25-23 64-26 94-7 29 18 37 56 26 96l-14 49H132z" fill="#D97F61"/>
+    <circle cx="237" cy="71" r="53" fill="#E7B28D"/>
+    <path d="M185 70c2-48 38-73 77-54 25 12 33 37 22 63-24-2-42-13-59-31-8 13-21 22-40 22Z" fill="#493D36"/>
+    <path d="M219 79h5m29 0h5" stroke="#493D36" stroke-width="6" stroke-linecap="round"/>
+    <path d="M224 97q13 13 28 0" fill="none" stroke="#B8584F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M137 211v91m104-89v89" stroke="#46677D" stroke-width="17" stroke-linecap="round"/>
+    <path d="M143 142c-34-19-63-4-70 29l-17 63c-4 16 17 26 28 13l37-42m113-55c26-20 57-10 66 16l17 48c5 15-13 28-25 16l-25-25" fill="none" stroke="#E7B28D" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 230q-9-23 6-37l18-16m-17 39-18 2m25-15 1-22m27 74q22 1 36-16" fill="none" stroke="#E7B28D" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(571 197)">
+    <path d="M54 175c-5-47 4-80 27-102 21-19 53-22 77-7 23 14 29 44 20 77l-12 40H66z" fill="#729CC0"/>
+    <circle cx="133" cy="74" r="45" fill="#C98561"/>
+    <path d="M90 71c-2-37 24-61 57-54 25 5 38 24 34 49-20 0-35-9-49-24-9 17-22 26-42 29Z" fill="#342F35"/>
+    <path d="M117 82h4m25 0h4" stroke="#342F35" stroke-width="5" stroke-linecap="round"/>
+    <path d="M119 98q13 11 26 0" fill="none" stroke="#A65454" stroke-width="4" stroke-linecap="round"/>
+    <path d="M71 195v94m79-94v94" stroke="#5A718C" stroke-width="15" stroke-linecap="round"/>
+    <path d="M72 126c-20-10-37-4-47 13" fill="none" stroke="#C98561" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <path d="M451 252v-28m24 28v-36m25 36v-28" stroke="#E2A54D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="467" cy="241" r="5" fill="#EAF5F0"/>
+  <circle cx="491" cy="249" r="5" fill="#EAF5F0"/>
+</svg>

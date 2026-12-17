@@ -1,0 +1,94 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ребёнок обращается за медицинским советом</title>
+  <desc id="desc">
+    Ребёнок говорит с родителем и медицинским специалистом, который помогает выбрать безопасный
+    план.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2f5ff" />
+  <circle cx="415" cy="48" r="24" fill="#ffd166" />
+  <path d="M0 266q127-33 240 0t240 0v54H0" fill="#d8e9d2" />
+  <g>
+    <circle cx="103" cy="129" r="33" fill="#efbd98" />
+    <path d="M70 252q2-71 33-71t34 71" fill="#8ec4e8" />
+    <path d="M73 124q8-46 39-39 24 5 26 36-25-13-65 3" fill="#634b48" />
+    <circle cx="93" cy="132" r="4" fill="#26334a" />
+    <circle cx="114" cy="132" r="4" fill="#26334a" />
+    <path
+      d="M94 147q9 7 18 0"
+      fill="none"
+      stroke="#a35f59"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+  </g>
+  <path
+    d="M144 140h35m-12-11 13 11-13 11"
+    fill="none"
+    stroke="#8795b5"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g>
+    <circle cx="225" cy="119" r="33" fill="#d9a783" />
+    <path d="M185 252q4-83 40-83t40 83" fill="#e59875" />
+    <path d="M194 107q5-35 35-33 24 2 29 33-29-8-64 4" fill="#5b493f" />
+    <circle cx="215" cy="122" r="4" fill="#26334a" />
+    <circle cx="236" cy="122" r="4" fill="#26334a" />
+    <path
+      d="M216 136q9 7 17 0"
+      fill="none"
+      stroke="#9c6154"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+  </g>
+  <path
+    d="M264 140h37m-13-11 13 11-13 11"
+    fill="none"
+    stroke="#8795b5"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g>
+    <circle cx="356" cy="119" r="33" fill="#e4b496" />
+    <path d="M315 252q4-83 41-83t41 83" fill="#7db99b" />
+    <path d="M323 110q5-36 35-36 27 0 31 37-30-10-66 3" fill="#4c4947" />
+    <circle cx="346" cy="122" r="4" fill="#26334a" />
+    <circle cx="368" cy="122" r="4" fill="#26334a" />
+    <path
+      d="M347 137q9 7 17 0"
+      fill="none"
+      stroke="#9c6154"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+    <path
+      d="M344 167v43m-20 10h41m-29-33h17l8 13h-33z"
+      fill="none"
+      stroke="#fff"
+      stroke-width="5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+  <rect
+    x="177"
+    y="264"
+    width="171"
+    height="32"
+    rx="16"
+    fill="#fff"
+    stroke="#bfcce0"
+    stroke-width="3"
+  />
+  <circle cx="198" cy="280" r="8" fill="#74b6db" />
+  <path d="m218 279 17-7 17 7-17 8z" fill="#f0c65e" />
+  <path d="M268 273h60m-60 13h42" stroke="#8ca0bc" stroke-width="4" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <title>Ранние проверки перед исследованием с людьми</title>
+  <desc>Образец проходит через лабораторные наблюдения и две проверки специалистов, прежде чем путь к исследованию откроется.</desc>
+  <defs><linearGradient id="bg" x1="90" y1="0" x2="850" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#DFF5F4"/><stop offset="1" stop-color="#F8F1D9"/></linearGradient></defs>
+  <rect width="960" height="600" rx="42" fill="url(#bg)"/>
+  <path d="M0 493c184-47 331-18 481 9 177 32 313-28 479-29v127H0V493Z" fill="#AED9AD"/>
+  <path d="M90 367h782" stroke="#7895A1" stroke-width="16" stroke-linecap="round"/>
+  <path d="M184 345V194h132v151m173 0V194h132v151m173 0V194h58v151" stroke="#527D90" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184 194h132m173 0h132m173 0h58" stroke="#527D90" stroke-width="20" stroke-linecap="round"/>
+  <path d="M222 283h56v54h-56z" fill="#F4BD63" stroke="#8A6E4E" stroke-width="8"/>
+  <path d="M239 268h23v18h-23z" fill="#8A6E4E"/>
+  <circle cx="249" cy="311" r="11" fill="#FFECAF"/>
+  <circle cx="522" cy="277" r="50" fill="#DAEEF0" stroke="#50849A" stroke-width="10"/>
+  <path d="m556 312 39 39" stroke="#50849A" stroke-width="16" stroke-linecap="round"/>
+  <path d="m501 279 17 17 34-39" stroke="#54AE94" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M711 281h60" stroke="#F3A765" stroke-width="12" stroke-linecap="round"/>
+  <path d="m748 257 24 24-24 24" stroke="#F3A765" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M802 355v-91c0-20 16-36 36-36s36 16 36 36v91" fill="#B9D8F2" stroke="#527D90" stroke-width="10"/>
+  <circle cx="838" cy="255" r="19" fill="#F3C5A2"/>
+  <path d="M808 350c4-26 17-39 30-39 15 0 27 13 31 39" fill="#718CC4"/>
+  <path d="M359 356h48m-24-24v48" stroke="#64BDB2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M638 356h48" stroke="#64BDB2" stroke-width="10" stroke-linecap="round"/>
+</svg>

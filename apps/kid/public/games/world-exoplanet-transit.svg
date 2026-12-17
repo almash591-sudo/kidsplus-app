@@ -1,0 +1,76 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Транзит экзопланеты перед звездой</title>
+  <desc id="desc">
+    Тёмный круг планеты проходит перед золотой звездой, а на маленьком графике виден краткий спад
+    яркости.
+  </desc>
+  <defs>
+    <linearGradient id="space" x2="0" y2="1">
+      <stop stop-color="#172b5c" />
+      <stop offset="1" stop-color="#263b74" />
+    </linearGradient>
+    <radialGradient id="star">
+      <stop stop-color="#fff8c4" />
+      <stop offset=".68" stop-color="#ffd267" />
+      <stop offset="1" stop-color="#ff9a67" />
+    </radialGradient>
+    <filter id="shine"><feGaussianBlur stdDeviation="12" /></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#space)" />
+  <g fill="#fff" opacity=".7">
+    <circle cx="48" cy="44" r="2" />
+    <circle cx="97" cy="100" r="1.5" />
+    <circle cx="407" cy="40" r="2" />
+    <circle cx="448" cy="168" r="1.5" />
+    <circle cx="67" cy="278" r="1.5" />
+  </g>
+  <circle cx="203" cy="137" r="83" fill="#ffcc65" opacity=".24" filter="url(#shine)" />
+  <circle cx="203" cy="137" r="65" fill="url(#star)" />
+  <path d="M75 137h257" stroke="#9fc6ff" stroke-width="2" stroke-dasharray="7 8" opacity=".7" />
+  <circle cx="132" cy="137" r="21" fill="#192448" stroke="#a9c6ff" stroke-width="2" />
+  <path d="M224 220h190v70H224z" rx="12" fill="#101a3c" stroke="#91a9e3" stroke-width="2" />
+  <path d="M244 236v38m0 0h151" stroke="#91a9e3" stroke-width="2" />
+  <path
+    d="M250 247h37q13 0 17 8t7 13q4 8 15 8h69"
+    fill="none"
+    stroke="#78e4d7"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="m296 238 8 8-8 8"
+    fill="none"
+    stroke="#fff1ae"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text
+    x="314"
+    y="221"
+    fill="#edf3ff"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    свет звезды
+  </text>
+  <path d="M130 178v24h30" fill="none" stroke="#a9c6ff" stroke-width="2" stroke-dasharray="4 4" />
+  <text
+    x="240"
+    y="304"
+    fill="#edf3ff"
+    font-family="Arial,sans-serif"
+    font-size="16"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    Планета закрывает крошечную часть света
+  </text>
+</svg>

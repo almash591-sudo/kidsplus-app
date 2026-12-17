@@ -1,0 +1,92 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Как устройство записывает звук</title>
+  <desc id="desc">
+    Звуковой сигнал проходит от микрофона к измерениям в устройстве и затем к динамику.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#edf6ff" />
+  <circle cx="58" cy="54" r="23" fill="#ffe08b" />
+  <path d="M0 246c83-33 155-22 237 5s165 31 243-6v75H0z" fill="#dff2e7" />
+  <circle cx="53" cy="153" r="26" fill="#fff" stroke="#a6badc" stroke-width="5" />
+  <path
+    d="M67 143c15-17 15 38 30 20s15-35 30-19 15 23 30 10"
+    fill="none"
+    stroke="#6e8ed0"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <rect
+    x="167"
+    y="94"
+    width="53"
+    height="83"
+    rx="26"
+    fill="#f5a8b5"
+    stroke="#9b6375"
+    stroke-width="5"
+  />
+  <path
+    d="M154 148v12a40 40 0 0 0 80 0v-12M194 200v23m-24 0h48"
+    fill="none"
+    stroke="#9b6375"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M240 153h35"
+    stroke="#7788a9"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 8"
+  />
+  <rect
+    x="284"
+    y="100"
+    width="113"
+    height="102"
+    rx="17"
+    fill="#fff"
+    stroke="#a6badc"
+    stroke-width="5"
+  />
+  <path
+    d="M298 150c12 0 12-29 24-29s12 52 24 52 12-36 24-36 12 13 22 13"
+    fill="none"
+    stroke="#7a9be0"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <g fill="#f3a75d">
+    <circle cx="302" cy="181" r="5" />
+    <circle cx="321" cy="181" r="5" />
+    <circle cx="340" cy="181" r="5" />
+    <circle cx="359" cy="181" r="5" />
+    <circle cx="378" cy="181" r="5" />
+  </g>
+  <path
+    d="M405 153h21"
+    stroke="#7788a9"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="5 7"
+  />
+  <path
+    d="M429 135h13l20-16v67l-20-16h-13z"
+    fill="#91c9a5"
+    stroke="#567e68"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M468 137q19 15 0 31M462 144q10 8 0 17"
+    fill="none"
+    stroke="#567e68"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="M91 263h296" stroke="#b4c4dd" stroke-width="8" stroke-linecap="round" />
+</svg>

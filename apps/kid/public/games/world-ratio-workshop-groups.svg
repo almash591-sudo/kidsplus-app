@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Compare two groups in order</title>
+  <desc id="desc">Two red counters are compared with three blue counters. The ratio of red to blue is two to three.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#FFF1E3"/></linearGradient><filter id="shade" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#465E73" flood-opacity=".14"/></filter></defs>
+  <rect width="960" height="540" rx="34" fill="url(#bg)"/><circle cx="844" cy="80" r="44" fill="#F2D477" opacity=".8"/><path d="M0 453q231-39 475 0t485-4v91H0z" fill="#DDEBDD"/><g filter="url(#shade)"><rect x="72" y="70" width="816" height="382" rx="34" fill="#fff"/></g>
+  <rect x="126" y="123" width="300" height="210" rx="24" fill="#FFF0EC"/><rect x="534" y="123" width="300" height="210" rx="24" fill="#EDF5FF"/>
+  <circle cx="224" cy="209" r="38" fill="#E87868"/><circle cx="328" cy="209" r="38" fill="#E87868"/>
+  <circle cx="622" cy="209" r="34" fill="#5A91D2"/><circle cx="684" cy="209" r="34" fill="#5A91D2"/><circle cx="746" cy="209" r="34" fill="#5A91D2"/>
+  <text x="276" y="296" text-anchor="middle" fill="#853D37" font-family="Arial,sans-serif" font-size="25" font-weight="700">КРАСНЫЕ · 2</text><text x="684" y="296" text-anchor="middle" fill="#345D91" font-family="Arial,sans-serif" font-size="25" font-weight="700">СИНИЕ · 3</text>
+  <path d="M442 228h75" stroke="#71879A" stroke-width="8" stroke-linecap="round"/><circle cx="480" cy="228" r="8" fill="#71879A"/>
+  <rect x="317" y="357" width="326" height="65" rx="30" fill="#F4F7FA"/><text x="480" y="400" text-anchor="middle" fill="#324A60" font-family="Arial,sans-serif" font-size="33" font-weight="700">2 К 3</text>
+</svg>

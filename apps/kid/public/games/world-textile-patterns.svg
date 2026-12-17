@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Два способа создать узор на ткани</title>
+  <desc id="desc">Слева цветные нити переплетены в полосатое полотно, справа цветочный рисунок нанесён на готовую светлую ткань.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff3e8"/><stop offset="1" stop-color="#edf7ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#43516c" flood-opacity=".16"/></filter>
+    <pattern id="stripes" width="48" height="34" patternUnits="userSpaceOnUse"><rect width="48" height="34" fill="#f7d07b"/><path d="M0 0h18v34H0zM30 0h18v34H30z" fill="#76badc"/><path d="M18 0h12v34H18z" fill="#e98779"/></pattern>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="60" cy="57" r="20" fill="#ffe08a"/><circle cx="416" cy="262" r="30" fill="#e3ddff"/>
+  <g filter="url(#shadow)">
+    <rect x="26" y="73" width="205" height="184" rx="22" fill="#fff"/>
+    <rect x="249" y="73" width="205" height="184" rx="22" fill="#fff"/>
+  </g>
+  <!-- colorful yarn woven into stripes -->
+  <rect x="48" y="104" width="160" height="118" rx="9" fill="url(#stripes)" stroke="#667c90" stroke-width="4"/>
+  <path d="M55 108v110m32-110v110m32-110v110m32-110v110m32-110v110" stroke="#fff" stroke-width="3" opacity=".55"/>
+  <path d="M46 97q22-22 44 0t44 0 44 0 34 0" fill="none" stroke="#8b72d4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M50 237h155" stroke="#d4e0e8" stroke-width="4" stroke-linecap="round"/>
+  <!-- printing screen and flowers -->
+  <rect x="272" y="112" width="159" height="105" rx="10" fill="#fcfcff" stroke="#71879d" stroke-width="4"/>
+  <path d="M287 126h129v78H287z" fill="#fff8e9"/>
+  <g transform="translate(323 159)">
+    <circle r="8" fill="#ffbe55"/><circle cy="-15" r="8" fill="#ef7d83"/><circle cx="14" cy="-5" r="8" fill="#ef7d83"/><circle cx="9" cy="12" r="8" fill="#ef7d83"/><circle cx="-9" cy="12" r="8" fill="#ef7d83"/><circle cx="-14" cy="-5" r="8" fill="#ef7d83"/><path d="M0 8v22m0-7-10 8m10-4 10 6" stroke="#55a578" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(376 174) scale(.72)">
+    <circle r="8" fill="#ffbe55"/><circle cy="-15" r="8" fill="#8b72d4"/><circle cx="14" cy="-5" r="8" fill="#8b72d4"/><circle cx="9" cy="12" r="8" fill="#8b72d4"/><circle cx="-9" cy="12" r="8" fill="#8b72d4"/><circle cx="-14" cy="-5" r="8" fill="#8b72d4"/><path d="M0 8v22m0-7-10 8m10-4 10 6" stroke="#55a578" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M273 104h157l-11-18H285z" fill="#8fb9d8" stroke="#71879d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M272 229q40-13 79 0t80 0" fill="none" stroke="#8b72d4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="422" cy="95" r="9" fill="#e98779"/><circle cx="285" cy="93" r="9" fill="#e98779"/>
+</svg>

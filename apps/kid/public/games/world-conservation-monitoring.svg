@@ -1,0 +1,143 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Повторные наблюдения показывают, как меняется участок природы</title>
+  <desc id="desc">
+    Два изображения одного луга в разные дни показывают рост растений, а исследователь записывает
+    наблюдения в блокнот.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#f2f7ff" />
+  <rect
+    x="28"
+    y="50"
+    width="176"
+    height="165"
+    rx="19"
+    fill="#fff"
+    stroke="#8ea5b8"
+    stroke-width="5"
+  />
+  <rect
+    x="222"
+    y="50"
+    width="176"
+    height="165"
+    rx="19"
+    fill="#fff"
+    stroke="#8ea5b8"
+    stroke-width="5"
+  />
+  <path d="M39 155q38-19 77 0t77 0v49H39z" fill="#9ccf85" />
+  <path d="M233 155q38-19 77 0t77 0v49H233z" fill="#85c47d" />
+  <path
+    d="M69 154v-28m54 28v-39m45 39v-22"
+    stroke="#4e9560"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="69" cy="121" r="8" fill="#e9b955" />
+  <circle cx="123" cy="110" r="8" fill="#e9b955" />
+  <circle cx="168" cy="127" r="8" fill="#f3a5bb" />
+  <path
+    d="M254 155v-37m51 37v-50m47 50v-44m27 44v-59"
+    stroke="#4e9560"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="254" cy="111" r="8" fill="#e9b955" />
+  <circle cx="305" cy="99" r="8" fill="#e9b955" />
+  <circle cx="352" cy="104" r="8" fill="#f3a5bb" />
+  <circle cx="379" cy="89" r="8" fill="#a6c8ed" />
+  <text
+    x="116"
+    y="78"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#557085"
+  >
+    СНАЧАЛА
+  </text>
+  <text
+    x="310"
+    y="78"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#557085"
+  >
+    ПОЗЖЕ
+  </text>
+  <path
+    d="M209 128h10m-5-7 7 7-7 7"
+    fill="none"
+    stroke="#6d8799"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="95" cy="259" r="26" fill="#f1c5a1" />
+  <path d="M69 256q3-31 28-31 25 0 27 31l-9 9H77z" fill="#fff" stroke="#718b9b" stroke-width="4" />
+  <path
+    d="M95 285v24m-26-14 26 6 21-17"
+    fill="none"
+    stroke="#5573a4"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <rect
+    x="142"
+    y="235"
+    width="62"
+    height="58"
+    rx="8"
+    fill="#fff5d8"
+    stroke="#b68c57"
+    stroke-width="4"
+  />
+  <path
+    d="M154 251h35m-35 12h35m-35 12h24"
+    stroke="#8795a1"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="m259 275 21-17 16 8 21-24"
+    fill="none"
+    stroke="#4e9a6f"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="259" cy="275" r="5" fill="#4e9a6f" />
+  <circle cx="280" cy="258" r="5" fill="#4e9a6f" />
+  <circle cx="296" cy="266" r="5" fill="#4e9a6f" />
+  <circle cx="317" cy="242" r="5" fill="#4e9a6f" />
+  <text
+    x="368"
+    y="278"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#557085"
+  >
+    СРАВНИТЬ
+  </text>
+  <text
+    x="240"
+    y="310"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#4a6177"
+  >
+    ОДНО МЕСТО • НЕСКОЛЬКО НАБЛЮДЕНИЙ
+  </text>
+</svg>

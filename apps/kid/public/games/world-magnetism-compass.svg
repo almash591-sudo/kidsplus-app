@@ -1,0 +1,61 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Компас помогает определить направление</title>
+  <desc id="desc">
+    Голубая планета с условными магнитными линиями и компасом, стрелка которого направлена примерно
+    на север.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#effaff" />
+  <circle cx="187" cy="157" r="103" fill="#81cbee" stroke="#4a9dca" stroke-width="5" />
+  <path
+    d="M136 88q28-20 52-5l10 24-19 18-21-5-7 24-31-8-12-25zm91 56 26 9 10 26-19 18 2 24-27 21-14-14 3-32-18-16 5-24zm-88 38 24 6 8 21-12 18-18-8-8-19z"
+    fill="#7acb9e"
+    stroke="#53ad7d"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M88 159c14-67 51-94 99-94s85 27 99 94m-198 0c14 67 51 94 99 94s85-27 99-94"
+    fill="none"
+    stroke="#f3fcff"
+    stroke-width="3"
+    stroke-dasharray="8 9"
+  />
+  <path
+    d="M122 82c-31 45-31 105 0 150m130-150c31 45 31 105 0 150"
+    fill="none"
+    stroke="#f3fcff"
+    stroke-width="3"
+    stroke-dasharray="8 9"
+  />
+  <circle cx="362" cy="155" r="76" fill="#fff" stroke="#6e8fd1" stroke-width="6" />
+  <circle cx="362" cy="155" r="59" fill="#f7f8ff" stroke="#d7def2" stroke-width="3" />
+  <path d="M362 98l17 57-17 57-17-57z" fill="#ef6d7f" />
+  <path d="M362 212l-13-57 13-57 13 57z" fill="#607ec5" />
+  <circle cx="362" cy="155" r="8" fill="#fff" stroke="#536a9d" stroke-width="3" />
+  <text
+    x="362"
+    y="76"
+    text-anchor="middle"
+    font-size="18"
+    font-family="Arial,sans-serif"
+    font-weight="700"
+    fill="#34466e"
+  >
+    N
+  </text>
+  <path d="M262 155h19" stroke="#486d9b" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M273 148l9 7-9 7"
+    fill="none"
+    stroke="#486d9b"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="187" cy="157" r="8" fill="#ffe08c" />
+</svg>

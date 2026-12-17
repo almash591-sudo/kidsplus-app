@@ -1,0 +1,78 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Ключ для входа хранится в устройстве</title>
+  <desc id="desc">
+    Экран телефона показывает цифровой ключ и безопасную проверку владельца, после которой
+    открывается аккаунт.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eff8ff" />
+  <circle cx="70" cy="63" r="27" fill="#ffe08a" />
+  <path d="M0 246c92-35 178-22 246 3 83 30 157 19 234-7v78H0z" fill="#dff2e7" />
+  <circle cx="239" cy="155" r="116" fill="#e0edff" />
+  <circle cx="239" cy="155" r="91" fill="#cbdcff" />
+  <rect x="172" y="62" width="137" height="205" rx="25" fill="#31435e" />
+  <rect x="182" y="78" width="117" height="169" rx="16" fill="#fff" />
+  <rect x="223" y="68" width="35" height="5" rx="3" fill="#8795ac" />
+  <circle cx="240" cy="124" r="23" fill="#b7e5d7" />
+  <path
+    d="M229 124a11 11 0 1 1 22 0c0 6-5 11-11 11s-11-5-11-11zm11 11v9m-15 0h30"
+    fill="none"
+    stroke="#428b7a"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path d="M210 169h60m-50 14h40" stroke="#d5deea" stroke-width="7" stroke-linecap="round" />
+  <rect x="204" y="205" width="72" height="25" rx="12" fill="#e8f6ef" />
+  <path
+    d="m222 216 7 7 15-16"
+    fill="none"
+    stroke="#4d9d7c"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g fill="#f4c968">
+    <path d="m106 93 9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3z" />
+    <path d="m362 81 6 12 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" />
+    <circle cx="347" cy="221" r="7" />
+    <circle cx="129" cy="218" r="6" />
+  </g>
+  <rect
+    x="338"
+    y="163"
+    width="67"
+    height="42"
+    rx="12"
+    fill="#ffcc7b"
+    stroke="#d79643"
+    stroke-width="5"
+  />
+  <path
+    d="M350 164v-11a21 21 0 0 1 42 0v11"
+    fill="none"
+    stroke="#d79643"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <circle cx="372" cy="181" r="5" fill="#77552d" />
+  <path d="M372 185v8" stroke="#77552d" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M85 169h45"
+    stroke="#72b7a2"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-dasharray="3 10"
+  />
+  <path
+    d="m75 157-12 12 12 12"
+    fill="none"
+    stroke="#72b7a2"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

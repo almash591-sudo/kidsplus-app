@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Утеплитель замедляет уход тепла из дома</title>
+  <desc id="desc">Сечение стены показывает тёплую комнату слева, толстый слой утеплителя посередине и прохладный двор справа. Короткие стрелки проходят наружу медленно.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff3e7"/><stop offset="1" stop-color="#edf7ff"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#344963" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="75" cy="65" r="29" fill="#ffb36b" opacity=".8"/>
+  <g fill="#f4d8c5"><circle cx="42" cy="77" r="5"/><circle cx="103" cy="48" r="5"/><circle cx="88" cy="88" r="4"/></g>
+  <path d="M343 0h137v320H343z" fill="#dcedfb"/>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"><path d="M385 52v26m-13-13h26m-22-9 18 18m0-18-18 18M442 109v26m-13-13h26m-22-9 18 18m0-18-18 18M394 183v26m-13-13h26m-22-9 18 18m0-18-18 18"/></g>
+  <path d="M24 247q72-24 142 0t141 0v73H24z" fill="#f8e9da"/>
+  <path d="M344 247q55-22 136 0v73H344z" fill="#e0edf8"/>
+  <!-- wall cross section -->
+  <g filter="url(#shadow)">
+    <rect x="169" y="73" width="48" height="187" rx="5" fill="#d7a977" stroke="#8d6741" stroke-width="4"/>
+    <rect x="217" y="73" width="104" height="187" fill="#f3d37e" stroke="#a7823b" stroke-width="4"/>
+    <rect x="321" y="73" width="25" height="187" rx="3" fill="#a7c7d7" stroke="#62879b" stroke-width="4"/>
+  </g>
+  <path d="M229 86l19 14-19 14 19 14-19 14 19 14-19 14 19 14-19 14 19 14-19 14 19 14-19 14" fill="none" stroke="#fff5ca" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- inside warmth -->
+  <path d="M55 203q12-19 0-38m31 38q12-19 0-38m31 38q12-19 0-38" fill="none" stroke="#ed9569" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#ed9569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M147 128h49m-12-11 12 11-12 11"/>
+    <path d="M258 128h28m-10-11 11 11-11 11" stroke-dasharray="5 8"/>
+  </g>
+  <path d="M44 277h285" stroke="#cda987" stroke-width="3"/>
+  <path d="M348 277h110" stroke="#9fbed1" stroke-width="3"/>
+  <circle cx="415" cy="63" r="14" fill="#fff" opacity=".8"/>
+</svg>

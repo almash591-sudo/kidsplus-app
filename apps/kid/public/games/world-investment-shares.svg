@@ -1,0 +1,68 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Разные люди могут владеть долями одной компании</title>
+  <desc id="desc">
+    Маленькая часть большой картинки мастерской показана отдельной плиткой у одного из нескольких
+    владельцев.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eef7f5" />
+  <circle cx="422" cy="49" r="23" fill="#ffd166" />
+  <path d="M0 251q122-25 242 0t238 0v69H0" fill="#cfe6d0" />
+  <path
+    d="M139 119l96-49 96 49v137H139z"
+    fill="#fff"
+    stroke="#7f9eaa"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M119 122l116-62 116 62"
+    fill="none"
+    stroke="#c77858"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect x="161" y="154" width="52" height="44" rx="7" fill="#9fcbd4" />
+  <rect x="257" y="154" width="52" height="44" rx="7" fill="#9fcbd4" />
+  <path d="M221 256v-52q14-25 28 0v52" fill="#e6b770" stroke="#b98363" stroke-width="5" />
+  <path
+    d="M183 256v-27m192-90q38 0 38 38v52h-39"
+    fill="none"
+    stroke="#839ead"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M149 281h172" stroke="#ad8c62" stroke-width="9" stroke-linecap="round" />
+  <circle cx="75" cy="167" r="21" fill="#f1bd91" />
+  <path d="M55 166q0-28 20-28 21 0 21 28v5H55" fill="#594552" />
+  <path d="M49 195q26-16 52 0l8 61H41z" fill="#6f87c4" />
+  <circle cx="410" cy="167" r="21" fill="#d99e75" />
+  <path d="M390 166q0-27 20-27 21 0 21 27v5h-41" fill="#4c4648" />
+  <path d="M383 195q27-16 54 0l8 61h-70z" fill="#e98d68" />
+  <rect
+    x="66"
+    y="270"
+    width="46"
+    height="36"
+    rx="7"
+    fill="#ffd166"
+    stroke="#d49a4f"
+    stroke-width="4"
+  />
+  <path d="M77 281h23m-23 8h23" stroke="#aa7547" stroke-width="4" stroke-linecap="round" />
+  <path d="M117 287h62" stroke="#8299a6" stroke-width="5" stroke-linecap="round" />
+  <path
+    d="M168 278l11 9-11 9"
+    fill="none"
+    stroke="#8299a6"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

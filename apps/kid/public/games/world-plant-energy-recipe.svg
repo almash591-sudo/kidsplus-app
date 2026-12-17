@@ -1,0 +1,107 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Свет, вода и воздух помогают листу сделать сахар</title>
+  <desc id="desc">
+    Солнце освещает растение; вода и углекислый газ поступают к листьям, где образуются сахар и
+    кислород.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#eff8eb" />
+  <circle cx="93" cy="69" r="37" fill="#ffd95c" />
+  <path
+    d="M92 17v-10m0 124v-10M40 69H27m131 0h-13M56 32l-9-9m92 92-9-9m0-82 9-9m-92 92 9-9"
+    stroke="#f2bd43"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M94 111l90 68"
+    stroke="#f0c84f"
+    stroke-width="7"
+    stroke-dasharray="9 11"
+    stroke-linecap="round"
+  />
+  <path d="M222 255V139" stroke="#579b63" stroke-width="14" stroke-linecap="round" />
+  <path
+    d="M218 189c-55-5-81-32-82-75 46-3 78 19 82 75z"
+    fill="#6fc47a"
+    stroke="#438e56"
+    stroke-width="4"
+  />
+  <path
+    d="M220 207c52-6 79-31 81-73-44-4-78 17-81 73z"
+    fill="#88d985"
+    stroke="#438e56"
+    stroke-width="4"
+  />
+  <path d="M149 119l67 59m78-36-71 59" stroke="#4b9b61" stroke-width="4" stroke-linecap="round" />
+  <path
+    d="M222 255c-27 4-36 17-47 25m48-23c26 4 38 14 49 24m-50-19v24"
+    fill="none"
+    stroke="#a87854"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M353 92q10-21 31-13 18 7 11 25-8 17-30 11-21-5-12-23"
+    fill="#d8f1ff"
+    stroke="#77bad5"
+    stroke-width="3"
+  />
+  <text
+    x="374"
+    y="104"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="14"
+    font-weight="700"
+    fill="#3c7894"
+  >
+    CO₂
+  </text>
+  <path
+    d="M353 126l-73 47"
+    stroke="#71b8d2"
+    stroke-width="5"
+    stroke-dasharray="7 8"
+    marker-end="url(#arrow)"
+  />
+  <rect
+    x="344"
+    y="193"
+    width="84"
+    height="48"
+    rx="15"
+    fill="#fff1c4"
+    stroke="#e1bb4f"
+    stroke-width="3"
+  />
+  <text
+    x="386"
+    y="223"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-size="19"
+    font-weight="700"
+    fill="#93722c"
+  >
+    🍬 + O₂
+  </text>
+  <defs>
+    <marker
+      id="arrow"
+      viewBox="0 0 10 10"
+      refX="8"
+      refY="5"
+      markerWidth="6"
+      markerHeight="6"
+      orient="auto-start-reverse"
+    >
+      <path d="M0 0l10 5-10 5z" fill="#71b8d2" />
+    </marker>
+  </defs>
+  <rect x="39" y="282" width="402" height="12" rx="6" fill="#d8ead2" />
+</svg>

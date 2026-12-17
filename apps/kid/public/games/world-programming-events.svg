@@ -1,0 +1,97 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 480 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Событие запускает действие</title>
+  <desc id="desc">
+    Палец нажимает кнопку запуска, программа получает сигнал, и Лили начинает танцевать под ноту.
+  </desc>
+  <rect width="480" height="320" rx="28" fill="#fff5eb" />
+  <circle cx="410" cy="53" r="22" fill="#ffe08a" />
+  <rect
+    x="35"
+    y="100"
+    width="112"
+    height="126"
+    rx="22"
+    fill="#fff"
+    stroke="#f1d8c2"
+    stroke-width="3"
+  />
+  <circle cx="91" cy="151" r="33" fill="#5f9ae8" />
+  <path d="M85 133v36l29-18z" fill="#fff" />
+  <path
+    d="M92 235c-3-18 6-29 17-44 4-6 6-13 2-16-5-4-10 3-15 10l-13 18-11-28c-3-8-12-7-12 2l6 36c2 12 8 19 11 22z"
+    fill="#f1b18d"
+    stroke="#d48a6f"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path d="M147 162h45" stroke="#cf9d6c" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M184 151l14 11-14 11"
+    fill="none"
+    stroke="#cf9d6c"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="205"
+    y="105"
+    width="102"
+    height="111"
+    rx="20"
+    fill="#e9ddff"
+    stroke="#a38add"
+    stroke-width="4"
+  />
+  <rect x="224" y="123" width="64" height="51" rx="10" fill="#fff" />
+  <circle cx="256" cy="148" r="12" fill="#ffd25b" />
+  <path
+    d="M256 126v-8m0 60v-8m-23-22h-8m62 0h-8m-39-16-6-6m44 44-6-6m0-32 6-6m-44 44 6-6"
+    stroke="#8a73c8"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <path d="M307 161h45" stroke="#cf9d6c" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M344 150l14 11-14 11"
+    fill="none"
+    stroke="#cf9d6c"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <g transform="translate(366 111)">
+    <path d="M22 18Q25 2 41 2t19 16v26H22z" fill="#a77be8" />
+    <circle cx="40" cy="30" r="16" fill="#fff7e8" />
+    <path d="M25 25l9-13 6 13m0 0 7-13 9 13" fill="#f5a623" />
+    <circle cx="34" cy="30" r="2.5" fill="#27364b" />
+    <circle cx="46" cy="30" r="2.5" fill="#27364b" />
+    <path
+      d="M35 37q5 5 10 0"
+      fill="none"
+      stroke="#cb6f72"
+      stroke-width="2.5"
+      stroke-linecap="round"
+    />
+    <path
+      d="M0 76l9-12 10 12 10-16 12 16 11-10 10 10"
+      fill="none"
+      stroke="#e3a23d"
+      stroke-width="5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+  <path
+    d="M375 226q13-17 26 0t26 0"
+    fill="none"
+    stroke="#e3a23d"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+</svg>
