@@ -1,6 +1,246 @@
 {
   "words": [
     {
+      "id": "civic-community-participation",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🏘️🗣️🤝",
+      "ru": "участие людей в решениях и делах своего сообщества",
+      "en": "community participation",
+      "zh": "社区参与",
+      "pinyin": "shèqū cānyù"
+    },
+    {
+      "id": "civic-public-consultation",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🗣️👂📝",
+      "ru": "обсуждение, в котором жителей заранее спрашивают о предлагаемом решении",
+      "en": "public consultation",
+      "zh": "公众咨询",
+      "pinyin": "gōngzhòng zīxún"
+    },
+    {
+      "id": "civic-petition",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "📝✍️👥",
+      "ru": "обращение с просьбой рассмотреть идею, которое могут поддержать подписи",
+      "en": "petition",
+      "zh": "请愿书",
+      "pinyin": "qǐngyuànshū"
+    },
+    {
+      "id": "civic-public-hearing",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🎤🏛️👂",
+      "ru": "встреча, где выслушивают мнения о решении для сообщества",
+      "en": "public hearing",
+      "zh": "公开听证会",
+      "pinyin": "gōngkāi tīngzhènghuì"
+    },
+    {
+      "id": "civic-deliberation",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🤔💬⚖️",
+      "ru": "совместное обдумывание вариантов и причин перед решением",
+      "en": "deliberation",
+      "zh": "审议",
+      "pinyin": "shěnyì"
+    },
+    {
+      "id": "civic-compromise",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🤝🧩💡",
+      "ru": "соглашение, при котором стороны меняют часть требований, сохраняя основные права",
+      "en": "compromise",
+      "zh": "妥协",
+      "pinyin": "tuǒxié"
+    },
+    {
+      "id": "civic-peaceful-assembly",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "👥🕊️📣",
+      "ru": "мирное собрание людей, чтобы выразить общую позицию",
+      "en": "peaceful assembly",
+      "zh": "和平集会",
+      "pinyin": "hépíng jíhuì"
+    },
+    {
+      "id": "civic-secret-ballot",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🗳️🔒🤫",
+      "ru": "голосование, где выбор участника не указывают рядом с его именем",
+      "en": "secret ballot",
+      "zh": "无记名投票",
+      "pinyin": "wú jì míng tóupiào"
+    },
+    {
+      "id": "civic-independent-review",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🔍⚖️👥",
+      "ru": "проверка решения теми, кто не отвечает за его принятие",
+      "en": "independent review",
+      "zh": "独立审查",
+      "pinyin": "dúlì shěnchá"
+    },
+    {
+      "id": "civic-appeal",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "📄🔄⚖️",
+      "ru": "просьба пересмотреть решение по предусмотренному порядку",
+      "en": "appeal",
+      "zh": "申诉",
+      "pinyin": "shēnsù"
+    },
+    {
+      "id": "civic-child-participation",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🧒🗣️👂",
+      "ru": "возможность детей высказать мнение о решениях, которые их касаются",
+      "en": "child participation",
+      "zh": "儿童参与",
+      "pinyin": "értóng cānyù"
+    },
+    {
+      "id": "civic-feedback-to-participants",
+      "topic": "school",
+      "minLevel": 78,
+      "emoji": "🗣️➡️📬",
+      "ru": "сообщение участникам, что решили и как учли их предложения",
+      "en": "feedback to participants",
+      "zh": "向参与者反馈",
+      "pinyin": "xiàng cānyùzhě fǎnkuì"
+    },
+    {
+      "id": "civic-constitution",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "📘🏛️📜",
+      "ru": "основной закон, который задаёт устройство государства и важные права",
+      "en": "constitution",
+      "zh": "宪法",
+      "pinyin": "xiànfǎ"
+    },
+    {
+      "id": "civic-rule-of-law",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "⚖️📜👥",
+      "ru": "принцип, по которому и жители, и руководители следуют общим законам",
+      "en": "rule of law",
+      "zh": "法治",
+      "pinyin": "fǎzhì"
+    },
+    {
+      "id": "civic-public-institution",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "🏛️🧩👥",
+      "ru": "организация, которая выполняет общественную задачу по установленным правилам",
+      "en": "public institution",
+      "zh": "公共机构",
+      "pinyin": "gōnggòng jīgòu"
+    },
+    {
+      "id": "civic-legislature",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "🏛️✍️📜",
+      "ru": "орган, который обсуждает и принимает законы в своей системе управления",
+      "en": "legislature",
+      "zh": "立法机构",
+      "pinyin": "lìfǎ jīgòu"
+    },
+    {
+      "id": "civic-executive-branch",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "🏛️🛠️📋",
+      "ru": "часть управления, которая исполняет принятые законы и решения",
+      "en": "executive branch",
+      "zh": "行政部门",
+      "pinyin": "xíngzhèng bùmén"
+    },
+    {
+      "id": "civic-judiciary",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "⚖️🏛️🔍",
+      "ru": "суды и органы, которые разрешают споры по закону",
+      "en": "judiciary",
+      "zh": "司法机构",
+      "pinyin": "sīfǎ jīgòu"
+    },
+    {
+      "id": "civic-separation-of-powers",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "🏛️↔️🏛️",
+      "ru": "распределение государственных задач между разными органами",
+      "en": "separation of powers",
+      "zh": "权力分立",
+      "pinyin": "quánlì fēnlì"
+    },
+    {
+      "id": "civic-checks-and-balances",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "⚖️🔄🏛️",
+      "ru": "правила, позволяющие разным органам проверять и ограничивать друг друга",
+      "en": "checks and balances",
+      "zh": "制衡机制",
+      "pinyin": "zhìhéng jīzhì"
+    },
+    {
+      "id": "civic-representative",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "👥🗣️🏛️",
+      "ru": "человек, выбранный или назначенный представлять интересы других людей",
+      "en": "representative",
+      "zh": "代表",
+      "pinyin": "dàibiǎo"
+    },
+    {
+      "id": "civic-election",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "🗳️👥✅",
+      "ru": "способ выбрать представителей или решить вопрос голосованием",
+      "en": "election",
+      "zh": "选举",
+      "pinyin": "xuǎnjǔ"
+    },
+    {
+      "id": "civic-majority-decision",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "👥➕🗳️",
+      "ru": "решение, которое поддержало больше половины участников голосования",
+      "en": "majority decision",
+      "zh": "多数决定",
+      "pinyin": "duōshù juédìng"
+    },
+    {
+      "id": "civic-minority-rights",
+      "topic": "school",
+      "minLevel": 77,
+      "emoji": "👥🛡️🧒",
+      "ru": "права небольшой группы, которые важно беречь, даже если большинство думает иначе",
+      "en": "minority rights",
+      "zh": "少数群体权利",
+      "pinyin": "shǎoshù qúntǐ quánlì"
+    },
+    {
       "id": "logic-logical-fallacy",
       "topic": "school",
       "minLevel": 76,
@@ -4562,6 +4802,246 @@
     }
   ],
   "phrases": [
+    {
+      "id": "civic-children-may-share-views-or-pass",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🧒🗣️👂💭",
+      "ru": "Дети могут высказать мнение о решении, которое их касается, и могут отказаться говорить.",
+      "en": "Children may share views about decisions that affect them, or choose not to speak.",
+      "zh": "孩子可以表达对影响自己的决定的看法，也可以选择不说。",
+      "pinyin": "Háizi kěyǐ biǎodá duì yǐngxiǎng zìjǐ de juédìng de kànfǎ, yě kěyǐ xuǎnzé bù shuō."
+    },
+    {
+      "id": "civic-ask-community-before-planning",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🏞️🗣️📝👂",
+      "ru": "Перед планированием парка жителей спрашивают, что им нужно.",
+      "en": "Before planning a park, a town asks people what they need.",
+      "zh": "规划公园前，小镇会先问大家的需要。",
+      "pinyin": "Guīhuà gōngyuán qián, xiǎozhèn huì xiān wèn dàjiā de xūyào."
+    },
+    {
+      "id": "civic-petition-asks-to-consider-change",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "📝✍️👥🏛️",
+      "ru": "Обращение собирает подписи и просит руководителей рассмотреть изменение.",
+      "en": "A petition gathers signatures and asks leaders to consider a change.",
+      "zh": "请愿书汇集签名，请负责人考虑一项改变。",
+      "pinyin": "Qǐngyuànshū huìjí qiānmíng, qǐng fùzérén kǎolǜ yí xiàng gǎibiàn."
+    },
+    {
+      "id": "civic-hearing-takes-turns",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🎤👥👂🔁",
+      "ru": "На открытой встрече люди по очереди делятся мнением.",
+      "en": "At a public hearing, people take turns sharing their views.",
+      "zh": "在公开听证会上，人们轮流表达看法。",
+      "pinyin": "Zài gōngkāi tīngzhènghuì shàng, rénmen lúnliú biǎodá kànfǎ."
+    },
+    {
+      "id": "civic-compare-ideas-before-deciding",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "💡💡🔍⚖️",
+      "ru": "Перед решением мы сравниваем идеи и причины.",
+      "en": "We compare ideas and reasons before deciding.",
+      "zh": "做决定前，我们一起比较不同想法和理由。",
+      "pinyin": "Zuò juédìng qián, wǒmen yìqǐ bǐjiào bùtóng xiǎngfǎ hé lǐyóu."
+    },
+    {
+      "id": "civic-compromise-respects-rights",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🤝🧩🛡️✅",
+      "ru": "Компромисс меняет часть плана, но должен уважать права людей.",
+      "en": "A compromise changes part of a plan but should still respect people’s rights.",
+      "zh": "妥协会调整计划的一部分，但仍应尊重每个人的权利。",
+      "pinyin": "Tuǒxié huì tiáozhěng jìhuà de yí bùfen, dàn réng yīng zūnzhòng měi ge rén de quánlì."
+    },
+    {
+      "id": "civic-peaceful-gathering-shares-a-view",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "👥🕊️📣💬",
+      "ru": "Люди могут мирно собраться, чтобы выразить общее мнение.",
+      "en": "People can gather peacefully to share a public message.",
+      "zh": "人们可以和平集会，表达共同的意见。",
+      "pinyin": "Rénmen kěyǐ hépíng jíhuì, biǎodá gòngtóng de yìjiàn."
+    },
+    {
+      "id": "civic-secret-ballot-protects-choice",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🗳️🔒🙋✅",
+      "ru": "При тайном голосовании выбор каждого остаётся личным.",
+      "en": "In a secret ballot, each person’s choice stays private.",
+      "zh": "无记名投票会保护每个人选择的隐私。",
+      "pinyin": "Wújìmíng tóupiào huì bǎohù měi ge rén xuǎnzé de yǐnsī."
+    },
+    {
+      "id": "civic-reviewer-checks-without-deciding",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🔍📄⚖️👀",
+      "ru": "Независимый проверяющий изучает решение, но не принимает его.",
+      "en": "An independent reviewer checks a decision without making it.",
+      "zh": "独立审查者检查一项决定，但不参与作出这个决定。",
+      "pinyin": "Dúlì shěncházhě jiǎnchá yí xiàng juédìng, dàn bù cānyù zuòchū zhège juédìng."
+    },
+    {
+      "id": "civic-appeal-requests-review",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "📄🔄⚖️🧭",
+      "ru": "Апелляция просит пересмотреть решение по местным правилам.",
+      "en": "An appeal asks for a decision to be reviewed under local rules.",
+      "zh": "申诉是按照当地规则请求重新审查一项决定。",
+      "pinyin": "Shēnsù shì ànzhào dāngdì guīzé qǐngqiú chóngxīn shěnchá yí xiàng juédìng."
+    },
+    {
+      "id": "civic-explain-what-happened-to-ideas",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🗣️➡️📬💡",
+      "ru": "После обсуждения руководители объясняют, что решили и почему.",
+      "en": "After a consultation, leaders explain what they decided and why.",
+      "zh": "征求意见后，负责人会说明决定了什么以及原因。",
+      "pinyin": "Zhēngqiú yìjiàn hòu, fùzérén huì shuōmíng juédìng le shénme yǐjí yuányīn."
+    },
+    {
+      "id": "civic-institutions-differ-by-place",
+      "topic": "school",
+      "minLevel": 78,
+      "scene": "🌍🏛️🏛️🧩",
+      "ru": "В разных местах общественные учреждения могут быть устроены по-разному.",
+      "en": "Public institutions can be organized differently in different places.",
+      "zh": "不同地方的公共机构可能有不同的组织方式。",
+      "pinyin": "Bùtóng dìfang de gōnggòng jīgòu kěnéng yǒu bùtóng de zǔzhī fāngshì."
+    },
+    {
+      "id": "civic-imaginary-town-has-a-constitution",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🏘️📘📜🧩",
+      "ru": "В нашей выдуманной стране конституция описывает основные правила и права.",
+      "en": "In our imaginary country, a constitution describes basic rules and rights.",
+      "zh": "在我们想象的国家里，宪法说明基本规则和权利。",
+      "pinyin": "Zài wǒmen xiǎngxiàng de guójiā lǐ, xiànfǎ shuōmíng jīběn guīzé hé quánlì."
+    },
+    {
+      "id": "civic-rule-of-law-applies-to-leaders",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "⚖️📜👩‍⚖️👥",
+      "ru": "При верховенстве закона руководители тоже следуют общим правилам.",
+      "en": "Under the rule of law, leaders also follow shared rules.",
+      "zh": "在法治之下，负责人也要遵守共同的规则。",
+      "pinyin": "Zài fǎzhì zhīxià, fùzérén yě yào zūnshǒu gòngtóng de guīzé."
+    },
+    {
+      "id": "civic-institution-serves-a-public-purpose",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🏛️🤝🏘️💡",
+      "ru": "Общественное учреждение выполняет общую для жителей задачу.",
+      "en": "A public institution serves a purpose shared by the community.",
+      "zh": "公共机构为社区共同事务提供服务。",
+      "pinyin": "Gōnggòng jīgòu wèi shèqū gòngtóng shìwù tígōng fúwù."
+    },
+    {
+      "id": "civic-legislature-discusses-and-passes-laws",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🏛️💬📜✅",
+      "ru": "Законодательный орган обсуждает и принимает законы.",
+      "en": "A legislature discusses and passes laws.",
+      "zh": "立法机构讨论并通过法律。",
+      "pinyin": "Lìfǎ jīgòu tǎolùn bìng tōngguò fǎlǜ."
+    },
+    {
+      "id": "civic-executive-carries-out-laws",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "📜➡️🛠️🏛️",
+      "ru": "Исполнительная власть выполняет принятые законы и планы.",
+      "en": "The executive branch carries out laws and public plans.",
+      "zh": "行政部门执行法律和公共计划。",
+      "pinyin": "Xíngzhèng bùmén zhíxíng fǎlǜ hé gōnggòng jìhuà."
+    },
+    {
+      "id": "civic-courts-resolve-disputes-by-law",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "⚖️🏛️📜🤝",
+      "ru": "Суды разрешают споры, применяя закон.",
+      "en": "Courts resolve disputes by applying the law.",
+      "zh": "法院依据法律解决争议。",
+      "pinyin": "Fǎyuàn yījù fǎlǜ jiějué zhēngyì."
+    },
+    {
+      "id": "civic-divided-roles-share-power",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🏛️↔️🏛️🧩",
+      "ru": "Когда разные органы делят полномочия, одна организация не делает всё сама.",
+      "en": "When institutions share powers, one office does not do every job.",
+      "zh": "不同机构分担权力时，一个机关不会包办所有工作。",
+      "pinyin": "Bùtóng jīgòu fēndān quánlì shí, yí ge jīguān bú huì bāobàn suǒyǒu gōngzuò."
+    },
+    {
+      "id": "civic-institutions-check-each-other",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🔄🏛️🔍⚖️",
+      "ru": "Система сдержек и противовесов позволяет учреждениям проверять работу друг друга.",
+      "en": "Checks and balances let institutions review one another’s work.",
+      "zh": "制衡机制让不同机构能够相互检查工作。",
+      "pinyin": "Zhìhéng jīzhì ràng bùtóng jīgòu nénggòu xiānghù jiǎnchá gōngzuò."
+    },
+    {
+      "id": "civic-representative-listens-and-explains",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "👥👂🗣️🏛️",
+      "ru": "Представитель слушает людей и объясняет принятые решения.",
+      "en": "A representative listens to people and explains decisions.",
+      "zh": "代表会倾听大家的想法，并说明作出的决定。",
+      "pinyin": "Dàibiǎo huì qīngtīng dàjiā de xiǎngfǎ, bìng shuōmíng zuòchū de juédìng."
+    },
+    {
+      "id": "civic-election-chooses-representatives",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🗳️👥✅🏛️",
+      "ru": "Выборы помогают людям выбирать представителей по правилам их страны.",
+      "en": "An election lets people choose representatives under their local rules.",
+      "zh": "选举让人们按照当地规则选择代表。",
+      "pinyin": "Xuǎnjǔ ràng rénmen ànzhào dāngdì guīzé xuǎnzé dàibiǎo."
+    },
+    {
+      "id": "civic-majority-does-not-erase-rights",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "👥➕🗳️🛡️",
+      "ru": "Даже если план набрал больше голосов, основные права каждого важны.",
+      "en": "Even if a plan gets more votes, everyone’s basic rights still matter.",
+      "zh": "即使一个方案得到更多票，每个人的基本权利依然重要。",
+      "pinyin": "Jíshǐ yí ge fāngàn dédào gèng duō piào, měi ge rén de jīběn quánlì yīrán zhòngyào."
+    },
+    {
+      "id": "civic-different-places-use-different-systems",
+      "topic": "school",
+      "minLevel": 77,
+      "scene": "🌍🏛️🧩📘",
+      "ru": "Страны могут по-разному распределять задачи между государственными органами.",
+      "en": "Different countries can organize public roles in different ways.",
+      "zh": "不同国家可以用不同方式安排公共机构的职责。",
+      "pinyin": "Bùtóng guójiā kěyǐ yòng bùtóng fāngshì ānpái gōnggòng jīgòu de zhízé."
+    },
     {
       "id": "logic-reasoning-mistake-does-not-judge-person",
       "topic": "school",
