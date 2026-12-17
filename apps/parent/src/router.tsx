@@ -1,32 +1,71 @@
+import { lazy, Suspense, type ReactNode } from 'react';
 import { createBrowserRouter, Navigate, useLocation } from 'react-router';
 import { Layout } from './Layout';
-import { AccountPage } from './pages/AccountPage';
-import { AuthFormPage } from './pages/AuthFormPage';
-import { ChildrenPage } from './pages/ChildrenPage';
-import { DeckPage, DecksPage } from './pages/DecksPage';
-import { DevicesPage } from './pages/DevicesPage';
-import { GamesPage } from './pages/GamesPage';
 import { LoginPage } from './pages/LoginPage';
-import { ModerationItemPage } from './pages/ModerationItemPage';
-import { ModerationPage } from './pages/ModerationPage';
-import { AnalyticsPage } from './pages/AnalyticsPage';
-import { CapturesPage } from './pages/CapturesPage';
-import { ContentPage } from './pages/ContentPage';
-import { MorePage } from './pages/MorePage';
-import { CallsPage } from './pages/CallsPage';
-import { ChildPage } from './pages/ChildPage';
 import { RemotePage } from './pages/RemotePage';
-import { RoutinePage } from './pages/RoutinePage';
-import { PlanPage } from './pages/PlanPage';
-import { SegmentEditorPage } from './pages/SegmentEditorPage';
-import { VideosPage } from './pages/VideosPage';
-import { VoicePage } from './pages/VoicePage';
-import { BackupPage } from './pages/BackupPage';
-import { MomVoicePage } from './pages/MomVoicePage';
-import { VoicesPage } from './pages/VoicesPage';
-import { FamiliesPage } from './pages/FamiliesPage';
-import { SleepPage } from './pages/SleepPage';
-import { HabitsPage } from './pages/HabitsPage';
+
+const AccountPage = lazy(() =>
+  import('./pages/AccountPage').then((m) => ({ default: m.AccountPage })),
+);
+const AuthFormPage = lazy(() =>
+  import('./pages/AuthFormPage').then((m) => ({ default: m.AuthFormPage })),
+);
+const ChildrenPage = lazy(() =>
+  import('./pages/ChildrenPage').then((m) => ({ default: m.ChildrenPage })),
+);
+const DeckPage = lazy(() => import('./pages/DecksPage').then((m) => ({ default: m.DeckPage })));
+const DecksPage = lazy(() => import('./pages/DecksPage').then((m) => ({ default: m.DecksPage })));
+const DevicesPage = lazy(() =>
+  import('./pages/DevicesPage').then((m) => ({ default: m.DevicesPage })),
+);
+const GamesPage = lazy(() => import('./pages/GamesPage').then((m) => ({ default: m.GamesPage })));
+const ModerationItemPage = lazy(() =>
+  import('./pages/ModerationItemPage').then((m) => ({ default: m.ModerationItemPage })),
+);
+const ModerationPage = lazy(() =>
+  import('./pages/ModerationPage').then((m) => ({ default: m.ModerationPage })),
+);
+const AnalyticsPage = lazy(() =>
+  import('./pages/AnalyticsPage').then((m) => ({ default: m.AnalyticsPage })),
+);
+const CapturesPage = lazy(() =>
+  import('./pages/CapturesPage').then((m) => ({ default: m.CapturesPage })),
+);
+const ContentPage = lazy(() =>
+  import('./pages/ContentPage').then((m) => ({ default: m.ContentPage })),
+);
+const MorePage = lazy(() => import('./pages/MorePage').then((m) => ({ default: m.MorePage })));
+const CallsPage = lazy(() => import('./pages/CallsPage').then((m) => ({ default: m.CallsPage })));
+const ChildPage = lazy(() => import('./pages/ChildPage').then((m) => ({ default: m.ChildPage })));
+const RoutinePage = lazy(() =>
+  import('./pages/RoutinePage').then((m) => ({ default: m.RoutinePage })),
+);
+const PlanPage = lazy(() => import('./pages/PlanPage').then((m) => ({ default: m.PlanPage })));
+const SegmentEditorPage = lazy(() =>
+  import('./pages/SegmentEditorPage').then((m) => ({ default: m.SegmentEditorPage })),
+);
+const VideosPage = lazy(() =>
+  import('./pages/VideosPage').then((m) => ({ default: m.VideosPage })),
+);
+const VoicePage = lazy(() => import('./pages/VoicePage').then((m) => ({ default: m.VoicePage })));
+const BackupPage = lazy(() =>
+  import('./pages/BackupPage').then((m) => ({ default: m.BackupPage })),
+);
+const MomVoicePage = lazy(() =>
+  import('./pages/MomVoicePage').then((m) => ({ default: m.MomVoicePage })),
+);
+const VoicesPage = lazy(() =>
+  import('./pages/VoicesPage').then((m) => ({ default: m.VoicesPage })),
+);
+const FamiliesPage = lazy(() =>
+  import('./pages/FamiliesPage').then((m) => ({ default: m.FamiliesPage })),
+);
+const SleepPage = lazy(() => import('./pages/SleepPage').then((m) => ({ default: m.SleepPage })));
+const HabitsPage = lazy(() =>
+  import('./pages/HabitsPage').then((m) => ({ default: m.HabitsPage })),
+);
+
+const page = (el: ReactNode) => <Suspense fallback={null}>{el}</Suspense>;
 
 /** Старые адреса (/home, /now?listen=… из push) → «Пульт» с теми же параметрами (этап 47). */
 function ToRemote() {
@@ -36,10 +75,10 @@ function ToRemote() {
 
 export const router = createBrowserRouter([
   { path: '/login', element: <LoginPage /> },
-  { path: '/setup', element: <AuthFormPage mode="setup" /> },
-  { path: '/invite', element: <AuthFormPage mode="invite" /> },
+  { path: '/setup', element: page(<AuthFormPage mode="setup" />) },
+  { path: '/invite', element: page(<AuthFormPage mode="invite" />) },
   // Проверка синтеза речи на телефоне ребёнка — без входа, данных не показывает.
-  { path: '/voices', element: <VoicesPage /> },
+  { path: '/voices', element: page(<VoicesPage />) },
   {
     path: '/',
     element: <Layout />,
@@ -47,36 +86,36 @@ export const router = createBrowserRouter([
       { index: true, element: <Navigate to="/remote" replace /> },
       { path: 'remote', element: <RemotePage /> },
       { path: 'home', element: <ToRemote /> },
-      { path: 'content', element: <ContentPage /> },
-      { path: 'progress', element: <AnalyticsPage /> },
-      { path: 'more', element: <MorePage /> },
-      { path: 'voice', element: <VoicePage /> },
-      { path: 'backup', element: <BackupPage /> },
-      { path: 'mom-voice', element: <MomVoicePage /> },
+      { path: 'content', element: page(<ContentPage />) },
+      { path: 'progress', element: page(<AnalyticsPage />) },
+      { path: 'more', element: page(<MorePage />) },
+      { path: 'voice', element: page(<VoicePage />) },
+      { path: 'backup', element: page(<BackupPage />) },
+      { path: 'mom-voice', element: page(<MomVoicePage />) },
       // Этап 40: «Подробно сейчас» — теперь «Пульт» (старые push ведут сюда).
       { path: 'now', element: <ToRemote /> },
-      { path: 'child/:id', element: <ChildPage /> },
-      { path: 'routine', element: <RoutinePage /> },
-      { path: 'habits', element: <HabitsPage /> },
-      { path: 'sleep', element: <SleepPage /> },
-      { path: 'plan', element: <PlanPage /> },
-      { path: 'analytics', element: <AnalyticsPage /> },
-      { path: 'captures', element: <CapturesPage /> },
-      { path: 'calls', element: <CallsPage /> },
+      { path: 'child/:id', element: page(<ChildPage />) },
+      { path: 'routine', element: page(<RoutinePage />) },
+      { path: 'habits', element: page(<HabitsPage />) },
+      { path: 'sleep', element: page(<SleepPage />) },
+      { path: 'plan', element: page(<PlanPage />) },
+      { path: 'analytics', element: page(<AnalyticsPage />) },
+      { path: 'captures', element: page(<CapturesPage />) },
+      { path: 'calls', element: page(<CallsPage />) },
       // Из push о звонке: экран звонка откроется поверх.
-      { path: 'call/:id', element: <CallsPage /> },
-      { path: 'moderation', element: <ModerationPage /> },
-      { path: 'moderation/:id', element: <ModerationItemPage /> },
-      { path: 'videos', element: <VideosPage /> },
-      { path: 'videos/new', element: <SegmentEditorPage /> },
-      { path: 'videos/:id', element: <SegmentEditorPage /> },
-      { path: 'decks', element: <DecksPage /> },
-      { path: 'decks/:id', element: <DeckPage /> },
-      { path: 'games', element: <GamesPage /> },
-      { path: 'children', element: <ChildrenPage /> },
-      { path: 'devices', element: <DevicesPage /> },
-      { path: 'account', element: <AccountPage /> },
-      { path: 'families', element: <FamiliesPage /> },
+      { path: 'call/:id', element: page(<CallsPage />) },
+      { path: 'moderation', element: page(<ModerationPage />) },
+      { path: 'moderation/:id', element: page(<ModerationItemPage />) },
+      { path: 'videos', element: page(<VideosPage />) },
+      { path: 'videos/new', element: page(<SegmentEditorPage />) },
+      { path: 'videos/:id', element: page(<SegmentEditorPage />) },
+      { path: 'decks', element: page(<DecksPage />) },
+      { path: 'decks/:id', element: page(<DeckPage />) },
+      { path: 'games', element: page(<GamesPage />) },
+      { path: 'children', element: page(<ChildrenPage />) },
+      { path: 'devices', element: page(<DevicesPage />) },
+      { path: 'account', element: page(<AccountPage />) },
+      { path: 'families', element: page(<FamiliesPage />) },
       { path: '*', element: <Navigate to="/remote" replace /> },
     ],
   },

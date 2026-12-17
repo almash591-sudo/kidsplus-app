@@ -159,6 +159,14 @@ export async function processModeration(deps: ModerationDeps): Promise<Moderatio
   await writeStatus(db, { paused, at: now.toISOString() });
   if (paused) return 'paused';
 
+  const staleBefore = new Date(now.getTime() - 15 * 60_000);
+  await db
+    .update(moderationItems)
+    .set({ status: 'queued', updatedAt: now })
+    .where(
+      and(eq(moderationItems.status, 'processing'), lt(moderationItems.updatedAt, staleBefore)),
+    );
+
   const [item] = await db
     .update(moderationItems)
     .set({ status: 'processing', attempts: sql`${moderationItems.attempts} + 1`, updatedAt: now })
@@ -348,26 +356,32 @@ async function attachPictures(
   }
 }
 
-/** Бесконечный цикл модерации; останавливается через возвращённую функцию. */
+/** Бесконечный цикл модерации; останавливается через возвращённую функцию (дожидаясь текущего тика). */
 export function startModerationLoop(deps: ModerationDeps, intervalMs = 15_000) {
   let stopped = false;
   let timer: ReturnType<typeof setTimeout> | undefined;
-  const tick = async () => {
-    let delay = intervalMs;
-    try {
-      const r = await processModeration(deps);
-      if (r === 'done') delay = 0;
-      if (r === 'retry_later') delay = 60_000;
-      if (r === 'paused') delay = 5 * 60_000;
-    } catch (err) {
-      deps.log.error({ err }, 'модерация: сбой цикла');
-      delay = 60_000;
-    }
-    if (!stopped) timer = setTimeout(tick, delay);
+  let inFlight: Promise<void> | null = null;
+  const tick = () => {
+    inFlight = (async () => {
+      let delay = intervalMs;
+      try {
+        const r = await processModeration(deps);
+        if (r === 'done') delay = 0;
+        if (r === 'retry_later') delay = 60_000;
+        if (r === 'paused') delay = 5 * 60_000;
+      } catch (err) {
+        deps.log.error({ err }, 'модерация: сбой цикла');
+        delay = 60_000;
+      }
+      if (!stopped) timer = setTimeout(tick, delay);
+    })().finally(() => {
+      inFlight = null;
+    });
   };
   timer = setTimeout(tick, 0);
-  return () => {
+  return async () => {
     stopped = true;
     clearTimeout(timer);
+    await inFlight;
   };
 }

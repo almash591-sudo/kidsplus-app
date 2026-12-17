@@ -133,34 +133,40 @@ export async function processPendingTts(
   return result;
 }
 
-/** Бесконечный цикл озвучки; останавливается через возвращённую функцию. */
+/** Бесконечный цикл озвучки; останавливается через возвращённую функцию (дожидаясь текущего тика). */
 export function startTtsLoop(deps: TtsDeps, intervalMs = 3000, gapMs = 1500) {
   let stopped = false;
   let timer: ReturnType<typeof setTimeout> | undefined;
+  let inFlight: Promise<void> | null = null;
   // Пауза после «подождите» растёт: 20 с, 40 с, … до 5 минут; после удачной пачки — снова 20 с.
   let throttle = 0;
 
-  const tick = async () => {
-    let delay = intervalMs;
-    try {
-      const r = await processPendingTts(deps, { gapMs });
-      // Полная пачка — сразу следующая; временная ошибка провайдера — пауза подольше.
-      if (r.done + r.failed >= 5) delay = gapMs;
-      if (r.retryLater) delay = 30_000;
-      if (r.throttled) {
-        throttle = r.done ? 0 : throttle + 1;
-        delay = Math.min(300_000, 20_000 * 2 ** throttle);
-      } else if (r.done) throttle = 0;
-    } catch (err) {
-      deps.log.error({ err }, 'tts: сбой цикла');
-      delay = 30_000;
-    }
-    if (!stopped) timer = setTimeout(tick, delay);
+  const tick = () => {
+    inFlight = (async () => {
+      let delay = intervalMs;
+      try {
+        const r = await processPendingTts(deps, { gapMs });
+        // Полная пачка — сразу следующая; временная ошибка провайдера — пауза подольше.
+        if (r.done + r.failed >= 5) delay = gapMs;
+        if (r.retryLater) delay = 30_000;
+        if (r.throttled) {
+          throttle = r.done ? 0 : throttle + 1;
+          delay = Math.min(300_000, 20_000 * 2 ** throttle);
+        } else if (r.done) throttle = 0;
+      } catch (err) {
+        deps.log.error({ err }, 'tts: сбой цикла');
+        delay = 30_000;
+      }
+      if (!stopped) timer = setTimeout(tick, delay);
+    })().finally(() => {
+      inFlight = null;
+    });
   };
   timer = setTimeout(tick, 0);
 
-  return () => {
+  return async () => {
     stopped = true;
     clearTimeout(timer);
+    await inFlight;
   };
 }

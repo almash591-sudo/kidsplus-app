@@ -36,6 +36,7 @@ export class GoogleDrive {
     if (this.token && this.token.until > Date.now() + 60_000) return this.token.value;
     const res = await this.fetchFn('https://oauth2.googleapis.com/token', {
       method: 'POST',
+      signal: AbortSignal.timeout(30_000),
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({
         client_id: this.config.clientId,
@@ -53,6 +54,7 @@ export class GoogleDrive {
   private async call<T>(url: string, init: RequestInit = {}): Promise<T> {
     const res = await this.fetchFn(url, {
       ...init,
+      signal: init.signal ?? AbortSignal.timeout(30_000),
       headers: { authorization: `Bearer ${await this.accessToken()}`, ...init.headers },
     });
     if (!res.ok) throw new DriveError(`Google Drive ${res.status}: ${await res.text()}`);
@@ -93,6 +95,7 @@ export class GoogleDrive {
       `${UPLOAD}?uploadType=resumable&fields=id,name,createdTime,size`,
       {
         method: 'POST',
+        signal: AbortSignal.timeout(30_000),
         headers: {
           authorization: `Bearer ${await this.accessToken()}`,
           'content-type': 'application/json',
@@ -116,6 +119,7 @@ export class GoogleDrive {
         const last = offset + len >= size;
         const res = await this.fetchFn(session, {
           method: 'PUT',
+          signal: AbortSignal.timeout(120_000),
           headers: {
             'content-length': String(len),
             'content-range':

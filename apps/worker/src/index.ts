@@ -106,7 +106,7 @@ await registerJobs(
   () => checkOffline({ db, notify }),
 );
 if (!youtube) log.warn('YOUTUBE_API_KEY не задан — видео YouTube каждый день не проверяются');
-let stopTts: (() => void) | undefined;
+let stopTts: (() => Promise<void>) | undefined;
 /** Провайдер серверной озвучки по TTS_PROVIDER; без ключа — null. */
 function ttsProvider(): TtsProvider | null {
   // ElevenLabs через ProxyAPI (этап 28): модель — в имени голоса (@kidsplus/shared/voice).
@@ -172,13 +172,19 @@ log.info('worker запущен');
 
 async function shutdown(signal: string) {
   log.info({ signal }, 'остановка');
-  stopTts?.();
-  stopBackupRequests?.();
   stopBlobMove?.();
-  stopModeration();
-  stopDrafts();
-  stopExplanations();
-  stopStories();
+  // Дожидаемся завершения активных тиков (не дольше 15 с), чтобы задачи не зависали в processing.
+  await Promise.race([
+    Promise.allSettled([
+      stopTts?.(),
+      stopBackupRequests?.(),
+      stopModeration(),
+      stopDrafts(),
+      stopExplanations(),
+      stopStories(),
+    ]),
+    new Promise((r) => setTimeout(r, 15_000)),
+  ]);
   await boss.stop({ graceful: true });
   await pool.end();
   process.exit(0);
