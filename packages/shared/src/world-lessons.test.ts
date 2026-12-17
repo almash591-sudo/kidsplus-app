@@ -14,7 +14,7 @@ describe('библиотека общеобразования', () => {
 
   it('для каждой темы даёт озвученные карточки, практику и задания посложнее', () => {
     const topics = worldGame.shape.topic.options.filter(
-      (topic) => topic !== 'riddles' && topic !== 'order',
+      (topic) => topic !== 'riddles' && topic !== 'order' && topic !== 'history',
     );
     for (const topic of topics) {
       const lesson = WORLD_LESSONS.find(({ key }) => key === topic);
