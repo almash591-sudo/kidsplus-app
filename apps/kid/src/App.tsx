@@ -647,6 +647,9 @@ export function App() {
   // Камера — всегда в окне дня: и после того как время занятий вышло, но не на паузе и не ночью.
   const cameraAllowed =
     paired && (!isPlan || !today || (!today.paused && (!today.closed || today.closed === 'limit')));
+  // Альбом наклеек — по тем же правилам дня (не на паузе и не после «Завершить на сегодня»).
+  const albumAllowed =
+    !isPlan || !today || (!today.paused && (!today.closed || today.closed === 'limit'));
   // Аудиотека — в окне дня, как камера (после уроков тоже можно слушать).
   const tracks = useAudioTracks(paired);
   const audioAllowed = cameraAllowed && tracks.length > 0;
@@ -658,7 +661,7 @@ export function App() {
         <nav className="dock" aria-label="Камера и звонки">
           {cameraAllowed && <CameraButton onOpen={() => setCamera('camera')} />}
           {paired && <CallsButton onOpen={() => setCamera('calls')} />}
-          <AlbumButton onOpen={() => setCamera('album')} />
+          {albumAllowed && <AlbumButton onOpen={() => setCamera('album')} />}
           {paired && <HabitsButton onOpen={() => setCamera('habits')} />}
           {audioAllowed && <AudioButton onOpen={() => setCamera('audio')} />}
           <BrightnessButton />
@@ -684,9 +687,7 @@ export function App() {
   const dayOff = Boolean(
     isPlan &&
     today &&
-    (today.paused ||
-      (today.closed === 'ended' && state.screen !== 'language-expedition') ||
-      (today.closed && state.screen !== 'run' && state.screen !== 'language-expedition')),
+    (today.paused || today.closed === 'ended' || (today.closed && state.screen !== 'run')),
   );
   const watching = Boolean(
     paired &&
@@ -764,7 +765,7 @@ export function App() {
         }}
       />
     );
-  if (camera === 'album')
+  if (camera === 'album' && albumAllowed)
     return (
       <AlbumScreen
         onExit={() => {
@@ -816,10 +817,7 @@ export function App() {
           {corner}
         </>
       );
-    if (
-      (today.closed === 'ended' && state.screen !== 'language-expedition') ||
-      (today.closed && state.screen !== 'run' && state.screen !== 'language-expedition')
-    )
+    if (today.closed === 'ended' || (today.closed && state.screen !== 'run'))
       return (
         <>
           <DayOverScreen />

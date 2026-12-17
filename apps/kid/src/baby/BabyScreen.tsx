@@ -63,6 +63,7 @@ const TILES: { mode: Exclude<BabyMode, 'menu'>; emoji: string; label: string }[]
 export function BabyScreen({ playlist }: { playlist: KidPlaylist }) {
   const [state, setState] = useState(load);
   const [index, setIndex] = useState(0);
+  const videoErrors = useRef(0);
   const [timer, setTimer] = useState<(typeof TIMERS)[number]>(0);
   const [seq, setSeq] = useState(0);
   const { mode, noise } = state;
@@ -133,8 +134,22 @@ export function BabyScreen({ playlist }: { playlist: KidPlaylist }) {
           key={`${seq}-${seg.id}-${index}`}
           segment={seg}
           onExit={(reason) => {
-            if (reason === 'exit') set({ mode: 'menu' });
-            else setIndex((i) => i + 1);
+            if (reason === 'exit') {
+              videoErrors.current = 0;
+              set({ mode: 'menu' });
+              return;
+            }
+            if (reason === 'error') {
+              videoErrors.current += 1;
+              if (videoErrors.current >= videos.length) {
+                videoErrors.current = 0;
+                set({ mode: 'menu' });
+                return;
+              }
+            } else {
+              videoErrors.current = 0;
+            }
+            setIndex((i) => i + 1);
           }}
         />
       </div>
@@ -268,11 +283,13 @@ function MamaView({
   onBack: () => void;
 }) {
   const [i, setI] = useState(0);
+  const errors = useRef(0);
   const current = lullabies.length ? lullabies[i % lullabies.length]! : null;
   useEffect(() => {
     if (!current) return;
     let a: HTMLAudioElement | null = null;
     let local: string | null = null;
+    let retry: number | null = null;
     let alive = true;
     // Из кэша занятий — играет и без интернета (этап 15г).
     void cachedObjectUrl(current.url).then((u) => {
@@ -282,16 +299,26 @@ function MamaView({
       }
       local = u;
       a = new Audio(u ?? current.url);
-      a.onended = () => setI((x) => x + 1);
-      a.onerror = () => setTimeout(() => setI((x) => x + 1), 1000);
+      a.onended = () => {
+        errors.current = 0;
+        setI((x) => x + 1);
+      };
+      a.onerror = () => {
+        errors.current += 1;
+        if (!alive || errors.current >= lullabies.length) return;
+        retry = window.setTimeout(() => {
+          if (alive) setI((x) => x + 1);
+        }, 1000);
+      };
       void a.play().catch(() => {});
     });
     return () => {
       alive = false;
+      if (retry !== null) window.clearTimeout(retry);
       a?.pause();
       if (local) URL.revokeObjectURL(local);
     };
-  }, [current, i]);
+  }, [current, i, lullabies.length]);
 
   return (
     <div className="baby baby-dark" data-testid="baby-mama">

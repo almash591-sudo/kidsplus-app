@@ -9,9 +9,9 @@
 	auto_https off
 	persist_config off
 	servers {
-		# Снаружи Caddy доступен только через Railway edge: принимаем его X-Forwarded-For,
-		# чтобы api видел настоящий IP клиента (для ограничения частоты входа).
-		trusted_proxies static 0.0.0.0/0 ::/0
+		# Снаружи Caddy доступен только через Railway edge / локальный прокси: принимаем X-Forwarded-For
+		# только от частных сетей и CGNAT Railway (100.64.0.0/10), чтобы клиент не мог подменить IP.
+		trusted_proxies static private_ranges 100.64.0.0/10
 	}
 }
 
@@ -27,22 +27,12 @@
 	header Content-Security-Policy "default-src 'self'; script-src 'self' https://www.youtube.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://pic.rtbcdn.ru; media-src 'self' blob:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://rutube.ru; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
 }
 
-:{$PORT:8080} {
-	encode zstd gzip
-	import csp-{$APP}
+# Лендинг (/start, /guide) отдаётся только на домене родительского кабинета (этап 60):
+# в детском домене нет страниц со ссылками на /login и сторонних стилей.
+(landing-kid) {
+}
 
-	header {
-		X-Content-Type-Options nosniff
-		Referrer-Policy no-referrer
-		-Server
-	}
-
-	handle /healthz {
-		respond "ok" 200
-	}
-
-	# Лендинг (apps/landing, этап 24): /start — лендинг, /guide — инструкция подключения.
-	# templates подставляет адрес сайта в og:image (превью ссылки в мессенджерах).
+(landing-parent) {
 	@landingPage path /start /guide
 	handle @landingPage {
 		root * /srv-landing
@@ -66,6 +56,25 @@
 		header @media Cache-Control "public, max-age=86400"
 		file_server
 	}
+}
+
+:{$PORT:8080} {
+	encode zstd gzip
+	import csp-{$APP}
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		Permissions-Policy "geolocation=(), payment=(), usb=()"
+		-Server
+	}
+
+	handle /healthz {
+		respond "ok" 200
+	}
+
+	import landing-{$APP}
 
 	handle /api/* {
 		reverse_proxy {$API_UPSTREAM}

@@ -98,9 +98,12 @@ export function createRuTubePlayer(
   const iframe = document.createElement('iframe');
   iframe.src = ruTubeEmbedUrl(opts.videoId, opts.startSec, opts.endSec);
   iframe.title = opts.title ?? 'Видео';
-  iframe.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  iframe.allow = 'autoplay; encrypted-media';
   iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-  iframe.style.cssText = 'width:100%;height:100%;border:0;display:block';
+  iframe.className = 'rutube-frame';
+  iframe.width = '100%';
+  iframe.height = '100%';
+  iframe.frameBorder = '0';
   container.replaceChildren(iframe);
 
   let time: number | null = null;
