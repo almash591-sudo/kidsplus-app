@@ -65,8 +65,8 @@ final class Updater {
             try {
                 long last = prefs(c).getLong("checkedAt", 0);
                 if (quietTime(c) && System.currentTimeMillis() - last > CHECK_EVERY_MS) {
-                    prefs(c).edit().putLong("checkedAt", System.currentTimeMillis()).apply();
                     checkAndInstall(c);
+                    prefs(c).edit().putLong("checkedAt", System.currentTimeMillis()).apply();
                 }
             } catch (Exception e) {
                 Log.w(TAG, "проверка обновления", e);
@@ -155,26 +155,33 @@ final class Updater {
     /** Тихая установка владельцем устройства; на время установки снимаем запрет установки. */
     private static void install(Context c, File apk) throws Exception {
         Policy.allowUpdate(c);
-        PackageInstaller pi = c.getPackageManager().getPackageInstaller();
-        PackageInstaller.SessionParams params =
-                new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
-        params.setAppPackageName(c.getPackageName());
-        if (android.os.Build.VERSION.SDK_INT >= 31)
-            params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED);
-        int id = pi.createSession(params);
-        try (PackageInstaller.Session s = pi.openSession(id)) {
-            try (InputStream in = new FileInputStream(apk);
-                    OutputStream out = s.openWrite("kiosk.apk", 0, apk.length())) {
-                byte[] buf = new byte[256 * 1024];
-                int n;
-                while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
-                s.fsync(out);
+        boolean committed = false;
+        try {
+            PackageInstaller pi = c.getPackageManager().getPackageInstaller();
+            PackageInstaller.SessionParams params =
+                    new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+            params.setAppPackageName(c.getPackageName());
+            if (android.os.Build.VERSION.SDK_INT >= 31)
+                params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED);
+            int id = pi.createSession(params);
+            try (PackageInstaller.Session s = pi.openSession(id)) {
+                try (InputStream in = new FileInputStream(apk);
+                        OutputStream out = s.openWrite("kiosk.apk", 0, apk.length())) {
+                    byte[] buf = new byte[256 * 1024];
+                    int n;
+                    while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                    s.fsync(out);
+                }
+                PendingIntent done = PendingIntent.getBroadcast(c, id,
+                        new Intent(c, UpdateReceiver.class),
+                        PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);
+                Log.i(TAG, "устанавливаю");
+                s.commit(done.getIntentSender());
+                committed = true;
             }
-            PendingIntent done = PendingIntent.getBroadcast(c, id,
-                    new Intent(c, UpdateReceiver.class),
-                    PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);
-            Log.i(TAG, "устанавливаю");
-            s.commit(done.getIntentSender());
+        } finally {
+            apk.delete();
+            if (!committed) Policy.apply(c);
         }
     }
 }

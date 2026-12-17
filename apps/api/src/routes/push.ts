@@ -1,14 +1,14 @@
 import { schema } from '@kidsplus/db';
 import { notifyParents } from '@kidsplus/db/notify';
 import { pushSubscription, type PushKind } from '@kidsplus/shared/push';
-import { eq } from 'drizzle-orm';
+import { and, eq } from 'drizzle-orm';
 import type { FastifyInstance } from 'fastify';
 import { z } from 'zod';
 import { requireParent } from '../auth';
 import type { Ctx } from '../context';
 import { HttpError, parse } from '../lib/http';
 
-const { pushSubscriptions } = schema;
+const { parentUsers, pushSubscriptions } = schema;
 
 const endpointRequest = z.object({ endpoint: z.url().max(1000) });
 
@@ -28,12 +28,25 @@ export function pushRoutes(app: FastifyInstance, ctx: Ctx) {
     const [row] = await db
       .select({ kinds: pushSubscriptions.kinds })
       .from(pushSubscriptions)
-      .where(eq(pushSubscriptions.endpoint, endpoint));
+      .where(
+        and(
+          eq(pushSubscriptions.endpoint, endpoint),
+          eq(pushSubscriptions.parentId, request.parent!.id),
+        ),
+      );
     return { kinds: (row?.kinds as PushKind[] | undefined) ?? null };
   });
 
   app.put('/api/parent/push/subscription', { preHandler }, async (request) => {
     const body = parse(pushSubscription, request.body);
+    const [existing] = await db
+      .select({ familyId: parentUsers.familyId })
+      .from(pushSubscriptions)
+      .innerJoin(parentUsers, eq(parentUsers.id, pushSubscriptions.parentId))
+      .where(eq(pushSubscriptions.endpoint, body.endpoint));
+    if (existing && existing.familyId !== request.parent!.familyId) {
+      throw new HttpError(403, 'forbidden', 'подписка принадлежит другой семье');
+    }
     const values = {
       parentId: request.parent!.id,
       endpoint: body.endpoint,
@@ -50,7 +63,14 @@ export function pushRoutes(app: FastifyInstance, ctx: Ctx) {
 
   app.post('/api/parent/push/unsubscribe', { preHandler }, async (request, reply) => {
     const { endpoint } = parse(endpointRequest, request.body);
-    await db.delete(pushSubscriptions).where(eq(pushSubscriptions.endpoint, endpoint));
+    await db
+      .delete(pushSubscriptions)
+      .where(
+        and(
+          eq(pushSubscriptions.endpoint, endpoint),
+          eq(pushSubscriptions.parentId, request.parent!.id),
+        ),
+      );
     return reply.code(204).send();
   });
 

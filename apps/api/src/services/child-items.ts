@@ -21,12 +21,20 @@ const refValues = (kind: ItemKind, refId: string) =>
       ? { deckId: refId }
       : { interactiveId: refId };
 
-export async function assertChildrenExist(exec: Pick<Db, 'select'>, childIds: string[]) {
+export async function assertChildrenExist(
+  exec: Pick<Db, 'select'>,
+  childIds: string[],
+  familyId?: string,
+) {
   if (!childIds.length) return;
   const found = await exec
     .select({ id: children.id })
     .from(children)
-    .where(inArray(children.id, childIds));
+    .where(
+      familyId
+        ? and(eq(children.familyId, familyId), inArray(children.id, childIds))
+        : inArray(children.id, childIds),
+    );
   if (found.length !== new Set(childIds).size)
     throw new HttpError(400, 'validation', 'неизвестный ребёнок');
 }
@@ -43,7 +51,7 @@ export async function syncChildItems(
   /** Этап 23: меняются назначения только детям этой семьи; чужие дети не трогаются. */
   familyId: string,
 ) {
-  await assertChildrenExist(exec, childIds);
+  await assertChildrenExist(exec, childIds, familyId);
   const own = new Set(
     (
       await exec.select({ id: children.id }).from(children).where(eq(children.familyId, familyId))
@@ -150,8 +158,13 @@ export async function bulkChildItems(
   return { added, removed };
 }
 
-/** childIds для фрагментов, наборов карточек или игр. */
-export async function childIdsByRef(exec: Pick<Db, 'select'>, kind: ItemKind, refIds: string[]) {
+/** childIds для фрагментов, наборов карточек или игр — только дети указанной семьи. */
+export async function childIdsByRef(
+  exec: Pick<Db, 'select'>,
+  kind: ItemKind,
+  refIds: string[],
+  familyId: string,
+) {
   const map = new Map<string, string[]>();
   if (!refIds.length) return map;
   const col = refColumn(kind);
@@ -163,7 +176,8 @@ export async function childIdsByRef(exec: Pick<Db, 'select'>, kind: ItemKind, re
       interactiveId: childItems.interactiveId,
     })
     .from(childItems)
-    .where(inArray(col, refIds));
+    .innerJoin(children, eq(children.id, childItems.childId))
+    .where(and(inArray(col, refIds), eq(children.familyId, familyId)));
   for (const r of rows) {
     const ref = (kind === 'segment' ? r.segmentId : kind === 'deck' ? r.deckId : r.interactiveId)!;
     map.set(ref, [...(map.get(ref) ?? []), r.childId]);

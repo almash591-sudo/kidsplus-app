@@ -20,6 +20,7 @@ const { flashcardDecks, flashcards } = schema;
 
 export async function loadDecks(
   db: Pick<Db, 'select'>,
+  familyId: string,
   where?: ReturnType<typeof eq>,
 ): Promise<Deck[]> {
   const decks = await db
@@ -45,7 +46,7 @@ export async function loadDecks(
     ]),
   );
   const ref = (id: string | null) => (id && assets.get(id) ? toMediaRef(assets.get(id)!) : null);
-  const childIds = await childIdsByRef(db, 'deck', ids);
+  const childIds = await childIdsByRef(db, 'deck', ids, familyId);
   return decks.map((d) => ({
     id: d.id,
     title: d.title,
@@ -71,8 +72,8 @@ export async function loadDecks(
 export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
   const { db } = ctx;
   const preHandler = requireParent(ctx);
-  const one = async (id: string) => {
-    const [deck] = await loadDecks(db, eq(flashcardDecks.id, id));
+  const one = async (id: string, familyId: string) => {
+    const [deck] = await loadDecks(db, familyId, eq(flashcardDecks.id, id));
     if (!deck) throw notFound('набор не найден');
     return deck;
   };
@@ -93,7 +94,9 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
         : Promise.resolve(null),
     ]);
 
-  app.get('/api/parent/decks', { preHandler }, () => loadDecks(db));
+  app.get('/api/parent/decks', { preHandler }, (request) =>
+    loadDecks(db, request.parent!.familyId),
+  );
 
   app.post('/api/parent/decks', { preHandler }, async (request, reply): Promise<Deck> => {
     const body = parse(deckInput, request.body);
@@ -106,7 +109,7 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
       return deck!.id;
     });
     reply.code(201);
-    return one(id);
+    return one(id, request.parent!.familyId);
   });
 
   app.put('/api/parent/decks/:id', { preHandler }, async (request): Promise<Deck> => {
@@ -114,7 +117,7 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
     const body = parse(deckInput, request.body);
     if (!request.parent!.isAdmin) {
       await assignOnly(db, 'deck', id, body.childIds, request.parent!.familyId);
-      return one(id);
+      return one(id, request.parent!.familyId);
     }
     await db.transaction(async (tx) => {
       const [deck] = await tx
@@ -140,7 +143,7 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
           .where(eq(flashcards.id, c.id));
       }
     });
-    return one(id);
+    return one(id, request.parent!.familyId);
   });
 
   app.delete('/api/parent/decks/:id', { preHandler }, async (request, reply) => {
@@ -184,7 +187,7 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
       });
     });
     reply.code(201);
-    return one(deckId);
+    return one(deckId, request.parent!.familyId);
   });
 
   app.put('/api/parent/cards/:id', { preHandler }, async (request): Promise<Deck> => {
@@ -221,7 +224,7 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
         .where(eq(flashcards.id, id));
       return card.deckId;
     });
-    return one(deckId);
+    return one(deckId, request.parent!.familyId);
   });
 
   app.delete('/api/parent/cards/:id', { preHandler }, async (request): Promise<Deck> => {
@@ -231,6 +234,6 @@ export function decksRoutes(app: FastifyInstance, ctx: Ctx) {
       .where(eq(flashcards.id, id))
       .returning({ deckId: flashcards.deckId });
     if (!row) throw notFound('карточка не найдена');
-    return one(row.deckId);
+    return one(row.deckId, request.parent!.familyId);
   });
 }

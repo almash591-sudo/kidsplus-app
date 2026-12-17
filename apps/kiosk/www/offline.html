@@ -42,13 +42,16 @@
         color: #fff;
         font-size: 14vmin;
       }
-      /* Угол для взрослого жеста: удержание 3 с открывает настройки телефона (PIN). */
+      /* Родительская зона: нативный экран открывает настройки после удержания 3 секунды. */
       .corner {
         position: fixed;
         top: 0;
         right: 0;
-        width: 72px;
-        height: 72px;
+        width: min(25vw, 180px);
+        min-width: 120px;
+        height: min(20vh, 180px);
+        min-height: 120px;
+        touch-action: none;
       }
     </style>
   </head>
@@ -56,26 +59,23 @@
     <!-- Нет связи с сервером: VPN ещё не настроен или не подключился. Ребёнок видит спокойный экран. -->
     <div class="center"><div class="moon">🌙</div></div>
     <button class="retry" aria-label="Повторить" onclick="location.replace(HOME)">↻</button>
-    <div class="corner" id="corner"></div>
+    <div class="corner" aria-hidden="true"></div>
     <script>
       // Детское приложение (как server.url в capacitor.config.json).
       const HOME = 'https://kid-web-production.up.railway.app';
-      const kiosk = () =>
-        window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Kiosk;
-      let timer;
-      const corner = document.getElementById('corner');
-      corner.addEventListener('pointerdown', () => {
-        timer = setTimeout(() => kiosk() && kiosk().openSettings(), 3000);
-      });
-      for (const e of ['pointerup', 'pointerleave', 'pointercancel'])
-        corner.addEventListener(e, () => clearTimeout(timer));
-      // Сеть появилась — пробуем снова сами. Эта страница открыта с другого адреса, поэтому
-      // запрос «no-cors»: ответ не прочитать, но если он пришёл — сервер доступен.
-      setInterval(() => {
+      // Родительское удержание обрабатывается Android напрямую (MainActivity.java),
+      // поэтому работает даже без сети и без моста Capacitor.
+      // Сеть появилась — пробуем снова с мягким backoff (10 с → 20 с → 30 с), чтобы не крутить цикл при 502.
+      let delayMs = 10000;
+      function probe() {
         fetch(`${HOME}/api/health`, { cache: 'no-store', mode: 'no-cors' })
           .then(() => location.replace(HOME))
-          .catch(() => {});
-      }, 10000);
+          .catch(() => {
+            delayMs = Math.min(30000, delayMs + 10000);
+            setTimeout(probe, delayMs);
+          });
+      }
+      setTimeout(probe, delayMs);
     </script>
   </body>
 </html>

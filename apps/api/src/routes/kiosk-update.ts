@@ -1,4 +1,4 @@
-import { createHash, timingSafeEqual } from 'node:crypto';
+import { createHash } from 'node:crypto';
 import { schema } from '@kidsplus/db';
 import {
   APK_MAX_BYTES,
@@ -13,6 +13,7 @@ import { eq, sql } from 'drizzle-orm';
 import type { FastifyInstance, FastifyReply } from 'fastify';
 import { requireParent } from '../auth';
 import type { Ctx } from '../context';
+import { safeEqual } from '../lib/crypto';
 import { HttpError } from '../lib/http';
 
 const { appSettings } = schema;
@@ -40,6 +41,17 @@ export function kioskUpdateRoutes(app: FastifyInstance, ctx: Ctx) {
   app.get('/api/kiosk/latest', async () => ({ release: await latest() }));
 
   async function sendApk(reply: FastifyReply, code: number, cache: string) {
+    if (storage.getStream) {
+      const res = await storage.getStream(apkKey(code));
+      if (!res) throw new HttpError(404, 'not_found', 'нет такой версии');
+      return reply
+        .headers({
+          'content-type': APK_MIME,
+          ...(res.bytes !== undefined ? { 'content-length': String(res.bytes) } : {}),
+          'cache-control': cache,
+        })
+        .send(res.stream);
+    }
     const data = await storage.get(apkKey(code));
     if (!data) throw new HttpError(404, 'not_found', 'нет такой версии');
     return reply
@@ -91,12 +103,20 @@ export function kioskUpdateRoutes(app: FastifyInstance, ctx: Ctx) {
 
   app.post(
     '/api/kiosk/releases',
-    { bodyLimit: APK_MAX_BYTES },
+    {
+      bodyLimit: APK_MAX_BYTES,
+      config: { rateLimit: { max: 10, timeWindow: '1 minute' } },
+      // Проверяем Bearer-токен ДО чтения тела (до 150 МБ), чтобы отсечь анонимный DoS по памяти.
+      preParsing: async (request, _reply, payload) => {
+        const token = ctx.config.kioskPublishToken;
+        const auth = request.headers.authorization ?? '';
+        const given = auth.startsWith('Bearer ') ? auth.slice(7) : '';
+        if (!token || !given || !safeEqual(given, token))
+          throw new HttpError(401, 'unauthorized', 'нет доступа');
+        return payload;
+      },
+    },
     async (request, reply): Promise<KioskRelease> => {
-      const token = ctx.config.kioskPublishToken;
-      const given = (request.headers.authorization ?? '').replace(/^Bearer /, '');
-      if (!token || !safeEqual(given, token))
-        throw new HttpError(401, 'unauthorized', 'нет доступа');
       const code = Number(request.headers['x-version-code']);
       if (!Number.isInteger(code) || code < 1 || code > 2_100_000_000)
         throw new HttpError(400, 'validation', 'нужен заголовок x-version-code');
@@ -147,9 +167,3 @@ const apkKey = (code: number) => `kiosk/kidsplus-kiosk-${code}.apk`;
 
 const header = (v: string | string[] | undefined) =>
   (typeof v === 'string' && v.trim()) || undefined;
-
-function safeEqual(a: string, b: string) {
-  const x = Buffer.from(a);
-  const y = Buffer.from(b);
-  return x.length === y.length && timingSafeEqual(x, y);
-}

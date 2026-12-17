@@ -134,6 +134,8 @@ export function audioRoutes(app: FastifyInstance, ctx: Ctx) {
    */
   app.get('/api/audio/:id/file', { preHandler: parentOrDevice }, async (request, reply) => {
     const row = await load(idFrom(request.params));
+    const familyId = request.parent?.familyId ?? request.device!.familyId;
+    if (row.familyId !== familyId) throw notFound('трек не найден');
     if (!request.parent && !row.forKids) throw notFound('трек не найден');
 
     const headers = {
@@ -149,6 +151,13 @@ export function audioRoutes(app: FastifyInstance, ctx: Ctx) {
         .headers({ ...headers, 'content-range': `bytes */${row.bytes}` })
         .send();
     if (!range) {
+      if (storage.getStream) {
+        const res = await storage.getStream(row.storageKey);
+        if (!res) throw notFound('файл не найден');
+        return reply
+          .headers({ ...headers, 'content-length': String(res.bytes ?? row.bytes) })
+          .send(res.stream);
+      }
       const data = await storage.get(row.storageKey);
       if (!data) throw notFound('файл не найден');
       return reply.headers(headers).send(Buffer.from(data));

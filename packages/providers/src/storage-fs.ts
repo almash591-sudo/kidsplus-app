@@ -1,6 +1,7 @@
-import { mkdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import { mkdir, open, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
-import { assertStorageKey, type MediaStorage } from './storage';
+import { assertStorageKey, type MediaStorage, type MediaStream } from './storage';
 
 /** Хранилище на диске — для локальной разработки. */
 export class FsStorage implements MediaStorage {
@@ -21,6 +22,36 @@ export class FsStorage implements MediaStorage {
   async get(key: string): Promise<Uint8Array | null> {
     try {
       return new Uint8Array(await readFile(this.path(key)));
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === 'ENOENT') return null;
+      throw err;
+    }
+  }
+
+  async getStream(key: string): Promise<MediaStream | null> {
+    const p = this.path(key);
+    try {
+      const info = await stat(p);
+      if (!info.isFile()) return null;
+      return { stream: createReadStream(p), bytes: info.size };
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === 'ENOENT') return null;
+      throw err;
+    }
+  }
+
+  async getRange(key: string, start: number, end: number): Promise<Uint8Array | null> {
+    const p = this.path(key);
+    try {
+      const fh = await open(p, 'r');
+      try {
+        const length = Math.max(0, end - start + 1);
+        const buf = Buffer.alloc(length);
+        const { bytesRead } = await fh.read(buf, 0, length, start);
+        return new Uint8Array(buf.subarray(0, bytesRead));
+      } finally {
+        await fh.close();
+      }
     } catch (err) {
       if ((err as NodeJS.ErrnoException).code === 'ENOENT') return null;
       throw err;

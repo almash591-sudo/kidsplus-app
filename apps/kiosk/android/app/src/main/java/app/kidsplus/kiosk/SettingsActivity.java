@@ -15,6 +15,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.PowerManager;
 import android.provider.Settings;
+import android.text.InputFilter;
 import android.text.InputType;
 import android.view.Gravity;
 import android.view.View;
@@ -97,11 +98,27 @@ public class SettingsActivity extends Activity {
         title("Настройки телефона");
         EditText pin = pinField("PIN родителя");
         TextView err = errorText();
+        long initialWait = store.pinLockoutRemainingMs();
+        if (initialWait > 0) {
+            err.setText("Слишком много попыток. Подождите " + ((initialWait + 999) / 1000) + " с.");
+        }
         button("Открыть", v -> {
-            if (store.checkPin(pin.getText().toString())) showMenu();
-            else {
+            long wait = store.pinLockoutRemainingMs();
+            if (wait > 0) {
+                err.setText("Слишком много попыток. Подождите " + ((wait + 999) / 1000) + " с.");
+                return;
+            }
+            if (store.checkPin(pin.getText().toString())) {
+                store.resetPinFailures();
+                showMenu();
+            } else {
                 pin.setText("");
-                err.setText("Неверный PIN.");
+                long cooldown = store.recordPinFailure();
+                if (cooldown > 0) {
+                    err.setText("Слишком много попыток. Подождите " + (cooldown / 1000) + " с.");
+                } else {
+                    err.setText("Неверный PIN.");
+                }
             }
         });
         if (!store.needsSetup()) button("Назад к ребёнку", v -> finish());
@@ -151,6 +168,14 @@ public class SettingsActivity extends Activity {
         button("Все настройки телефона", v -> system(Settings.ACTION_SETTINGS));
 
         section("Детский режим");
+        if (store.isSuspended()) {
+            button("Вернуть детский режим сейчас", v -> {
+                store.setSuspended(false);
+                Policy.apply(this);
+                Policy.lockTask(this);
+                finish();
+            });
+        }
         button("Назад к ребёнку", v -> finish());
         button("Выйти из детского режима на 30 минут", v -> {
             Policy.suspend(this);
@@ -329,6 +354,7 @@ public class SettingsActivity extends Activity {
         e.setGravity(Gravity.CENTER);
         e.setTextSize(24);
         e.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+        e.setFilters(new InputFilter[] {new InputFilter.LengthFilter(6)});
         root.addView(e);
         return e;
     }

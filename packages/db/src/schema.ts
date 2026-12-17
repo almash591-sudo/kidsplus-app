@@ -41,6 +41,8 @@ export const families = pgTable('families', {
   id: uuid().primaryKey().defaultRandom(),
   name: text().notNull(),
   isAdmin: boolean().notNull().default(false),
+  /** Хэш PIN выхода из детского режима (этап 60 — отдельный для каждой семьи). */
+  kidPinHash: text(),
   createdAt: createdAt(),
 });
 

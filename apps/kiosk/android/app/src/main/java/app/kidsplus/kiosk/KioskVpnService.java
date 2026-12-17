@@ -51,12 +51,13 @@ public class KioskVpnService extends VpnService implements PlatformInterface, Co
     private static final String TAG = "KidsPlusVpn";
     private static final String CHANNEL = "vpn";
     public static final String ACTION_STOP = "app.kidsplus.kiosk.STOP_VPN";
-    private static boolean setupDone = false;
+    private static volatile boolean setupDone = false;
 
-    private CommandServer server;
-    private ParcelFileDescriptor tun;
-    private Net net;
-    private ScheduledExecutorService timer;
+    private final Object stateLock = new Object();
+    private volatile CommandServer server;
+    private volatile ParcelFileDescriptor tun;
+    private volatile Net net;
+    private volatile ScheduledExecutorService timer;
 
     /** Идёт запуск (sing-box поднимается в отдельном потоке). */
     private volatile boolean starting;
@@ -109,9 +110,12 @@ public class KioskVpnService extends VpnService implements PlatformInterface, Co
                 Libbox.setup(o);
                 setupDone = true;
             }
-            server = new CommandServer(this, this);
-            server.start();
-            server.startOrReloadService(withLog(config), new OverrideOptions());
+            CommandServer created = new CommandServer(this, this);
+            created.start();
+            created.startOrReloadService(withLog(config), new OverrideOptions());
+            synchronized (stateLock) {
+                server = created;
+            }
             VpnState.set(VpnState.Status.CONNECTED, null);
             scheduleRefresh();
             // Входящие звонки при погашенном экране (этап 10).
@@ -131,7 +135,7 @@ public class KioskVpnService extends VpnService implements PlatformInterface, Co
             log.delete();
             org.json.JSONObject c = new org.json.JSONObject(config);
             c.put("log", new org.json.JSONObject()
-                    .put("level", "info")
+                    .put("level", "warn")
                     .put("timestamp", true)
                     .put("output", log.getPath()));
             return c.toString();
@@ -153,7 +157,11 @@ public class KioskVpnService extends VpnService implements PlatformInterface, Co
                 Store s = new Store(this);
                 if (config.equals(s.vpnConfig())) return;
                 s.setVpn(s.vpnSource(), config);
-                server.startOrReloadService(withLog(config), new OverrideOptions());
+                synchronized (stateLock) {
+                    if (server != null) {
+                        server.startOrReloadService(withLog(config), new OverrideOptions());
+                    }
+                }
             } catch (Exception e) {
                 Log.w(TAG, "refresh subscription", e);
             }
@@ -181,23 +189,35 @@ public class KioskVpnService extends VpnService implements PlatformInterface, Co
     private void shutdown() {
         CallWaiter.stop();
         Updater.stop();
-        if (timer != null) timer.shutdownNow();
+        CommandServer srv;
+        Net currentNet;
+        ParcelFileDescriptor currentTun;
+        ScheduledExecutorService currentTimer;
+        synchronized (stateLock) {
+            currentTimer = timer;
+            timer = null;
+            srv = server;
+            server = null;
+            currentNet = net;
+            net = null;
+            currentTun = tun;
+            tun = null;
+        }
+        if (currentTimer != null) currentTimer.shutdownNow();
         try {
-            if (server != null) {
-                server.closeService();
-                server.close();
+            if (srv != null) {
+                srv.closeService();
+                srv.close();
             }
         } catch (Exception e) {
             Log.w(TAG, "close", e);
         }
-        server = null;
-        if (net != null) net.stop();
+        if (currentNet != null) currentNet.stop();
         try {
-            if (tun != null) tun.close();
+            if (currentTun != null) currentTun.close();
         } catch (Exception ignored) {
             // уже закрыт
         }
-        tun = null;
         VpnState.set(VpnState.Status.OFF, null);
     }
 
