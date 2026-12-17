@@ -344,11 +344,14 @@ export function habitsRoutes(app: FastifyInstance, ctx: Ctx) {
           grantedBy: request.parent!.id,
           at: now,
         });
+        if (reward.bonusMinutes) {
+          await applyControl(tx as unknown as Db, childId, now, {
+            action: 'add',
+            minutes: reward.bonusMinutes,
+          });
+        }
         return have - reward.price;
       });
-      const [reward] = await db.select().from(rewards).where(eq(rewards.id, rewardId));
-      if (reward?.bonusMinutes)
-        await applyControl(db, childId, now, { action: 'add', minutes: reward.bonusMinutes });
       notify(childId);
       return { stars };
     },

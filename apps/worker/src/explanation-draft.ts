@@ -22,6 +22,14 @@ export async function processExplanation(deps: DraftDeps): Promise<'idle' | 'don
     lt(explanationDrafts.attempts, MAX_DRAFT_ATTEMPTS),
   );
   // Очередь почти всегда пуста — сначала дешёвая проверка, лимиты токенов — только если есть что делать.
+  const staleBefore = new Date(now.getTime() - 15 * 60_000);
+  await db
+    .update(explanationDrafts)
+    .set({ status: 'queued', updatedAt: now })
+    .where(
+      and(eq(explanationDrafts.status, 'processing'), lt(explanationDrafts.updatedAt, staleBefore)),
+    );
+
   const [any] = await db
     .select({ id: explanationDrafts.id })
     .from(explanationDrafts)
@@ -93,21 +101,27 @@ export async function processExplanation(deps: DraftDeps): Promise<'idle' | 'don
 export function startExplanationLoop(deps: DraftDeps, intervalMs = 4_000) {
   let stopped = false;
   let timer: ReturnType<typeof setTimeout> | undefined;
-  const tick = async () => {
-    let delay = intervalMs;
-    try {
-      const r = await processExplanation(deps);
-      if (r === 'done') delay = 0;
-      if (r === 'paused') delay = 60_000;
-    } catch (err) {
-      deps.log.error({ err }, 'пояснение: сбой цикла');
-      delay = 60_000;
-    }
-    if (!stopped) timer = setTimeout(tick, delay);
+  let inFlight: Promise<void> | null = null;
+  const tick = () => {
+    inFlight = (async () => {
+      let delay = intervalMs;
+      try {
+        const r = await processExplanation(deps);
+        if (r === 'done') delay = 0;
+        if (r === 'paused') delay = 60_000;
+      } catch (err) {
+        deps.log.error({ err }, 'пояснение: сбой цикла');
+        delay = 60_000;
+      }
+      if (!stopped) timer = setTimeout(tick, delay);
+    })().finally(() => {
+      inFlight = null;
+    });
   };
   timer = setTimeout(tick, 0);
-  return () => {
+  return async () => {
     stopped = true;
     clearTimeout(timer);
+    await inFlight;
   };
 }

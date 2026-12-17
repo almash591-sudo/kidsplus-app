@@ -256,6 +256,20 @@ export function moderationRoutes(app: FastifyInstance, ctx: Ctx) {
       // Предмет — чтобы фрагменты попадали в уроки плана вместе с карточками и играми.
       const subject = body.subject !== undefined ? body.subject : subjectFromTopic(item.topic);
       await db.transaction(async (tx) => {
+        // Атомарная смена статуса первой командой: два одновременных одобрения не создадут дубликатов.
+        const [claimed] = await tx
+          .update(moderationItems)
+          .set({ status: 'approved', decidedAt: ctx.now(), updatedAt: ctx.now() })
+          .where(
+            and(
+              eq(moderationItems.id, id),
+              inArray(moderationItems.status, ['ready', 'skipped', 'failed']),
+            ),
+          )
+          .returning({ id: moderationItems.id });
+        if (!claimed) {
+          throw new HttpError(409, 'wrong_status', 'это видео уже решено или ещё анализируется');
+        }
         const [source] = await tx
           .insert(videoSources)
           .values({
@@ -287,10 +301,6 @@ export function moderationRoutes(app: FastifyInstance, ctx: Ctx) {
             await insertQuestion(tx as Db, ctx.config.tts, segment!.id, q);
           await syncChildItems(tx, 'segment', segment!.id, body.childIds, request.parent!.familyId);
         }
-        await tx
-          .update(moderationItems)
-          .set({ status: 'approved', decidedAt: ctx.now(), updatedAt: ctx.now() })
-          .where(eq(moderationItems.id, id));
       });
       return toItem(await load(id));
     },

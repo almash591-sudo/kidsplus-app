@@ -35,10 +35,26 @@ export interface BackupDeps {
   now?: () => Date;
 }
 
+/** Передаём реквизиты PostgreSQL через env, чтобы пароль не светился в /proc/<pid>/cmdline. */
+function pgEnvFromUrl(databaseUrl: string): NodeJS.ProcessEnv {
+  const u = new URL(databaseUrl);
+  const env: NodeJS.ProcessEnv = { ...process.env };
+  if (u.hostname) env.PGHOST = u.hostname;
+  if (u.port) env.PGPORT = u.port;
+  if (u.username) env.PGUSER = decodeURIComponent(u.username);
+  if (u.password) env.PGPASSWORD = decodeURIComponent(u.password);
+  const dbName = u.pathname.replace(/^\//, '');
+  if (dbName) env.PGDATABASE = decodeURIComponent(dbName);
+  const sslmode = u.searchParams.get('sslmode');
+  if (sslmode) env.PGSSLMODE = sslmode;
+  return env;
+}
+
 /** pg_dump в формате custom: сжатый, восстанавливается pg_restore. */
 export const pgDump = (databaseUrl: string) => (path: string) =>
   new Promise<void>((resolve, reject) => {
-    const p = spawn('pg_dump', ['-Fc', '--no-owner', '--no-acl', '-f', path, databaseUrl], {
+    const p = spawn('pg_dump', ['-Fc', '--no-owner', '--no-acl', '-f', path], {
+      env: pgEnvFromUrl(databaseUrl),
       stdio: ['ignore', 'ignore', 'pipe'],
     });
     let err = '';
@@ -132,11 +148,10 @@ export async function runBackup(deps: BackupDeps): Promise<'done' | 'skipped' | 
 
 /** Родитель нажал «Сделать копию сейчас» — проверяем раз в минуту. */
 export function startBackupRequests(deps: BackupDeps, intervalMs = 60_000) {
-  let busy = false;
+  let inFlight: Promise<void> | null = null;
   const timer = setInterval(() => {
-    if (busy) return;
-    busy = true;
-    void (async () => {
+    if (inFlight) return;
+    inFlight = (async () => {
       const req = await readSetting<{ at: string }>(deps.db, BACKUP_REQUEST_KEY);
       if (!req) return;
       await deps.db.delete(appSettings).where(eq(appSettings.key, BACKUP_REQUEST_KEY));
@@ -144,8 +159,11 @@ export function startBackupRequests(deps: BackupDeps, intervalMs = 60_000) {
     })()
       .catch((err: unknown) => deps.log.error({ err }, 'резервная копия: сбой запроса'))
       .finally(() => {
-        busy = false;
+        inFlight = null;
       });
   }, intervalMs);
-  return () => clearInterval(timer);
+  return async () => {
+    clearInterval(timer);
+    await inFlight;
+  };
 }
