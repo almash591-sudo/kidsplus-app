@@ -1,0 +1,120 @@
+plugins {
+    id 'com.android.application' version '8.13.0'
+}
+
+def webApps = [
+    kid: [
+        name: 'KidsPlus — детям',
+        host: providers.gradleProperty('kidsplusKidHost').getOrElse('kid-web-production.up.railway.app'),
+        themeColor: '#FFB347',
+        backgroundColor: '#FFF4DE',
+        iconFgColor: '#FFF4DE',
+    ],
+    parent: [
+        name: 'KidsPlus — родителям',
+        host: providers.gradleProperty('kidsplusParentHost').getOrElse('parent-web-production-d797.up.railway.app'),
+        themeColor: '#3B5BDB',
+        backgroundColor: '#FFFFFF',
+        iconFgColor: '#FFFFFF',
+    ],
+]
+
+def signingProperties = [
+    'KIDSPLUS_STORE_FILE',
+    'KIDSPLUS_STORE_PASSWORD',
+    'KIDSPLUS_KEY_ALIAS',
+    'KIDSPLUS_KEY_PASSWORD',
+]
+def canSign = signingProperties.every { providers.gradleProperty(it).present }
+
+android {
+    namespace = 'app.kidsplus.android'
+    compileSdk = 36
+
+    defaultConfig {
+        minSdk = 26
+        targetSdk = 36
+        versionCode = providers.gradleProperty('kidsplusVersionCode').getOrElse('1') as int
+        versionName = providers.gradleProperty('kidsplusVersionName').getOrElse('1.0.0')
+    }
+
+    signingConfigs {
+        if (canSign) {
+            release {
+                storeFile = file(providers.gradleProperty('KIDSPLUS_STORE_FILE').get())
+                storePassword = providers.gradleProperty('KIDSPLUS_STORE_PASSWORD').get()
+                keyAlias = providers.gradleProperty('KIDSPLUS_KEY_ALIAS').get()
+                keyPassword = providers.gradleProperty('KIDSPLUS_KEY_PASSWORD').get()
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            if (canSign) {
+                signingConfig = signingConfigs.release
+            }
+        }
+    }
+
+    flavorDimensions += 'audience'
+    productFlavors {
+        webApps.each { role, webApp ->
+            create(role) {
+                dimension = 'audience'
+                applicationId = "app.kidsplus.${role}"
+                manifestPlaceholders = [webHost: webApp.host]
+                resValue 'string', 'app_name', webApp.name
+                resValue 'string', 'launch_url', "https://${webApp.host}/"
+                resValue 'string', 'providerAuthority', "app.kidsplus.${role}.fileprovider"
+                resValue 'color', 'colorPrimary', webApp.themeColor
+                resValue 'color', 'navigationColor', webApp.backgroundColor
+                resValue 'color', 'backgroundColor', webApp.backgroundColor
+                resValue 'color', 'ic_launcher_background', webApp.themeColor
+                resValue 'color', 'ic_launcher_foreground_fill', webApp.iconFgColor
+
+                def statements = groovy.json.JsonOutput.toJson([[
+                    relation: ['delegate_permission/common.handle_all_urls'],
+                    target: [namespace: 'web', site: "https://${webApp.host}"],
+                ]])
+                resValue 'string', 'asset_statements', statements.replace('"', '\\"')
+            }
+        }
+    }
+
+    lint {
+        abortOnError = true
+        checkReleaseBuilds = true
+    }
+}
+
+abstract class CopySplashImage extends DefaultTask {
+    @InputFile
+    @PathSensitive(PathSensitivity.NONE)
+    abstract RegularFileProperty getImage()
+
+    @OutputDirectory
+    abstract DirectoryProperty getResourceDirectory()
+
+    @TaskAction
+    void generate() {
+        def splash = resourceDirectory.file('drawable-nodpi/splash.png').get().asFile.toPath()
+        java.nio.file.Files.createDirectories(splash.parent)
+        java.nio.file.Files.copy(image.get().asFile.toPath(), splash, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+    }
+}
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        def role = variant.flavorName
+        def copySplash = tasks.register("copy${variant.name.capitalize()}SplashImage", CopySplashImage) {
+            image.set(rootProject.file("../${role}/public/icon-512.png"))
+        }
+        variant.sources.res.addGeneratedSourceDirectory(copySplash) { it.resourceDirectory }
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}

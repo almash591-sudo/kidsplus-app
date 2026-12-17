@@ -266,3 +266,25 @@ jobs:
         if: steps.changed.outputs.run == 'true'
         working-directory: apps/kiosk/android
         run: bash gradlew testDebugUnitTest assembleDebug --no-daemon
+
+  # Обычные Android-приложения TWA (kid + parent, без Device Owner).
+  android-apps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - id: changed
+        run: bash .github/changed.sh '^(apps/android/|apps/kid/public/icon-512\.png|apps/parent/public/icon-512\.png|\.github/)'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      - uses: actions/setup-java@v4
+        if: steps.changed.outputs.run == 'true'
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Линт и сборка APK (kid + parent)
+        if: steps.changed.outputs.run == 'true'
+        working-directory: apps/android
+        run: bash gradlew lintKidDebug lintParentDebug assembleKidDebug assembleParentDebug --no-daemon

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.kidsplus.parent",
+      "sha256_cert_fingerprints": [
+        "C9:C8:3E:52:C1:14:68:F6:11:85:8F:B9:2B:E6:BA:66:50:BF:04:CB:5B:20:04:BF:CC:72:24:3F:E6:18:EF:95"
+      ]
+    }
+  }
+]

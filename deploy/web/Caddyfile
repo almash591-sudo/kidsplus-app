@@ -74,6 +74,14 @@
 		respond "ok" 200
 	}
 
+	# Digital Asset Links для полноэкранного запуска Android TWA (app.kidsplus.kid / .parent).
+	handle /.well-known/assetlinks.json {
+		root * /srv
+		header Content-Type "application/json; charset=utf-8"
+		header Cache-Control "no-cache"
+		file_server
+	}
+
 	import landing-{$APP}
 
 	handle /api/* {
