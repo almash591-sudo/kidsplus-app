@@ -37,7 +37,7 @@ export type LanguageTopic = (typeof LANGUAGE_TOPICS)[number]['id'];
 export const LANGUAGE_TRACKS = [
   { id: 'preschool', title: 'Малыши 2–6', emoji: '🧸', minLevel: 1, maxLevel: 12 },
   { id: 'junior', title: 'Школа 6–9', emoji: '🎒', minLevel: 13, maxLevel: 38 },
-  { id: 'older', title: 'Старшие 9–12', emoji: '🚀', minLevel: 39, maxLevel: 76 },
+  { id: 'older', title: 'Старшие 9–12', emoji: '🚀', minLevel: 39, maxLevel: 90 },
 ] as const;
 
 export type LanguageTrackId = (typeof LANGUAGE_TRACKS)[number]['id'];
