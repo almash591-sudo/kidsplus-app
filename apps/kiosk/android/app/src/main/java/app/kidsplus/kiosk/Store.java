@@ -5,25 +5,52 @@ import android.content.SharedPreferences;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.SecureRandom;
+import javax.crypto.SecretKeyFactory;
+import javax.crypto.spec.PBEKeySpec;
 
 /**
  * Данные киоска — только на телефоне (личное хранилище приложения): PIN настроек телефона,
  * подписка VPN и готовые настройки sing-box, режим «без VPN», код привязки из QR-кода.
  */
 public final class Store {
+    private static final String PBKDF2_PREFIX = "pbkdf2:";
+    private static final int PBKDF2_ITERATIONS = 60_000;
+    private static final int PBKDF2_KEY_BITS = 256;
+
     private final SharedPreferences p;
 
     public Store(Context c) {
         p = c.getApplicationContext().getSharedPreferences("kiosk", Context.MODE_PRIVATE);
     }
 
-    private static String hash(String salt, String pin) {
+    private static String toHex(byte[] d) {
+        StringBuilder sb = new StringBuilder(d.length * 2);
+        for (byte b : d) sb.append(String.format("%02x", b));
+        return sb.toString();
+    }
+
+    private static String legacyHash(String salt, String pin) {
         try {
             byte[] d = MessageDigest.getInstance("SHA-256")
                     .digest((salt + ":" + pin).getBytes(StandardCharsets.UTF_8));
-            StringBuilder sb = new StringBuilder();
-            for (byte b : d) sb.append(String.format("%02x", b));
-            return sb.toString();
+            return toHex(d);
+        } catch (Exception e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    private static String hash(String salt, String pin) {
+        try {
+            PBEKeySpec spec = new PBEKeySpec(
+                    pin.toCharArray(),
+                    salt.getBytes(StandardCharsets.UTF_8),
+                    PBKDF2_ITERATIONS,
+                    PBKDF2_KEY_BITS);
+            byte[] d = SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256")
+                    .generateSecret(spec)
+                    .getEncoded();
+            spec.clearPassword();
+            return PBKDF2_PREFIX + toHex(d);
         } catch (Exception e) {
             throw new IllegalStateException(e);
         }
@@ -37,14 +64,50 @@ public final class Store {
         byte[] salt = new byte[16];
         new SecureRandom().nextBytes(salt);
         String s = android.util.Base64.encodeToString(salt, android.util.Base64.NO_WRAP);
-        p.edit().putString("pin_salt", s).putString("pin_hash", hash(s, pin)).apply();
+        p.edit()
+                .putString("pin_salt", s)
+                .putString("pin_hash", hash(s, pin))
+                .putInt("pin_fails", 0)
+                .putLong("pin_lock_until", 0)
+                .apply();
     }
 
     public boolean checkPin(String pin) {
         String salt = p.getString("pin_salt", "");
-        return MessageDigest.isEqual(
-                hash(salt, pin).getBytes(StandardCharsets.UTF_8),
-                p.getString("pin_hash", "").getBytes(StandardCharsets.UTF_8));
+        String stored = p.getString("pin_hash", "");
+        if (stored.startsWith(PBKDF2_PREFIX)) {
+            return MessageDigest.isEqual(
+                    hash(salt, pin).getBytes(StandardCharsets.UTF_8),
+                    stored.getBytes(StandardCharsets.UTF_8));
+        }
+        // Плавный переход со старого SHA-256 на PBKDF2 при первом верном вводе PIN.
+        boolean ok = MessageDigest.isEqual(
+                legacyHash(salt, pin).getBytes(StandardCharsets.UTF_8),
+                stored.getBytes(StandardCharsets.UTF_8));
+        if (ok) setPin(pin);
+        return ok;
+    }
+
+    /** Сколько миллисекунд осталось до следующей попытки ввода PIN (0 — можно вводить). */
+    public long pinLockoutRemainingMs() {
+        long until = p.getLong("pin_lock_until", 0);
+        return Math.max(0L, until - System.currentTimeMillis());
+    }
+
+    /** Учёт неверных попыток PIN: защита от перебора на телефоне. */
+    public long recordPinFailure() {
+        int fails = p.getInt("pin_fails", 0) + 1;
+        long cooldownMs = 0L;
+        if (fails >= 10) cooldownMs = 5 * 60_000L;
+        else if (fails >= 8) cooldownMs = 2 * 60_000L;
+        else if (fails >= 5) cooldownMs = 30_000L;
+        long until = cooldownMs > 0 ? System.currentTimeMillis() + cooldownMs : 0L;
+        p.edit().putInt("pin_fails", fails).putLong("pin_lock_until", until).apply();
+        return cooldownMs;
+    }
+
+    public void resetPinFailures() {
+        p.edit().putInt("pin_fails", 0).putLong("pin_lock_until", 0).apply();
     }
 
     /** Что ввёл родитель: ссылки vless:// или адрес подписки. */
